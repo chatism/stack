@@ -653,25 +653,25 @@
       "features": {
         "custom_events": {
           "has": true,
-          "from": "Free",
+          "from": "Paid",
           "text": "Every plan",
           "source": "https://usefathom.com/pricing"
         },
         "revenue_tracking": {
           "has": true,
-          "from": "Free",
+          "from": "Paid",
           "text": "Every plan, as event values",
           "source": "https://usefathom.com/docs/events/ecommerce-conversions"
         },
         "public_dashboard": {
           "has": true,
-          "from": "Free",
+          "from": "Paid",
           "text": "Every plan; public or password link",
           "source": "https://usefathom.com/docs/features/shared-dashboards"
         },
         "ga_import": {
           "has": true,
-          "from": "Free",
+          "from": "Paid",
           "text": "Every plan, GA4 only",
           "source": "https://usefathom.com/docs/features/ga-importer"
         },
@@ -713,7 +713,7 @@
         },
         "stats_api": {
           "has": true,
-          "from": "Free",
+          "from": "Paid",
           "text": "Every plan; calls count to the cap",
           "source": "https://usefathom.com/api"
         },
@@ -725,7 +725,7 @@
         },
         "cookieless": {
           "has": true,
-          "from": "Free",
+          "from": "Paid",
           "text": "Every plan",
           "source": "https://usefathom.com/docs/troubleshooting/cookies"
         },
@@ -737,7 +737,7 @@
         },
         "eu_data_residency": {
           "has": true,
-          "from": "Free",
+          "from": "Paid",
           "text": "Every plan; EU visitors stay in EU",
           "source": "https://usefathom.com/docs/script/eu-isolation"
         }

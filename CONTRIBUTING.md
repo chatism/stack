@@ -15,7 +15,7 @@ If the change happened on a known date, add it to `changes.json` as well.
 
 ## Suggest a product
 
-[Use the product form](https://github.com/chatism/stack/issues/new?template=product.yml) before you write a full entry. Stack lists a product when all of these are true:
+[Use the product form](https://github.com/chatism/stack/issues/new?template=product.yml) before you write a full entry. These are the checks. A few established products are listed even though they miss at least one, but a new product needs to pass them all:
 
 - You can buy it today. It's open to anyone, with a public pricing page or a documented way to get a quote. Waitlists and private betas wait.
 - There is a named company behind it, or a known foundation or project for open source.
