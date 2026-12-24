@@ -1,0 +1,2453 @@
+{
+  "id": "community",
+  "name": "Community platforms",
+  "checked_on": "2026-12-21",
+  "summary": "Chat, forums and membership spaces for your customers or users. Decide whether search engines should find the content, whose domain it sits on, and whether members pay.",
+  "columns": [
+    {
+      "key": "free_tier",
+      "label": "Free tier"
+    },
+    {
+      "key": "paid_from",
+      "label": "Paid plans from"
+    },
+    {
+      "key": "search_indexed",
+      "label": "Public, search-indexed content"
+    },
+    {
+      "key": "custom_domain",
+      "label": "Custom domain"
+    },
+    {
+      "key": "open_source",
+      "label": "Open source or self-host"
+    }
+  ],
+  "features": [
+    {
+      "key": "threaded_discussions",
+      "label": "Forum threads",
+      "group": "Formats",
+      "about": "Members start topics that others reply to, so a conversation stays readable months later instead of scrolling away."
+    },
+    {
+      "key": "real_time_chat",
+      "label": "Live chat",
+      "group": "Formats",
+      "about": "Members talk in real time in channels or direct messages, the way a group chat works."
+    },
+    {
+      "key": "accepted_answers",
+      "label": "Q&A with accepted answers",
+      "group": "Formats",
+      "about": "One reply to a question can be marked as the answer, so the next person with the same problem finds the fix at the top."
+    },
+    {
+      "key": "events",
+      "label": "Events",
+      "group": "Formats",
+      "about": "You schedule calls, livestreams or meetups inside the community, and members RSVP and get reminders."
+    },
+    {
+      "key": "courses",
+      "label": "Courses",
+      "group": "Formats",
+      "about": "You publish lessons in order inside the community, so teaching and discussion live in one place."
+    },
+    {
+      "key": "search_indexing",
+      "label": "Indexed by search engines",
+      "group": "Reach and brand",
+      "about": "Public posts show up in Google and other search engines, so answers bring in new visitors instead of staying behind a login."
+    },
+    {
+      "key": "custom_domain",
+      "label": "Custom domain",
+      "group": "Reach and brand",
+      "about": "The community runs on an address you own, such as community.yourproduct.com, so links and search ranking stay yours if you ever move."
+    },
+    {
+      "key": "mobile_app",
+      "label": "Mobile app",
+      "group": "Reach and brand",
+      "about": "Members read and reply from a phone app with push notifications, not only a mobile website."
+    },
+    {
+      "key": "branded_app",
+      "label": "Your own branded app",
+      "group": "Reach and brand",
+      "about": "The phone app carries your name and icon in the app stores, so members never see the platform's brand."
+    },
+    {
+      "key": "sso",
+      "label": "Sign in with your product's accounts",
+      "group": "Members and money",
+      "about": "Members sign in with the account they already have in your product, so they never create a second login."
+    },
+    {
+      "key": "paid_access",
+      "label": "Paid memberships",
+      "group": "Members and money",
+      "about": "You charge for access to the community or to parts of it, with payments built in."
+    },
+    {
+      "key": "auto_moderation",
+      "label": "Automatic moderation",
+      "group": "Running it",
+      "about": "Spam and rule-breaking posts are caught by filters or AI before a moderator has to see them."
+    },
+    {
+      "key": "api_webhooks",
+      "label": "API and webhooks",
+      "group": "Running it",
+      "about": "Your own code can read and write community data and react when members join or post."
+    },
+    {
+      "key": "self_hosting",
+      "label": "Self-hosting",
+      "group": "Running it",
+      "about": "You run the software on your own servers, so the data and the uptime are in your hands."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "developer-product-support-forum",
+      "title": "Public support forum for a developer product",
+      "question": "Which community platforms answer developers' questions in public, mark the fix, and let them sign in with their product account?",
+      "why": "A developer searching an error message should land on your forum's answer, not a competitor's. That needs threads that search engines can read, an accepted answer at the top, and sign-in with the account people already have in your product.",
+      "needs": [
+        "threaded_discussions",
+        "accepted_answers",
+        "search_indexing",
+        "sso"
+      ]
+    },
+    {
+      "id": "saas-customer-community-on-own-domain",
+      "title": "Customer community for a SaaS product",
+      "question": "Which community platforms run on your own domain, sign customers in with their product account, and connect to your own systems?",
+      "why": "A customer community works best as part of the product: on your domain, with the same login, and wired into your CRM or app so you see who is active. Search traffic to public posts is a bonus that keeps paying.",
+      "needs": [
+        "custom_domain",
+        "sso",
+        "api_webhooks",
+        "search_indexing"
+      ]
+    },
+    {
+      "id": "creator-paid-membership-community",
+      "title": "Paid membership community for a creator or coach",
+      "question": "Which community platforms take payments and hold courses, live events and a phone app in one place?",
+      "why": "A paid community sells a mix of teaching, live sessions and access to the group. Running payments, lessons and events on one platform saves stitching three tools together, and a phone app is where members actually show up.",
+      "needs": [
+        "paid_access",
+        "courses",
+        "events",
+        "mobile_app"
+      ]
+    },
+    {
+      "id": "creator-branded-community-app",
+      "title": "A community app under your own brand",
+      "question": "Which community platforms publish a phone app under your name, with payments built in?",
+      "why": "Once a membership business grows, the app in the store becomes the product people pay for. A branded app keeps your name on their home screen rather than the platform's, and it usually costs far more than the standard plans.",
+      "needs": [
+        "branded_app",
+        "paid_access",
+        "mobile_app"
+      ]
+    },
+    {
+      "id": "gaming-or-open-source-chat-community",
+      "title": "Live chat community for a game or open-source project",
+      "question": "Which community platforms combine real-time chat with events, automatic moderation and a phone app?",
+      "why": "Big chat communities move fast and attract spam, so automatic moderation matters from the first raid. Scheduled events and a phone app keep people coming back between releases.",
+      "needs": [
+        "real_time_chat",
+        "events",
+        "auto_moderation",
+        "mobile_app"
+      ]
+    },
+    {
+      "id": "self-hosted-community-forum",
+      "title": "A forum you host yourself",
+      "question": "Which community platforms can you run on your own servers and still script through an API?",
+      "why": "Self-hosting keeps member data on your infrastructure and removes per-plan feature gates, at the cost of running upgrades and backups yourself. An API lets you connect the forum to the rest of your stack.",
+      "needs": [
+        "self_hosting",
+        "threaded_discussions",
+        "api_webhooks"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "discord",
+      "name": "Discord",
+      "website": "https://discord.com",
+      "domain": "discord.com",
+      "pricing_url": "https://www.discord.com/nitro",
+      "status": "active",
+      "tagline": "Chat servers with channels, voice and forums, free to run",
+      "best_for": "Your users are developers or gamers who already have Discord open.",
+      "pricing_model": "free servers; optional per-user Nitro subscription",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Free download; no server plan listed",
+          "value": null,
+          "source": "https://support.discord.com/hc/en-us/articles/360033931551-Getting-Started"
+        },
+        "paid_from": {
+          "text": "No server plan; Nitro Basic $2.99/user",
+          "value": null,
+          "source": "https://www.discord.com/nitro"
+        },
+        "search_indexed": {
+          "text": "Partial: Discoverable Servers only",
+          "value": null,
+          "source": "https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover"
+        },
+        "custom_domain": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "open_source": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "threaded_discussions": {
+          "has": true,
+          "from": "Free",
+          "text": "Forum channels, Community servers",
+          "source": "https://support.discord.com/hc/en-us/articles/6208479917079-Forum-Channels-FAQ"
+        },
+        "real_time_chat": {
+          "has": true,
+          "from": "Free",
+          "text": "Every server: text, voice, DMs",
+          "source": "https://discord.com/"
+        },
+        "accepted_answers": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; posts can be closed",
+          "source": "https://support.discord.com/hc/en-us/articles/6208479917079-Forum-Channels-FAQ"
+        },
+        "events": {
+          "has": true,
+          "from": "Free",
+          "text": "Scheduled events with Interested",
+          "source": "https://support.discord.com/hc/en-us/articles/4409494125719-Scheduled-Events"
+        },
+        "courses": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://discord.com/"
+        },
+        "search_indexing": {
+          "has": true,
+          "from": "Free",
+          "text": "Discoverable servers only (1,000+)",
+          "source": "https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover"
+        },
+        "custom_domain": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://discord.com/"
+        },
+        "mobile_app": {
+          "has": true,
+          "from": "Free",
+          "text": "Discord iOS and Android apps",
+          "source": "https://discord.com/download"
+        },
+        "branded_app": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://discord.com/"
+        },
+        "sso": {
+          "has": null,
+          "from": null,
+          "text": "Discord accounts only",
+          "source": "https://discord.com/"
+        },
+        "paid_access": {
+          "has": true,
+          "from": "Free",
+          "text": "Server Subscriptions, 10% fee, US only",
+          "source": "https://creator-support.discord.com/hc/en-us/articles/10423011974551"
+        },
+        "auto_moderation": {
+          "has": true,
+          "from": "Free",
+          "text": "AutoMod, every server",
+          "source": "https://support.discord.com/hc/en-us/articles/4421269296535-AutoMod-FAQ"
+        },
+        "api_webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Bot API and Gateway; incoming webhooks",
+          "source": "https://docs.discord.com/developers/events/gateway"
+        },
+        "self_hosting": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://discord.com/"
+        }
+      },
+      "shots": [
+        {
+          "file": "community/discord-forum-channel.webp",
+          "width": 1160,
+          "height": 828,
+          "alt": "Discord desktop app showing a forum channel named forum-discussion with three posts tagged Suggestions, a search or create a post bar, and a New Post button.",
+          "caption": "A forum channel: each post is its own thread, filterable by tag",
+          "feature": "threaded_discussions",
+          "source": "https://support.discord.com/hc/en-us/articles/6208479917079-Forum-Channels-FAQ",
+          "image": "https://support.discord.com/hc/article_attachments/27298721815063",
+          "credit": "Discord help center"
+        },
+        {
+          "file": "community/discord-automod-rule.webp",
+          "width": 930,
+          "height": 977,
+          "alt": "Discord server settings on the AutoMod page, editing a Block Commonly Flagged Words rule with profanity, slurs and sexual content ticked, block message and send alert responses, and a mod-logs exemption.",
+          "caption": "AutoMod rule that blocks flagged words and alerts a mod channel",
+          "feature": "auto_moderation",
+          "source": "https://support.discord.com/hc/en-us/articles/4421269296535-AutoMod-FAQ",
+          "image": "https://support.discord.com/hc/article_attachments/12974312213271",
+          "credit": "Discord help center"
+        },
+        {
+          "file": "community/discord-create-event.webp",
+          "width": 1600,
+          "height": 875,
+          "alt": "Discord server menu opened from the server name, with the Create Event item highlighted between Create Category and App Directory.",
+          "caption": "Scheduled events start from the server menu's Create Event item",
+          "feature": "events",
+          "source": "https://support.discord.com/hc/en-us/articles/4409494125719-Scheduled-Events",
+          "image": "https://support.discord.com/hc/article_attachments/15201050252695",
+          "credit": "Discord help center"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Midjourney",
+          "source": "https://discord.com/build-case-studies/midjourney"
+        },
+        {
+          "name": "Stability AI",
+          "source": "https://discord.com/developers/success-stories"
+        },
+        {
+          "name": "Picsart",
+          "source": "https://discord.com/developers/success-stories"
+        },
+        {
+          "name": "Capcom",
+          "source": "https://discord.com/developers/success-stories"
+        },
+        {
+          "name": "Blizzard",
+          "source": "https://discord.com/developers/success-stories"
+        }
+      ],
+      "notes": [
+        "The only paid plans on Discord's pricing page are per-user Nitro ($2.99 Basic, $9.99 Nitro); servers have no paid plan there.",
+        "Server Web Pages for Discoverable Servers (1,000+ members) start 2026-11-16; public-channel messages in web search roll out from mid-December 2026, on by default for admins, off by default for members in some regions.",
+        "Discord's help centre says the app is a free download."
+      ],
+      "sources": [
+        "https://www.discord.com/nitro",
+        "https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover",
+        "https://support.discord.com/hc/en-us/articles/44049845164823-Discoverable-Server-Web-Presence",
+        "https://support.discord.com/hc/en-us/articles/360033931551-Getting-Started"
+      ]
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "website": "https://slack.com",
+      "domain": "slack.com",
+      "pricing_url": "https://slack.com/pricing",
+      "status": "active",
+      "tagline": "Workplace chat that companies also use for customer communities",
+      "best_for": "You run a small, invite-only community for customers or partners.",
+      "pricing_model": "per active user per month",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Free plan, 90-day message history",
+          "value": null,
+          "source": "https://slack.com/pricing"
+        },
+        "paid_from": {
+          "text": "$8.75/user/mo (Pro, monthly billing)",
+          "value": 8.75,
+          "unit": "user",
+          "source": "https://slack.com/pricing"
+        },
+        "search_indexed": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "custom_domain": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "open_source": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "threaded_discussions": {
+          "has": true,
+          "from": "Free",
+          "text": "Message threads in channels",
+          "source": "https://slack.com/help/articles/115000769927-Use-threads-to-organize-discussions-"
+        },
+        "real_time_chat": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Free keeps 90 days",
+          "source": "https://slack.com/pricing"
+        },
+        "accepted_answers": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://slack.com/pricing"
+        },
+        "events": {
+          "has": null,
+          "from": null,
+          "text": "Not published; has huddles",
+          "source": "https://slack.com/pricing"
+        },
+        "courses": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://slack.com/pricing"
+        },
+        "search_indexing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; workspaces are private",
+          "source": "https://slack.com/pricing"
+        },
+        "custom_domain": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://slack.com/pricing"
+        },
+        "mobile_app": {
+          "has": true,
+          "from": "Free",
+          "text": "Slack iOS and Android apps",
+          "source": "https://slack.com/downloads"
+        },
+        "branded_app": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://slack.com/pricing"
+        },
+        "sso": {
+          "has": true,
+          "from": "Business+",
+          "text": "SAML SSO, Business+ $18/user a month",
+          "source": "https://slack.com/pricing"
+        },
+        "paid_access": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://slack.com/pricing"
+        },
+        "auto_moderation": {
+          "has": true,
+          "from": "Enterprise+",
+          "text": "DLP rules on Enterprise, not spam filters",
+          "source": "https://slack.com/help/articles/12914005852819-Slack-data-loss-prevention"
+        },
+        "api_webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Web API, Events API, incoming webhooks",
+          "source": "https://docs.slack.dev/apis/events-api/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://slack.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "community/slack-connect-channel.webp",
+          "width": 1200,
+          "height": 1000,
+          "alt": "Slack desktop window showing the channel astrocraft-account with two messages, a shared contract file, and a banner saying 7 external people are from Astrocraft.",
+          "caption": "A Slack Connect channel shared with people from another company",
+          "feature": "real_time_chat",
+          "source": "https://slack.com/connect",
+          "image": "https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/img-01-faster-than-email-connect@2x.jpg",
+          "credit": "Slack website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "OpenAI",
+          "source": "https://slack.com/customer-stories/openai-connects-with-customers-and-expands-chatgpt-with-slack"
+        },
+        {
+          "name": "Fastly",
+          "source": "https://slack.com/customer-stories/fastly-wow-enterprise-customers"
+        },
+        {
+          "name": "Revolut",
+          "source": "https://slack.com/"
+        },
+        {
+          "name": "Monzo",
+          "source": "https://slack.com/"
+        },
+        {
+          "name": "Wayfair",
+          "source": "https://slack.com/"
+        },
+        {
+          "name": "HelloFresh",
+          "source": "https://slack.com/"
+        }
+      ],
+      "notes": [
+        "Pro is priced per user; the US page lists annual billing as about 16% cheaper but gives no USD annual figure.",
+        "Slack shows local prices outside the US: Pro is £7 a month in the UK, or £5.75 billed yearly.",
+        "Slack's pages do not say whether search engines index workspace content, and do not mention custom domains."
+      ],
+      "sources": [
+        "https://slack.com/pricing",
+        "https://slack.com/pricing"
+      ]
+    },
+    {
+      "id": "discourse",
+      "name": "Discourse",
+      "website": "https://www.discourse.org",
+      "domain": "discourse.org",
+      "pricing_url": "https://www.discourse.org/pricing",
+      "status": "active",
+      "tagline": "Open-source forum software, hosted or self-hosted",
+      "best_for": "You want public, searchable support and product discussion that you own.",
+      "pricing_model": "flat monthly hosted plans; free to self-host",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/discourse/discourse",
+        "license": "GPL-2.0-or-later"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "Free: 2 staff, 500k views/mo, 5 GB",
+          "value": null,
+          "source": "https://www.discourse.org/pricing"
+        },
+        "paid_from": {
+          "text": "$100/mo (Pro)",
+          "value": 100,
+          "source": "https://www.discourse.org/pricing"
+        },
+        "search_indexed": {
+          "text": "Yes, if login is not required",
+          "value": null,
+          "source": "https://blog.discourse.org/2021/11/discourse-forum-seo/"
+        },
+        "custom_domain": {
+          "text": "Pro ($100/mo) and up",
+          "value": null,
+          "source": "https://www.discourse.org/pricing"
+        },
+        "open_source": {
+          "text": "Yes, GPL-2.0-or-later",
+          "value": null,
+          "source": "https://github.com/discourse/discourse"
+        }
+      },
+      "features": {
+        "threaded_discussions": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.discourse.org/pricing"
+        },
+        "real_time_chat": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, channels and DMs",
+          "source": "https://www.discourse.org/plugins/chat"
+        },
+        "accepted_answers": {
+          "has": true,
+          "from": "Pro",
+          "text": "Solved plugin, Pro $100 a month",
+          "source": "https://www.discourse.org/plugins/solved"
+        },
+        "events": {
+          "has": true,
+          "from": "Business",
+          "text": "Events, Business $500 a month",
+          "source": "https://www.discourse.org/pricing"
+        },
+        "courses": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.discourse.org/pricing"
+        },
+        "search_indexing": {
+          "has": true,
+          "from": "Free",
+          "text": "Yes, unless login is required",
+          "source": "https://blog.discourse.org/2021/11/discourse-forum-seo/"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $100 a month",
+          "source": "https://www.discourse.org/pricing"
+        },
+        "mobile_app": {
+          "has": true,
+          "from": "Free",
+          "text": "Discourse iOS and Android app",
+          "source": "https://www.discourse.org/pricing"
+        },
+        "branded_app": {
+          "has": false,
+          "from": null,
+          "text": "Not offered as a service",
+          "source": "https://meta.discourse.org/t/what-if-i-want-to-white-label-the-discourse-mobile-apps/53063"
+        },
+        "sso": {
+          "has": true,
+          "from": "Pro",
+          "text": "DiscourseConnect, Pro $100 a month",
+          "source": "https://www.discourse.org/pricing"
+        },
+        "paid_access": {
+          "has": true,
+          "from": "Pro",
+          "text": "Subscriptions plugin with Stripe, Pro",
+          "source": "https://www.discourse.org/plugins/subscriptions"
+        },
+        "auto_moderation": {
+          "has": true,
+          "from": "Free",
+          "text": "AI spam detection, every plan",
+          "source": "https://www.discourse.org/pricing"
+        },
+        "api_webhooks": {
+          "has": true,
+          "from": "Pro",
+          "text": "API and webhooks, Pro $100 a month",
+          "source": "https://www.discourse.org/pricing"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free, GPL, official install guide",
+          "source": "https://github.com/discourse/discourse/blob/main/docs/INSTALL.md"
+        }
+      },
+      "shots": [
+        {
+          "file": "community/discourse-solved-answer.webp",
+          "width": 1594,
+          "height": 1282,
+          "alt": "A Discourse topic asking why links can't be posted, with a 'Solved by admin in post #2' box quoting the answer under the question and a green Solution checkmark on the admin's reply.",
+          "caption": "Solved plugin: the accepted reply is quoted under the question",
+          "feature": "accepted_answers",
+          "source": "https://www.discourse.org/plugins/solved",
+          "image": "https://www.discourse.org/a/img/plugins/solved-2x.jpg",
+          "credit": "Discourse website"
+        },
+        {
+          "file": "community/discourse-chat-channels.webp",
+          "width": 1600,
+          "height": 825,
+          "alt": "Discourse chat with a channel list and DMs on the left, a Book Club channel conversation in the middle, and a reply thread open in a panel on the right.",
+          "caption": "Chat channels, DMs and threads alongside the forum",
+          "feature": "real_time_chat",
+          "source": "https://www.discourse.org/plugins/chat",
+          "image": "https://www.discourse.org/a/img/plugins/chat-2x.jpg",
+          "credit": "Discourse website"
+        },
+        {
+          "file": "community/discourse-event-rsvp.webp",
+          "width": 1600,
+          "height": 916,
+          "alt": "A Discourse event topic starting in 24 minutes, with Going, Interested and Not going buttons above an embedded YouTube livestream, and a chat channel for the event on the right.",
+          "caption": "Event topic with Going and Interested RSVPs and a livestream chat",
+          "feature": "events",
+          "source": "https://meta.discourse.org/t/discourse-calendar-and-event/97376",
+          "image": "https://global.discourse-cdn.com/meta/original/4X/a/7/7/a771e9d2cb23db6c4e59174a44eb7ccd1f2acc1f.jpeg",
+          "credit": "Discourse docs"
+        },
+        {
+          "file": "community/discourse-forum-categories.webp",
+          "width": 1278,
+          "height": 726,
+          "alt": "The OpenAI Developer Community on Discourse, showing a category list with Announcements, API, ChatGPT and other categories and their topics per month.",
+          "caption": "OpenAI's public forum, a category list of threaded discussions",
+          "feature": "threaded_discussions",
+          "source": "https://www.discourse.org/",
+          "image": "https://www.discourse.org/a/img/discover/openai-1278w.webp",
+          "credit": "Discourse website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "OpenAI",
+          "source": "https://www.discourse.org/"
+        },
+        {
+          "name": "Cloudflare",
+          "source": "https://www.discourse.org/"
+        },
+        {
+          "name": "Shopify",
+          "source": "https://www.discourse.org/"
+        },
+        {
+          "name": "NVIDIA",
+          "source": "https://www.discourse.org/"
+        },
+        {
+          "name": "Asana",
+          "source": "https://www.discourse.org/"
+        },
+        {
+          "name": "GitLab",
+          "source": "https://www.discourse.org/pricing"
+        }
+      ],
+      "notes": [
+        "Hosted plans: Pro $100, Business $500, Enterprise custom; Pro and Business offer a trial without a card.",
+        "The free hosted plan allows 2 staff seats, 500k monthly page views, 20k emails a month, 10 categories and 5 GB of storage.",
+        "Login-required sites are not indexed; user pages are excluded to avoid duplicates."
+      ],
+      "sources": [
+        "https://www.discourse.org/pricing",
+        "https://github.com/discourse/discourse",
+        "https://blog.discourse.org/2021/11/discourse-forum-seo/",
+        "https://meta.discourse.org/t/google-search-indexing-and-discourse/154240"
+      ]
+    },
+    {
+      "id": "circle",
+      "name": "Circle",
+      "website": "https://circle.so",
+      "domain": "circle.so",
+      "pricing_url": "https://circle.so/pricing",
+      "status": "active",
+      "tagline": "Paid community platform with courses, events and spaces",
+      "best_for": "You charge for membership or run a customer academy on your own domain.",
+      "pricing_model": "flat monthly plans plus a transaction fee",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No free plan; 14-day trial",
+          "value": null,
+          "source": "https://circle.so/pricing"
+        },
+        "paid_from": {
+          "text": "$89/mo (Professional, annual billing)",
+          "value": 89,
+          "source": "https://circle.so/pricing"
+        },
+        "search_indexed": {
+          "text": "Yes, if community is public",
+          "value": null,
+          "source": "https://help.circle.so/p/administration/site-management/customizing-seo-information"
+        },
+        "custom_domain": {
+          "text": "All plans",
+          "value": null,
+          "source": "https://circle.so/pricing"
+        },
+        "open_source": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "threaded_discussions": {
+          "has": true,
+          "from": "Professional",
+          "text": "Every plan",
+          "source": "https://circle.so/discussions"
+        },
+        "real_time_chat": {
+          "has": true,
+          "from": "Professional",
+          "text": "Chat spaces and DMs, every plan",
+          "source": "https://circle.so/pricing"
+        },
+        "accepted_answers": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://circle.so/pricing"
+        },
+        "events": {
+          "has": true,
+          "from": "Professional",
+          "text": "Every plan",
+          "source": "https://circle.so/pricing"
+        },
+        "courses": {
+          "has": true,
+          "from": "Professional",
+          "text": "Every plan",
+          "source": "https://circle.so/pricing"
+        },
+        "search_indexing": {
+          "has": true,
+          "from": "Professional",
+          "text": "Every plan, public community only",
+          "source": "https://help.circle.so/p/administration/site-management/customizing-seo-information"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Professional",
+          "text": "Every plan",
+          "source": "https://circle.so/pricing"
+        },
+        "mobile_app": {
+          "has": true,
+          "from": "Professional",
+          "text": "Every plan",
+          "source": "https://circle.so/pricing"
+        },
+        "branded_app": {
+          "has": true,
+          "from": "Circle Plus",
+          "text": "Circle Plus, custom pricing",
+          "source": "https://circle.so/pricing"
+        },
+        "sso": {
+          "has": true,
+          "from": "Scale",
+          "text": "Custom OAuth SSO, Scale $419 a month",
+          "source": "https://circle.so/pricing"
+        },
+        "paid_access": {
+          "has": true,
+          "from": "Professional",
+          "text": "Every plan, 2% fee on Professional",
+          "source": "https://circle.so/pricing"
+        },
+        "auto_moderation": {
+          "has": true,
+          "from": "Professional",
+          "text": "Word filter every plan, AI on Scale",
+          "source": "https://help.circle.so/p/administration/moderation/set-up-a-profanity-filter"
+        },
+        "api_webhooks": {
+          "has": true,
+          "from": "Professional",
+          "text": "Admin API every plan, webhooks Business",
+          "source": "https://circle.so/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://circle.so/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "community/circle-discussions.webp",
+          "width": 1600,
+          "height": 906,
+          "alt": "Circle community web app showing a Discussions space: a list of member posts with titles, authors, like and comment counts, beside a sidebar of spaces.",
+          "caption": "A discussion space listing member posts with likes and comment counts",
+          "feature": "threaded_discussions",
+          "source": "https://circle.so/discussions",
+          "image": "https://cdn-marketing.circle.so/media/site/product/discussions-image-09cbfbe3-1791505856697.png",
+          "credit": "Circle website"
+        },
+        {
+          "file": "community/circle-chat-space.webp",
+          "width": 1600,
+          "height": 906,
+          "alt": "Circle chat space with a stream of member messages, a reply thread count, reactions, a message box, and an online members panel showing admin and moderator badges.",
+          "caption": "A chat space with threaded replies, reactions and an online members list",
+          "feature": "real_time_chat",
+          "source": "https://circle.so/chat",
+          "image": "https://cdn-marketing.circle.so/media/site/product/chat-image-db365919-1791480954251.png",
+          "credit": "Circle website"
+        },
+        {
+          "file": "community/circle-events-calendar.webp",
+          "width": 1600,
+          "height": 906,
+          "alt": "Circle events calendar month view with scheduled sessions, and an event card for a live stream with a Going RSVP selector and a Join live button.",
+          "caption": "Events calendar with an RSVP and Join live card for a live stream",
+          "feature": "events",
+          "source": "https://circle.so/events",
+          "image": "https://cdn-marketing.circle.so/media/site/product/events-image-fbb469f5-1791506365675.png",
+          "credit": "Circle website"
+        },
+        {
+          "file": "community/circle-course-builder.webp",
+          "width": 1600,
+          "height": 1001,
+          "alt": "Circle course editor showing a course with 8 sections and 32 lessons listed by week, next to a Circle AI panel describing the drafted course.",
+          "caption": "Course editor with weekly sections and lessons, drafted with Circle AI",
+          "feature": "courses",
+          "source": "https://circle.so/courses",
+          "image": "https://cdn-marketing.circle.so/media/site/eclipse/courses-src-ffcd2607-1796641143060.png",
+          "credit": "Circle website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Codecademy",
+          "source": "https://circle.so/"
+        },
+        {
+          "name": "Harvard",
+          "source": "https://circle.so/"
+        },
+        {
+          "name": "Miro",
+          "source": "https://circle.so/"
+        },
+        {
+          "name": "Obama Foundation",
+          "source": "https://circle.so/"
+        }
+      ],
+      "notes": [
+        "Plans: Professional $89, Business $199, Scale $419 (annual billing), Circle Plus custom; transaction fees 2%, 1%, 1%, 0.5%.",
+        "The pricing page lists no monthly-billing prices.",
+        "Per Circle's help docs, only public communities can be indexed; there are site-wide and per-space SEO controls."
+      ],
+      "sources": [
+        "https://circle.so/pricing",
+        "https://help.circle.so/p/administration/site-management/customizing-seo-information"
+      ]
+    },
+    {
+      "id": "skool",
+      "name": "Skool",
+      "website": "https://www.skool.com",
+      "domain": "skool.com",
+      "pricing_url": "https://www.skool.com/pricing",
+      "status": "active",
+      "tagline": "Low-cost community with courses, built for creators",
+      "best_for": "You sell a course or coaching and want one simple community around it.",
+      "pricing_model": "flat monthly plans plus a transaction fee",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No free plan; trial length not stated",
+          "value": null,
+          "source": "https://www.skool.com/pricing"
+        },
+        "paid_from": {
+          "text": "$9/mo (Hobby)",
+          "value": 9,
+          "source": "https://www.skool.com/pricing"
+        },
+        "search_indexed": {
+          "text": "Partial: public groups only",
+          "value": null,
+          "source": "https://www.skool.com/educate/seo-2"
+        },
+        "custom_domain": {
+          "text": "No; skool.com URL (change on Pro)",
+          "value": null,
+          "source": "https://help.skool.com/article/121-how-to-change-my-group-url"
+        },
+        "open_source": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "threaded_discussions": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan",
+          "source": "https://www.skool.com/about"
+        },
+        "real_time_chat": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Member chat (DMs), every plan",
+          "source": "https://help.skool.com/article/158-how-to-block-a-member-on-skool-chat"
+        },
+        "accepted_answers": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.skool.com/pricing"
+        },
+        "events": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan",
+          "source": "https://help.skool.com/article/146-how-to-create-an-event-in-your-group"
+        },
+        "courses": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan",
+          "source": "https://www.skool.com/pricing"
+        },
+        "search_indexing": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Public groups only",
+          "source": "https://help.skool.com/article/122-how-to-toggle-between-private-and-public"
+        },
+        "custom_domain": {
+          "has": false,
+          "from": null,
+          "text": "No, skool.com URL only",
+          "source": "https://help.skool.com/article/121-how-to-change-my-group-url"
+        },
+        "mobile_app": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan",
+          "source": "https://apps.apple.com/us/app/-/id6447270545"
+        },
+        "branded_app": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.skool.com/pricing"
+        },
+        "sso": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.skool.com/pricing"
+        },
+        "paid_access": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan, 10% fee on Hobby",
+          "source": "https://www.skool.com/pricing"
+        },
+        "auto_moderation": {
+          "has": true,
+          "from": "Hobby",
+          "text": "AutoMod in every group",
+          "source": "https://help.skool.com/article/184-how-to-manage-spam-in-your-skool-community"
+        },
+        "api_webhooks": {
+          "has": true,
+          "from": "Pro",
+          "text": "Zapier and inbound webhook, Pro $99",
+          "source": "https://help.skool.com/article/176-how-to-use-plugins"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.skool.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "community/skool-community-feed.webp",
+          "width": 1600,
+          "height": 1066,
+          "alt": "Skool group Community tab showing a Write something box, category filters, and a pinned post with like and comment counts; a yellow arrow points to Settings in the profile menu.",
+          "caption": "The Community tab feed with category filters and a pinned post",
+          "feature": "threaded_discussions",
+          "source": "https://help.skool.com/article/96-how-to-turn-off-my-skool-chat",
+          "image": "https://d33v4339jhl8k0.cloudfront.net/docs/assets/5e6aba7e2c7d3a7e9ae91da8/images/65dfc518eeacc5315bb86516/file-FLNQI7kBls.png",
+          "credit": "Skool help center"
+        },
+        {
+          "file": "community/skool-add-event.webp",
+          "width": 1600,
+          "height": 1179,
+          "alt": "Skool Add event dialog over the Calendar tab, with title, date, time, duration, timezone, recurring event, Skool call location, who can attend, and an option to remind members by email a day before.",
+          "caption": "Adding a calendar event with a Skool call and an email reminder option",
+          "feature": "events",
+          "source": "https://help.skool.com/article/146-how-to-create-an-event-in-your-group",
+          "image": "https://d33v4339jhl8k0.cloudfront.net/docs/assets/5e6aba7e2c7d3a7e9ae91da8/images/68c0933d07c55b56b1d8c0cd/file-8HTsTlg7JX.png",
+          "credit": "Skool help center"
+        },
+        {
+          "file": "community/skool-zapier-plugin.webp",
+          "width": 1600,
+          "height": 921,
+          "alt": "Skool group settings Plugins page for the Zapier integration, showing an API key field with Copy and Generate new API key, and four use cases: two triggers and two actions.",
+          "caption": "Zapier plugin settings with the group API key and its four triggers and actions",
+          "feature": "api_webhooks",
+          "source": "https://help.skool.com/article/56-zapier-integration",
+          "image": "https://d33v4339jhl8k0.cloudfront.net/docs/assets/5e6aba7e2c7d3a7e9ae91da8/images/68cda0a51314646cb24eb613/file-uHrRUbrKY0.png",
+          "credit": "Skool help center"
+        },
+        {
+          "file": "community/skool-spam-risk-score.webp",
+          "width": 1600,
+          "height": 500,
+          "alt": "A Skool membership request card with Decline and Approve buttons and a red warning reading Spam risk score: high.",
+          "caption": "AutoMod flags a high spam risk score on a membership request",
+          "feature": "auto_moderation",
+          "source": "https://help.skool.com/article/184-how-to-manage-spam-in-your-skool-community",
+          "image": "https://d33v4339jhl8k0.cloudfront.net/docs/assets/5e6aba7e2c7d3a7e9ae91da8/images/69b482b209a2bc9fea8556b2/file-V4tctbz3cu.png",
+          "credit": "Skool help center"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Hobby $9 with a 10% transaction fee; Pro $99 with 2.9%.",
+        "The pricing page lists a custom URL on both plans, but the help centre says changing the group's skool.com URL is Pro only; neither mentions your own domain. The page also shows a '2 months free' banner without saying how it applies.",
+        "Indexing evidence comes from posts inside Skool communities, not a help-center article."
+      ],
+      "sources": [
+        "https://www.skool.com/pricing",
+        "https://www.skool.com/educate/seo-2",
+        "https://www.skool.com/community/seo-for-skool",
+        "https://help.skool.com/article/121-how-to-change-my-group-url"
+      ]
+    },
+    {
+      "id": "mighty-networks",
+      "name": "Mighty Networks",
+      "website": "https://www.mightynetworks.com",
+      "domain": "mightynetworks.com",
+      "pricing_url": "https://www.onmighty.com/pricing",
+      "status": "active",
+      "tagline": "Community, courses and memberships with its own mobile app",
+      "best_for": "You want your own branded member app and paid memberships, more than a public forum.",
+      "pricing_model": "flat monthly plans plus a revenue share",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "14-day trial, no card",
+          "value": null,
+          "source": "https://www.onmighty.com/pricing"
+        },
+        "paid_from": {
+          "text": "$79/mo (Starter, annual billing)",
+          "value": 79,
+          "source": "https://www.onmighty.com/pricing"
+        },
+        "search_indexed": {
+          "text": "Momentum and up; posts only if public",
+          "value": null,
+          "source": "https://docs.onmighty.com/for-hosts/marketing-features/how-does-seo-work-for-my-mighty-network"
+        },
+        "custom_domain": {
+          "text": "All plans",
+          "value": null,
+          "source": "https://www.onmighty.com/pricing"
+        },
+        "open_source": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "threaded_discussions": {
+          "has": true,
+          "from": "Starter",
+          "text": "Feed posts with comments, every plan",
+          "source": "https://docs.onmighty.com/for-hosts/meet-mighty/plan-feature-chart"
+        },
+        "real_time_chat": {
+          "has": true,
+          "from": "Starter",
+          "text": "DMs, group and space chats, every plan",
+          "source": "https://docs.onmighty.com/for-hosts/content-and-messaging/how-does-chat-work-in-a-mighty-network"
+        },
+        "accepted_answers": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; Questions are prompts only",
+          "source": "https://docs.onmighty.com/for-hosts/content-and-messaging/how-do-i-create-polls-questions-in-my-mighty-network"
+        },
+        "events": {
+          "has": true,
+          "from": "Starter",
+          "text": "Events and livestreams, every plan",
+          "source": "https://docs.onmighty.com/for-hosts/events-and-livestream/how-do-i-create-events-in-my-mighty-network"
+        },
+        "courses": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan, from $79 a month",
+          "source": "https://docs.onmighty.com/for-hosts/meet-mighty/plan-feature-chart"
+        },
+        "search_indexing": {
+          "has": true,
+          "from": "Momentum",
+          "text": "Momentum, $209 a month billed annually",
+          "source": "https://docs.onmighty.com/for-hosts/marketing-features/how-does-seo-work-for-my-mighty-network"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan, from $79 a month",
+          "source": "https://docs.onmighty.com/for-hosts/admin-and-moderation/can-i-use-my-own-web-domain-with-mighty-networks"
+        },
+        "mobile_app": {
+          "has": true,
+          "from": "Starter",
+          "text": "Mighty iOS and Android app, every plan",
+          "source": "https://docs.onmighty.com/for-hosts/setting-up-your-network/does-mighty-networks-have-an-app"
+        },
+        "branded_app": {
+          "has": true,
+          "from": "Mighty Pro",
+          "text": "Mighty Pro, custom pricing",
+          "source": "https://docs.onmighty.com/for-hosts/meet-mighty/plan-feature-chart"
+        },
+        "sso": {
+          "has": true,
+          "from": "Path to Pro",
+          "text": "Path to Pro, $419 a month; OAuth 2.0",
+          "source": "https://docs.onmighty.com/for-hosts/analytics-and-integrations/how-do-i-enable-sso-for-my-mighty-network"
+        },
+        "paid_access": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan, 2% fee on Starter",
+          "source": "https://docs.onmighty.com/for-hosts/meet-mighty/plan-feature-chart"
+        },
+        "auto_moderation": {
+          "has": false,
+          "from": null,
+          "text": "Not yet; AI moderation 'coming soon'",
+          "source": "https://docs.onmighty.com/for-hosts/meet-mighty/plan-feature-chart"
+        },
+        "api_webhooks": {
+          "has": true,
+          "from": "Momentum",
+          "text": "REST API and webhooks, Momentum, $209",
+          "source": "https://docs.onmighty.com/for-hosts/meet-mighty/plan-feature-chart"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.onmighty.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "community/mighty-networks-space-chat.webp",
+          "width": 1600,
+          "height": 1110,
+          "alt": "Mighty Networks web app showing a space chat for a local hiking group, with messages, emoji reactions, a threaded reply count and a message box, beside the community's space navigation",
+          "caption": "A space chat with reactions and threaded replies inside a community",
+          "feature": "real_time_chat",
+          "source": "https://docs.onmighty.com/for-hosts/content-and-messaging/how-does-chat-work-in-a-mighty-network",
+          "image": "https://mintcdn.com/mightynetworks/BcDebc3KIRK1r_kH/images/for-hosts/content-and-messaging/how-does-chat-work-in-a-mighty-network/Screenshot-2025-11-04-at-10_19_32-E2-80-AFAM.png?fit=max&auto=format&n=BcDebc3KIRK1r_kH&q=85&s=eb87829b0a7fa2b0c5d210bb0c065cfb",
+          "credit": "Mighty Networks docs"
+        },
+        {
+          "file": "community/mighty-networks-course.webp",
+          "width": 1310,
+          "height": 950,
+          "alt": "Mighty Networks course table of contents with a section of lesson thumbnails, one lesson playing and a floating audio player in the corner",
+          "caption": "A course's lessons, with one playing in the floating player",
+          "feature": "courses",
+          "source": "https://docs.onmighty.com/for-members/engage-and-interact/what-do-courses-look-like-for-members",
+          "image": "https://mintcdn.com/mightynetworks/V2dyIZFh-Bn9-AMr/images/for-hosts/courses/continuous-playback/play-from-course-list.png?fit=max&auto=format&n=V2dyIZFh-Bn9-AMr&q=85&s=9eb16571c6d0b6e70a2c99e1f932535f",
+          "credit": "Mighty Networks docs"
+        },
+        {
+          "file": "community/mighty-networks-event-rsvp.webp",
+          "width": 1264,
+          "height": 778,
+          "alt": "Mighty Networks event detail for a weekly Zoom check-in, showing the date, time, a You're Going RSVP button, an add-to-calendar button and a comments panel",
+          "caption": "An event a member has RSVPed to, with a Zoom link and comments",
+          "feature": "events",
+          "source": "https://docs.onmighty.com/for-members/engage-and-interact/how-do-i-rsvp-and-attend-events-as-a-member",
+          "image": "https://mintcdn.com/mightynetworks/rj0l7ZsQip2Fm4nh/images/for-members/engage-and-interact/how-do-i-rsvp-and-attend-events-as-a-member/Screenshot-2025-12-04-at-12_12_41-PM.png?fit=max&auto=format&n=rj0l7ZsQip2Fm4nh&q=85&s=a00d2af7dcedbc9532e37178affe1f73",
+          "credit": "Mighty Networks docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Whole30",
+          "source": "https://www.onmighty.com/pro"
+        },
+        {
+          "name": "The Home Edit",
+          "source": "https://www.onmighty.com/pro"
+        },
+        {
+          "name": "Benevity",
+          "source": "https://www.onmighty.com/pro"
+        },
+        {
+          "name": "YWCA",
+          "source": "https://www.onmighty.com/pro"
+        }
+      ],
+      "notes": [
+        "Starter $95 monthly or $79 annual; Momentum $251/$209; Path to Pro $503/$419; revenue share 2%, 1%, 1%.",
+        "mightynetworks.com/pricing now redirects to onmighty.com/pricing.",
+        "Search indexing needs Momentum or above (Scale on legacy plans); posts are indexed only if anyone can view the community, otherwise just the landing page."
+      ],
+      "sources": [
+        "https://www.onmighty.com/pricing",
+        "https://faq.mightynetworks.com/en/articles/3825257-how-does-seo-work-for-my-mighty-network",
+        "https://docs.onmighty.com/for-hosts/marketing-features/how-does-seo-work-for-my-mighty-network"
+      ]
+    },
+    {
+      "id": "bettermode",
+      "name": "Bettermode",
+      "website": "https://bettermode.com",
+      "domain": "bettermode.com",
+      "pricing_url": "https://bettermode.com/pricing",
+      "status": "active",
+      "tagline": "Branded customer community and support forum platform",
+      "best_for": "You run a SaaS and want a public community you can restyle, on your own domain.",
+      "pricing_model": "flat monthly plans by member count",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No free plan; 14-day trial",
+          "value": null,
+          "source": "https://bettermode.com/pricing"
+        },
+        "paid_from": {
+          "text": "$149/mo (Starter, annual billing)",
+          "value": 149,
+          "source": "https://bettermode.com/pricing"
+        },
+        "search_indexed": {
+          "text": "Yes; can be hidden per space",
+          "value": null,
+          "source": "https://bettermode.com/product/discussions"
+        },
+        "custom_domain": {
+          "text": "Starter ($149/mo) and up",
+          "value": null,
+          "source": "https://bettermode.com/pricing"
+        },
+        "open_source": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "threaded_discussions": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan, from $149 a month",
+          "source": "https://bettermode.com/pricing"
+        },
+        "real_time_chat": {
+          "has": true,
+          "from": "Starter",
+          "text": "DMs and group chat, every plan",
+          "source": "https://bettermode.com/product/feature-index-bettermode"
+        },
+        "accepted_answers": {
+          "has": true,
+          "from": "Starter",
+          "text": "Best Reply on questions, every plan",
+          "source": "https://bettermode.com/hub/content-management/post/post-types-overview-event-article-discussion-question-JYpHqHmYg6w5jlV"
+        },
+        "events": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan, from $149 a month",
+          "source": "https://bettermode.com/product/feature-index-bettermode"
+        },
+        "courses": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, $1,500 a month billed annually",
+          "source": "https://bettermode.com/product/feature-index-bettermode"
+        },
+        "search_indexing": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan, from $149 a month",
+          "source": "https://bettermode.com/product/feature-index-bettermode"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan, from $149 a month",
+          "source": "https://bettermode.com/product/feature-index-bettermode"
+        },
+        "mobile_app": {
+          "has": false,
+          "from": null,
+          "text": "No app; installable web app (PWA)",
+          "source": "https://bettermode.com/hub/getting-started/post/how-to-install-bettermode-as-a-progressive-web-app-pwa-ax61uWQVNMwYS4C"
+        },
+        "branded_app": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://bettermode.com/product/feature-index-bettermode"
+        },
+        "sso": {
+          "has": true,
+          "from": "Growth",
+          "text": "OAuth2 or JWT, Growth, $1,500 a month",
+          "source": "https://bettermode.com/product/feature-index-bettermode"
+        },
+        "paid_access": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://bettermode.com/comparison/bettermode-vs-circle"
+        },
+        "auto_moderation": {
+          "has": true,
+          "from": "Starter",
+          "text": "AI spam detector, every plan",
+          "source": "https://bettermode.com/product/feature-index-bettermode"
+        },
+        "api_webhooks": {
+          "has": true,
+          "from": "Starter",
+          "text": "Limited GraphQL API; webhooks on Growth",
+          "source": "https://bettermode.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted on AWS",
+          "source": "https://bettermode.com/product/feature-index-bettermode"
+        }
+      },
+      "shots": [
+        {
+          "file": "community/bettermode-questions-space.webp",
+          "width": 1536,
+          "height": 864,
+          "alt": "Bettermode community Questions space with an Ask search box, Unresolved and Latest tabs, and a list of three member questions with reply counts",
+          "caption": "A Q&A space that sorts questions into Unresolved and Latest",
+          "feature": "accepted_answers",
+          "source": "https://bettermode.com/hub/content-management/post/questions-post-type-IESe43x1nwmMIBQ",
+          "image": "https://tribe-s3-production.imgix.net/nRseMcX0uTLAGWgGU73v5?auto=compress,format&dl",
+          "credit": "Bettermode help center"
+        },
+        {
+          "file": "community/bettermode-event-registration.webp",
+          "width": 1540,
+          "height": 1934,
+          "alt": "Bettermode event page for a Design Systems Clinic showing a registration confirmed notice, date and time, address, Zoom and Google Meet links, a map, hosts and an Add to calendar button",
+          "caption": "An event after a member registers, with calendar, links and location",
+          "feature": "events",
+          "source": "https://bettermode.com/hub/product-updates/post/october-2025-update-faster-cleaner-events-on-deck-GkjdUOAFryoCtuP",
+          "image": "https://tribe-s3-production.imgix.net/vBeHKEcn7wPb3rPDp5NTH?auto=compress,format",
+          "credit": "Bettermode help center"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Lenovo",
+          "source": "https://bettermode.com/pricing"
+        },
+        {
+          "name": "Bosch",
+          "source": "https://bettermode.com/pricing"
+        },
+        {
+          "name": "Mercedes-Benz",
+          "source": "https://bettermode.com/pricing"
+        },
+        {
+          "name": "Logitech",
+          "source": "https://bettermode.com/pricing"
+        },
+        {
+          "name": "Ancestry",
+          "source": "https://bettermode.com/pricing"
+        },
+        {
+          "name": "Xano",
+          "source": "https://bettermode.com/pricing"
+        }
+      ],
+      "notes": [
+        "Starter $149 annual or $199 monthly (10,000 members); Growth $1,500 annual or $1,750 monthly (25,000 members); Premium by sales.",
+        "The jump from Starter to Growth is about tenfold; courses, member segments and full API sit on Growth.",
+        "Indexing claims come from Bettermode's product page and help articles."
+      ],
+      "sources": [
+        "https://bettermode.com/pricing",
+        "https://bettermode.com/product/discussions",
+        "https://bettermode.com/hub/content-management/post/how-to-configure-seo-settings-Rw0fF2EFOtwEDPy"
+      ]
+    },
+    {
+      "id": "github-discussions",
+      "name": "GitHub Discussions",
+      "website": "https://docs.github.com/en/discussions",
+      "domain": "github.com",
+      "pricing_url": "https://github.com/pricing",
+      "status": "active",
+      "tagline": "Forum built into GitHub repositories and organisations",
+      "best_for": "Your project is open source and your users already have GitHub accounts.",
+      "pricing_model": "feature of GitHub; no separate price",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "paid_from": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "search_indexed": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "custom_domain": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "open_source": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "threaded_discussions": {
+          "has": true,
+          "from": "Free",
+          "text": "Public and private repos",
+          "source": "https://docs.github.com/en/discussions/quickstart"
+        },
+        "real_time_chat": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/about-discussions"
+        },
+        "accepted_answers": {
+          "has": true,
+          "from": "Free",
+          "text": "Mark as answer in Q&A categories",
+          "source": "https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/participating-in-a-discussion"
+        },
+        "events": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/about-discussions"
+        },
+        "courses": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/about-discussions"
+        },
+        "search_indexing": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": "https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/about-discussions"
+        },
+        "custom_domain": {
+          "has": false,
+          "from": null,
+          "text": "Runs on github.com only",
+          "source": "https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/about-discussions"
+        },
+        "mobile_app": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": "https://docs.github.com/en/get-started/using-github/github-mobile"
+        },
+        "branded_app": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/about-discussions"
+        },
+        "sso": {
+          "has": false,
+          "from": null,
+          "text": "Members need GitHub accounts",
+          "source": "https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/about-discussions"
+        },
+        "paid_access": {
+          "has": true,
+          "from": "Free",
+          "text": "Sponsors tier grants a private repo",
+          "source": "https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/managing-your-sponsorship-tiers"
+        },
+        "auto_moderation": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": "https://docs.github.com/en/discussions/managing-discussions-for-your-community/moderating-discussions"
+        },
+        "api_webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "GraphQL API and discussion webhooks",
+          "source": "https://docs.github.com/en/graphql/guides/using-the-graphql-api-for-discussions"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise Server, $21 per user a month",
+          "source": "https://docs.github.com/en/enterprise-server@latest/discussions/quickstart"
+        }
+      },
+      "shots": [
+        {
+          "file": "community/github-discussions-discussion-list.webp",
+          "width": 1600,
+          "height": 983,
+          "alt": "A repository's Discussions page with a Show and tell banner, categories on the left (Announcements, General, Ideas, Polls, Q&A, Show and tell), a Most helpful box, and a list of discussions with upvotes and answered or unanswered status.",
+          "caption": "Discussions page with categories, upvotes and answered Q&A threads",
+          "feature": "threaded_discussions",
+          "source": "https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/about-discussions",
+          "image": "https://docs.github.com/assets/images/help/discussions/hero.png",
+          "credit": "GitHub docs"
+        },
+        {
+          "file": "community/github-discussions-marked-answer.webp",
+          "width": 1600,
+          "height": 590,
+          "alt": "A discussion comment outlined in green with a checkmark and an Unmark as answer button, a threaded reply below it, and the line 'Answer selected by octo-member'.",
+          "caption": "A comment marked as the answer, with a threaded reply",
+          "feature": "accepted_answers",
+          "source": "https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/participating-in-a-discussion",
+          "image": "https://docs.github.com/assets/images/help/discussions/comment-marked-as-answer.png",
+          "credit": "GitHub docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "GitHub's pricing and Discussions pages do not say which plans include Discussions or what it costs.",
+        "GitHub Free is $0 and Team is $4/user/month, but the pricing page does not mention Discussions.",
+        "You can turn Discussions on for public and private repositories, and visibility follows the repository. The docs don't mention search engines.",
+        "Discussions is also documented for GitHub Enterprise Server, the self-hosted edition that comes with Enterprise at $21 per user a month."
+      ],
+      "sources": [
+        "https://github.com/features/discussions",
+        "https://docs.github.com/en/discussions/quickstart",
+        "https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/about-discussions",
+        "https://github.com/pricing",
+        "https://docs.github.com/en/enterprise-server@latest/discussions/quickstart"
+      ]
+    },
+    {
+      "id": "flarum",
+      "name": "Flarum",
+      "website": "https://flarum.org",
+      "domain": "flarum.org",
+      "pricing_url": null,
+      "status": "active",
+      "tagline": "Free, extensible forum software you host yourself",
+      "best_for": "You have a developer and want a light forum on your own server, with no licence fee.",
+      "pricing_model": "free software; self-host only",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/flarum/flarum",
+        "license": "MIT"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "Free, self-host only",
+          "value": null,
+          "source": "https://flarum.org"
+        },
+        "paid_from": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "search_indexed": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "custom_domain": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "open_source": {
+          "text": "Yes, MIT",
+          "value": null,
+          "source": "https://flarum.org"
+        }
+      },
+      "features": {
+        "threaded_discussions": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Core feature",
+          "source": "https://flarum.org/"
+        },
+        "real_time_chat": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Private messages; live with Realtime",
+          "source": "https://docs.flarum.org/extensions/messages/"
+        },
+        "accepted_answers": {
+          "has": false,
+          "from": null,
+          "text": "Not bundled; third-party extensions",
+          "source": "https://docs.flarum.org/extensions/"
+        },
+        "events": {
+          "has": false,
+          "from": null,
+          "text": "Not bundled",
+          "source": "https://docs.flarum.org/extensions/"
+        },
+        "courses": {
+          "has": false,
+          "from": null,
+          "text": "Not bundled",
+          "source": "https://docs.flarum.org/extensions/"
+        },
+        "search_indexing": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Posts served as plain HTML too",
+          "source": "https://github.com/flarum/framework/blob/2.x/framework/core/views/frontend/content/discussion.blade.php"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Any domain you host it on",
+          "source": "https://docs.flarum.org/config/"
+        },
+        "mobile_app": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://flarum.org/"
+        },
+        "branded_app": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://flarum.org/"
+        },
+        "sso": {
+          "has": false,
+          "from": null,
+          "text": "Not bundled; it can be the provider",
+          "source": "https://docs.flarum.org/extensions/oauth-provider/"
+        },
+        "paid_access": {
+          "has": false,
+          "from": null,
+          "text": "Not bundled",
+          "source": "https://docs.flarum.org/extensions/"
+        },
+        "auto_moderation": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Akismet extension, needs Akismet key",
+          "source": "https://docs.flarum.org/extensions/akismet/"
+        },
+        "api_webhooks": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "REST API; no built-in webhooks",
+          "source": "https://docs.flarum.org/rest-api/"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free, MIT, self-host only",
+          "source": "https://docs.flarum.org/install/"
+        }
+      },
+      "shots": [
+        {
+          "file": "community/flarum-discussion-list.webp",
+          "width": 1600,
+          "height": 1121,
+          "alt": "The Flarum community forum's discussion list, with a Start a Discussion button and tag navigation on the left and discussion titles with colored tags and reply counts on the right.",
+          "caption": "Discussion list with tags, the core forum view",
+          "feature": "threaded_discussions",
+          "source": "https://flarum.org/",
+          "image": "https://flarum.org/assets/img/home-screenshot-new.png",
+          "credit": "Flarum website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Kagi Search",
+          "source": "https://flarum.org/"
+        },
+        {
+          "name": "Nothing",
+          "source": "https://flarum.org/"
+        },
+        {
+          "name": "giffgaff",
+          "source": "https://flarum.org/"
+        },
+        {
+          "name": "Swisscom",
+          "source": "https://flarum.org/"
+        },
+        {
+          "name": "SBB",
+          "source": "https://flarum.org/"
+        },
+        {
+          "name": "Victorinox",
+          "source": "https://flarum.org/"
+        }
+      ],
+      "notes": [
+        "Flarum 2.1.0 was released on GitHub on 21 December 2026, though flarum.org still calls 2.0.0 the stable release; the 1.8 line gets only security and critical fixes.",
+        "No hosted or managed service is mentioned on flarum.org; hosting cost is your own.",
+        "flarum.org makes no claim about search-engine indexing."
+      ],
+      "sources": [
+        "https://flarum.org",
+        "https://github.com/flarum/flarum",
+        "https://github.com/flarum/framework/releases/tag/v2.1.0"
+      ]
+    },
+    {
+      "id": "heartbeat",
+      "name": "Heartbeat",
+      "website": "https://www.heartbeat.chat",
+      "domain": "heartbeat.chat",
+      "pricing_url": "https://www.heartbeat.chat/pricing",
+      "status": "active",
+      "tagline": "Paid community platform for creators and coaches",
+      "best_for": "You coach or create for paying members and want discussions, courses and events together.",
+      "pricing_model": "flat monthly plans plus a transaction fee",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No free plan; 14-day trial, no card",
+          "value": null,
+          "source": "https://www.heartbeat.chat/pricing"
+        },
+        "paid_from": {
+          "text": "$40/mo (Build, annual billing)",
+          "value": 40,
+          "source": "https://www.heartbeat.chat/pricing"
+        },
+        "search_indexed": {
+          "text": "No: only Pages, Resources and Events",
+          "value": null,
+          "source": "https://help.heartbeat.chat/hc/en-us/articles/52011103669521-How-to-get-your-public-pages-on-Google-and-other-search-engines"
+        },
+        "custom_domain": {
+          "text": "Build ($40/mo) and up",
+          "value": null,
+          "source": "https://www.heartbeat.chat/pricing"
+        },
+        "open_source": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "threaded_discussions": {
+          "has": true,
+          "from": "Build",
+          "text": "Every plan",
+          "source": "https://help.heartbeat.chat/hc/en-us/articles/33257810401553-How-to-Post-in-a-Discussion-Channel-Threads"
+        },
+        "real_time_chat": {
+          "has": true,
+          "from": "Build",
+          "text": "Chat channels and DMs, every plan",
+          "source": "https://help.heartbeat.chat/hc/en-us/articles/33257898365969-When-should-I-use-thread-in-Heartbeat-instead-of-chats"
+        },
+        "accepted_answers": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.heartbeat.chat/pricing"
+        },
+        "events": {
+          "has": true,
+          "from": "Build",
+          "text": "Every plan",
+          "source": "https://help.heartbeat.chat/hc/en-us/articles/33257801842193-How-are-members-notified-about-Events"
+        },
+        "courses": {
+          "has": true,
+          "from": "Build",
+          "text": "Every plan",
+          "source": "https://www.heartbeat.chat/pricing"
+        },
+        "search_indexing": {
+          "has": false,
+          "from": null,
+          "text": "No, only Pages, Resources and Events",
+          "source": "https://help.heartbeat.chat/hc/en-us/articles/52011103669521-How-to-get-your-public-pages-on-Google-and-other-search-engines"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Build",
+          "text": "Every plan, from $49 a month",
+          "source": "https://help.heartbeat.chat/hc/en-us/articles/33257890562833-How-to-Set-Up-a-Custom-Domain-for-Your-Community"
+        },
+        "mobile_app": {
+          "has": true,
+          "from": "Build",
+          "text": "Every plan",
+          "source": "https://help.heartbeat.chat/hc/en-us/articles/33257896136721-Download-the-Heartbeat-Chat-mobile-app-on-iOS-and-Android"
+        },
+        "branded_app": {
+          "has": true,
+          "from": "Scale",
+          "text": "Scale, $849 a month",
+          "source": "https://www.heartbeat.chat/pricing"
+        },
+        "sso": {
+          "has": false,
+          "from": null,
+          "text": "No, API user provisioning only",
+          "source": "https://help.heartbeat.chat/hc/en-us/articles/45269683957265-Single-Sign-On-SSO-with-the-Heartbeat-API"
+        },
+        "paid_access": {
+          "has": true,
+          "from": "Build",
+          "text": "Every plan, 5% fee on Build",
+          "source": "https://www.heartbeat.chat/pricing"
+        },
+        "auto_moderation": {
+          "has": false,
+          "from": null,
+          "text": "Not offered, manual tools only",
+          "source": "https://help.heartbeat.chat/hc/en-us/articles/33257902423825-How-can-I-moderate-content-in-my-Heartbeat-community"
+        },
+        "api_webhooks": {
+          "has": true,
+          "from": "Grow",
+          "text": "API and webhooks, Grow $149 a month",
+          "source": "https://help.heartbeat.chat/hc/en-us/articles/33257714954001-Heartbeat-API"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.heartbeat.chat/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "community/heartbeat-feed-threads.webp",
+          "width": 1437,
+          "height": 788,
+          "alt": "Heartbeat community feed with a Start typing post box, a post in an announcements channel with a Reply button, an upcoming event card, and a sidebar of courses, events and discussion channels.",
+          "caption": "The feed, where members post threads into discussion channels and reply",
+          "feature": "threaded_discussions",
+          "source": "https://help.heartbeat.chat/hc/en-us/articles/33257810401553-How-to-Post-in-a-Discussion-Channel-Threads",
+          "image": "https://help.heartbeat.chat/hc/article_attachments/35622276648721",
+          "credit": "Heartbeat help center"
+        },
+        {
+          "file": "community/heartbeat-chat-channel.webp",
+          "width": 1328,
+          "height": 905,
+          "alt": "Heartbeat desktop app showing a random chat channel with member messages and photos, a channel list, a Direct Messages list, and an online-now panel.",
+          "caption": "A chat channel beside the channel list and direct messages",
+          "feature": "real_time_chat",
+          "source": "https://help.heartbeat.chat/hc/en-us/articles/33257898365969-When-should-I-use-thread-in-Heartbeat-instead-of-chats",
+          "image": "https://help.heartbeat.chat/hc/article_attachments/33257883870993",
+          "credit": "Heartbeat help center"
+        },
+        {
+          "file": "community/heartbeat-mobile-app.webp",
+          "width": 1600,
+          "height": 906,
+          "alt": "Three phones running the Heartbeat mobile app: a channel menu, a feed post, and an event page with date, Zoom location and an RSVP button.",
+          "caption": "The Heartbeat mobile app with channels, the feed and an event RSVP page",
+          "feature": "mobile_app",
+          "source": "https://help.heartbeat.chat/hc/en-us/articles/33257896136721-Download-the-Heartbeat-Chat-mobile-app-on-iOS-and-Android",
+          "image": "https://help.heartbeat.chat/hc/article_attachments/33257817639697",
+          "credit": "Heartbeat help center"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Asus",
+          "source": "https://www.heartbeat.chat/"
+        },
+        {
+          "name": "Georgia Tech",
+          "source": "https://www.heartbeat.chat/"
+        },
+        {
+          "name": "Ottawa Senators",
+          "source": "https://www.heartbeat.chat/"
+        },
+        {
+          "name": "Teach For America",
+          "source": "https://www.heartbeat.chat/"
+        },
+        {
+          "name": "StreamYard",
+          "source": "https://www.heartbeat.chat/"
+        }
+      ],
+      "notes": [
+        "Build $49 monthly or $40 annual; Grow $149/$124; Scale $849/$766 (custom). Fees on top of Stripe: 5%, 2.5%, 1.25%.",
+        "Heartbeat's homepage describes it for creators and coaches, not software companies.",
+        "Heartbeat says search engines can't read the feed, posts, channels, courses or member profiles; only public Pages, Resources and Events can be indexed."
+      ],
+      "sources": [
+        "https://www.heartbeat.chat/pricing",
+        "https://www.heartbeat.chat/",
+        "https://help.heartbeat.chat/hc/en-us/articles/52011103669521-How-to-get-your-public-pages-on-Google-and-other-search-engines"
+      ]
+    },
+    {
+      "id": "answer-overflow",
+      "name": "Answer Overflow",
+      "website": "https://www.answeroverflow.com",
+      "domain": "answeroverflow.com",
+      "pricing_url": "https://www.answeroverflow.com/pricing",
+      "status": "active",
+      "tagline": "Makes Discord help threads findable in search engines",
+      "best_for": "You answer users in Discord and want those answers to show up on Google.",
+      "pricing_model": "free with ads, or a flat monthly plan",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/AnswerOverflow/AnswerOverflow",
+        "license": "MIT"
+      },
+      "self_host": null,
+      "facts": {
+        "free_tier": {
+          "text": "Yes, ad-supported, unlimited page views",
+          "value": null,
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/main-site/src/app/(main-site)/about/client.tsx"
+        },
+        "paid_from": {
+          "text": "$250/mo (Advanced)",
+          "value": 250,
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/main-site/src/app/(main-site)/about/client.tsx"
+        },
+        "search_indexed": {
+          "text": "Yes, that is its purpose",
+          "value": null,
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow"
+        },
+        "custom_domain": {
+          "text": "Advanced, $250/mo",
+          "value": null,
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/main-site/src/app/(main-site)/about/client.tsx"
+        },
+        "open_source": {
+          "text": "Yes, MIT",
+          "value": null,
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/LICENSE.md"
+        }
+      },
+      "features": {
+        "threaded_discussions": {
+          "has": true,
+          "from": "Free",
+          "text": "Discord threads published as web pages",
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/docs/channel-settings/indexing.mdx"
+        },
+        "real_time_chat": {
+          "has": false,
+          "from": null,
+          "text": "Not itself; chat happens in Discord",
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/docs/overview.mdx"
+        },
+        "accepted_answers": {
+          "has": true,
+          "from": "Free",
+          "text": "Mark Solution command, every plan",
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/docs/channel-settings/mark-solution.mdx"
+        },
+        "events": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.answeroverflow.com/pricing"
+        },
+        "courses": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.answeroverflow.com/pricing"
+        },
+        "search_indexing": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; its main purpose",
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/docs/channel-settings/indexing.mdx"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Advanced",
+          "text": "Advanced, $250 a month",
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/main-site/src/app/(main-site)/about/client.tsx"
+        },
+        "mobile_app": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; members use Discord's app",
+          "source": "https://www.answeroverflow.com/pricing"
+        },
+        "branded_app": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.answeroverflow.com/pricing"
+        },
+        "sso": {
+          "has": false,
+          "from": null,
+          "text": "Discord accounts only",
+          "source": "https://www.answeroverflow.com/pricing"
+        },
+        "paid_access": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.answeroverflow.com/pricing"
+        },
+        "auto_moderation": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.answeroverflow.com/pricing"
+        },
+        "api_webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Small REST API and MCP; no webhooks",
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/main-site/src/app/(main-site)/api/%5B%5B...slugs%5D%5D/route.ts"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not yet; vendor says in the future",
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/main-site/src/app/(main-site)/about/client.tsx"
+        }
+      },
+      "shots": [
+        {
+          "file": "community/answer-overflow-mark-solution-menu.webp",
+          "width": 753,
+          "height": 597,
+          "alt": "Answer Overflow bot message in Discord explaining how to mark a question solved, with a context menu showing Apps and then Mark Solution.",
+          "caption": "Members mark the solving reply through Discord's Apps menu",
+          "feature": "accepted_answers",
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/docs/channel-settings/send-mark-solution-instructions.mdx",
+          "image": "https://raw.githubusercontent.com/AnswerOverflow/AnswerOverflow/main/apps/docs/images/mark-solution-instructions.png",
+          "credit": "Answer Overflow GitHub"
+        },
+        {
+          "file": "community/answer-overflow-solution-marked.webp",
+          "width": 647,
+          "height": 396,
+          "alt": "Answer Overflow bot reply in Discord thanking the member for marking the question solved, listing question and solution message IDs and a Jump To Solution button.",
+          "caption": "Bot confirms a solved question and links to the accepted reply",
+          "feature": "accepted_answers",
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/docs/channel-settings/mark-solution.mdx",
+          "image": "https://raw.githubusercontent.com/AnswerOverflow/AnswerOverflow/main/apps/docs/images/mark-solution-response-w-forum-post-guidelines.png",
+          "credit": "Answer Overflow GitHub"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Cloudflare",
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow"
+        },
+        {
+          "name": "Nuxt",
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow"
+        },
+        {
+          "name": "tRPC",
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/main-site/src/app/(main-site)/about/client.tsx"
+        }
+      ],
+      "notes": [
+        "The free plan shows ads. Advanced is $250 a month with a custom domain, and the first month is free.",
+        "The repository gives only a developer setup, and the vendor's FAQ says self-hosting will come in the future.",
+        "The repository's licence file is MIT."
+      ],
+      "sources": [
+        "https://github.com/AnswerOverflow/AnswerOverflow",
+        "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/main-site/src/app/(main-site)/about/client.tsx",
+        "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/LICENSE.md"
+      ]
+    },
+    {
+      "id": "khoros",
+      "name": "Khoros",
+      "website": "https://khoros.ai",
+      "domain": "khoros.ai",
+      "pricing_url": null,
+      "status": "active",
+      "tagline": "Enterprise community platform (formerly Lithium), now sold as Aurora AI",
+      "best_for": "You run a large company with the budget and sales process for an enterprise suite.",
+      "pricing_model": "not published; demo required",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "paid_from": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "search_indexed": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "custom_domain": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "open_source": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "threaded_discussions": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Forums, by sales",
+          "source": "https://khoros.ai/aurora/"
+        },
+        "real_time_chat": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": "https://khoros.ai/khoros-vs-discourse/"
+        },
+        "accepted_answers": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Accepted solutions, by sales",
+          "source": "https://khoros.ai/aurora/"
+        },
+        "events": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Events with calendar and waitlists",
+          "source": "https://khoros.ai/khoros-vs-discourse/"
+        },
+        "courses": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://khoros.ai/khoros-vs-gainsight/"
+        },
+        "search_indexing": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": "https://khoros.ai/aurora/"
+        },
+        "custom_domain": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": "https://khoros.ai/aurora/"
+        },
+        "mobile_app": {
+          "has": false,
+          "from": null,
+          "text": "Responsive web only",
+          "source": "https://khoros.ai/khoros-vs-discourse/"
+        },
+        "branded_app": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://khoros.ai/khoros-vs-discourse/"
+        },
+        "sso": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Multi-SSO support, by sales",
+          "source": "https://khoros.ai/aurora/"
+        },
+        "paid_access": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://khoros.ai/khoros-vs-discourse/"
+        },
+        "auto_moderation": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "AI moderation per board",
+          "source": "https://khoros.ai/khoros-vs-discourse/"
+        },
+        "api_webhooks": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "GraphQL and REST API; webhooks unstated",
+          "source": "https://khoros.ai/aurora/aurora-vs-classic/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "SaaS only",
+          "source": "https://khoros.ai/khoros-vs-discourse/"
+        }
+      },
+      "shots": [
+        {
+          "file": "community/khoros-ai-moderation-queue.webp",
+          "width": 1400,
+          "height": 1000,
+          "alt": "Khoros Aurora AI moderation audit table listing topics and replies with board, post time, approved or rejected status, moderation style and AI verdict, above totals for approved, rejected and unmoderated messages",
+          "caption": "AI moderation verdicts on forum posts, with approved and rejected totals",
+          "feature": "auto_moderation",
+          "source": "https://khoros.ai/aurora/",
+          "image": "https://khoros.ai/wp-content/uploads/2026/11/aur-layer-intelligence.webp",
+          "credit": "Khoros website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "NetApp",
+          "source": "https://khoros.ai/customer-stories/netapp/"
+        },
+        {
+          "name": "Fortinet",
+          "source": "https://khoros.ai/customer-stories/fortinet/"
+        },
+        {
+          "name": "Canon USA",
+          "source": "https://khoros.ai/customer-stories/canon-usa/"
+        },
+        {
+          "name": "Schneider Electric",
+          "source": "https://khoros.ai/customer-stories/schneider-electric/"
+        },
+        {
+          "name": "Qlik",
+          "source": "https://khoros.ai/customer-stories/qlik/"
+        },
+        {
+          "name": "Bunnings",
+          "source": "https://khoros.ai/customer-stories/bunnings/"
+        }
+      ],
+      "notes": [
+        "khoros.com redirects to khoros.ai; the community product is named Aurora AI and social tools are folded into Iris AI.",
+        "No pricing is published, only 'Book a demo'.",
+        "Deal databases (not Khoros) say IgniteTech bought Khoros from Vista Equity on 2025-05-27; Khoros's own page shows no ownership notice."
+      ],
+      "sources": [
+        "https://khoros.ai/?fromcom=1&",
+        "https://mergr.com/vista-equity-partners-acquires-khoros",
+        "https://khoros.ai/"
+      ]
+    }
+  ]
+}

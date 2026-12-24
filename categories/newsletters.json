@@ -1,0 +1,2318 @@
+{
+  "id": "newsletters",
+  "name": "Newsletters",
+  "checked_on": "2026-12-21",
+  "summary": "Host a mailing list and send issues to it, some with paid subscriptions and a public archive. Check the growth tools, who owns the archive's address, and what the platform keeps from paid subscribers.",
+  "columns": [
+    {
+      "key": "free_tier",
+      "label": "Free tier"
+    },
+    {
+      "key": "at_10k",
+      "label": "10,000 subscribers"
+    },
+    {
+      "key": "paid_cut",
+      "label": "Cut of paid subscriptions"
+    },
+    {
+      "key": "custom_domain",
+      "label": "Archive on your domain"
+    },
+    {
+      "key": "paid_from",
+      "label": "Paid plans from"
+    }
+  ],
+  "tools": [
+    {
+      "id": "beehiiv",
+      "name": "beehiiv",
+      "website": "https://www.beehiiv.com",
+      "domain": "beehiiv.com",
+      "pricing_url": "https://www.beehiiv.com/pricing",
+      "status": "active",
+      "tagline": "Newsletter platform with website, ad network and paid subscriptions",
+      "best_for": "You write for a living and want growth tools and ad income in one platform.",
+      "pricing_model": "monthly plan by subscriber count",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "2,500 subscribers",
+          "value": 2500,
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        "at_10k": {
+          "text": "$139 (Lite, $119 billed yearly)",
+          "value": 139,
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        "paid_cut": {
+          "text": "0% (Stripe fees apply)",
+          "value": 0,
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        "custom_domain": {
+          "text": "Yes, paid plans",
+          "value": true,
+          "source": "https://www.beehiiv.com/support/article/14492990172823-how-to-use-a-custom-domain-for-your-publication"
+        },
+        "paid_from": {
+          "text": "$59 (Lite, 1,000 subscribers)",
+          "value": 59,
+          "source": "https://www.beehiiv.com/pricing"
+        }
+      },
+      "notes": [
+        "Plans are now Free, Lite, Pro and Enterprise; Lite and Pro are priced by subscriber tier (Lite tops out at 100,000).",
+        "Paid subscriptions start on Lite; the free plan cannot charge readers.",
+        "The FAQ says beehiiv takes 0% of paid subscription and digital product revenue, leaving Stripe's 2.9% + $0.30.",
+        "Every plan has unlimited email sends."
+      ],
+      "sources": [
+        "https://www.beehiiv.com/pricing",
+        "https://www.beehiiv.com/support/article/14492990172823-how-to-use-a-custom-domain-for-your-publication"
+      ],
+      "features": {
+        "web_archive": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Lite",
+          "text": "Lite, $59 a month",
+          "source": "https://www.beehiiv.com/support/article/14492990172823-how-to-use-a-custom-domain-for-your-publication"
+        },
+        "comments": {
+          "has": true,
+          "from": null,
+          "text": "Yes; plan not stated",
+          "source": "https://www.beehiiv.com/support/article/14492990125847-enabling-and-using-comments-on-beehiiv-posts"
+        },
+        "podcast": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 10,000 downloads on Free",
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        "referral_program": {
+          "has": true,
+          "from": "Lite",
+          "text": "Lite, $59 a month",
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        "recommendations": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; paid ones from Lite",
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        "paid_subscriptions": {
+          "has": true,
+          "from": "Lite",
+          "text": "Lite, $59 a month",
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        "ad_network": {
+          "has": true,
+          "from": "Lite",
+          "text": "Lite, $59 a month",
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        "automations": {
+          "has": true,
+          "from": "Lite",
+          "text": "Lite: 10; Pro: unlimited",
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        "ab_testing": {
+          "has": true,
+          "from": "Lite",
+          "text": "Lite, $59 a month",
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        "rss_to_email": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $95 a month billed yearly",
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        "own_sending_domain": {
+          "has": true,
+          "from": "Lite",
+          "text": "Paid plans, from Lite",
+          "source": "https://www.beehiiv.com/support/article/14492990172823-how-to-use-a-custom-domain-for-your-publication"
+        },
+        "api": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Send API on Pro",
+          "source": "https://www.beehiiv.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://www.beehiiv.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "newsletters/beehiiv-recommendations.webp",
+          "width": 1600,
+          "height": 1018,
+          "alt": "beehiiv Incoming recommendations dashboard: 1,086 publications actively recommending you and 120,368 subscribers gained, split into free and paid, with Top performers and Underperformers lists of newsletters and their cost per acquisition.",
+          "caption": "Publications recommending you, the subscribers they sent, and the best and worst ones",
+          "feature": "recommendations",
+          "source": "https://www.beehiiv.com/features/boosts",
+          "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,onerror=redirect,format=auto,width=1920,quality=75/www/recommendations-2026/one-dashboard.png",
+          "credit": "beehiiv website"
+        },
+        {
+          "file": "newsletters/beehiiv-referral-program.webp",
+          "width": 1600,
+          "height": 1584,
+          "alt": "beehiiv Referral Program screen with 228 subscribers with referrals, 233 readers referred and 1.02 referrals per subscriber, above a share card offering a cap for 1 referral and a T-shirt for 3.",
+          "caption": "Referral stats and the reward tiers readers see when they share",
+          "feature": "referral_program",
+          "source": "https://www.beehiiv.com/features/referral-program",
+          "image": "https://images.prismic.io/beehiiv/Z94IcndAxsiBvwqX_ReferralProgram%404x.png?auto=format,compress",
+          "credit": "beehiiv website"
+        },
+        {
+          "file": "newsletters/beehiiv-comments-setting.webp",
+          "width": 1200,
+          "height": 600,
+          "alt": "beehiiv Website settings on the Comments tab, with an Enable comments switch turned on, beside a post's Join the conversation box asking readers to log in or subscribe.",
+          "caption": "Turning on comments for the site, and the comment box readers see",
+          "feature": "comments",
+          "source": "https://product.beehiiv.com/p/introducing-comments",
+          "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/520892ed-9447-4399-8293-f20b75b34f0d/image.png",
+          "credit": "beehiiv product updates"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Morning Brew",
+          "source": "https://www.beehiiv.com/"
+        },
+        {
+          "name": "TIME",
+          "source": "https://www.beehiiv.com/"
+        },
+        {
+          "name": "The Boston Globe",
+          "source": "https://www.beehiiv.com/"
+        },
+        {
+          "name": "Blockworks",
+          "source": "https://www.beehiiv.com/"
+        }
+      ]
+    },
+    {
+      "id": "kit",
+      "name": "Kit",
+      "website": "https://kit.com",
+      "domain": "kit.com",
+      "pricing_url": "https://kit.com/pricing",
+      "status": "active",
+      "tagline": "Creator email platform, formerly ConvertKit, with paid newsletters and products",
+      "best_for": "You sell products alongside your newsletter.",
+      "pricing_model": "monthly plan by subscriber count",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "10,000 subscribers",
+          "value": 10000,
+          "source": "https://kit.com/pricing"
+        },
+        "at_10k": {
+          "text": "$0 (free plan); Creator $139",
+          "value": 0,
+          "source": "https://kit.com/pricing"
+        },
+        "paid_cut": {
+          "text": "3.5% + 30c, card fees included",
+          "value": null,
+          "source": "https://kit.com/pricing"
+        },
+        "custom_domain": {
+          "text": "Yes, all plans",
+          "value": true,
+          "source": "https://kit.com/pricing"
+        },
+        "paid_from": {
+          "text": "$39 (Creator, 1,000; $33 yearly)",
+          "value": 39,
+          "source": "https://kit.com/pricing"
+        }
+      },
+      "notes": [
+        "The free Newsletter plan covers up to 10,000 subscribers and can run paid newsletters; Creator at 8,001-10,000 subscribers is $139 a month billed monthly.",
+        "The 3.5% + 30c fee includes card processing; the page says Kit keeps 0.6% of it, so there is no separate platform-only percentage to compare.",
+        "The custom domain row on the pricing page is described for landing pages; the newsletter site is listed on all plans.",
+        "Creator for 1,000 subscribers is $39 paid monthly, or $33 a month billed yearly."
+      ],
+      "sources": [
+        "https://kit.com/pricing"
+      ],
+      "features": {
+        "web_archive": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; newsletter feed and site",
+          "source": "https://kit.com/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://kit.com/pricing"
+        },
+        "comments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://kit.com/pricing"
+        },
+        "podcast": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://kit.com/pricing"
+        },
+        "referral_program": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $79 a month",
+          "source": "https://kit.com/pricing"
+        },
+        "recommendations": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; paid ones from Creator",
+          "source": "https://kit.com/pricing"
+        },
+        "paid_subscriptions": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 3.5% + 30c a sale",
+          "source": "https://kit.com/pricing"
+        },
+        "ad_network": {
+          "has": true,
+          "from": "Creator",
+          "text": "Creator, $39 a month",
+          "source": "https://kit.com/pricing"
+        },
+        "automations": {
+          "has": true,
+          "from": "Creator",
+          "text": "Creator, $39 a month",
+          "source": "https://kit.com/pricing"
+        },
+        "ab_testing": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 5 subject lines on Pro",
+          "source": "https://kit.com/pricing"
+        },
+        "rss_to_email": {
+          "has": true,
+          "from": "Creator",
+          "text": "Creator, $39 a month",
+          "source": "https://kit.com/pricing"
+        },
+        "own_sending_domain": {
+          "has": true,
+          "from": null,
+          "text": "Yes; plan not stated",
+          "source": "https://help.kit.com/en/articles/2502558-verify-your-domain-to-optimize-your-deliverability"
+        },
+        "api": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://kit.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://kit.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "newsletters/kit-recommendations.webp",
+          "width": 1600,
+          "height": 1067,
+          "alt": "Kit Recommendations dashboard on the Recommending me tab, showing 76 creators and 26,757 subscribers, with a list of creators, their subscriber counts and statuses such as Recommending me and Recommending each other.",
+          "caption": "Creators recommending you and the subscribers each one sent",
+          "feature": "recommendations",
+          "source": "https://kit.com/features/creator-network",
+          "image": "https://images.prismic.io/kit-cms/RF1XCemA9Z9oSJJw_kit-recommendations-dashboard.jpg?auto=format%2Ccompress&q=75&fm=webp",
+          "credit": "Kit website"
+        },
+        {
+          "file": "newsletters/kit-visual-automation.webp",
+          "width": 1600,
+          "height": 1067,
+          "alt": "Kit visual automation: a landing page signup starts an email sequence, waits one day, then adds a Welcome complete tag, next to a preview of the first email in the sequence.",
+          "caption": "A welcome sequence in the visual automation builder",
+          "feature": "automations",
+          "source": "https://kit.com/features/automations",
+          "image": "https://images.prismic.io/kit-cms/8KTTgiFY5Kzr2X5I_visual-automations-sequences%E2%80%94kit-optimized.webp?auto=format%2Ccompress&q=75&fm=webp",
+          "credit": "Kit website"
+        }
+      ],
+      "used_by": []
+    },
+    {
+      "id": "substack",
+      "name": "Substack",
+      "website": "https://substack.com",
+      "domain": "substack.com",
+      "pricing_url": "https://substack.com/pricing",
+      "status": "active",
+      "tagline": "Free publishing platform that takes 10% of paid subscriptions",
+      "best_for": "You want to charge for subscriptions with no monthly bill, and accept a 10% cut.",
+      "pricing_model": "free to use; 10% of paid subscription revenue",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Unlimited subscribers",
+          "value": null,
+          "source": "https://substack.com/pricing"
+        },
+        "at_10k": {
+          "text": "$0",
+          "value": 0,
+          "source": "https://substack.com/pricing"
+        },
+        "paid_cut": {
+          "text": "10% plus card fees",
+          "value": 10,
+          "source": "https://substack.com/pricing"
+        },
+        "custom_domain": {
+          "text": "Yes, one-time $50",
+          "value": true,
+          "source": "https://substack.com/pricing"
+        },
+        "paid_from": {
+          "text": "No paid plans",
+          "value": null,
+          "source": "https://substack.com/pricing"
+        }
+      },
+      "notes": [
+        "Card processing is 2.9% + 30 cents per US card payment plus 0.7% for Stripe Billing, on top of the 10%.",
+        "From 1 December 2026 Substack calculates, collects and remits sales tax and VAT on paid subscriptions.",
+        "There are no subscriber or send limits."
+      ],
+      "sources": [
+        "https://substack.com/pricing",
+        "https://substack.com/going-paid"
+      ],
+      "features": {
+        "web_archive": {
+          "has": true,
+          "from": "Free",
+          "text": "Free; every publication has a site",
+          "source": "https://substack.com/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Free",
+          "text": "One-time $50",
+          "source": "https://substack.com/pricing"
+        },
+        "comments": {
+          "has": true,
+          "from": "Free",
+          "text": "Free; can be limited to paid readers",
+          "source": "https://substack.com/pricing"
+        },
+        "podcast": {
+          "has": true,
+          "from": "Free",
+          "text": "Free, no hosting fees",
+          "source": "https://substack.com/pricing"
+        },
+        "referral_program": {
+          "has": true,
+          "from": "Free",
+          "text": "Free; rewards and a leaderboard",
+          "source": "https://support.substack.com/hc/en-us/articles/16142857300372-What-are-subscriber-referrals-on-Substack"
+        },
+        "recommendations": {
+          "has": true,
+          "from": "Free",
+          "text": "Free",
+          "source": "https://substack.com/pricing"
+        },
+        "paid_subscriptions": {
+          "has": true,
+          "from": "Free",
+          "text": "Free; Substack keeps 10%",
+          "source": "https://substack.com/pricing"
+        },
+        "ad_network": {
+          "has": true,
+          "from": "Free",
+          "text": "Invite-only sponsorships, 100+ paid",
+          "source": "https://support.substack.com/hc/en-us/articles/50045576404500-How-do-I-set-up-a-Creator-Kit-on-Substack"
+        },
+        "automations": {
+          "has": false,
+          "from": null,
+          "text": "One welcome email per audience only",
+          "source": "https://support.substack.com/hc/en-us/articles/24034796625428-How-do-I-set-up-welcome-emails-on-Substack"
+        },
+        "ab_testing": {
+          "has": true,
+          "from": "Free",
+          "text": "Title tests from 200 subscribers",
+          "source": "https://support.substack.com/hc/en-us/articles/36026518014100-How-do-I-test-different-titles-for-email-newsletters-on-Substack"
+        },
+        "rss_to_email": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://substack.com/pricing"
+        },
+        "own_sending_domain": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; sends from Substack",
+          "source": "https://support.substack.com/hc/en-us/articles/360051222571-How-do-I-set-up-my-custom-domain-on-Substack"
+        },
+        "api": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://substack.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "newsletters/substack-referral-leaderboard.webp",
+          "width": 636,
+          "height": 1010,
+          "alt": "A Substack publication's Leaderboard page titled Refer friends to Skyline Trails, with reward tiers of 1 month free at 2 referrals, 3 months free at 10 and a video chat at 25, above a leaderboard of referrers.",
+          "caption": "The public leaderboard with reward tiers readers earn by referring friends",
+          "feature": "referral_program",
+          "source": "https://support.substack.com/hc/en-us/articles/16142857300372-What-are-subscriber-referrals-on-Substack",
+          "image": "https://support.substack.com/hc/article_attachments/16430745461268",
+          "credit": "Substack support"
+        },
+        {
+          "file": "newsletters/substack-referral-settings.webp",
+          "width": 1204,
+          "height": 1546,
+          "alt": "Substack Subscriber Referrals settings showing 36 referrals from 8 referrers, with three reward tiers set to a 1 month comp, a 3 month comp and a custom 30-minute video chat.",
+          "caption": "Referral counts and the reward tiers the writer sets",
+          "feature": "referral_program",
+          "source": "https://support.substack.com/hc/en-us/articles/16142857300372-What-are-subscriber-referrals-on-Substack",
+          "image": "https://support.substack.com/hc/article_attachments/16458944500500",
+          "credit": "Substack support"
+        },
+        {
+          "file": "newsletters/substack-title-test.webp",
+          "width": 1600,
+          "height": 883,
+          "alt": "Substack post stats on the Tests tab: a completed one-hour test on 50% of the list, with three titles and their sends, opens and open rates, and the winner at 20.1%.",
+          "caption": "A title test on half the list, with open rates and the winning title",
+          "feature": "ab_testing",
+          "source": "https://on.substack.com/p/new-on-substack-ab-testing-for-headlines",
+          "image": "https://substack-post-media.s3.amazonaws.com/public/images/4325e3b1-86f6-4395-909c-4117395c517e_1600x883.png",
+          "credit": "On Substack"
+        }
+      ],
+      "used_by": []
+    },
+    {
+      "id": "ghost-pro",
+      "name": "Ghost(Pro)",
+      "website": "https://ghost.org",
+      "domain": "ghost.org",
+      "pricing_url": "https://ghost.org/pricing/",
+      "status": "active",
+      "tagline": "Hosted Ghost, the open-source publishing platform with memberships",
+      "best_for": "You want a full website with paid memberships, and the option to host it yourself later.",
+      "pricing_model": "monthly plan by member count",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/TryGhost/Ghost",
+        "license": "MIT"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "None (free trial)",
+          "value": null,
+          "source": "https://ghost.org/pricing/"
+        },
+        "at_10k": {
+          "text": "$105 (Publisher, $88 billed yearly)",
+          "value": 105,
+          "source": "https://ghost.org/js/pricing.min.js"
+        },
+        "paid_cut": {
+          "text": "0% on Publisher and up",
+          "value": 0,
+          "source": "https://ghost.org/pricing/"
+        },
+        "custom_domain": {
+          "text": "Yes, all plans",
+          "value": true,
+          "source": "https://ghost.org/pricing/"
+        },
+        "paid_from": {
+          "text": "$18 (Starter, 1,000 members)",
+          "value": 18,
+          "source": "https://ghost.org/js/pricing.min.js"
+        }
+      },
+      "notes": [
+        "Starter ($18 monthly, $15 billed yearly) is capped at 1,000 members and cannot take paid subscriptions.",
+        "Publisher at 10,000 members is $105 billed monthly or $1,056 a year; Business is $239 a month at that size.",
+        "Ghost itself is MIT-licensed and can be self-hosted at no licence cost.",
+        "Payment processor fees still apply on paid memberships."
+      ],
+      "sources": [
+        "https://ghost.org/pricing/",
+        "https://ghost.org/js/pricing.min.js",
+        "https://raw.githubusercontent.com/TryGhost/Ghost/main/LICENSE"
+      ],
+      "features": {
+        "web_archive": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; Ghost is a full site",
+          "source": "https://ghost.org/pricing/"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://ghost.org/pricing/"
+        },
+        "comments": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://ghost.org/pricing/"
+        },
+        "podcast": {
+          "has": false,
+          "from": null,
+          "text": "Private podcasts via Transistor only",
+          "source": "https://ghost.org/changelog/2026-wrapped/"
+        },
+        "referral_program": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan, via FirstPromoter",
+          "source": "https://ghost.org/pricing/"
+        },
+        "recommendations": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://ghost.org/pricing/"
+        },
+        "paid_subscriptions": {
+          "has": true,
+          "from": "Publisher",
+          "text": "Publisher, $35 a month; 0% fee",
+          "source": "https://ghost.org/pricing/"
+        },
+        "ad_network": {
+          "has": false,
+          "from": null,
+          "text": "Your own ad code only, from Publisher",
+          "source": "https://ghost.org/pricing/"
+        },
+        "automations": {
+          "has": true,
+          "from": null,
+          "text": "Welcome emails; sequences in beta",
+          "source": "https://ghost.org/changelog/email-sequences-for-new-members/"
+        },
+        "ab_testing": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "rss_to_email": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; emails its own posts",
+          "source": "https://ghost.org/pricing/"
+        },
+        "own_sending_domain": {
+          "has": true,
+          "from": "Publisher",
+          "text": "Publisher, $35 a month",
+          "source": "https://ghost.org/pricing/"
+        },
+        "api": {
+          "has": true,
+          "from": "Starter",
+          "text": "Content API every plan; Admin: Publisher",
+          "source": "https://ghost.org/pricing/"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free and open source (MIT)",
+          "source": "https://github.com/TryGhost/Ghost"
+        }
+      },
+      "shots": [
+        {
+          "file": "newsletters/ghost-pro-welcome-emails.webp",
+          "width": 1600,
+          "height": 985,
+          "alt": "Ghost Membership settings open on Welcome emails, with separate automated emails for free and paid members, beside a preview of the paid member welcome email.",
+          "caption": "Separate automated welcome emails for free and paid members",
+          "feature": "automations",
+          "source": "https://ghost.org/changelog/welcome-emails/",
+          "image": "https://storage.ghost.io/c/11/12/11129d96-48f2-4637-9c25-b077458f01e2/content/images/size/w2400/2026/02/welcome-emails-1.png",
+          "credit": "Ghost changelog"
+        },
+        {
+          "file": "newsletters/ghost-pro-dashboard.webp",
+          "width": 780,
+          "height": 476,
+          "alt": "Ghost admin dashboard in dark mode showing 13,041 total members, 3,207 paid members, a member growth chart, $21,879 MRR, paid subscriptions and engagement figures.",
+          "caption": "The dashboard with members, paid members and monthly recurring revenue",
+          "feature": "paid_subscriptions",
+          "source": "https://ghost.org/",
+          "image": "https://ghost.org/renders/posters/dashboard-780.44856cbd385019c796a2806140775dc55b1281418e263409365a6c539e750552.webp",
+          "credit": "Ghost website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "404 Media",
+          "source": "https://ghost.org/"
+        },
+        {
+          "name": "Platformer",
+          "source": "https://ghost.org/"
+        },
+        {
+          "name": "The Lever",
+          "source": "https://ghost.org/"
+        },
+        {
+          "name": "Tangle",
+          "source": "https://ghost.org/"
+        }
+      ]
+    },
+    {
+      "id": "buttondown",
+      "name": "Buttondown",
+      "website": "https://buttondown.com",
+      "domain": "buttondown.com",
+      "pricing_url": "https://buttondown.com/pricing",
+      "status": "active",
+      "tagline": "Independent newsletter tool with Markdown editor and add-on pricing",
+      "best_for": "You want a lean, privacy-minded tool that stays out of your way.",
+      "pricing_model": "monthly tier by subscriber count; features unlocked by tier or add-on",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "100 subscribers",
+          "value": 100,
+          "source": "https://buttondown.com/pricing"
+        },
+        "at_10k": {
+          "text": "$79 (Professional, up to 10,000)",
+          "value": 79,
+          "source": "https://buttondown.com/pricing"
+        },
+        "paid_cut": {
+          "text": "0% (keep all revenue)",
+          "value": 0,
+          "source": "https://docs.buttondown.com/paid-subscriptions"
+        },
+        "custom_domain": {
+          "text": "Yes, $29 add-on",
+          "value": true,
+          "source": "https://buttondown.com/pricing"
+        },
+        "paid_from": {
+          "text": "$9 (Basic, 1,000 subscribers)",
+          "value": 9,
+          "source": "https://buttondown.com/pricing"
+        }
+      },
+      "notes": [
+        "Tiers are Basic $9 (1,000), Standard $29 (5,000), Professional $79 (10,000) and Advanced $139 (20,000).",
+        "Add-ons whose price is at or below the tier price are included, so archives on a custom domain ($29) come with Standard and up.",
+        "Prices assume at most one email a day to the whole list; more needs a custom quote.",
+        "Registered non-profits get 50% off."
+      ],
+      "sources": [
+        "https://buttondown.com/pricing",
+        "https://docs.buttondown.com/paid-subscriptions"
+      ],
+      "features": {
+        "web_archive": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://buttondown.com/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Standard",
+          "text": "Standard, $29 a month",
+          "source": "https://buttondown.com/pricing"
+        },
+        "comments": {
+          "has": true,
+          "from": "Basic",
+          "text": "Basic, $9 a month",
+          "source": "https://docs.buttondown.com/comments"
+        },
+        "podcast": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://buttondown.com/pricing"
+        },
+        "referral_program": {
+          "has": true,
+          "from": null,
+          "text": "Tracking only; you pick the rewards",
+          "source": "https://docs.buttondown.com/subscriber-referrals"
+        },
+        "recommendations": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "paid_subscriptions": {
+          "has": true,
+          "from": "Basic",
+          "text": "Basic, $9 a month; 0% fee",
+          "source": "https://buttondown.com/pricing"
+        },
+        "ad_network": {
+          "has": false,
+          "from": null,
+          "text": "Sell your own ad slots, Standard",
+          "source": "https://docs.buttondown.com/sponsorships"
+        },
+        "automations": {
+          "has": true,
+          "from": "Standard",
+          "text": "Standard, $29 a month",
+          "source": "https://buttondown.com/pricing"
+        },
+        "ab_testing": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "rss_to_email": {
+          "has": true,
+          "from": "Basic",
+          "text": "Basic, $9 a month",
+          "source": "https://docs.buttondown.com/rss-to-email"
+        },
+        "own_sending_domain": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://buttondown.com/pricing"
+        },
+        "api": {
+          "has": true,
+          "from": null,
+          "text": "Yes; plan not stated",
+          "source": "https://docs.buttondown.com/api-introduction"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://buttondown.com/pricing"
+        }
+      },
+      "shots": [],
+      "used_by": []
+    },
+    {
+      "id": "mailchimp",
+      "name": "Mailchimp",
+      "website": "https://mailchimp.com",
+      "domain": "mailchimp.com",
+      "pricing_url": "https://mailchimp.com/pricing/marketing/",
+      "status": "acquired: Bending Spoons agreed to buy it from Intuit on 2026-11-19; closing expected early 2027",
+      "tagline": "Long-running email marketing suite for small businesses",
+      "best_for": "You want broad marketing features and integrations, more than paid subscriptions.",
+      "pricing_model": "monthly plan by contact count",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "250 contacts, 500 sends/month",
+          "value": 250,
+          "source": "https://mailchimp.com/pricing/marketing/"
+        },
+        "at_10k": {
+          "text": "$110 (Essentials)",
+          "value": 110,
+          "source": "https://mailchimp.com/pricing/marketing/"
+        },
+        "paid_cut": {
+          "text": "No paid subscriptions",
+          "value": null,
+          "source": "https://mailchimp.com/pricing/marketing/compare-plans/"
+        },
+        "custom_domain": {
+          "text": "Embed archive on your own site",
+          "value": true,
+          "source": "https://mailchimp.com/help/add-an-email-campaign-archive-to-your-website/"
+        },
+        "paid_from": {
+          "text": "$13 (Essentials, 500 contacts)",
+          "value": 13,
+          "source": "https://mailchimp.com/pricing/marketing/"
+        }
+      },
+      "notes": [
+        "These US dollar prices come from Mailchimp's UK pricing page, so yours may differ.",
+        "Mailchimp has no paid newsletter subscriptions, so the cut of paid subscriptions does not apply.",
+        "Its hosted archive page lists the last 20 campaigns; putting it on your domain means embedding archive code on your own website.",
+        "Intuit agreed on 19 November 2026 to sell Mailchimp to Bending Spoons; closing is expected in early 2027."
+      ],
+      "sources": [
+        "https://mailchimp.com/pricing/marketing/",
+        "https://mailchimp.com/help/add-an-email-campaign-archive-to-your-website/",
+        "https://mailchimp.com/newsroom/intuit-mailchimp-bendingspoons/"
+      ],
+      "features": {
+        "web_archive": {
+          "has": true,
+          "from": null,
+          "text": "Hosted campaign archive; plan not stated",
+          "source": "https://mailchimp.com/help/add-an-email-campaign-archive-to-your-website/"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": null,
+          "text": "Embed the archive on your own site",
+          "source": "https://mailchimp.com/help/add-an-email-campaign-archive-to-your-website/"
+        },
+        "comments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://mailchimp.com/pricing/marketing/compare-plans/"
+        },
+        "podcast": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://mailchimp.com/pricing/marketing/compare-plans/"
+        },
+        "referral_program": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://mailchimp.com/pricing/marketing/compare-plans/"
+        },
+        "recommendations": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://mailchimp.com/pricing/marketing/compare-plans/"
+        },
+        "paid_subscriptions": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://mailchimp.com/pricing/marketing/compare-plans/"
+        },
+        "ad_network": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://mailchimp.com/pricing/marketing/compare-plans/"
+        },
+        "automations": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Essentials: 4 steps; Standard: 200 flows",
+          "source": "https://mailchimp.com/pricing/marketing/compare-plans/"
+        },
+        "ab_testing": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Essentials, $13 a month",
+          "source": "https://mailchimp.com/pricing/marketing/compare-plans/"
+        },
+        "rss_to_email": {
+          "has": true,
+          "from": null,
+          "text": "Yes; plan not stated",
+          "source": "https://mailchimp.com/help/share-your-blog-posts-with-mailchimp/"
+        },
+        "own_sending_domain": {
+          "has": true,
+          "from": null,
+          "text": "Yes; plan not stated",
+          "source": "https://mailchimp.com/help/set-up-email-domain-authentication/"
+        },
+        "api": {
+          "has": true,
+          "from": null,
+          "text": "Marketing API; plan not stated",
+          "source": "https://mailchimp.com/developer/marketing/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://mailchimp.com/pricing/marketing/compare-plans/"
+        }
+      },
+      "shots": [
+        {
+          "file": "newsletters/mailchimp-ab-test.webp",
+          "width": 1520,
+          "height": 1520,
+          "alt": "Mailchimp A/B Testing Campaign panel asking what you would like to test, with Subject lines selected over From names, Content and Send time, and a slider testing 30% of participants.",
+          "caption": "Choosing to test subject lines on 30% of the list",
+          "feature": "ab_testing",
+          "source": "https://mailchimp.com/features/ab-testing/",
+          "image": "https://mailchimp.com/ctf/images/yzco4xsimv0y/4Ri6g7kZ4mn7psbb0g8SDN/f82ad0cace9b702550263d8ea2ffb62e/61_Insights-Analytics_AUI.png",
+          "credit": "Mailchimp website"
+        }
+      ],
+      "used_by": []
+    },
+    {
+      "id": "mailerlite",
+      "name": "MailerLite",
+      "website": "https://www.mailerlite.com",
+      "domain": "mailerlite.com",
+      "pricing_url": "https://www.mailerlite.com/pricing",
+      "status": "active",
+      "tagline": "Email marketing tool with websites, paid newsletters and digital products",
+      "best_for": "You run a small business and want paid newsletters without a revenue share.",
+      "pricing_model": "monthly plan by subscriber count",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "250 subscribers",
+          "value": 250,
+          "source": "https://www.mailerlite.com/pricing"
+        },
+        "at_10k": {
+          "text": "$89 (Comfort, $80.10 billed yearly)",
+          "value": 89,
+          "source": "https://www.mailerlite.com/pricing"
+        },
+        "paid_cut": {
+          "text": "0% (Stripe fees apply)",
+          "value": 0,
+          "source": "https://www.mailerlite.com/substack-alternative"
+        },
+        "custom_domain": {
+          "text": "Site on own domain, paid plans",
+          "value": true,
+          "source": "https://www.mailerlite.com/help/how-to-add-a-custom-domain-to-landing-pages-and-websites"
+        },
+        "paid_from": {
+          "text": "$12 (Comfort, 500 subscribers)",
+          "value": 12,
+          "source": "https://www.mailerlite.com/pricing"
+        }
+      },
+      "notes": [
+        "The free plan is now 250 subscribers and 2,500 emails a month.",
+        "Plans are Free, Comfort, Power and Enterprise; Comfort sends 10x the subscriber tier a month, Power is unlimited.",
+        "MailerLite's own Substack comparison says it takes 0% of paid subscriptions.",
+        "Custom domains for websites and landing pages are on Comfort and Power."
+      ],
+      "sources": [
+        "https://www.mailerlite.com/pricing",
+        "https://www.mailerlite.com/substack-alternative",
+        "https://www.mailerlite.com/help/how-to-add-a-custom-domain-to-landing-pages-and-websites"
+      ],
+      "features": {
+        "web_archive": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; site with a blog",
+          "source": "https://www.mailerlite.com/pricing.md"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Comfort",
+          "text": "Comfort, $12 a month",
+          "source": "https://www.mailerlite.com/pricing.md"
+        },
+        "comments": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "podcast": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.mailerlite.com/pricing.md"
+        },
+        "referral_program": {
+          "has": false,
+          "from": null,
+          "text": "Through third-party apps only",
+          "source": "https://www.mailerlite.com/blog/newsletter-referral-program"
+        },
+        "recommendations": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.mailerlite.com/pricing.md"
+        },
+        "paid_subscriptions": {
+          "has": true,
+          "from": "Comfort",
+          "text": "Comfort, $12 a month; 0% fee",
+          "source": "https://www.mailerlite.com/pricing.md"
+        },
+        "ad_network": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.mailerlite.com/pricing.md"
+        },
+        "automations": {
+          "has": true,
+          "from": "Free",
+          "text": "Free: 3; Comfort: 50",
+          "source": "https://www.mailerlite.com/pricing.md"
+        },
+        "ab_testing": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.mailerlite.com/pricing.md"
+        },
+        "rss_to_email": {
+          "has": true,
+          "from": "Comfort",
+          "text": "Comfort, $12 a month",
+          "source": "https://www.mailerlite.com/pricing.md"
+        },
+        "own_sending_domain": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; required after the trial",
+          "source": "https://www.mailerlite.com/help/how-to-verify-and-authenticate-your-domain"
+        },
+        "api": {
+          "has": true,
+          "from": "Free",
+          "text": "Limited on Free; full from Comfort",
+          "source": "https://www.mailerlite.com/pricing.md"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://www.mailerlite.com/pricing.md"
+        }
+      },
+      "shots": [
+        {
+          "file": "newsletters/mailerlite-welcome-automation.webp",
+          "width": 1344,
+          "height": 1344,
+          "alt": "MailerLite automation with two triggers, joining the New sign-ups group or completing a website embedded form, leading to an Email 1 step holding a welcome newsletter.",
+          "caption": "A welcome automation started by a group or a form",
+          "feature": "automations",
+          "source": "https://www.mailerlite.com/features/automation",
+          "image": "https://www.mailerlite.com/img/containers/assets/welcome-sequences-1760629885.png/a34cdaa395a89a8a03469b3504af17e7/welcome-sequences-1760629885.webp",
+          "credit": "MailerLite website"
+        },
+        {
+          "file": "newsletters/mailerlite-site-builder.webp",
+          "width": 1600,
+          "height": 890,
+          "alt": "MailerLite site builder editing a shop page with a block list of headings, text, images, buttons and signup forms on the left and a product grid of candles and mugs in the page.",
+          "caption": "The drag-and-drop site builder that also hosts a blog",
+          "feature": "web_archive",
+          "source": "https://www.mailerlite.com/features/website-builder",
+          "image": "https://www.mailerlite.com/img/containers/assets/features/site-builder-nebula/landing-page-builder-hero.png/b8274502c5acbc329044446bd77ba508/landing-page-builder-hero.webp",
+          "credit": "MailerLite website"
+        }
+      ],
+      "used_by": []
+    },
+    {
+      "id": "emailoctopus",
+      "name": "EmailOctopus",
+      "website": "https://emailoctopus.com",
+      "domain": "emailoctopus.com",
+      "pricing_url": "https://emailoctopus.com/pricing",
+      "status": "active",
+      "tagline": "Low-cost email marketing tool with a large free plan",
+      "best_for": "You send plain campaigns to a list and don't need paid subscriptions.",
+      "pricing_model": "monthly plan by subscriber count",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "2,500 subscribers",
+          "value": 2500,
+          "source": "https://emailoctopus.com/pricing.md"
+        },
+        "at_10k": {
+          "text": "$44.50 (Pro, $40 billed yearly)",
+          "value": 44.5,
+          "source": "https://emailoctopus.com/pricing.md"
+        },
+        "paid_cut": {
+          "text": "No paid subscriptions",
+          "value": null,
+          "source": "https://emailoctopus.com/the-facts"
+        },
+        "custom_domain": {
+          "text": "No built-in archive",
+          "value": false,
+          "source": "https://help.emailoctopus.com/article/208-how-to-create-an-archive"
+        },
+        "paid_from": {
+          "text": "$10 (Pro, 500 subscribers)",
+          "value": 10,
+          "source": "https://emailoctopus.com/pricing.md"
+        }
+      },
+      "notes": [
+        "The free Starter plan covers 2,500 subscribers and 10,000 emails a month.",
+        "EmailOctopus says it is not built for paid newsletters.",
+        "Each sent campaign has a web version; an archive means linking those from your own site.",
+        "A separate EmailOctopus Connect product runs on your own Amazon SES account at lower prices."
+      ],
+      "sources": [
+        "https://emailoctopus.com/pricing",
+        "https://emailoctopus.com/pricing.md",
+        "https://emailoctopus.com/the-facts",
+        "https://help.emailoctopus.com/article/208-how-to-create-an-archive"
+      ],
+      "features": {
+        "web_archive": {
+          "has": false,
+          "from": null,
+          "text": "No built-in archive",
+          "source": "https://help.emailoctopus.com/article/208-how-to-create-an-archive"
+        },
+        "custom_domain": {
+          "has": false,
+          "from": null,
+          "text": "No archive site",
+          "source": "https://help.emailoctopus.com/article/208-how-to-create-an-archive"
+        },
+        "comments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://emailoctopus.com/the-facts"
+        },
+        "podcast": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://emailoctopus.com/the-facts"
+        },
+        "referral_program": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://emailoctopus.com/the-facts"
+        },
+        "recommendations": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://emailoctopus.com/the-facts"
+        },
+        "paid_subscriptions": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://emailoctopus.com/the-facts"
+        },
+        "ad_network": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://emailoctopus.com/the-facts"
+        },
+        "automations": {
+          "has": true,
+          "from": "Free",
+          "text": "Free: 3; Pro: unlimited",
+          "source": "https://emailoctopus.com/the-facts"
+        },
+        "ab_testing": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "rss_to_email": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://help.emailoctopus.com/article/169-do-you-support-rss"
+        },
+        "own_sending_domain": {
+          "has": true,
+          "from": null,
+          "text": "Yes; plan not stated",
+          "source": "https://help.emailoctopus.com/article/160-verifying-a-new-domain"
+        },
+        "api": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://emailoctopus.com/the-facts"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://emailoctopus.com/the-facts"
+        }
+      },
+      "shots": [
+        {
+          "file": "newsletters/emailoctopus-email-editor.webp",
+          "width": 1600,
+          "height": 1222,
+          "alt": "EmailOctopus campaign editor for a New collection announcement, on the Content step, with drag-and-drop blocks such as title, text, image and button beside the email being designed.",
+          "caption": "The drag-and-drop campaign editor",
+          "feature": null,
+          "source": "https://emailoctopus.com/",
+          "image": "https://emailoctopus.com/_next/image?url=https%3A%2F%2Femailoctopus.com%2Fapi%2Fmedia%2Ffile%2FGroup%25201104224201.png&w=3840&q=100",
+          "credit": "EmailOctopus website"
+        }
+      ],
+      "used_by": []
+    },
+    {
+      "id": "bento",
+      "name": "Bento",
+      "website": "https://bentonow.com",
+      "domain": "bentonow.com",
+      "pricing_url": "https://bentonow.com/pricing",
+      "status": "active",
+      "tagline": "Email marketing and automation platform priced by active users",
+      "best_for": "You run SaaS or a shop and want marketing and app email together.",
+      "pricing_model": "monthly plan by active users",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "None (30-day trial)",
+          "value": null,
+          "source": "https://bentonow.com/pricing"
+        },
+        "at_10k": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "paid_cut": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "custom_domain": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "paid_from": {
+          "text": "$29 (up to 5,000 active users)",
+          "value": 29,
+          "source": "https://bentonow.com/pricing"
+        }
+      },
+      "notes": [
+        "At 10,000 the page gives only a rate, not a figure: $29 for 5,000 active users plus $0.01 per additional active user.",
+        "Active users are subscribed people or anyone with an event in the last 30 days.",
+        "The pricing page lists no paid newsletter or public archive feature.",
+        "Transactional email is a separate product, free for 100 emails a month."
+      ],
+      "sources": [
+        "https://bentonow.com/pricing"
+      ],
+      "features": {
+        "web_archive": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "custom_domain": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "comments": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "podcast": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "referral_program": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "recommendations": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "paid_subscriptions": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "ad_network": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "automations": {
+          "has": true,
+          "from": "Marketing",
+          "text": "Every plan, from $29 a month",
+          "source": "https://bentonow.com/pricing"
+        },
+        "ab_testing": {
+          "has": true,
+          "from": "Marketing",
+          "text": "Every plan, on broadcasts",
+          "source": "https://bentonow.com/docs/faq"
+        },
+        "rss_to_email": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "own_sending_domain": {
+          "has": true,
+          "from": "Marketing",
+          "text": "Every plan, from $29 a month",
+          "source": "https://bentonow.com/pricing"
+        },
+        "api": {
+          "has": true,
+          "from": "Marketing",
+          "text": "Every plan",
+          "source": "https://bentonow.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://bentonow.com/pricing"
+        }
+      },
+      "shots": [],
+      "used_by": []
+    },
+    {
+      "id": "sender",
+      "name": "Sender",
+      "website": "https://www.sender.net",
+      "domain": "sender.net",
+      "pricing_url": "https://www.sender.net/pricing/",
+      "status": "active",
+      "tagline": "Email and SMS marketing tool with a free plan",
+      "best_for": "You run a small business and send regular campaigns.",
+      "pricing_model": "monthly plan by subscriber count",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "2,500 subscribers, 15,000 emails",
+          "value": 2500,
+          "source": "https://www.sender.net/pricing/"
+        },
+        "at_10k": {
+          "text": "$69 (Standard, $55.20 billed yearly)",
+          "value": 69,
+          "source": "https://cdn.sender.net/plans/context.json"
+        },
+        "paid_cut": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "custom_domain": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "paid_from": {
+          "text": "$9 (Standard, 500 subscribers)",
+          "value": 9,
+          "source": "https://cdn.sender.net/plans/context.json"
+        }
+      },
+      "notes": [
+        "Custom domains for landing pages are on Standard and up; Sender's pages do not say whether a campaign archive can use one.",
+        "No paid newsletter feature is listed."
+      ],
+      "sources": [
+        "https://www.sender.net/pricing/",
+        "https://cdn.sender.net/plans/context.json",
+        "https://www.sender.net/help/landing-pages/creating-landing-pages/"
+      ],
+      "features": {
+        "web_archive": {
+          "has": false,
+          "from": null,
+          "text": "Public link per campaign, no archive",
+          "source": "https://www.sender.net/pricing/"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Standard",
+          "text": "Landing pages only; Standard, $9",
+          "source": "https://www.sender.net/pricing/"
+        },
+        "comments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.sender.net/pricing/"
+        },
+        "podcast": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.sender.net/pricing/"
+        },
+        "referral_program": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.sender.net/pricing/"
+        },
+        "recommendations": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.sender.net/pricing/"
+        },
+        "paid_subscriptions": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.sender.net/pricing/"
+        },
+        "ad_network": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.sender.net/pricing/"
+        },
+        "automations": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.sender.net/pricing/"
+        },
+        "ab_testing": {
+          "has": true,
+          "from": "Standard",
+          "text": "Standard, $9 a month",
+          "source": "https://www.sender.net/pricing/"
+        },
+        "rss_to_email": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.sender.net/pricing/"
+        },
+        "own_sending_domain": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, unlimited domains",
+          "source": "https://www.sender.net/pricing/"
+        },
+        "api": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.sender.net/pricing/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://www.sender.net/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "newsletters/sender-workflow-templates.webp",
+          "width": 726,
+          "height": 720,
+          "alt": "Sender Create a new workflow screen offering ready-made workflow templates such as Win-back customers, Onboarding, Welcome and Spin-to-win wheel winner, each with a Use this template button.",
+          "caption": "Ready-made workflow templates for welcome and onboarding emails",
+          "feature": "automations",
+          "source": "https://www.sender.net/features/",
+          "image": "https://www.sender.net/assets/compressed-images/premade-automated-workflows@2x.png",
+          "credit": "Sender website"
+        }
+      ],
+      "used_by": []
+    },
+    {
+      "id": "listmonk",
+      "name": "Listmonk",
+      "website": "https://listmonk.app",
+      "domain": "listmonk.app",
+      "pricing_url": "https://listmonk.app",
+      "status": "active",
+      "tagline": "Self-hosted open-source newsletter and mailing list manager",
+      "best_for": "You will run your own server and SMTP, and want no cost per subscriber.",
+      "pricing_model": "free software; you pay for hosting and sending",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/knadh/listmonk",
+        "license": "AGPL-3.0"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "Unlimited (self-hosted)",
+          "value": null,
+          "source": "https://listmonk.app"
+        },
+        "at_10k": {
+          "text": "$0 software; hosting and SMTP extra",
+          "value": null,
+          "source": "https://listmonk.app"
+        },
+        "paid_cut": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "custom_domain": {
+          "text": "Yes, public archive (self-hosted)",
+          "value": true,
+          "source": "https://listmonk.app/docs/archives/"
+        },
+        "paid_from": {
+          "text": "No paid plans",
+          "value": null,
+          "source": "https://listmonk.app"
+        }
+      },
+      "notes": [
+        "Listmonk is a single binary with a Postgres database; there is no hosted plan from the project.",
+        "Third-party hosts offer one-click instances; the project says it has no affiliation with them.",
+        "There is no payment feature.",
+        "The latest release listed is v7.0.0-beta.3, dated 28 November 2026."
+      ],
+      "sources": [
+        "https://listmonk.app",
+        "https://listmonk.app/docs/archives/",
+        "https://raw.githubusercontent.com/knadh/listmonk/master/LICENSE"
+      ],
+      "features": {
+        "web_archive": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Public archive page",
+          "source": "https://listmonk.app/docs/archives/"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Runs on your own server and domain",
+          "source": "https://listmonk.app/docs/archives/"
+        },
+        "comments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://listmonk.app/"
+        },
+        "podcast": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://listmonk.app/"
+        },
+        "referral_program": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://listmonk.app/"
+        },
+        "recommendations": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://listmonk.app/"
+        },
+        "paid_subscriptions": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://listmonk.app/"
+        },
+        "ad_network": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://listmonk.app/"
+        },
+        "automations": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://github.com/knadh/listmonk/issues/2635"
+        },
+        "ab_testing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://listmonk.app/"
+        },
+        "rss_to_email": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://listmonk.app/"
+        },
+        "own_sending_domain": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Any SMTP service you choose",
+          "source": "https://listmonk.app/"
+        },
+        "api": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Covers every feature",
+          "source": "https://listmonk.app/"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free and open source (AGPL-3.0)",
+          "source": "https://github.com/knadh/listmonk"
+        }
+      },
+      "shots": [
+        {
+          "file": "newsletters/listmonk-dashboard.webp",
+          "width": 1440,
+          "height": 1100,
+          "alt": "listmonk dashboard with counts of lists, subscribers, campaigns and messages sent, charts of campaign views and link clicks, recent campaigns and system memory and CPU use.",
+          "caption": "The self-hosted dashboard, including the server's own memory and CPU",
+          "feature": "self_hosting",
+          "source": "https://listmonk.app/",
+          "image": "https://listmonk.app/static/images/splash.webp",
+          "credit": "listmonk website"
+        },
+        {
+          "file": "newsletters/listmonk-lists.webp",
+          "width": 1317,
+          "height": 616,
+          "alt": "listmonk Lists page showing mailing lists marked public or private, single or double opt-in, with subscriber counts and unsubscribe rates.",
+          "caption": "Mailing lists with public or private visibility and opt-in type",
+          "feature": null,
+          "source": "https://listmonk.app/",
+          "image": "https://listmonk.app/static/images/lists.webp",
+          "credit": "listmonk website"
+        }
+      ],
+      "used_by": []
+    },
+    {
+      "id": "sendy",
+      "name": "Sendy",
+      "website": "https://sendy.co",
+      "domain": "sendy.co",
+      "pricing_url": "https://sendy.co",
+      "status": "active",
+      "tagline": "Self-hosted newsletter app that sends through Amazon SES",
+      "best_for": "You have a large list, some technical skill, and prefer a one-time licence.",
+      "pricing_model": "one-time licence; sending billed by Amazon SES",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "None ($69 licence)",
+          "value": null,
+          "source": "https://sendy.co"
+        },
+        "at_10k": {
+          "text": "$69 once plus SES sending",
+          "value": null,
+          "source": "https://sendy.co"
+        },
+        "paid_cut": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "custom_domain": {
+          "text": "No archive page; RSS feed",
+          "value": false,
+          "source": "https://sendy.co/get-updated"
+        },
+        "paid_from": {
+          "text": "$69 one-time licence",
+          "value": 69,
+          "unit": "once",
+          "source": "https://sendy.co"
+        }
+      },
+      "notes": [
+        "Sendy quotes Amazon SES sending at $1 per 10,000 emails, billed by AWS.",
+        "Optional extras: AI assistant bundle $39 and installation service $79, both one-time.",
+        "Sendy runs on your own server; its release notes describe a campaigns RSS feed per brand rather than an archive page.",
+        "Sendy is not open source."
+      ],
+      "sources": [
+        "https://sendy.co",
+        "https://sendy.co/get-updated"
+      ],
+      "features": {
+        "web_archive": {
+          "has": false,
+          "from": null,
+          "text": "No archive page; RSS feed instead",
+          "source": "https://sendy.co/get-updated"
+        },
+        "custom_domain": {
+          "has": false,
+          "from": null,
+          "text": "Link and web-version domain only",
+          "source": "https://sendy.co/"
+        },
+        "comments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://sendy.co/"
+        },
+        "podcast": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://sendy.co/"
+        },
+        "referral_program": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://sendy.co/"
+        },
+        "recommendations": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://sendy.co/"
+        },
+        "paid_subscriptions": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://sendy.co/"
+        },
+        "ad_network": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://sendy.co/"
+        },
+        "automations": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Drip autoresponders",
+          "source": "https://sendy.co/"
+        },
+        "ab_testing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://sendy.co/"
+        },
+        "rss_to_email": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://sendy.co/"
+        },
+        "own_sending_domain": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Through your Amazon SES account",
+          "source": "https://sendy.co/"
+        },
+        "api": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Included with the licence",
+          "source": "https://sendy.co/"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "On your server; $69 one-time licence",
+          "source": "https://sendy.co/"
+        }
+      },
+      "shots": [
+        {
+          "file": "newsletters/sendy-autoresponders.webp",
+          "width": 1600,
+          "height": 1118,
+          "alt": "Sendy Create a new autoresponder form with three types: a drip campaign sent after sign-up, an annual email based on a date such as a birthday, and a one-off email on a specific date.",
+          "caption": "Drip, annual and one-off autoresponders",
+          "feature": "automations",
+          "source": "https://sendy.co/",
+          "image": "https://dlgo7qh09pizs.cloudfront.net/images/v7_features/feature-ss6.jpg",
+          "credit": "Sendy website"
+        },
+        {
+          "file": "newsletters/sendy-send-campaign.webp",
+          "width": 1600,
+          "height": 1199,
+          "alt": "Sendy Test send this campaign screen choosing lists and segments to send to, showing remaining Amazon SES sends, beside a preview of the newsletter with from, subject and tracking details.",
+          "caption": "Choosing lists and segments, with the Amazon SES sending quota shown",
+          "feature": null,
+          "source": "https://sendy.co/",
+          "image": "https://dlgo7qh09pizs.cloudfront.net/images/v7_features/feature-ss1.jpg",
+          "credit": "Sendy website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Panic",
+          "source": "https://sendy.co/"
+        },
+        {
+          "name": "Daring Fireball",
+          "source": "https://sendy.co/"
+        }
+      ]
+    },
+    {
+      "id": "flodesk",
+      "name": "Flodesk",
+      "website": "https://flodesk.com",
+      "domain": "flodesk.com",
+      "pricing_url": "https://flodesk.com/pricing",
+      "status": "active",
+      "tagline": "Design-led email marketing with flat pricing at any list size",
+      "best_for": "Your list is growing and you want the price to stay the same.",
+      "pricing_model": "flat monthly plan, unlimited subscribers",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Forms and landing pages, no email sending",
+          "value": null,
+          "source": "https://flodesk.com/pricing"
+        },
+        "at_10k": {
+          "text": "$46 (Email, $38 billed yearly)",
+          "value": 46,
+          "source": "https://flodesk.com/pricing"
+        },
+        "paid_cut": {
+          "text": "0% on Everything plan",
+          "value": 0,
+          "source": "https://flodesk.com/pricing"
+        },
+        "custom_domain": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "paid_from": {
+          "text": "$46 (Email, unlimited subscribers)",
+          "value": 46,
+          "source": "https://flodesk.com/pricing"
+        }
+      },
+      "notes": [
+        "The Free plan covers forms, landing pages and link in bio; sending email needs the Email plan or a free trial.",
+        "Paid subscriptions need the Everything plan: $99 billed monthly or $79 billed yearly.",
+        "Flodesk adds no transaction fee on top of Stripe processing.",
+        "Custom domains on the pricing page are for sender authentication; no archive on your own domain is described."
+      ],
+      "sources": [
+        "https://flodesk.com/pricing"
+      ],
+      "features": {
+        "web_archive": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://flodesk.com/pricing"
+        },
+        "custom_domain": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://flodesk.com/pricing"
+        },
+        "comments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://flodesk.com/pricing"
+        },
+        "podcast": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://flodesk.com/pricing"
+        },
+        "referral_program": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://flodesk.com/pricing"
+        },
+        "recommendations": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://flodesk.com/pricing"
+        },
+        "paid_subscriptions": {
+          "has": true,
+          "from": "Everything",
+          "text": "Everything, $99 a month; 0% fee",
+          "source": "https://flodesk.com/pricing"
+        },
+        "ad_network": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://flodesk.com/pricing"
+        },
+        "automations": {
+          "has": true,
+          "from": "Email",
+          "text": "Email, $46 a month",
+          "source": "https://flodesk.com/pricing"
+        },
+        "ab_testing": {
+          "has": true,
+          "from": "Email",
+          "text": "Email, $46 a month",
+          "source": "https://flodesk.com/pricing"
+        },
+        "rss_to_email": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://flodesk.com/pricing"
+        },
+        "own_sending_domain": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://flodesk.com/pricing"
+        },
+        "api": {
+          "has": true,
+          "from": "Email",
+          "text": "Email, $46 a month",
+          "source": "https://flodesk.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://flodesk.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "newsletters/flodesk-workflow-delay.webp",
+          "width": 1336,
+          "height": 968,
+          "alt": "Flodesk workflow step that waits one day before sending a welcome email with a WELCOME header.",
+          "caption": "A workflow that waits a day, then sends a welcome email",
+          "feature": "automations",
+          "source": "https://flodesk.com/",
+          "image": "https://flodesk.com/_next/static/chunks/images/assets/home/features-v2/automations_3840.webp",
+          "credit": "Flodesk website"
+        },
+        {
+          "file": "newsletters/flodesk-checkout.webp",
+          "width": 1336,
+          "height": 668,
+          "alt": "Flodesk checkout listing a tableware set at $129 and a terracotta jar at $64 with a Buy now button.",
+          "caption": "A checkout page, part of the Everything plan that also sells subscriptions",
+          "feature": "paid_subscriptions",
+          "source": "https://flodesk.com/",
+          "image": "https://flodesk.com/_next/static/chunks/images/assets/home/features-v2/checkouts_3840.webp",
+          "credit": "Flodesk website"
+        }
+      ],
+      "used_by": []
+    }
+  ],
+  "features": [
+    {
+      "key": "web_archive",
+      "label": "Website with past issues",
+      "group": "Publishing",
+      "about": "Every issue is also published as a web page, so readers can browse back issues and search engines can find them."
+    },
+    {
+      "key": "custom_domain",
+      "label": "Website on your own domain",
+      "group": "Publishing",
+      "about": "Your newsletter's website runs on your own address instead of a subdomain of the platform, so links and search ranking stay yours if you move."
+    },
+    {
+      "key": "comments",
+      "label": "Reader comments",
+      "group": "Publishing",
+      "about": "Readers can discuss each issue in comments under the web version."
+    },
+    {
+      "key": "podcast",
+      "label": "Podcast hosting",
+      "group": "Publishing",
+      "about": "You can upload audio episodes and publish a podcast feed from the same account as your newsletter."
+    },
+    {
+      "key": "referral_program",
+      "label": "Referral program",
+      "group": "Growth",
+      "about": "Each reader gets a personal link to share, and you can see or reward whoever brings in new subscribers."
+    },
+    {
+      "key": "recommendations",
+      "label": "Recommendations between newsletters",
+      "group": "Growth",
+      "about": "Newsletters suggest each other to new subscribers at sign-up, so you gain readers from other writers' audiences and they from yours."
+    },
+    {
+      "key": "paid_subscriptions",
+      "label": "Paid subscriptions",
+      "group": "Making money",
+      "about": "Readers pay a monthly or yearly price for some or all of your issues, and payment and access are handled for you."
+    },
+    {
+      "key": "ad_network",
+      "label": "Ad network",
+      "group": "Making money",
+      "about": "The platform finds advertisers and places paid sponsor spots in your issues, so you earn without selling ads yourself."
+    },
+    {
+      "key": "automations",
+      "label": "Automated email sequences",
+      "group": "Sending",
+      "about": "A welcome series or other emails go out on their own when someone subscribes or does something, on a schedule you set once."
+    },
+    {
+      "key": "ab_testing",
+      "label": "Subject line A/B tests",
+      "group": "Sending",
+      "about": "Two or more subject lines go to a small share of the list first, and the one with more opens is sent to everyone else."
+    },
+    {
+      "key": "rss_to_email",
+      "label": "RSS to email",
+      "group": "Sending",
+      "about": "New posts from a blog's RSS feed are turned into emails and sent to subscribers automatically."
+    },
+    {
+      "key": "own_sending_domain",
+      "label": "Send from your own domain",
+      "group": "Sending",
+      "about": "Issues arrive from an address on your own domain, authenticated so inboxes trust it, rather than from the platform's shared address."
+    },
+    {
+      "key": "api",
+      "label": "Public API",
+      "group": "Running it",
+      "about": "Your own code can add subscribers, send emails or read results without anyone using the dashboard."
+    },
+    {
+      "key": "self_hosting",
+      "label": "Self-hosting",
+      "group": "Running it",
+      "about": "You can run the software on your own server, so the list and the sending setup stay under your control."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "paid-newsletter-own-site",
+      "title": "A paid newsletter with its own site",
+      "question": "Which newsletter platforms sell subscriptions and give every issue a web page on your own domain, with comments?",
+      "why": "A paid newsletter is a small publication: readers expect to pay in a couple of clicks, read back issues on the web and talk to each other. Keeping the site on your own domain means the audience and search traffic follow you if you ever change platform.",
+      "needs": [
+        "paid_subscriptions",
+        "web_archive",
+        "custom_domain",
+        "comments"
+      ]
+    },
+    {
+      "id": "free-newsletter-audience-growth",
+      "title": "Growing a free newsletter",
+      "question": "Which newsletter platforms help a free newsletter grow through referrals, recommendations and sponsors?",
+      "why": "Most newsletters grow by word of mouth. Rewarding readers who share, swapping recommendations with similar newsletters and filling sponsor spots without a sales team are the three levers that work at a small size.",
+      "needs": [
+        "referral_program",
+        "recommendations",
+        "ad_network"
+      ]
+    },
+    {
+      "id": "saas-product-email-newsletter",
+      "title": "Newsletter and onboarding emails for a software product",
+      "question": "Which email tools send product newsletters and automated onboarding emails from your own domain, driven by your app?",
+      "why": "A software company wants a welcome series that starts when someone signs up in the app, product updates from its own domain, and tests that show which subject lines get read. That needs an API and automations more than a publishing site.",
+      "needs": [
+        "automations",
+        "api",
+        "own_sending_domain",
+        "ab_testing"
+      ]
+    },
+    {
+      "id": "blog-posts-email-digest",
+      "title": "Emailing new blog posts to subscribers",
+      "question": "Which email tools turn a blog's RSS feed into emails sent from your own domain?",
+      "why": "If you already publish on a blog, an RSS feed can become the newsletter: each new post, or a weekly digest of them, goes out without anyone copying it into an email editor.",
+      "needs": [
+        "rss_to_email",
+        "own_sending_domain"
+      ]
+    },
+    {
+      "id": "self-hosted-mailing-list",
+      "title": "A mailing list you run yourself",
+      "question": "Which newsletter tools can you host on your own server, with an API and a public archive?",
+      "why": "Running the list yourself keeps subscriber data on your own infrastructure and replaces per-subscriber pricing with the cost of a server and a sending service, in exchange for maintaining it.",
+      "needs": [
+        "self_hosting",
+        "api",
+        "web_archive",
+        "own_sending_domain"
+      ]
+    },
+    {
+      "id": "podcast-newsletter-paid-feed",
+      "title": "A podcast with a paid newsletter",
+      "question": "Which newsletter platforms also host a podcast and let paying subscribers support both?",
+      "why": "Many creators publish a show and a newsletter to the same audience. Hosting both in one place means one subscriber list and one subscription that can unlock bonus episodes and paid issues.",
+      "needs": [
+        "podcast",
+        "paid_subscriptions"
+      ]
+    }
+  ]
+}

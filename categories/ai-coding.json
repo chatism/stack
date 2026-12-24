@@ -1,0 +1,2833 @@
+{
+  "id": "ai-coding",
+  "name": "AI coding tools",
+  "checked_on": "2026-12-21",
+  "summary": "Editors, terminal agents, extensions and browser builders that write code with you. They differ in where they run, which models you can use, and whether you can bring your own keys.",
+  "columns": [
+    {
+      "key": "kind",
+      "label": "Kind"
+    },
+    {
+      "key": "free_tier",
+      "label": "Free tier"
+    },
+    {
+      "key": "paid_from",
+      "label": "Paid plans from"
+    },
+    {
+      "key": "top_plan",
+      "label": "Top individual plan"
+    },
+    {
+      "key": "byok",
+      "label": "Bring your own key"
+    }
+  ],
+  "features": [
+    {
+      "key": "code_completion",
+      "label": "Inline code completion",
+      "group": "Writing code",
+      "about": "Suggestions appear as you type and you accept them with Tab, without opening a chat."
+    },
+    {
+      "key": "terminal_agent",
+      "label": "Terminal agent",
+      "group": "Writing code",
+      "about": "You run an agent from the command line that reads your project, edits files and runs commands."
+    },
+    {
+      "key": "existing_editor",
+      "label": "Works in VS Code or JetBrains",
+      "group": "Writing code",
+      "about": "The assistant installs into VS Code or a JetBrains IDE, so you keep the editor you already know."
+    },
+    {
+      "key": "cloud_agents",
+      "label": "Background cloud agents",
+      "group": "Agents",
+      "about": "A task runs on the vendor's machines while you do something else and comes back as a branch or pull request."
+    },
+    {
+      "key": "pr_code_review",
+      "label": "AI pull request review",
+      "group": "Agents",
+      "about": "Pull requests get comments pointing out bugs, with suggested fixes, before a person reviews them."
+    },
+    {
+      "key": "mcp",
+      "label": "MCP servers",
+      "group": "Agents",
+      "about": "The agent can reach outside tools and data, such as your issue tracker or database, through the Model Context Protocol."
+    },
+    {
+      "key": "multi_provider_models",
+      "label": "Models from several providers",
+      "group": "Models",
+      "about": "You can switch between models from different AI companies inside the same tool, and pick the one that suits the task."
+    },
+    {
+      "key": "local_models",
+      "label": "Local models",
+      "group": "Models",
+      "about": "The tool can use a model running on your own computer, so prompts and code never leave it."
+    },
+    {
+      "key": "hosting",
+      "label": "Hosting included",
+      "group": "Shipping an app",
+      "about": "The app you build goes live at a web address from inside the tool, with no separate hosting to set up."
+    },
+    {
+      "key": "built_in_backend",
+      "label": "Database and sign-in included",
+      "group": "Shipping an app",
+      "about": "The app you build gets a database and a way for people to sign in, set up for you."
+    },
+    {
+      "key": "visual_editing",
+      "label": "Visual editing",
+      "group": "Shipping an app",
+      "about": "You click part of the running app and change it directly, such as its text, colour or spacing, instead of describing the change."
+    },
+    {
+      "key": "zero_data_retention",
+      "label": "Zero data retention",
+      "group": "Teams and privacy",
+      "about": "Your prompts and code are deleted once each request is answered. Not training on them is a weaker promise."
+    },
+    {
+      "key": "saml_sso",
+      "label": "SAML single sign-on",
+      "group": "Teams and privacy",
+      "about": "Your team signs in through your company's identity provider, which larger companies usually require."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "ai-completion-in-current-editor",
+      "title": "AI in the editor you already use",
+      "question": "Which AI coding tools add completion and a choice of models to VS Code or JetBrains?",
+      "why": "Switching editors costs you shortcuts, plugins and habits. A tool that installs into your current editor, completes as you type and lets you pick the model for each job keeps all of that.",
+      "needs": [
+        "existing_editor",
+        "code_completion",
+        "multi_provider_models"
+      ]
+    },
+    {
+      "id": "coding-tasks-handed-off-as-pull-requests",
+      "title": "Coding tasks handed off as pull requests",
+      "question": "Which AI coding tools run tasks in the cloud and review the pull requests that come back?",
+      "why": "Handing a well-scoped issue to an agent only pays off if the work arrives as a pull request you can review. MCP lets that agent read your issue tracker and logs, and an AI review catches the obvious bugs before you look.",
+      "needs": [
+        "cloud_agents",
+        "pr_code_review",
+        "mcp"
+      ]
+    },
+    {
+      "id": "web-app-built-from-prompts",
+      "title": "A web app built from prompts",
+      "question": "Which AI coding tools build, host and store data for a web app without other accounts?",
+      "why": "If you don't want to set up servers, the tool has to publish the app, give it a database and sign-in, and let you fix the layout by clicking on it. Without those you are back to wiring up hosting yourself.",
+      "needs": [
+        "hosting",
+        "built_in_backend",
+        "visual_editing"
+      ]
+    },
+    {
+      "id": "ai-coding-on-a-private-codebase",
+      "title": "AI coding on a private codebase",
+      "question": "Which AI coding tools keep no copy of your code, support SSO and can run local models?",
+      "why": "Clients and security teams ask where code goes and who can sign in. Zero retention and company sign-in answer most of that, and a local model covers code that can't leave the machine at all.",
+      "needs": [
+        "zero_data_retention",
+        "saml_sso",
+        "local_models"
+      ]
+    },
+    {
+      "id": "terminal-coding-agent-any-model",
+      "title": "A coding agent in the terminal, on any model",
+      "question": "Which terminal coding agents connect to MCP servers and let you choose models from several providers?",
+      "why": "A terminal agent fits scripts, servers and CI as well as your laptop. Choosing the model per task keeps costs down and avoids being stuck when one provider is slow or down.",
+      "needs": [
+        "terminal_agent",
+        "mcp",
+        "multi_provider_models"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "grok-build",
+      "name": "Grok Build (formerly Cursor)",
+      "website": "https://grok.com/product/build",
+      "domain": "grok.com",
+      "pricing_url": "https://grok.com/pricing",
+      "status": "acquired: Cursor by SpaceX, closed 2026-08-14; renamed Grok Build",
+      "tagline": "AI code editor, CLI and cloud agents, formerly Cursor",
+      "best_for": "You want a full agentic editor that comes with a Grok subscription.",
+      "pricing_model": "Grok subscription tiers with a shared usage pool",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Editor, plus CLI and cloud agents",
+          "value": null,
+          "source": "https://grok.com/product/build"
+        },
+        "free_tier": {
+          "text": "Yes, limited Grok Build requests",
+          "value": null,
+          "source": "https://grok.com/pricing"
+        },
+        "paid_from": {
+          "text": "$8 (Plus)",
+          "value": 8,
+          "source": "https://grok.com/pricing"
+        },
+        "top_plan": {
+          "text": "$200 (Ultra, 50x Plus usage)",
+          "value": 200,
+          "source": "https://grok.com/pricing"
+        },
+        "byok": {
+          "text": "xAI API key only",
+          "value": true,
+          "source": "https://docs.grok.com/build/overview"
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": true,
+          "from": null,
+          "text": "Tab; plan limits not stated",
+          "source": "https://docs.grok.com/build/agents-window/help/ai-features/tab"
+        },
+        "terminal_agent": {
+          "has": true,
+          "from": "Plus",
+          "text": "Grok Build TUI, paid plans",
+          "source": "https://docs.grok.com/build/overview"
+        },
+        "existing_editor": {
+          "has": true,
+          "from": "Plus",
+          "text": "JetBrains via ACP, paid plans",
+          "source": "https://docs.grok.com/build/agents-window/integrations/jetbrains"
+        },
+        "cloud_agents": {
+          "has": true,
+          "from": "Premium",
+          "text": "Premium, $30 a month",
+          "source": "https://docs.grok.com/build/agents-window/models-and-pricing"
+        },
+        "pr_code_review": {
+          "has": true,
+          "from": "Premium",
+          "text": "Bugbot, Premium, $30 a month",
+          "source": "https://docs.grok.com/build/agents-window/models-and-pricing"
+        },
+        "mcp": {
+          "has": true,
+          "from": null,
+          "text": "Editor and TUI; plan not stated",
+          "source": "https://docs.grok.com/build/agents-window/mcp"
+        },
+        "multi_provider_models": {
+          "has": true,
+          "from": "Premium",
+          "text": "Premium; others at API list price",
+          "source": "https://docs.grok.com/build/agents-window/models-and-pricing"
+        },
+        "local_models": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": "https://docs.grok.com/build/agents-window/help/models-and-usage/available-models"
+        },
+        "hosting": {
+          "has": true,
+          "from": "Premium",
+          "text": "Apps from cloud agents, Premium",
+          "source": "https://docs.grok.com/build/agents-window/cloud-agent/apps"
+        },
+        "built_in_backend": {
+          "has": true,
+          "from": "Premium",
+          "text": "Postgres and Grok Build sign-in",
+          "source": "https://docs.grok.com/build/agents-window/cloud-agent/apps"
+        },
+        "visual_editing": {
+          "has": false,
+          "from": null,
+          "text": "Notes on elements sent to the agent",
+          "source": "https://docs.grok.com/build/agents-window/agent/design-mode"
+        },
+        "zero_data_retention": {
+          "has": true,
+          "from": "Teams",
+          "text": "Teams, enforced per team",
+          "source": "https://docs.grok.com/build/enterprise"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Teams",
+          "text": "Teams and Enterprise, no extra cost",
+          "source": "https://docs.grok.com/build/agents-window/account/teams/sso"
+        }
+      },
+      "shots": [],
+      "used_by": [
+        {
+          "name": "NVIDIA",
+          "source": "https://grok.com/product/build"
+        },
+        {
+          "name": "Stripe",
+          "source": "https://grok.com/product/build"
+        },
+        {
+          "name": "PayPal",
+          "source": "https://grok.com/product/build"
+        },
+        {
+          "name": "Coinbase",
+          "source": "https://grok.com/product/build"
+        },
+        {
+          "name": "Figma",
+          "source": "https://grok.com/product/build"
+        },
+        {
+          "name": "Salesforce",
+          "source": "https://grok.com/product/build"
+        }
+      ],
+      "notes": [
+        "cursor.com/pricing now redirects to grok.com/pricing, and cursor.com carries the banner 'Cursor is now Grok Build'.",
+        "Grok Build comes bundled with the Grok subscription: Premium $30, Super $100 (15x Plus) and Ultra $200 (50x Plus) add code hosting, AI code review and cloud agents.",
+        "Third-party models in Grok Build are billed separately on Premium and above.",
+        "The docs allow signing in with an XAI_API_KEY for CI and scripts; they do not mention keys from other providers."
+      ],
+      "sources": [
+        "https://grok.com/pricing",
+        "https://grok.com/product/build",
+        "https://docs.grok.com/build/overview",
+        "https://cursor.com",
+        "https://cursor.com/blog/joining-spacex"
+      ]
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "website": "https://claude.com/product/claude-code",
+      "domain": "claude.com",
+      "pricing_url": "https://claude.com/pricing",
+      "status": "active",
+      "tagline": "Anthropic's coding agent for the terminal, IDEs and desktop",
+      "best_for": "You want an agent that works in your own terminal and repository on Claude models.",
+      "pricing_model": "Claude subscription with 5-hour and weekly limits, or pay-as-you-go API",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Terminal agent, plus IDE and desktop",
+          "value": null,
+          "source": "https://code.claude.com/docs/en/setup"
+        },
+        "free_tier": {
+          "text": "No, Free plan excludes Claude Code",
+          "value": null,
+          "source": "https://code.claude.com/docs/en/setup"
+        },
+        "paid_from": {
+          "text": "$20 (Pro, billed monthly)",
+          "value": 20,
+          "source": "https://claude.com/pricing"
+        },
+        "top_plan": {
+          "text": "$200 (Ultra)",
+          "value": 200,
+          "source": "https://claude.com/pricing/max"
+        },
+        "byok": {
+          "text": "Yes, API key or Bedrock/Vertex/Foundry",
+          "value": true,
+          "source": "https://code.claude.com/docs/en/setup"
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; prompts and edits only",
+          "source": "https://code.claude.com/docs/en/desktop"
+        },
+        "terminal_agent": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $20 a month",
+          "source": "https://code.claude.com/docs/en/setup"
+        },
+        "existing_editor": {
+          "has": true,
+          "from": "Pro",
+          "text": "VS Code and JetBrains extensions",
+          "source": "https://code.claude.com/docs/en/jetbrains"
+        },
+        "cloud_agents": {
+          "has": true,
+          "from": "Pro",
+          "text": "Cloud sessions, Pro and up",
+          "source": "https://code.claude.com/docs/en/claude-code-on-the-web"
+        },
+        "pr_code_review": {
+          "has": true,
+          "from": "Team",
+          "text": "Code Review, Team and Enterprise",
+          "source": "https://code.claude.com/docs/en/code-review"
+        },
+        "mcp": {
+          "has": true,
+          "from": "Pro",
+          "text": "Every plan with Claude Code",
+          "source": "https://code.claude.com/docs/en/mcp"
+        },
+        "multi_provider_models": {
+          "has": false,
+          "from": null,
+          "text": "Claude models only",
+          "source": "https://code.claude.com/docs/en/model-config"
+        },
+        "local_models": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://code.claude.com/docs/en/model-config"
+        },
+        "hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not for apps; Artifacts share pages",
+          "source": "https://code.claude.com/docs/en/artifacts"
+        },
+        "built_in_backend": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://code.claude.com/docs/en/overview"
+        },
+        "visual_editing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; can point at elements",
+          "source": "https://code.claude.com/docs/en/desktop"
+        },
+        "zero_data_retention": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise, for eligible orgs",
+          "source": "https://code.claude.com/docs/en/data-usage"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Team",
+          "text": "Team and Enterprise",
+          "source": "https://support.claude.com/en/articles/13132885-set-up-single-sign-on-sso"
+        }
+      },
+      "shots": [
+        {
+          "file": "ai-coding/claude-code-terminal.webp",
+          "width": 1552,
+          "height": 992,
+          "alt": "Claude Code running in a terminal window titled Test Coverage: it has read two test files, is running npm install for nyc, and shows Running tests with coverage with the next step, Analyze coverage report to identify gaps, above an empty prompt.",
+          "caption": "The terminal agent reading test files and running commands toward a coverage report",
+          "feature": "terminal_agent",
+          "source": "https://github.com/anthropics/claude-code",
+          "image": "https://raw.githubusercontent.com/anthropics/claude-code/main/demo.gif",
+          "credit": "Claude Code GitHub"
+        },
+        {
+          "file": "ai-coding/claude-code-vs-code.webp",
+          "width": 1600,
+          "height": 739,
+          "alt": "VS Code with a project explorer, a TypeScript file open, and a Claude Code panel on the right where the request can you add tests for this file has led to a Write of a new test file, with a message box and an Opus 5.5 Medium model label.",
+          "caption": "The VS Code extension writing tests for the open file in a side panel",
+          "feature": "existing_editor",
+          "source": "https://code.claude.com/docs/en/vs-code",
+          "image": "https://mintcdn.com/claude-code/ixJJjRL6jU0loJl0/images/vs-code-extension-interface.jpg",
+          "credit": "Claude Code docs"
+        },
+        {
+          "file": "ai-coding/claude-code-vs-code-diff.webp",
+          "width": 1600,
+          "height": 895,
+          "alt": "VS Code showing a side-by-side diff where Claude adds a three-line docstring to a Python function, with Accept or reject this change in the editor and a Make this edit to utils.py prompt offering Yes, Yes allow all edits this session, No, or Tell Claude what to do instead.",
+          "caption": "Each proposed edit appears as a diff in VS Code to accept or reject",
+          "feature": "existing_editor",
+          "source": "https://code.claude.com/docs/en/vs-code-guide",
+          "image": "https://mintcdn.com/claude-code/ixJJjRL6jU0loJl0/images/vs-code-edits.png",
+          "credit": "Claude Code docs"
+        },
+        {
+          "file": "ai-coding/claude-code-code-review.webp",
+          "width": 1416,
+          "height": 532,
+          "alt": "Code Review settings for the repository acme/api: the Code review toggle is on, Review runs is open with the options Once after PR creation, After every push (selected) and Manual (@claude review), and a Review level setting below.",
+          "caption": "Code Review switched on for a repository, reviewing pull requests after every push",
+          "feature": "pr_code_review",
+          "source": "https://code.claude.com/docs/en/code-review-setup",
+          "image": "https://mintcdn.com/claude-code/dPifexZooABIGKLL/images/code-review-setup-review-runs-light.png",
+          "credit": "Claude Code docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Stripe",
+          "source": "https://claude.com/product/claude-code"
+        },
+        {
+          "name": "Spotify",
+          "source": "https://claude.com/product/claude-code"
+        },
+        {
+          "name": "Uber",
+          "source": "https://claude.com/product/claude-code"
+        },
+        {
+          "name": "Shopify",
+          "source": "https://claude.com/product/claude-code"
+        },
+        {
+          "name": "Figma",
+          "source": "https://claude.com/product/claude-code"
+        },
+        {
+          "name": "Ramp",
+          "source": "https://claude.com/product/claude-code"
+        }
+      ],
+      "notes": [
+        "Pro is $17/month billed annually ($200 up front) or $20 billed monthly.",
+        "Max is $100/month for 5x Pro usage; Ultra is $200/month for 10x Pro usage a week with no 5-hour limit for verified accounts.",
+        "Limits reset every 5 hours and every week; how fast you reach them depends on model and context size."
+      ],
+      "sources": [
+        "https://claude.com/pricing",
+        "https://claude.com/pricing/max",
+        "https://code.claude.com/docs/en/setup"
+      ]
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "website": "https://github.com/features/copilot",
+      "domain": "github.com",
+      "pricing_url": "https://github.com/features/copilot/plans",
+      "status": "active",
+      "tagline": "GitHub's coding assistant for editors, the CLI and github.com",
+      "best_for": "You work in VS Code, JetBrains or GitHub and want an assistant inside them.",
+      "pricing_model": "monthly plan with AI credits (1 credit = $0.01)",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Editor extension, plus CLI and app",
+          "value": null,
+          "source": "https://docs.github.com/en/copilot/concepts/models/bring-your-own-key"
+        },
+        "free_tier": {
+          "text": "Yes, 2,000 completions a month",
+          "value": null,
+          "source": "https://github.com/features/copilot/plans"
+        },
+        "paid_from": {
+          "text": "$10 (Pro)",
+          "value": 10,
+          "source": "https://github.com/features/copilot/plans"
+        },
+        "top_plan": {
+          "text": "$100 (Max)",
+          "value": 100,
+          "source": "https://github.com/features/copilot/plans"
+        },
+        "byok": {
+          "text": "Yes, in VS Code, JetBrains, Xcode, CLI",
+          "value": true,
+          "source": "https://docs.github.com/en/copilot/concepts/models/bring-your-own-key"
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": true,
+          "from": "Free",
+          "text": "Free: 2,000 a month; Pro unlimited",
+          "source": "https://github.com/features/copilot/plans"
+        },
+        "terminal_agent": {
+          "has": true,
+          "from": "Free",
+          "text": "Copilot CLI on every plan",
+          "source": "https://docs.github.com/en/copilot/get-started/plans"
+        },
+        "existing_editor": {
+          "has": true,
+          "from": "Free",
+          "text": "VS Code, JetBrains, Visual Studio, Xcode",
+          "source": "https://github.com/features/copilot/plans"
+        },
+        "cloud_agents": {
+          "has": true,
+          "from": "Pro",
+          "text": "Copilot in the cloud, Pro, $10",
+          "source": "https://docs.github.com/en/copilot/get-started/plans"
+        },
+        "pr_code_review": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $10; Free reviews selections only",
+          "source": "https://docs.github.com/en/copilot/get-started/plans"
+        },
+        "mcp": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.github.com/en/copilot/get-started/plans"
+        },
+        "multi_provider_models": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro: Anthropic, OpenAI, Google and more",
+          "source": "https://docs.github.com/en/copilot/get-started/plans"
+        },
+        "local_models": {
+          "has": true,
+          "from": null,
+          "text": "With your own key, e.g. in Copilot CLI",
+          "source": "https://docs.github.com/en/copilot/concepts/models/bring-your-own-key"
+        },
+        "hosting": {
+          "has": false,
+          "from": null,
+          "text": "Spark retired in August 2026",
+          "source": "https://github.blog/changelog/2026-08-04-upcoming-deprecation-of-github-spark-on-github-com/"
+        },
+        "built_in_backend": {
+          "has": false,
+          "from": null,
+          "text": "Spark retired in August 2026",
+          "source": "https://github.blog/changelog/2026-08-04-upcoming-deprecation-of-github-spark-on-github-com/"
+        },
+        "visual_editing": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "zero_data_retention": {
+          "has": null,
+          "from": null,
+          "text": "Not stated; Business not trained on",
+          "source": "https://github.com/features/copilot/plans"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Needs GitHub Enterprise Cloud",
+          "source": "https://docs.github.com/en/enterprise-cloud@latest/organizations/managing-saml-single-sign-on-for-your-organization/about-identity-and-access-management-with-saml-single-sign-on"
+        }
+      },
+      "shots": [
+        {
+          "file": "ai-coding/github-copilot-code-review.webp",
+          "width": 1056,
+          "height": 740,
+          "alt": "A Copilot review comment on a pull request warning of a potential race condition when several requests update sessionCache, with a suggested change replacing HashMap with ConcurrentHashMap in SessionManager.java and buttons to commit the suggestion or add it to a batch.",
+          "caption": "Copilot code review flags a race condition and proposes the fix as a commit",
+          "feature": "pr_code_review",
+          "source": "https://github.com/features/copilot",
+          "image": "https://images.ctfassets.net/8aevphvgewt8/1C6RcMs7zokaOrvdkSfSMw/5d52f8bd57fed98cdcdcdb70cd7d93ca/copilot-code-review-img.webp",
+          "credit": "GitHub website"
+        },
+        {
+          "file": "ai-coding/github-copilot-session-from-issue.webp",
+          "width": 1296,
+          "height": 1420,
+          "alt": "A GitHub issue titled [Bug] Opening an existing PR in a GitHub Sandbox fails with a New session menu open, offering New session, New session in repository, and Chat.",
+          "caption": "Starting a Copilot agent session straight from a GitHub issue",
+          "feature": "cloud_agents",
+          "source": "https://github.com/features/copilot",
+          "image": "https://images.ctfassets.net/8aevphvgewt8/1qjloDzHSXZObidJzDfa9F/970e04544523b0338c3c85d9c7002e78/copilot-riveraccordion-01-session-start-mac.webp",
+          "credit": "GitHub website"
+        },
+        {
+          "file": "ai-coding/github-copilot-app-sessions.webp",
+          "width": 1296,
+          "height": 1420,
+          "alt": "The GitHub Copilot app with a sidebar of Pull requests, Issues, Automations and a list of sessions, and a Top issues session that lists five open issues in a table, each started as its own session in plan mode.",
+          "caption": "The Copilot app running one agent session per issue, listed in the sidebar",
+          "feature": null,
+          "source": "https://github.com/features/copilot",
+          "image": "https://images.ctfassets.net/8aevphvgewt8/2UPnpmJ8JFq4vB06trYOLk/9c29e9df303250d99a4fc7c2d9eb8511/copilot-riveraccordion-02-tasks-mac.webp",
+          "credit": "GitHub website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Duolingo",
+          "source": "https://github.com/customer-stories/duolingo"
+        },
+        {
+          "name": "Mercado Libre",
+          "source": "https://github.com/customer-stories/mercado-libre"
+        },
+        {
+          "name": "General Motors",
+          "source": "https://github.com/customer-stories/general-motors"
+        },
+        {
+          "name": "AMD",
+          "source": "https://github.com/customer-stories/amd"
+        },
+        {
+          "name": "Mercedes-Benz",
+          "source": "https://github.com/customer-stories/mercedes-benz"
+        }
+      ],
+      "notes": [
+        "Usage is now measured in GitHub AI Credits, 1 credit = $0.01: Pro includes $15 of credits a month, Pro+ $70, Max $200.",
+        "Pro and Pro+ include unlimited code completions and next edit suggestions.",
+        "Business and Enterprise admins can turn off user-configured BYOK by policy."
+      ],
+      "sources": [
+        "https://github.com/features/copilot/plans",
+        "https://docs.github.com/en/copilot/concepts/models/bring-your-own-key"
+      ]
+    },
+    {
+      "id": "devin",
+      "name": "Devin (Devin Desktop, formerly Windsurf)",
+      "website": "https://devin.ai",
+      "domain": "devin.ai",
+      "pricing_url": "https://devin.ai/pricing",
+      "status": "active",
+      "tagline": "Cognition's agent platform and editor, formerly the Windsurf IDE",
+      "best_for": "You want an editor and cloud agents in one subscription, with models from several labs.",
+      "pricing_model": "monthly plan with daily and weekly quotas; extra usage at API pricing",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Editor, plus cloud agents",
+          "value": null,
+          "source": "https://devin.ai/desktop"
+        },
+        "free_tier": {
+          "text": "Yes, light agent quota",
+          "value": null,
+          "source": "https://devin.ai/pricing"
+        },
+        "paid_from": {
+          "text": "$20 (Pro)",
+          "value": 20,
+          "source": "https://devin.ai/pricing"
+        },
+        "top_plan": {
+          "text": "$200 (Max)",
+          "value": 200,
+          "source": "https://devin.ai/pricing"
+        },
+        "byok": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, unlimited Tab",
+          "source": "https://devin.ai/pricing"
+        },
+        "terminal_agent": {
+          "has": true,
+          "from": "Free",
+          "text": "Devin CLI; Free has limited models",
+          "source": "https://docs.devin.ai/desktop/models"
+        },
+        "existing_editor": {
+          "has": true,
+          "from": "Free",
+          "text": "JetBrains via ACP; Zed, Xcode too",
+          "source": "https://docs.devin.ai/cli/acp/jetbrains"
+        },
+        "cloud_agents": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $20 a month",
+          "source": "https://devin.ai/pricing"
+        },
+        "pr_code_review": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; uses credits",
+          "source": "https://docs.devin.ai/admin/billing/self-serve"
+        },
+        "mcp": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro for cloud; also Desktop and CLI",
+          "source": "https://docs.devin.ai/admin/billing/self-serve"
+        },
+        "multi_provider_models": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro: OpenAI, Claude, Gemini, more",
+          "source": "https://devin.ai/pricing"
+        },
+        "local_models": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": "https://docs.devin.ai/cli/models"
+        },
+        "hosting": {
+          "has": true,
+          "from": "Pro",
+          "text": "Devin Apps, private to your org",
+          "source": "https://docs.devin.ai/product-guides/devin-apps"
+        },
+        "built_in_backend": {
+          "has": true,
+          "from": "Pro",
+          "text": "Database on Devin's machine; Devin sign-in",
+          "source": "https://docs.devin.ai/product-guides/devin-apps"
+        },
+        "visual_editing": {
+          "has": false,
+          "from": null,
+          "text": "Select elements to send to agent only",
+          "source": "https://docs.devin.ai/desktop/previews"
+        },
+        "zero_data_retention": {
+          "has": false,
+          "from": null,
+          "text": "ZDR with model providers only",
+          "source": "https://docs.devin.ai/admin/security"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Teams",
+          "text": "Teams, flat $80 a month",
+          "source": "https://devin.ai/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "ai-coding/devin-review.webp",
+          "width": 1600,
+          "height": 741,
+          "alt": "Devin Review open on a merged microsoft/vscode pull request, with Devin's AI analysis summarising what changed and an Analysis sidebar listing 7 potential bugs with file and line references.",
+          "caption": "Devin Review summarises a pull request and lists likely bugs by file and line",
+          "feature": "pr_code_review",
+          "source": "https://cognition.com/blog/devin-review",
+          "image": "https://cdn.sanity.io/images/2mc9cv2v/production/c912959f2ce81ff38cc519c59d8977b745e4b626-3452x1598.png",
+          "credit": "Cognition blog"
+        },
+        {
+          "file": "ai-coding/devin-apps-deploy.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "A Devin session titled Build a cloud cost dashboard, where Devin reports building it with Next.js and Postgres; a Deployed Cloud Cost Dashboard card shows Online, and a popover shows v1 on production.",
+          "caption": "Devin deploys an App from a session and keeps it online at a stable URL",
+          "feature": "hosting",
+          "source": "https://devin.ai/apps",
+          "image": "https://devin.ai/assets/images/apps/ui-deploy.webp",
+          "credit": "Devin website"
+        },
+        {
+          "file": "ai-coding/devin-cli.webp",
+          "width": 1600,
+          "height": 1044,
+          "alt": "Devin for Terminal in a macOS terminal window, answering Hi Devin! What can you do? with lists of code, git, project setup and MCP capabilities.",
+          "caption": "Devin CLI, the terminal agent, describing what it can do",
+          "feature": "terminal_agent",
+          "source": "https://docs.devin.ai/cli/index",
+          "image": "https://mintcdn.com/cognitionai/aB0LGhNhil-hGeEB/images/cli/d4toverview.png",
+          "credit": "Devin docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Nubank",
+          "source": "https://devin.ai/customers/nubank"
+        },
+        {
+          "name": "Ramp",
+          "source": "https://devin.ai/customers/ramp"
+        },
+        {
+          "name": "Wayfair",
+          "source": "https://devin.ai/customers/wayfair"
+        },
+        {
+          "name": "Linktree",
+          "source": "https://devin.ai/customers/linktree"
+        },
+        {
+          "name": "Gumroad",
+          "source": "https://devin.ai/customers/gumroad"
+        },
+        {
+          "name": "Lowe's",
+          "source": "https://devin.ai/customers/lowes"
+        }
+      ],
+      "notes": [
+        "windsurf.com now redirects to devin.ai/desktop; the FAQ says 'Devin Desktop is the new name for Windsurf'.",
+        "Quotas are described only in words (Pro refreshes daily and weekly, Max weekly); no numeric limits are published.",
+        "Neither the pricing nor the Desktop page says whether you can bring your own API key.",
+        "Teams is a flat $80/month on the pricing page for up to 100 members, who draw on shared on-demand credits; Cognition's launch post calls the $80 a minimum spend."
+      ],
+      "sources": [
+        "https://devin.ai/pricing",
+        "https://devin.ai/desktop",
+        "https://windsurf.com",
+        "https://cognition.com/blog/new-self-serve-plans-for-devin"
+      ]
+    },
+    {
+      "id": "openai-codex",
+      "name": "OpenAI Codex",
+      "website": "https://openai.com/codex",
+      "domain": "openai.com",
+      "pricing_url": "https://learn.chatgpt.com/docs/pricing",
+      "status": "active",
+      "tagline": "OpenAI's coding agent for the terminal, IDE, desktop and web",
+      "best_for": "You already pay for ChatGPT and want the coding agent that comes with it.",
+      "pricing_model": "included in ChatGPT plans, or API pricing with an API key",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/openai/codex",
+        "license": "Apache-2.0"
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Terminal agent, plus IDE, app and cloud",
+          "value": null,
+          "source": "https://learn.chatgpt.com/docs/pricing"
+        },
+        "free_tier": {
+          "text": "Yes, quick tasks on ChatGPT Free",
+          "value": null,
+          "source": "https://learn.chatgpt.com/docs/pricing"
+        },
+        "paid_from": {
+          "text": "$8 (Go, lightweight tasks)",
+          "value": 8,
+          "source": "https://learn.chatgpt.com/docs/pricing"
+        },
+        "top_plan": {
+          "text": "$500 (Pro, highest tier)",
+          "value": 500,
+          "source": "https://learn.chatgpt.com/docs/pricing"
+        },
+        "byok": {
+          "text": "Yes, API key in CLI, SDK, IDE",
+          "value": true,
+          "source": "https://learn.chatgpt.com/docs/pricing"
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; agent only",
+          "source": "https://learn.chatgpt.com/docs/ide"
+        },
+        "terminal_agent": {
+          "has": true,
+          "from": "Plus",
+          "text": "Codex CLI; Plus, $20, or API key",
+          "source": "https://learn.chatgpt.com/docs/pricing"
+        },
+        "existing_editor": {
+          "has": true,
+          "from": "Plus",
+          "text": "VS Code extension; JetBrains AI Chat",
+          "source": "https://learn.chatgpt.com/docs/ide"
+        },
+        "cloud_agents": {
+          "has": true,
+          "from": "Plus",
+          "text": "Codex cloud, Plus, $20 a month",
+          "source": "https://learn.chatgpt.com/docs/pricing"
+        },
+        "pr_code_review": {
+          "has": true,
+          "from": "Plus",
+          "text": "GitHub reviews, Plus; not API key",
+          "source": "https://learn.chatgpt.com/docs/pricing"
+        },
+        "mcp": {
+          "has": true,
+          "from": "Plus",
+          "text": "Plus, $20 a month; also API key",
+          "source": "https://learn.chatgpt.com/docs/pricing"
+        },
+        "multi_provider_models": {
+          "has": true,
+          "from": "Free",
+          "text": "CLI config only, e.g. Mistral",
+          "source": "https://learn.chatgpt.com/docs/config-file/config-advanced"
+        },
+        "local_models": {
+          "has": true,
+          "from": "Free",
+          "text": "CLI --oss with Ollama or LM Studio",
+          "source": "https://learn.chatgpt.com/docs/config-file/config-advanced"
+        },
+        "hosting": {
+          "has": true,
+          "from": "Plus",
+          "text": "Sites beta, Plus; hosting allowance",
+          "source": "https://learn.chatgpt.com/docs/pricing"
+        },
+        "built_in_backend": {
+          "has": true,
+          "from": "Plus",
+          "text": "Sites: D1, R2, Sign in with ChatGPT",
+          "source": "https://learn.chatgpt.com/docs/pricing"
+        },
+        "visual_editing": {
+          "has": true,
+          "from": "Plus",
+          "text": "Browser comments with style Adjust",
+          "source": "https://learn.chatgpt.com/docs/browser"
+        },
+        "zero_data_retention": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise retention controls",
+          "source": "https://learn.chatgpt.com/docs/pricing"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $25 per user monthly",
+          "source": "https://learn.chatgpt.com/docs/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "ai-coding/openai-codex-cli.webp",
+          "width": 1600,
+          "height": 1003,
+          "alt": "Codex CLI in a terminal window titled atlas, showing the prompt Speed up prefix search and benchmark it, a red and green diff of index.py, a test run, and a bench.md table in a side pane.",
+          "caption": "Codex CLI edits a file, runs checks and shows the diff in the terminal",
+          "feature": "terminal_agent",
+          "source": "https://github.com/openai/codex",
+          "image": "https://github.com/openai/codex/blob/main/.github/codex-cli-splash.png",
+          "credit": "OpenAI GitHub"
+        },
+        {
+          "file": "ai-coding/openai-codex-pr-review.webp",
+          "width": 1565,
+          "height": 880,
+          "alt": "A pull request titled Prevent duplicate checkout orders open in the Codex app, with a Comments list including a P2 finding from Codex and a Review PR with Codex panel.",
+          "caption": "Reviewing a pull request with Codex, its findings ranked by priority",
+          "feature": "pr_code_review",
+          "source": "https://openai.com/codex",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/53kOFxfeYiUaRBtz2oRitX/860fe29c5779babf929ea1887ab506ff/Scale.png",
+          "credit": "OpenAI website"
+        },
+        {
+          "file": "ai-coding/openai-codex-app.webp",
+          "width": 1565,
+          "height": 880,
+          "alt": "The Codex app window with a sidebar of pinned projects and chats, some linked to pull requests, and a chat titled Refine merge conflict UI where Codex reports the change it committed.",
+          "caption": "The Codex desktop app, with chats that each carry their own pull request",
+          "feature": null,
+          "source": "https://openai.com/codex",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/DTo3YvyA78TugiPkNTm4K/b718932af081729f6ebd88cfb9a710ad/Designed.png",
+          "credit": "OpenAI website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "NVIDIA",
+          "source": "https://openai.com/codex"
+        },
+        {
+          "name": "Cisco",
+          "source": "https://openai.com/codex"
+        },
+        {
+          "name": "Shopify",
+          "source": "https://openai.com/codex"
+        },
+        {
+          "name": "Rakuten",
+          "source": "https://openai.com/codex"
+        },
+        {
+          "name": "Zendesk",
+          "source": "https://openai.com/codex"
+        },
+        {
+          "name": "Ramp",
+          "source": "https://openai.com/codex"
+        }
+      ],
+      "notes": [
+        "Plus ($20) is the first plan with Codex on web, CLI, IDE and iOS; Pro comes at $100, $200 or $500 a month.",
+        "Plus estimates per 5 hours: 18-150 messages on GPT-6.3 Astra, 350-3,000 on GPT-6 Luna; Pro has no 5-hour limit, and weekly limits may apply.",
+        "With an API key, cloud features such as GitHub code review and Slack are not available.",
+        "developers.openai.com/codex/pricing now redirects to learn.chatgpt.com."
+      ],
+      "sources": [
+        "https://learn.chatgpt.com/docs/pricing",
+        "https://github.com/openai/codex"
+      ]
+    },
+    {
+      "id": "google-antigravity",
+      "name": "Google Antigravity",
+      "website": "https://antigravity.google",
+      "domain": "antigravity.google",
+      "pricing_url": "https://antigravity.google/pricing",
+      "status": "active",
+      "tagline": "Google's agent-first IDE, desktop app and CLI on Gemini",
+      "best_for": "You pay for Google AI Pro, or want Gemini and Claude models in one IDE.",
+      "pricing_model": "Google AI subscription quotas, or Gemini API key pay-as-you-go",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Editor, plus CLI and app",
+          "value": null,
+          "source": "https://antigravity.google/"
+        },
+        "free_tier": {
+          "text": "Yes, baseline weekly agent quota",
+          "value": null,
+          "source": "https://antigravity.google/pricing"
+        },
+        "paid_from": {
+          "text": "$19.99 (Google AI Pro)",
+          "value": 19.99,
+          "source": "https://antigravity.google/pricing"
+        },
+        "top_plan": {
+          "text": "$200 (top Google AI Ultra tier)",
+          "value": 200,
+          "source": "https://antigravity.google/blog/changes-to-antigravity-plans/"
+        },
+        "byok": {
+          "text": "Yes, Gemini API key",
+          "value": true,
+          "source": "https://antigravity.google/pricing"
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, unlimited Tab",
+          "source": "https://antigravity.google/docs/plans"
+        },
+        "terminal_agent": {
+          "has": true,
+          "from": "Free",
+          "text": "Antigravity CLI on every plan",
+          "source": "https://antigravity.google/docs/plans"
+        },
+        "existing_editor": {
+          "has": true,
+          "from": "Free",
+          "text": "VS Code, JetBrains and more extensions",
+          "source": "https://antigravity.google/docs/ide/extensions"
+        },
+        "cloud_agents": {
+          "has": true,
+          "from": "Free",
+          "text": "Remote Agents on every personal plan",
+          "source": "https://antigravity.google/docs/remote-agents"
+        },
+        "pr_code_review": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://antigravity.google/llms.txt"
+        },
+        "mcp": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://antigravity.google/docs/mcp"
+        },
+        "multi_provider_models": {
+          "has": true,
+          "from": "Google AI Pro",
+          "text": "Claude on Google AI Pro, $19.99",
+          "source": "https://antigravity.google/docs/models"
+        },
+        "local_models": {
+          "has": true,
+          "from": "Free",
+          "text": "Python SDK only: Ollama, LM Studio",
+          "source": "https://antigravity.google/docs/sdk/local-models"
+        },
+        "hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not built in; deploys to your Firebase",
+          "source": "https://antigravity.google/docs/firebase-studio-migration"
+        },
+        "built_in_backend": {
+          "has": false,
+          "from": null,
+          "text": "Not built in; uses your Firebase",
+          "source": "https://antigravity.google/docs/firebase-studio-migration"
+        },
+        "visual_editing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; text comments only",
+          "source": "https://antigravity.google/docs/browser"
+        },
+        "zero_data_retention": {
+          "has": null,
+          "from": null,
+          "text": "No-training only on business plans",
+          "source": "https://antigravity.google/docs/teams"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Gemini Enterprise, via your IdP",
+          "source": "https://antigravity.google/docs/business/authentication"
+        }
+      },
+      "shots": [
+        {
+          "file": "ai-coding/google-antigravity-app-browser.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "The Antigravity App with a conversation where the agent verified the antigravity.google site, and the built-in browser beside it showing that page.",
+          "caption": "The Antigravity App checks a web page in its built-in browser beside the chat",
+          "feature": null,
+          "source": "https://antigravity.google/docs/browser",
+          "image": "https://antigravity.google/assets/image/docs/browser/browser-use-antigravity-site.webp",
+          "credit": "Antigravity docs"
+        },
+        {
+          "file": "ai-coding/google-antigravity-cli.webp",
+          "width": 1600,
+          "height": 954,
+          "alt": "Antigravity CLI in a terminal titled agy, showing a red and green diff of src/limiter.py with keys to step through changes and add comments.",
+          "caption": "Antigravity CLI shows the agent's diff in the terminal for review",
+          "feature": "terminal_agent",
+          "source": "https://antigravity.google/product/antigravity-cli/",
+          "image": "https://antigravity.google/assets/image/product/antigravity-cli/agy-cli-demo-poster.webp",
+          "credit": "Antigravity website"
+        },
+        {
+          "file": "ai-coding/google-antigravity-remote-agents.webp",
+          "width": 1600,
+          "height": 586,
+          "alt": "The Antigravity message box with a menu open offering This Computer, Remote (runs in a cloud environment) and SSH Host, above the model picker set to Gemini Neon High.",
+          "caption": "Choosing Remote runs the agent in a Google-managed cloud environment",
+          "feature": "cloud_agents",
+          "source": "https://antigravity.google/docs/remote-agents",
+          "image": "https://antigravity.google/assets/image/docs/remote-agents/app-runtime-switcher.png",
+          "credit": "Antigravity docs"
+        },
+        {
+          "file": "ai-coding/google-antigravity-supercomplete.webp",
+          "width": 1166,
+          "height": 422,
+          "alt": "Antigravity IDE editing main.py, with a grey inline suggestion replacing a hard-coded exclamation mark with the new punctuation parameter.",
+          "caption": "Supercomplete suggests an edit inline, accepted with Tab",
+          "feature": "code_completion",
+          "source": "https://antigravity.google/docs/ide/tab",
+          "image": "https://antigravity.google/assets/image/docs/editor/supercomplete.png",
+          "credit": "Antigravity docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Replaces Gemini Code Assist for individuals and Gemini CLI on consumer tiers, which stopped serving requests on 2026-06-18; Google points users to Antigravity CLI.",
+        "Quotas refresh every 5 hours plus weekly caps on paid plans; no numeric limits are published.",
+        "AI Pro includes Claude Sonnet 5.5 and Opus 5.5 on non-trial subscriptions.",
+        "Since 2026-05-19 Google AI Ultra has a $100 tier and a $200 top tier, cut from $250; the pricing page shows Ultra 'From $99.99'."
+      ],
+      "sources": [
+        "https://antigravity.google/pricing",
+        "https://antigravity.google/",
+        "https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals",
+        "https://antigravity.google/blog/changes-to-antigravity-plans/"
+      ]
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "website": "https://zed.dev",
+      "domain": "zed.dev",
+      "pricing_url": "https://zed.dev/pricing",
+      "status": "active",
+      "tagline": "Open-source code editor with built-in AI and external agents",
+      "best_for": "You want a fast native editor and plan to bring your own keys or agents.",
+      "pricing_model": "free with own keys; Pro adds hosted tokens billed at API price +10%",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/zed-industries/zed",
+        "license": "GPL-3.0, AGPL-3.0, Apache-2.0 (mixed)"
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Editor",
+          "value": null,
+          "source": "https://zed.dev/pricing"
+        },
+        "free_tier": {
+          "text": "Yes, unlimited with own keys or agents",
+          "value": null,
+          "source": "https://zed.dev/pricing"
+        },
+        "paid_from": {
+          "text": "$10 (Pro, $5 of tokens)",
+          "value": 10,
+          "source": "https://zed.dev/pricing"
+        },
+        "top_plan": {
+          "text": "$10 (Pro)",
+          "value": 10,
+          "source": "https://zed.dev/pricing"
+        },
+        "byok": {
+          "text": "Yes",
+          "value": true,
+          "source": "https://zed.dev/pricing"
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Zeta model on Pro",
+          "source": "https://zed.dev/docs/ai/edit-prediction"
+        },
+        "terminal_agent": {
+          "has": false,
+          "from": null,
+          "text": "Not in Zed; runs other agent CLIs",
+          "source": "https://zed.dev/docs/ai/overview"
+        },
+        "existing_editor": {
+          "has": false,
+          "from": null,
+          "text": "Its own editor, not a plugin",
+          "source": "https://zed.dev/ai"
+        },
+        "cloud_agents": {
+          "has": false,
+          "from": null,
+          "text": "Not in Zed; Delta, a separate product",
+          "source": "https://delta.dev"
+        },
+        "pr_code_review": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "mcp": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://zed.dev/docs/ai/mcp"
+        },
+        "multi_provider_models": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan with own keys",
+          "source": "https://zed.dev/pricing"
+        },
+        "local_models": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Ollama and LM Studio",
+          "source": "https://zed.dev/pricing"
+        },
+        "hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; a code editor",
+          "source": "https://zed.dev/ai"
+        },
+        "built_in_backend": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; a code editor",
+          "source": "https://zed.dev/ai"
+        },
+        "visual_editing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; a code editor",
+          "source": "https://zed.dev/ai"
+        },
+        "zero_data_retention": {
+          "has": true,
+          "from": "Free",
+          "text": "Default; some Anthropic models excepted",
+          "source": "https://zed.dev/docs/ai/privacy-and-security"
+        },
+        "saml_sso": {
+          "has": false,
+          "from": null,
+          "text": "Planned, not available yet",
+          "source": "https://zed.dev/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "ai-coding/zed-agent-review.webp",
+          "width": 1600,
+          "height": 1131,
+          "alt": "Zed editor with a review tab showing an agent's edits to Button.tsx as a diff with Reject All and Keep All buttons, beside the Agent Panel summarising the changes it made.",
+          "caption": "Reviewing an agent's edits as a diff, with Keep or Reject per change",
+          "feature": null,
+          "source": "https://zed.dev/ai",
+          "image": "https://zed.dev/img/agentic/posters/review-poster.webp",
+          "credit": "Zed website"
+        },
+        {
+          "file": "ai-coding/zed-model-picker.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "Zed's model picker open over the Agent Panel, listing Zed-hosted Claude Opus 4.6, Claude Opus 4.5, Claude Sonnet 4.5, GPT-5.2 and GPT-5.2-Codex.",
+          "caption": "The model picker lists Anthropic and OpenAI models side by side",
+          "feature": "multi_provider_models",
+          "source": "https://zed.dev/ai",
+          "image": "https://zed.dev/img/agentic/hosted.webp",
+          "credit": "Zed website"
+        },
+        {
+          "file": "ai-coding/zed-ollama.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "Zed settings panel for the Ollama provider, with steps to install Ollama and run a model, and an API URL field set to http://localhost:11434.",
+          "caption": "Connecting a local Ollama server as a model provider",
+          "feature": "local_models",
+          "source": "https://zed.dev/ai",
+          "image": "https://zed.dev/img/agentic/run-locally.webp",
+          "credit": "Zed website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Vercel",
+          "source": "https://zed.dev/user-stories"
+        },
+        {
+          "name": "Mercury",
+          "source": "https://zed.dev/user-stories"
+        },
+        {
+          "name": "Amazon Prime Video",
+          "source": "https://zed.dev/user-stories"
+        },
+        {
+          "name": "1Password",
+          "source": "https://zed.dev/user-stories"
+        },
+        {
+          "name": "Docker",
+          "source": "https://zed.dev/user-stories"
+        }
+      ],
+      "notes": [
+        "Pro includes unlimited edit predictions and $5 of tokens; usage beyond that is API list price +10%, with an optional spending cap.",
+        "The free Personal plan works with external agents such as Claude Agent and Codex CLI.",
+        "Business is $30 per seat a month and has no free trial."
+      ],
+      "sources": [
+        "https://zed.dev/pricing",
+        "https://github.com/zed-industries/zed"
+      ]
+    },
+    {
+      "id": "jetbrains-ai",
+      "name": "JetBrains AI (Junie)",
+      "website": "https://www.jetbrains.com/ai-ides/",
+      "domain": "jetbrains.com",
+      "pricing_url": "https://www.jetbrains.com/store/ai/",
+      "status": "active",
+      "tagline": "AI assistant and Junie coding agent inside JetBrains IDEs",
+      "best_for": "You already work in IntelliJ, PyCharm or another JetBrains IDE.",
+      "pricing_model": "monthly plan with AI credits ($1 = 1 credit) per 30 days",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Editor extension, plus Junie CLI",
+          "value": null,
+          "source": "https://junie.jetbrains.com/"
+        },
+        "free_tier": {
+          "text": "Yes, AI Free (3 credits per 30 days)",
+          "value": null,
+          "source": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html"
+        },
+        "paid_from": {
+          "text": "$10 (AI Pro, 10 credits)",
+          "value": 10,
+          "source": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html"
+        },
+        "top_plan": {
+          "text": "$30 (AI Ultimate, 35 credits)",
+          "value": 30,
+          "source": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html"
+        },
+        "byok": {
+          "text": "Yes, no JetBrains markup",
+          "value": true,
+          "source": "https://junie.jetbrains.com/"
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": true,
+          "from": "Free",
+          "text": "AI Free; local completion needs none",
+          "source": "https://www.jetbrains.com/help/ai-assistant/code-completion.html"
+        },
+        "terminal_agent": {
+          "has": true,
+          "from": "Free",
+          "text": "Junie CLI; free with Junie Local",
+          "source": "https://junie.jetbrains.com/local"
+        },
+        "existing_editor": {
+          "has": true,
+          "from": "Free",
+          "text": "Plugin for JetBrains IDEs",
+          "source": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html"
+        },
+        "cloud_agents": {
+          "has": true,
+          "from": "Organization",
+          "text": "Orgs on JetBrains Central only",
+          "source": "https://www.jetbrains.com/help/ai-assistant/cloud-agents.html"
+        },
+        "pr_code_review": {
+          "has": true,
+          "from": null,
+          "text": "Junie GitHub Action; uses credits",
+          "source": "https://junie.jetbrains.com/docs/junie-on-github.html"
+        },
+        "mcp": {
+          "has": true,
+          "from": "Free",
+          "text": "Every tier",
+          "source": "https://www.jetbrains.com/help/ai-assistant/mcp.html"
+        },
+        "multi_provider_models": {
+          "has": true,
+          "from": "Free",
+          "text": "Anthropic, Google, OpenAI; own keys",
+          "source": "https://www.jetbrains.com/help/ai-assistant/use-custom-models.html"
+        },
+        "local_models": {
+          "has": true,
+          "from": "Free",
+          "text": "Ollama, LM Studio; Junie Local",
+          "source": "https://www.jetbrains.com/help/ai-assistant/use-custom-models.html"
+        },
+        "hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; IDE plugin",
+          "source": "https://www.jetbrains.com/ai-ides/"
+        },
+        "built_in_backend": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; IDE plugin",
+          "source": "https://www.jetbrains.com/ai-ides/"
+        },
+        "visual_editing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; IDE plugin",
+          "source": "https://www.jetbrains.com/ai-ides/"
+        },
+        "zero_data_retention": {
+          "has": null,
+          "from": null,
+          "text": "Not stated; data sharing is opt-in",
+          "source": "https://www.jetbrains.com/help/ai-assistant/how-we-handle-your-code-and-data.html"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "AI Enterprise, via IDE Services",
+          "source": "https://www.jetbrains.com/help/ide-services/saml.html"
+        }
+      },
+      "shots": [
+        {
+          "file": "ai-coding/jetbrains-ai-agent-sessions.webp",
+          "width": 1600,
+          "height": 1029,
+          "alt": "A JetBrains IDE with an Agent sessions sidebar grouping sessions by project, such as Add cart validation tests and Fix checkout totals with line counts, and an open session where the agent explains the tests it added, lists 5 files changed and waits for the next task.",
+          "caption": "Agent sessions inside a JetBrains IDE, grouped by project with changed files to review",
+          "feature": "existing_editor",
+          "source": "https://www.jetbrains.com/ai-ides/",
+          "image": "https://www.jetbrains.com/_assets/rr/air-ides-DXeldpJ2.png",
+          "credit": "JetBrains website"
+        },
+        {
+          "file": "ai-coding/jetbrains-ai-code-completion.webp",
+          "width": 1450,
+          "height": 500,
+          "alt": "Java code in a JetBrains editor with a grey inline suggestion completing a line and a popup reading Tab to complete, Cloud Completion powered by AI Assistant.",
+          "caption": "Cloud completion suggests the rest of a line, accepted with Tab",
+          "feature": "code_completion",
+          "source": "https://www.jetbrains.com/help/ai-assistant/code-completion.html",
+          "image": "https://resources.jetbrains.com/help/img/idea/2026.3/ai_code_completion_dark.png",
+          "credit": "JetBrains docs"
+        },
+        {
+          "file": "ai-coding/jetbrains-ai-junie-cli.webp",
+          "width": 1420,
+          "height": 1110,
+          "alt": "Junie CLI in a terminal: a large Junie banner, a list of commands for files, bash and help, a tip about adding context mid-run, a task input box, and a status line showing the model and effort.",
+          "caption": "Junie CLI, the terminal agent, waiting for a task",
+          "feature": "terminal_agent",
+          "source": "https://junie.jetbrains.com/",
+          "image": "https://junie.jetbrains.com/assets/junie-cli-DQF8o4MS.png",
+          "credit": "JetBrains website"
+        },
+        {
+          "file": "ai-coding/jetbrains-ai-third-party-providers.webp",
+          "width": 1214,
+          "height": 460,
+          "alt": "AI Assistant settings section Third-party AI providers (Beta), with OpenAI chosen as provider, a masked API key, and a Test Connection button showing Connected.",
+          "caption": "Connecting your own OpenAI key as a third-party model provider",
+          "feature": "multi_provider_models",
+          "source": "https://www.jetbrains.com/help/ai-assistant/use-custom-models.html",
+          "image": "https://resources.jetbrains.com/help/img/idea/2026.3/ai_configure_third_party_providers_dark.png",
+          "credit": "JetBrains docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "The licensing page shows two sets of prices without saying who each is for: $10 and $30 (10 and 35 credits), and $20 and $60 (20 and 70 credits). The store's prices for individuals match the lower pair.",
+        "Junie Lite is free in every JetBrains account until 31 Dec 2026; other models use AI credits.",
+        "Cloud runs currently need a JetBrains AI subscription."
+      ],
+      "sources": [
+        "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
+        "https://www.jetbrains.com/store/ai/",
+        "https://www.jetbrains.com/ai-ides/",
+        "https://junie.jetbrains.com/"
+      ]
+    },
+    {
+      "id": "warp",
+      "name": "Warp",
+      "website": "https://www.warp.dev",
+      "domain": "warp.dev",
+      "pricing_url": "https://www.warp.dev/pricing",
+      "status": "active",
+      "tagline": "Terminal with a built-in coding agent",
+      "best_for": "You spend the day in a terminal and want agent usage billed at API rates.",
+      "pricing_model": "monthly plan with included agent usage at API rates, then pay-as-you-go",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/warpdotdev/warp",
+        "license": "AGPL-3.0"
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Terminal agent",
+          "value": null,
+          "source": "https://www.warp.dev/pricing"
+        },
+        "free_tier": {
+          "text": "Yes, no included agent usage",
+          "value": null,
+          "source": "https://www.warp.dev/pricing"
+        },
+        "paid_from": {
+          "text": "$20 (Build, $20 of usage)",
+          "value": 20,
+          "source": "https://www.warp.dev/pricing"
+        },
+        "top_plan": {
+          "text": "$200 (Max, $200 of usage)",
+          "value": 200,
+          "source": "https://www.warp.dev/pricing"
+        },
+        "byok": {
+          "text": "Yes, for teams of 10 or fewer",
+          "value": true,
+          "source": "https://www.warp.dev/pricing"
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": false,
+          "from": null,
+          "text": "Shell command predictions only",
+          "source": "https://docs.warp.dev/agents/local-agents/active-ai/"
+        },
+        "terminal_agent": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; agent usage paid",
+          "source": "https://www.warp.dev/pricing"
+        },
+        "existing_editor": {
+          "has": false,
+          "from": null,
+          "text": "Own terminal; CLI runs in any terminal",
+          "source": "https://www.warp.dev/pricing"
+        },
+        "cloud_agents": {
+          "has": true,
+          "from": "Free",
+          "text": "Limited on Free; more on Build, $20",
+          "source": "https://www.warp.dev/pricing"
+        },
+        "pr_code_review": {
+          "has": true,
+          "from": "Free",
+          "text": "Through Factories on cloud agents",
+          "source": "https://docs.warp.dev/factories/use-cases/code-review/"
+        },
+        "mcp": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.warp.dev/pricing"
+        },
+        "multi_provider_models": {
+          "has": true,
+          "from": "Free",
+          "text": "Free with own keys; Warp's on Build",
+          "source": "https://www.warp.dev/pricing"
+        },
+        "local_models": {
+          "has": true,
+          "from": "Free",
+          "text": "Custom endpoint via a public tunnel",
+          "source": "https://docs.warp.dev/agents/inference/custom-inference-endpoint/"
+        },
+        "hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.warp.dev/pricing"
+        },
+        "built_in_backend": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.warp.dev/pricing"
+        },
+        "visual_editing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.warp.dev/pricing"
+        },
+        "zero_data_retention": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, with conversation sync off",
+          "source": "https://docs.warp.dev/support-and-community/privacy-and-security/privacy/"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $50 per user",
+          "source": "https://www.warp.dev/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "ai-coding/warp-agent-code-review.webp",
+          "width": 1600,
+          "height": 1017,
+          "alt": "Warp window with an agent conversation on the left listing changes it made to add a Most popular sort, and the Code Review panel on the right showing green and red diff lines in object.ts and page.tsx.",
+          "caption": "The terminal agent's edits open in the Code Review panel beside the conversation",
+          "feature": "terminal_agent",
+          "source": "https://docs.warp.dev/code/code-review/",
+          "image": "https://docs.warp.dev/_astro/code-review-panel-update.OokO3LEH_1Maom3.webp",
+          "credit": "Warp docs"
+        },
+        {
+          "file": "ai-coding/warp-cloud-agent.webp",
+          "width": 1600,
+          "height": 730,
+          "alt": "Warp's New cloud agent screen with an Agent harness menu open listing Warp, Claude Code, Gemini and Codex above a Kick off a cloud agent prompt box.",
+          "caption": "Starting a cloud agent and choosing which harness runs it",
+          "feature": "cloud_agents",
+          "source": "https://docs.warp.dev/factories/harnesses/",
+          "image": "https://docs.warp.dev/_astro/cloud-agent-harness-selector-warp-app.CxxG8vW2_ZX64aO.webp",
+          "credit": "Warp docs"
+        },
+        {
+          "file": "ai-coding/warp-mcp-servers.webp",
+          "width": 1600,
+          "height": 637,
+          "alt": "Warp MCP Servers settings page with a search field, an Add button, and installed GitHub (40 tools) and Linear (23 tools) servers switched on.",
+          "caption": "Installed MCP servers for GitHub and Linear, each switched on",
+          "feature": "mcp",
+          "source": "https://docs.warp.dev/agents/capabilities/mcp/",
+          "image": "https://docs.warp.dev/_astro/mcp-servers-list.C9p6MT-__ZcHsrA.webp",
+          "credit": "Warp docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Docker",
+          "source": "https://www.warp.dev/customers/docker"
+        },
+        {
+          "name": "Ramp",
+          "source": "https://www.warp.dev/customers"
+        },
+        {
+          "name": "DoorDash",
+          "source": "https://www.warp.dev/customers"
+        },
+        {
+          "name": "Retool",
+          "source": "https://www.warp.dev/customers"
+        },
+        {
+          "name": "Peloton",
+          "source": "https://www.warp.dev/customers"
+        },
+        {
+          "name": "Nvidia",
+          "source": "https://www.warp.dev/customers"
+        }
+      ],
+      "notes": [
+        "Free includes no agent usage; extra usage is pay-as-you-go.",
+        "Billed yearly, Build is $18 a month, Max $180 and Business $45 a user.",
+        "BYOK is limited to individuals and organisations with 10 or fewer employees.",
+        "Business is $50 per user a month with $20 of usage per seat."
+      ],
+      "sources": [
+        "https://www.warp.dev/pricing",
+        "https://github.com/warpdotdev/warp"
+      ]
+    },
+    {
+      "id": "replit",
+      "name": "Replit",
+      "website": "https://replit.com",
+      "domain": "replit.com",
+      "pricing_url": "https://replit.com/pricing",
+      "status": "active",
+      "tagline": "Browser app builder with an agent, hosting and databases",
+      "best_for": "You don't write code, or don't want to set anything up, and want to build and host an app in the browser.",
+      "pricing_model": "monthly plan with credits; usage-based above that",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Browser app builder",
+          "value": null,
+          "source": "https://docs.replit.com/help/pricing-and-plans"
+        },
+        "free_tier": {
+          "text": "No, Starter closed to new users",
+          "value": null,
+          "source": "https://docs.replit.com/billing/plans"
+        },
+        "paid_from": {
+          "text": "$204/year (Core, annual)",
+          "value": null,
+          "source": "https://docs.replit.com/help/pricing-and-plans"
+        },
+        "top_plan": {
+          "text": "$100 (Pro)",
+          "value": 100,
+          "source": "https://docs.replit.com/help/pricing-and-plans"
+        },
+        "byok": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned in the docs",
+          "source": "https://docs.replit.com/features/editor/user-settings"
+        },
+        "terminal_agent": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned; agent runs in the browser",
+          "source": "https://docs.replit.com/llms.txt"
+        },
+        "existing_editor": {
+          "has": null,
+          "from": null,
+          "text": "VS Code over SSH; no AI extension named",
+          "source": "https://docs.replit.com/features/workspace-tools/ssh"
+        },
+        "cloud_agents": {
+          "has": true,
+          "from": "Core",
+          "text": "Core: 1 background task; Pro: 10",
+          "source": "https://docs.replit.com/core-concepts/agent/task-system"
+        },
+        "pr_code_review": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise; GitHub and GitLab",
+          "source": "https://docs.replit.com/build/code/code-review"
+        },
+        "mcp": {
+          "has": true,
+          "from": "Core",
+          "text": "Listed and custom MCP servers",
+          "source": "https://docs.replit.com/build/connect-via-mcp"
+        },
+        "multi_provider_models": {
+          "has": true,
+          "from": "Core",
+          "text": "Core; Anthropic, OpenAI and Kimi models",
+          "source": "https://docs.replit.com/features/agent/model-selector"
+        },
+        "local_models": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": "https://docs.replit.com/features/agent/model-selector"
+        },
+        "hosting": {
+          "has": true,
+          "from": "Core",
+          "text": "Core: unlimited apps on .replit.app",
+          "source": "https://docs.replit.com/billing/plans/replit-core"
+        },
+        "built_in_backend": {
+          "has": true,
+          "from": "Core",
+          "text": "PostgreSQL plus Replit Auth or Clerk",
+          "source": "https://docs.replit.com/learn/projects-and-artifacts/auth"
+        },
+        "visual_editing": {
+          "has": true,
+          "from": "Core",
+          "text": "Click elements in Preview to edit",
+          "source": "https://docs.replit.com/design/visual-editor"
+        },
+        "zero_data_retention": {
+          "has": null,
+          "from": null,
+          "text": "Enterprise: no training on your content",
+          "source": "https://docs.replit.com/legal-and-security-info/model-improvement"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise, with SCIM",
+          "source": "https://docs.replit.com/teams/configure-saml-sso"
+        }
+      },
+      "shots": [
+        {
+          "file": "ai-coding/replit-visual-editor.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "Replit Design canvas with the Edit tool active on a car configurator page; a button is selected and a Visual Editor panel on the right shows Layout, Color and Border controls with Discard and Save edits buttons.",
+          "caption": "Visual Editor: select an element and change its spacing, colours and border directly",
+          "feature": "visual_editing",
+          "source": "https://docs.replit.com/design/visual-editor",
+          "image": "https://mintcdn.com/replit/ID8VXS1QcqWgcJeY/images/replitai/visual-editor-edit-tool.png?fit=max&auto=format&n=ID8VXS1QcqWgcJeY&q=85&s=54c7f32c42f7d95a306a845319295c68",
+          "credit": "Replit docs"
+        },
+        {
+          "file": "ai-coding/replit-task-board.webp",
+          "width": 1600,
+          "height": 926,
+          "alt": "Replit task board for a project with Drafts, Active, Ready and Done columns of numbered agent tasks, and a Plan a new task box at the bottom left.",
+          "caption": "Background tasks run in parallel and move across a board until you apply them",
+          "feature": "cloud_agents",
+          "source": "https://docs.replit.com/core-concepts/agent/task-system",
+          "image": "https://mintcdn.com/replit/L22mbBMLs80H8_c8/images/replitai/task-board-active.png?fit=max&auto=format&n=L22mbBMLs80H8_c8&q=85&s=601835c79a1f6f89abdafcfa0fbe577c",
+          "credit": "Replit docs"
+        },
+        {
+          "file": "ai-coding/replit-code-review.webp",
+          "width": 900,
+          "height": 867,
+          "alt": "Repos and Code Review settings listing GitHub and GitLab repositories, each with a Code review status of On, Off or Set up.",
+          "caption": "Code Reviewer is switched on per GitHub or GitLab repository",
+          "feature": "pr_code_review",
+          "source": "https://docs.replit.com/build/code/code-review",
+          "image": "https://mintcdn.com/replit/bhxaDSBAQNL8Kq2d/images/code-review/repositories-code-review-status.png?fit=max&auto=format&n=bhxaDSBAQNL8Kq2d&q=85&s=6e579a956d2377c539e155ff615b6500",
+          "credit": "Replit docs"
+        },
+        {
+          "file": "ai-coding/replit-publish.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "Replit project with the agent chat on the left, the app preview in the middle, and a Publish dialog showing a .replit.app domain, a Public access setting and a Publish button.",
+          "caption": "Publishing an app to a .replit.app address from the project",
+          "feature": "hosting",
+          "source": "https://docs.replit.com/build/publish-your-app",
+          "image": "https://mintcdn.com/replit/82Q9hMxIoxepT4ct/images/publish-gather/01-publish-settings.jpg?fit=max&auto=format&n=82Q9hMxIoxepT4ct&q=85&s=a755466f940ad3e4cdc46507acd72499",
+          "credit": "Replit docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Core is $204 a year; Replit's docs don't give a price for paying monthly.",
+        "Starter (free) closed to new builders in November 2026; new builders get a 3-day Core trial.",
+        "Core includes $20 of monthly credits; Pro allows up to 15 builders with pooled credits that roll over for two months.",
+        "BYOK is not mentioned; AI Integrations let built apps call models without managing keys."
+      ],
+      "sources": [
+        "https://docs.replit.com/help/pricing-and-plans",
+        "https://docs.replit.com/billing/plans",
+        "https://docs.replit.com/billing/plans/replit-pro.md"
+      ]
+    },
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "website": "https://lovable.dev",
+      "domain": "lovable.dev",
+      "pricing_url": "https://lovable.dev/pricing",
+      "status": "active",
+      "tagline": "Browser app builder that turns chat prompts into web apps",
+      "best_for": "You want a working web app from prompts, with no development environment to set up.",
+      "pricing_model": "monthly plan by credits, plus daily build credits",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Browser app builder",
+          "value": null,
+          "source": "https://docs.lovable.dev/introduction/subscription-plans"
+        },
+        "free_tier": {
+          "text": "Yes, 5 credits a day (30 a month)",
+          "value": null,
+          "source": "https://docs.lovable.dev/introduction/plans-and-credits"
+        },
+        "paid_from": {
+          "text": "$25 (Pro, 100 credits)",
+          "value": 25,
+          "source": "https://docs.lovable.dev/introduction/subscription-plans"
+        },
+        "top_plan": {
+          "text": "$2,250 (Pro, 10,000 credits)",
+          "value": 2250,
+          "source": "https://docs.lovable.dev/introduction/subscription-plans"
+        },
+        "byok": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned; code editing from Pro",
+          "source": "https://docs.lovable.dev/introduction/subscription-plans"
+        },
+        "terminal_agent": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned; browser and desktop app",
+          "source": "https://docs.lovable.dev/integrations/desktop-app"
+        },
+        "existing_editor": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned; Git sync to edit locally",
+          "source": "https://docs.lovable.dev/integrations/github"
+        },
+        "cloud_agents": {
+          "has": null,
+          "from": null,
+          "text": "Drafts act like branches; no PR agent",
+          "source": "https://docs.lovable.dev/features/drafts"
+        },
+        "pr_code_review": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": "https://docs.lovable.dev/integrations/github"
+        },
+        "mcp": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; custom MCP servers",
+          "source": "https://docs.lovable.dev/integrations/custom-mcp"
+        },
+        "multi_provider_models": {
+          "has": false,
+          "from": null,
+          "text": "Lovable picks the model",
+          "source": "https://docs.lovable.dev/introduction/faq"
+        },
+        "local_models": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; Lovable picks the model",
+          "source": "https://docs.lovable.dev/introduction/faq"
+        },
+        "hosting": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan on lovable.app; domains Pro",
+          "source": "https://docs.lovable.dev/features/hosting"
+        },
+        "built_in_backend": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 20 Cloud credits a month",
+          "source": "https://docs.lovable.dev/features/cloud"
+        },
+        "visual_editing": {
+          "has": true,
+          "from": "Free",
+          "text": "Inline text edits; styles by prompt",
+          "source": "https://docs.lovable.dev/features/preview-toolbar"
+        },
+        "zero_data_retention": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise: ZDR models only, by setting",
+          "source": "https://docs.lovable.dev/features/privacy-and-security-settings"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; SCIM on Enterprise",
+          "source": "https://docs.lovable.dev/features/business/sso"
+        }
+      },
+      "shots": [
+        {
+          "file": "ai-coding/lovable-preview-toolbar.webp",
+          "width": 1600,
+          "height": 1092,
+          "alt": "A bakery website in the Lovable preview with the preview toolbar docked at the bottom, showing icons for Select elements, Edit text inline, Draw annotation and Comments.",
+          "caption": "The preview toolbar: select elements, edit text in place, draw or comment on the app",
+          "feature": "visual_editing",
+          "source": "https://docs.lovable.dev/features/preview-toolbar",
+          "image": "https://mintcdn.com/lovable-f9060f1e/OmFcQMmBX5VlJSBm/images/preview-toolbar-docked.png",
+          "credit": "Lovable docs"
+        },
+        {
+          "file": "ai-coding/lovable-cloud-services.webp",
+          "width": 1080,
+          "height": 1151,
+          "alt": "Enable cloud services card in the project chat listing Database, Auth and Storage, a hosting region selector set to Americas, and Skip and Enable services buttons.",
+          "caption": "One card turns on the built-in database, sign-in and file storage for an app",
+          "feature": "built_in_backend",
+          "source": "https://docs.lovable.dev/features/cloud",
+          "image": "https://mintcdn.com/lovable-f9060f1e/kDY1ka4CkrdBaK01/images/cloud-enable-services-card.png",
+          "credit": "Lovable docs"
+        },
+        {
+          "file": "ai-coding/lovable-database.webp",
+          "width": 1600,
+          "height": 956,
+          "alt": "Lovable Database view showing the orders table with id, customer name, email, status and total columns, plus Filter, Add row, Export CSV and RLS policies buttons.",
+          "caption": "Browsing and editing an app's table in the built-in Database view",
+          "feature": "built_in_backend",
+          "source": "https://docs.lovable.dev/features/database",
+          "image": "https://mintcdn.com/lovable-f9060f1e/BsXAMtsGNORokFa_/images/database-table-records.png",
+          "credit": "Lovable docs"
+        },
+        {
+          "file": "ai-coding/lovable-publish.webp",
+          "width": 1000,
+          "height": 1042,
+          "alt": "Lovable Publish dialog for an unpublished project with a sunrise-bakery.lovable.app website URL, an Add domain link, Visible to anyone with the link, No security findings, and a Publish button.",
+          "caption": "Publishing to a lovable.app address, with a custom domain as an option",
+          "feature": "hosting",
+          "source": "https://docs.lovable.dev/features/publish",
+          "image": "https://mintcdn.com/lovable-f9060f1e/reP1HtfdWTglth2W/images/publish-dialog-first-publish.png",
+          "credit": "Lovable docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "NVIDIA",
+          "source": "https://lovable.dev/customers"
+        },
+        {
+          "name": "Zendesk",
+          "source": "https://lovable.dev/customers"
+        },
+        {
+          "name": "Workday",
+          "source": "https://lovable.dev/customers"
+        },
+        {
+          "name": "Delivery Hero",
+          "source": "https://lovable.dev/customers/deliveryhero"
+        },
+        {
+          "name": "ElevenLabs",
+          "source": "https://lovable.dev/customers/elevenlabs"
+        },
+        {
+          "name": "Sentry",
+          "source": "https://lovable.dev/customers/sentry"
+        }
+      ],
+      "notes": [
+        "Pro scales in credit tiers from 100 credits at $25 to 10,000 at $2,250 a month; Business starts at $50 for 100 credits.",
+        "Free, Pro and Business also get 20 Cloud credits, 4 AI credits and 1 connector credit a month.",
+        "lovable.dev/pricing shows no dollar figures; prices come from the docs. BYOK is not mentioned."
+      ],
+      "sources": [
+        "https://docs.lovable.dev/introduction/subscription-plans",
+        "https://docs.lovable.dev/introduction/plans-and-credits",
+        "https://lovable.dev/pricing"
+      ]
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt.new",
+      "website": "https://bolt.new",
+      "domain": "bolt.new",
+      "pricing_url": "https://bolt.new/pricing",
+      "status": "active",
+      "tagline": "Browser app builder with hosting, from StackBlitz",
+      "best_for": "You want to prototype a web app in the browser with hosting and custom domains included.",
+      "pricing_model": "monthly plan by AI tokens; unused paid tokens roll over",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Browser app builder",
+          "value": null,
+          "source": "https://bolt.new/pricing"
+        },
+        "free_tier": {
+          "text": "Yes, 1M tokens a month (300K daily)",
+          "value": null,
+          "source": "https://bolt.new/pricing"
+        },
+        "paid_from": {
+          "text": "$25 (Pro, from 10M tokens)",
+          "value": 25,
+          "source": "https://bolt.new/pricing"
+        },
+        "top_plan": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "byok": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": "https://support.bolt.new/llms.txt"
+        },
+        "terminal_agent": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned; runs in the browser",
+          "source": "https://support.bolt.new/get-started/intro-bolt"
+        },
+        "existing_editor": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned; GitHub sync to edit locally",
+          "source": "https://support.bolt.new/integrations/git"
+        },
+        "cloud_agents": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; projects run in your browser",
+          "source": "https://bolt.new/platform/security"
+        },
+        "pr_code_review": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": "https://support.bolt.new/integrations/git"
+        },
+        "mcp": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $25 a month; custom servers too",
+          "source": "https://bolt.new/pricing"
+        },
+        "multi_provider_models": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; Bolt picks Standard or Max",
+          "source": "https://support.bolt.new/building/agents"
+        },
+        "local_models": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; Bolt picks the model",
+          "source": "https://support.bolt.new/building/agents"
+        },
+        "hosting": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan on bolt.host; domains Pro",
+          "source": "https://bolt.new/pricing"
+        },
+        "built_in_backend": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Bolt Database with sign-in",
+          "source": "https://support.bolt.new/bolt-cloud/database"
+        },
+        "visual_editing": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; edit style and text",
+          "source": "https://support.bolt.new/building/visual-edits"
+        },
+        "zero_data_retention": {
+          "has": null,
+          "from": null,
+          "text": "Enterprise: data retention controls",
+          "source": "https://bolt.new/pricing"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Teams",
+          "text": "Teams, $30 per seat a month",
+          "source": "https://bolt.new/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "ai-coding/bolt-agent-picker.webp",
+          "width": 1600,
+          "height": 840,
+          "alt": "Bolt project with the agent chat on the left and a fitness app preview on the right; the agent menu above the chatbox lists Standard (active) and Max.",
+          "caption": "Building in Bolt: chat on the left, live preview on the right, Standard or Max agent",
+          "feature": null,
+          "source": "https://support.bolt.new/building/agents",
+          "image": "https://res.cloudinary.com/dlq2nawz5/image/upload/f_auto,q_auto/v1778777867/choose-agent-project_lftj51.png",
+          "credit": "Bolt docs"
+        },
+        {
+          "file": "ai-coding/bolt-database.webp",
+          "width": 1600,
+          "height": 922,
+          "alt": "Bolt project with the Database view open, showing tabs for Tables, Security, Authentication, User Management, Server Functions, File Storage, Secrets, Logs and Advanced, and one table listed.",
+          "caption": "The built-in database, with sign-in, user management and storage in the same view",
+          "feature": "built_in_backend",
+          "source": "https://support.bolt.new/bolt-cloud/database",
+          "image": "https://res.cloudinary.com/dlq2nawz5/image/upload/f_auto,q_auto/v1779985718/database-settings_nvomoc.png",
+          "credit": "Bolt docs"
+        },
+        {
+          "file": "ai-coding/bolt-publish.webp",
+          "width": 1216,
+          "height": 737,
+          "alt": "Bolt project after publishing, with the chat reporting the site is live at a bolt.host address and offering custom domain setup, and an arrow pointing to the Share and Publish buttons.",
+          "caption": "Publishing from the project puts the app on a bolt.host address",
+          "feature": "hosting",
+          "source": "https://support.bolt.new/bolt-cloud",
+          "image": "https://res.cloudinary.com/dlq2nawz5/image/upload/f_auto,q_auto/v1765785235/share-or-publish_xwpbfi.png",
+          "credit": "Bolt docs"
+        },
+        {
+          "file": "ai-coding/bolt-mcp-connectors.webp",
+          "width": 1600,
+          "height": 722,
+          "alt": "Bolt settings on the Connectors (MCP) page, offering a Custom MCP server option and built-in connectors for Notion, Linear, Miro, Context7, GitHub, Sentry, Granola and Jira.",
+          "caption": "Connectors (MCP): built-in servers or any remote MCP server by URL",
+          "feature": "mcp",
+          "source": "https://support.bolt.new/integrations/mcp",
+          "image": "https://res.cloudinary.com/dlq2nawz5/image/upload/v1771617356/Connectors_MCP_-_personal_settings_sidn9o.png",
+          "credit": "Bolt docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Shopify",
+          "source": "https://bolt.new/enterprise"
+        },
+        {
+          "name": "Salesforce",
+          "source": "https://bolt.new/enterprise"
+        },
+        {
+          "name": "Meta",
+          "source": "https://bolt.new/enterprise"
+        },
+        {
+          "name": "HubSpot",
+          "source": "https://bolt.new/enterprise"
+        },
+        {
+          "name": "Google",
+          "source": "https://bolt.new/pricing"
+        },
+        {
+          "name": "Cloudflare",
+          "source": "https://bolt.new/pricing"
+        }
+      ],
+      "notes": [
+        "Pro 'starts at 10M tokens'; larger Pro token tiers and their prices are not shown on the page.",
+        "Teams is $30 per paid seat a month; yearly billing saves up to 28%.",
+        "BYOK is not mentioned for the hosted product; the 2024 open-source bolt.new repository (MIT) is no longer updated."
+      ],
+      "sources": [
+        "https://bolt.new/pricing"
+      ]
+    },
+    {
+      "id": "v0",
+      "name": "v0",
+      "website": "https://v0.app",
+      "domain": "v0.app",
+      "pricing_url": "https://v0.app/pricing",
+      "status": "active",
+      "tagline": "Vercel's browser app builder for React and Next.js apps",
+      "best_for": "You build Next.js apps and deploy them on Vercel.",
+      "pricing_model": "monthly plan with included credits plus daily login credits; token-priced models",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Browser app builder",
+          "value": null,
+          "source": "https://v0.app/pricing"
+        },
+        "free_tier": {
+          "text": "Yes, 7 messages a day",
+          "value": null,
+          "source": "https://v0.app/pricing"
+        },
+        "paid_from": {
+          "text": "$30 (Plus, discounted from $90)",
+          "value": 30,
+          "source": "https://v0.app/pricing"
+        },
+        "top_plan": {
+          "text": "$30 (Plus)",
+          "value": 30,
+          "source": "https://v0.app/pricing"
+        },
+        "byok": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; browser builder",
+          "source": "https://v0.app/docs/llms.txt"
+        },
+        "terminal_agent": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; runs in v0's sandbox",
+          "source": "https://v0.app/docs/terminal-commands"
+        },
+        "existing_editor": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; browser builder",
+          "source": "https://v0.app/docs/llms.txt"
+        },
+        "cloud_agents": {
+          "has": true,
+          "from": "Free",
+          "text": "Chats work on branches and open PRs",
+          "source": "https://v0.app/docs/github"
+        },
+        "pr_code_review": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; DeepSec reviews in chat",
+          "source": "https://v0.app/docs/security-check"
+        },
+        "mcp": {
+          "has": true,
+          "from": "Free",
+          "text": "Your own and Marketplace MCP servers",
+          "source": "https://v0.app/docs/MCP"
+        },
+        "multi_provider_models": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise; others v0 models only",
+          "source": "https://v0.app/docs/model-picker"
+        },
+        "local_models": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://v0.app/docs/llms.txt"
+        },
+        "hosting": {
+          "has": true,
+          "from": "Free",
+          "text": "Publish to Vercel, vercel.app URL",
+          "source": "https://v0.app/docs/deployments"
+        },
+        "built_in_backend": {
+          "has": true,
+          "from": "Free",
+          "text": "One-click Neon, Supabase, Upstash",
+          "source": "https://v0.app/docs/databases"
+        },
+        "visual_editing": {
+          "has": true,
+          "from": "Free",
+          "text": "Design mode: select and restyle",
+          "source": "https://v0.app/docs/design-mode"
+        },
+        "zero_data_retention": {
+          "has": null,
+          "from": null,
+          "text": "Not stated; training opt-out Business",
+          "source": "https://v0.app/docs/pricing"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://v0.app/docs/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "ai-coding/v0-design-mode.webp",
+          "width": 1600,
+          "height": 918,
+          "alt": "v0 Design mode with a Dashboard Overview heading selected in the live preview of an analytics dashboard, and a Design panel on the left with typography, colour, background, margin and padding controls above a Refine this element prompt box.",
+          "caption": "Design mode: select a heading in the preview and change its type and spacing directly",
+          "feature": "visual_editing",
+          "source": "https://v0.app/docs/design-mode",
+          "image": "https://4nwqv0zkit3b9v6h.public.blob.vercel-storage.com/light/design-element.png",
+          "credit": "v0 docs"
+        },
+        {
+          "file": "ai-coding/v0-integrations.webp",
+          "width": 1082,
+          "height": 1464,
+          "alt": "v0 Project Settings on the Integrations tab, listing available integrations with Create buttons: Upstash for Redis, Neon, Supabase, Groq, fal, Deep Infra, Grok by xAI and Blob.",
+          "caption": "Project integrations: databases such as Neon and Supabase are created in one click",
+          "feature": "built_in_backend",
+          "source": "https://v0.app/docs/ai-models",
+          "image": "https://4nwqv0zkit3b9v6h.public.blob.vercel-storage.com/light/ai-models.png",
+          "credit": "v0 docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Stripe",
+          "source": "https://v0.app/enterprise"
+        },
+        {
+          "name": "Pinterest",
+          "source": "https://v0.app/enterprise"
+        },
+        {
+          "name": "Brex",
+          "source": "https://v0.app/enterprise"
+        },
+        {
+          "name": "Mercado Libre",
+          "source": "https://v0.app/enterprise"
+        },
+        {
+          "name": "Vanta",
+          "source": "https://v0.app/enterprise"
+        }
+      ],
+      "notes": [
+        "Plus shows $30 with $90 struck through; the page does not say when the discount ends.",
+        "Plus includes $30 of monthly credits plus $2 of free daily credits on login.",
+        "Business is $100 per user a month with the same included credits; BYOK is not mentioned."
+      ],
+      "sources": [
+        "https://v0.app/pricing"
+      ]
+    },
+    {
+      "id": "kiro",
+      "name": "Kiro",
+      "website": "https://kiro.dev",
+      "domain": "kiro.dev",
+      "pricing_url": "https://kiro.dev/pricing/",
+      "status": "active",
+      "tagline": "AWS-backed agentic IDE and CLI built around specs",
+      "best_for": "You work on AWS and want the agent to write a spec before it writes code.",
+      "pricing_model": "monthly plan by credits",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Editor, plus CLI",
+          "value": null,
+          "source": "https://kiro.dev/docs/"
+        },
+        "free_tier": {
+          "text": "Yes, 50 credits a month",
+          "value": null,
+          "source": "https://kiro.dev/pricing/"
+        },
+        "paid_from": {
+          "text": "$20 (Pro, 1,000 credits)",
+          "value": 20,
+          "source": "https://kiro.dev/pricing/"
+        },
+        "top_plan": {
+          "text": "$200 (Power, 10,000 credits)",
+          "value": 200,
+          "source": "https://kiro.dev/pricing/"
+        },
+        "byok": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": false,
+          "from": null,
+          "text": "Retired in IDE 1.7.54",
+          "source": "https://kiro.dev/docs/ide/editor/interface/"
+        },
+        "terminal_agent": {
+          "has": true,
+          "from": "Free",
+          "text": "Kiro CLI, every plan",
+          "source": "https://kiro.dev/docs/cli/"
+        },
+        "existing_editor": {
+          "has": true,
+          "from": "Free",
+          "text": "VS Code extension; JetBrains via ACP",
+          "source": "https://kiro.dev/docs/extensions/vscode/"
+        },
+        "cloud_agents": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $20 a month",
+          "source": "https://kiro.dev/docs/web/"
+        },
+        "pr_code_review": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "mcp": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://kiro.dev/docs/mcp/"
+        },
+        "multi_provider_models": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Claude and open-weight",
+          "source": "https://kiro.dev/pricing/"
+        },
+        "local_models": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; runs on Amazon Bedrock",
+          "source": "https://kiro.dev/docs/privacy-and-security/data-protection/"
+        },
+        "hosting": {
+          "has": false,
+          "from": null,
+          "text": "Crew deploys to your own AWS account",
+          "source": "https://kiro.dev/docs/crew/features/artifact-deploy/"
+        },
+        "built_in_backend": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://kiro.dev/docs/"
+        },
+        "visual_editing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://kiro.dev/docs/"
+        },
+        "zero_data_retention": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; enterprise: no training use",
+          "source": "https://kiro.dev/docs/privacy-and-security/data-protection/"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Org profiles: IAM Identity Center",
+          "source": "https://kiro.dev/docs/enterprise/identity-provider/"
+        }
+      },
+      "shots": [
+        {
+          "file": "ai-coding/kiro-spec-requirements.webp",
+          "width": 1600,
+          "height": 968,
+          "alt": "Kiro IDE with the agent chat on the left creating a spec folder and requirements.md, and the editor on the right showing the auth-verification requirements with user stories and WHEN/THEN acceptance criteria under Requirements, Design and Task list tabs.",
+          "caption": "A spec's requirements document, written by the agent before any code",
+          "feature": null,
+          "source": "https://kiro.dev/docs/guides/learn-by-playing/05-using-specs-for-complex-work/",
+          "image": "https://kiro.dev/images/video-game-guide/requirements.png",
+          "credit": "Kiro docs"
+        },
+        {
+          "file": "ai-coding/kiro-spec-tasks.webp",
+          "width": 1600,
+          "height": 962,
+          "alt": "Kiro IDE showing tasks.md, an implementation plan with numbered checkbox tasks, a Start task link above each and the requirement numbers each task covers, beside the chat where the user approved the design.",
+          "caption": "The spec's task list, with a Start task link on each step",
+          "feature": null,
+          "source": "https://kiro.dev/docs/guides/learn-by-playing/05-using-specs-for-complex-work/",
+          "image": "https://kiro.dev/images/video-game-guide/tasks.png",
+          "credit": "Kiro docs"
+        },
+        {
+          "file": "ai-coding/kiro-mcp-servers.webp",
+          "width": 1600,
+          "height": 905,
+          "alt": "Kiro MCP Servers panel listing the memory server's tools, such as create_entities and read_graph, and the sequentialthinking server, next to the mcp.json config that runs the memory server with podman.",
+          "caption": "MCP servers and their tools, beside the mcp.json that configures them",
+          "feature": "mcp",
+          "source": "https://kiro.dev/docs/guides/learn-by-playing/07-extending-kiro-with-mcp/",
+          "image": "https://kiro.dev/images/video-game-guide/mcp-basics.png",
+          "credit": "Kiro docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Samsung",
+          "source": "https://kiro.dev/enterprise/"
+        },
+        {
+          "name": "Siemens",
+          "source": "https://kiro.dev/enterprise/"
+        },
+        {
+          "name": "Rackspace",
+          "source": "https://kiro.dev/enterprise/"
+        },
+        {
+          "name": "SmugMug",
+          "source": "https://kiro.dev/enterprise/"
+        },
+        {
+          "name": "NTT Data",
+          "source": "https://kiro.dev/enterprise/"
+        },
+        {
+          "name": "FINRA",
+          "source": "https://kiro.dev/enterprise/"
+        }
+      ],
+      "notes": [
+        "Tiers: Pro $20 (1,000 credits), Pro+ $40 (2,000), Pro Max $100 (5,000), Power $200 (10,000).",
+        "Free is limited to Claude Sonnet 4.5, Claude Haiku 4.5 and open-weight models.",
+        "BYOK is not mentioned on the pricing page or docs index."
+      ],
+      "sources": [
+        "https://kiro.dev/pricing/",
+        "https://kiro.dev/docs/"
+      ]
+    }
+  ]
+}

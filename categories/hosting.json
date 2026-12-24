@@ -1,0 +1,2661 @@
+{
+  "id": "hosting",
+  "name": "Hosting and deployment",
+  "checked_on": "2026-12-21",
+  "summary": "Build and run your app from a git push. Look at the runtimes and regions you get, whether databases and background jobs can sit beside the app, and what happens when traffic grows.",
+  "columns": [
+    {
+      "key": "free_tier",
+      "label": "Free tier"
+    },
+    {
+      "key": "paid_from",
+      "label": "Paid plans from"
+    },
+    {
+      "key": "bandwidth",
+      "label": "Bandwidth included"
+    },
+    {
+      "key": "overage",
+      "label": "Extra bandwidth"
+    },
+    {
+      "key": "commercial_free",
+      "label": "Commercial use on free tier"
+    }
+  ],
+  "features": [
+    {
+      "key": "preview_deploys",
+      "label": "Preview deployments",
+      "group": "Deploying",
+      "about": "Every pull request gets its own live copy of the app at a separate address, so you can try a change before it goes out."
+    },
+    {
+      "key": "instant_rollback",
+      "label": "Instant rollback",
+      "group": "Deploying",
+      "about": "You can put the previous version back live in one step, without waiting for a new build."
+    },
+    {
+      "key": "docker_deploys",
+      "label": "Deploy from Docker",
+      "group": "Deploying",
+      "about": "You can run your app from a Dockerfile or a ready-built container image, so any language or framework works."
+    },
+    {
+      "key": "websockets",
+      "label": "WebSockets",
+      "group": "Running your app",
+      "about": "Connections stay open so the server can push updates to the browser, which chat, live cursors and multiplayer need."
+    },
+    {
+      "key": "background_workers",
+      "label": "Background workers",
+      "group": "Running your app",
+      "about": "A process with no web address runs beside your app and works through queued jobs, such as sending email or resizing uploads."
+    },
+    {
+      "key": "cron_jobs",
+      "label": "Scheduled jobs",
+      "group": "Running your app",
+      "about": "Code runs on a timetable you set, such as a nightly cleanup or an hourly sync."
+    },
+    {
+      "key": "autoscaling",
+      "label": "Autoscaling",
+      "group": "Running your app",
+      "about": "More copies of your app start when traffic rises and stop when it falls, without you changing anything."
+    },
+    {
+      "key": "persistent_volumes",
+      "label": "Persistent disk",
+      "group": "Running your app",
+      "about": "Files your app writes to disk survive restarts and new deploys, which upload folders and some databases need."
+    },
+    {
+      "key": "managed_postgres",
+      "label": "Managed Postgres",
+      "group": "Data",
+      "about": "A Postgres database run for you next to your app, with backups, so you don't operate the server yourself."
+    },
+    {
+      "key": "managed_redis",
+      "label": "Managed Redis or key-value store",
+      "group": "Data",
+      "about": "A fast in-memory store for caches, sessions and job queues, run for you."
+    },
+    {
+      "key": "object_storage",
+      "label": "Object storage",
+      "group": "Data",
+      "about": "A place for uploaded files and images that is not the app server's own disk, so they survive redeploys and scale on their own."
+    },
+    {
+      "key": "multi_region",
+      "label": "Several regions at once",
+      "group": "Where it runs",
+      "about": "One app runs in more than one part of the world at the same time, so people far away get faster responses."
+    },
+    {
+      "key": "eu_region",
+      "label": "EU region",
+      "group": "Where it runs",
+      "about": "Your app and its data can run on servers in the European Union, which some customers and data rules ask for."
+    },
+    {
+      "key": "private_networking",
+      "label": "Private networking",
+      "group": "Where it runs",
+      "about": "Your services and databases talk over an internal network the internet can't reach, so a database needs no public address."
+    },
+    {
+      "key": "own_cloud",
+      "label": "Runs on your own cloud or servers",
+      "group": "Where it runs",
+      "about": "The platform deploys onto servers or a cloud account you own, so that provider bills you directly and your data stays there."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "saas-backend-background-jobs",
+      "title": "A SaaS backend with background jobs",
+      "question": "Which hosting platforms run workers, scheduled jobs, Postgres and Redis beside your web app?",
+      "why": "Most SaaS backends do work outside the request: sending email, syncing data, billing runs. That needs a worker process, a scheduler, a database and a queue, and a platform that runs all four saves you stitching together separate services.",
+      "needs": [
+        "background_workers",
+        "cron_jobs",
+        "managed_postgres",
+        "managed_redis"
+      ]
+    },
+    {
+      "id": "realtime-app-hosting",
+      "title": "Hosting a realtime app",
+      "question": "Which hosting platforms keep WebSocket connections open and run close to users in several regions?",
+      "why": "Chat, live dashboards and multiplayer features hold a connection open for each user, which rules out platforms that only run short functions. Running in several regions keeps the delay low for people far from your first server.",
+      "needs": [
+        "websockets",
+        "multi_region",
+        "autoscaling"
+      ]
+    },
+    {
+      "id": "frontend-preview-workflow",
+      "title": "A frontend team shipping with previews",
+      "question": "Which hosting platforms give every pull request a preview and let you roll back in one step?",
+      "why": "A preview link on every pull request lets designers and reviewers try a change before it merges. When something slips through anyway, putting the last good version back in seconds matters more than a fast fix.",
+      "needs": [
+        "preview_deploys",
+        "instant_rollback"
+      ]
+    },
+    {
+      "id": "eu-hosted-web-app",
+      "title": "A web app hosted in the EU",
+      "question": "Which hosting platforms can run your app and its database in the EU, on a private network?",
+      "why": "European customers often ask where their data is processed. Keeping both the app and the database in an EU region, with the database off the public internet, answers that question.",
+      "needs": [
+        "eu_region",
+        "managed_postgres",
+        "private_networking"
+      ]
+    },
+    {
+      "id": "docker-app-with-disk",
+      "title": "A Docker app that needs a disk",
+      "question": "Which hosting platforms run a container image with a disk that survives deploys?",
+      "why": "Many open-source apps ship as a Docker image and expect to write files to a local folder. Platforms that only run stateless functions or wipe the disk on every deploy can't host them.",
+      "needs": [
+        "docker_deploys",
+        "persistent_volumes"
+      ]
+    },
+    {
+      "id": "hosting-on-own-cloud",
+      "title": "Deploys onto your own cloud or servers",
+      "question": "Which hosting platforms give you push-to-deploy on servers or a cloud account you own?",
+      "why": "Running on your own servers or cloud account keeps data where your contracts say it is and lets you use credits or discounts you already have. The platform supplies the deploy workflow you would otherwise build yourself.",
+      "needs": [
+        "own_cloud",
+        "docker_deploys",
+        "managed_postgres"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "website": "https://vercel.com",
+      "domain": "vercel.com",
+      "pricing_url": "https://vercel.com/pricing",
+      "status": "active",
+      "tagline": "Next.js-first hosting with functions, WebSockets and beta containers",
+      "best_for": "You ship Next.js or another frontend framework and want a preview of every push.",
+      "pricing_model": "per seat plus usage, with a monthly credit",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Hobby: 100 GB transfer, 1M requests",
+          "value": null,
+          "source": "https://vercel.com/docs/plans/hobby"
+        },
+        "paid_from": {
+          "text": "$20/mo Pro, incl. $20 usage credit",
+          "value": 20,
+          "source": "https://vercel.com/docs/plans/pro-plan"
+        },
+        "bandwidth": {
+          "text": "1 TB/mo (Flat Rate CDN)",
+          "value": 1000,
+          "source": "https://vercel.com/docs/pricing/flat-rate-cdn"
+        },
+        "overage": {
+          "text": "$0.15-$0.35/GB, or tier $20/mo for 50 TB",
+          "value": null,
+          "source": "https://vercel.com/docs/pricing/regional-pricing"
+        },
+        "commercial_free": {
+          "text": "No: Hobby is personal/non-commercial",
+          "value": null,
+          "source": "https://vercel.com/legal/terms"
+        }
+      },
+      "features": {
+        "preview_deploys": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan",
+          "source": "https://vercel.com/docs/deployments/environments"
+        },
+        "instant_rollback": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Hobby: last deploy; Pro: any deploy",
+          "source": "https://vercel.com/docs/instant-rollback"
+        },
+        "docker_deploys": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Container Runtime (beta), every plan",
+          "source": "https://vercel.com/docs/functions/runtimes/container"
+        },
+        "websockets": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan",
+          "source": "https://vercel.com/docs/functions/websockets"
+        },
+        "background_workers": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Daemons (beta), every plan",
+          "source": "https://vercel.com/docs/daemons"
+        },
+        "cron_jobs": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Hobby daily only; Pro per minute",
+          "source": "https://vercel.com/docs/cron-jobs/usage-and-pricing"
+        },
+        "autoscaling": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan",
+          "source": "https://vercel.com/docs/fluid-compute"
+        },
+        "persistent_volumes": {
+          "has": false,
+          "from": null,
+          "text": "Not offered for apps",
+          "source": "https://vercel.com/docs/storage"
+        },
+        "managed_postgres": {
+          "has": false,
+          "from": null,
+          "text": "Marketplace partners only, e.g. Neon",
+          "source": "https://vercel.com/docs/storage"
+        },
+        "managed_redis": {
+          "has": false,
+          "from": null,
+          "text": "Marketplace partners only",
+          "source": "https://vercel.com/docs/storage"
+        },
+        "object_storage": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Vercel Blob, every plan",
+          "source": "https://vercel.com/docs/vercel-blob"
+        },
+        "multi_region": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro: 3 regions; Enterprise: all",
+          "source": "https://vercel.com/docs/functions/configuring-functions/region"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan; Frankfurt, Paris, Dublin",
+          "source": "https://vercel.com/docs/regions"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro add-on, $100 a month per project",
+          "source": "https://vercel.com/docs/networking/choose-a-networking-option"
+        },
+        "own_cloud": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only, your AWS account",
+          "source": "https://vercel.com/docs/networking/bring-your-own-cloud"
+        }
+      },
+      "shots": [
+        {
+          "file": "hosting/vercel-preview-comments.webp",
+          "width": 1600,
+          "height": 857,
+          "alt": "A Vercel preview deployment of the docs homepage with a comment thread open in a side panel: one teammate asks whether a highlighted headline is needed and another replies.",
+          "caption": "Teammates comment directly on a preview deployment before it goes live",
+          "feature": "preview_deploys",
+          "source": "https://vercel.com/docs/comments",
+          "image": "https://7nyt0uhk7sse4zvn.public.blob.vercel-storage.com/front/docs/comments/comment-light.png",
+          "credit": "Vercel docs"
+        },
+        {
+          "file": "hosting/vercel-rollback.webp",
+          "width": 1010,
+          "height": 1172,
+          "alt": "Vercel Instant Rollback dialog showing the current production deployment and the previous one it will roll back to, with Choose another deployment, Cancel and Continue buttons.",
+          "caption": "The Instant Rollback dialog puts the previous production deployment back live",
+          "feature": "instant_rollback",
+          "source": "https://vercel.com/docs/instant-rollback",
+          "image": "https://7nyt0uhk7sse4zvn.public.blob.vercel-storage.com/docs-assets/static/docs/concepts/deployments/rollback-process.png",
+          "credit": "Vercel docs"
+        },
+        {
+          "file": "hosting/vercel-function-regions.webp",
+          "width": 1600,
+          "height": 1070,
+          "alt": "Vercel Function Regions settings with regions grouped by continent, Washington D.C. and San Francisco ticked, Dublin selected under Europe, and a note that Pro allows up to 3 regions.",
+          "caption": "Choosing up to three function regions on the Pro plan",
+          "feature": "multi_region",
+          "source": "https://vercel.com/docs/functions/configuring-functions/region",
+          "image": "https://7nyt0uhk7sse4zvn.public.blob.vercel-storage.com/docs-assets/static/docs/concepts/edge-network/regions/function-regions-selection-light.png",
+          "credit": "Vercel docs"
+        },
+        {
+          "file": "hosting/vercel-secure-compute.webp",
+          "width": 1600,
+          "height": 420,
+          "alt": "Vercel Secure Compute network page for a network in sfo1, listing its two IP addresses, AWS account ID, AWS region us-west-1, VPC ID and CIDR block.",
+          "caption": "A Secure Compute private network with its own VPC and fixed IP addresses",
+          "feature": "private_networking",
+          "source": "https://vercel.com/docs/secure-compute",
+          "image": "https://7nyt0uhk7sse4zvn.public.blob.vercel-storage.com/front/docs/secure-compute/private-network-light.png",
+          "credit": "Vercel docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Ramp",
+          "source": "https://vercel.com/customers/how-ramp-kept-100-uptime-through-100x-traffic-surges-on-vercel"
+        },
+        {
+          "name": "The Weather Company",
+          "source": "https://vercel.com/customers/how-the-weather-company-serves-real-time-forecasts-to-350-million-daily-active-users-on-vercel"
+        },
+        {
+          "name": "Notion",
+          "source": "https://vercel.com/customers/notion-workers-vercel-sandbox"
+        },
+        {
+          "name": "OpenEvidence",
+          "source": "https://vercel.com/customers/how-openevidence-scales-medical-search-for-doctors"
+        }
+      ],
+      "notes": [
+        "Pro now bills through a $20 monthly credit and a Flat Rate CDN tier; the 1 TB figure is that tier's data transfer capacity.",
+        "Each extra deploying seat on Pro is $20/month; viewer seats are free.",
+        "Past the 1 TB tier, the next Flat Rate tiers cost $20, $100 and $300 a month; beyond the top tier usage moves to on-demand rates.",
+        "A Hobby team that exceeds its limits can be paused for about 30 days."
+      ],
+      "sources": [
+        "https://vercel.com/pricing",
+        "https://vercel.com/docs/plans/hobby",
+        "https://vercel.com/docs/plans/pro-plan",
+        "https://vercel.com/docs/pricing/flat-rate-cdn",
+        "https://vercel.com/docs/pricing/regional-pricing",
+        "https://vercel.com/docs/limits/fair-use-guidelines",
+        "https://vercel.com/legal/terms",
+        "https://vercel.com/docs/functions/websockets",
+        "https://vercel.com/docs/functions/runtimes/container",
+        "https://vercel.com/docs/daemons"
+      ]
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "website": "https://www.netlify.com",
+      "domain": "netlify.com",
+      "pricing_url": "https://www.netlify.com/pricing/",
+      "status": "active",
+      "tagline": "Git-based hosting for sites and functions, with managed Postgres",
+      "best_for": "You have a static or Jamstack site and want deploy previews with little setup.",
+      "pricing_model": "monthly credits spent on deploys, bandwidth and requests",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "300 credits/mo, hard limit",
+          "value": 300,
+          "unit": "credits",
+          "source": "https://www.netlify.com/pricing/"
+        },
+        "paid_from": {
+          "text": "$9/mo Personal, 1,000 credits",
+          "value": 9,
+          "source": "https://www.netlify.com/pricing/"
+        },
+        "bandwidth": {
+          "text": "No fixed GB; paid from 1,000 credits",
+          "value": null,
+          "source": "https://www.netlify.com/pricing/"
+        },
+        "overage": {
+          "text": "20 credits/GB (about $0.13 at Pro rate)",
+          "value": null,
+          "source": "https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/"
+        },
+        "commercial_free": {
+          "text": "Yes, per Netlify's free plan blog",
+          "value": null,
+          "source": "https://www.netlify.com/blog/introducing-netlify-free-plan.md"
+        }
+      },
+      "features": {
+        "preview_deploys": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.netlify.com/deploy/deploy-types/deploy-previews/"
+        },
+        "instant_rollback": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.netlify.com/deploy/manage-deploys/manage-deploys-overview/#rollbacks"
+        },
+        "docker_deploys": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; Node.js servers only",
+          "source": "https://docs.netlify.com/build/server/configuration/"
+        },
+        "websockets": {
+          "has": true,
+          "from": "Free",
+          "text": "Netlify Server (early access)",
+          "source": "https://docs.netlify.com/build/server/real-time/"
+        },
+        "background_workers": {
+          "has": true,
+          "from": "Free",
+          "text": "Background Functions, every plan",
+          "source": "https://docs.netlify.com/build/functions/background-functions/"
+        },
+        "cron_jobs": {
+          "has": true,
+          "from": "Free",
+          "text": "Scheduled Functions, every plan",
+          "source": "https://docs.netlify.com/build/functions/scheduled-functions/"
+        },
+        "autoscaling": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.netlify.com/build/functions/overview/"
+        },
+        "persistent_volumes": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.netlify.com/build/server/"
+        },
+        "managed_postgres": {
+          "has": true,
+          "from": "Free",
+          "text": "Netlify Database, billed in credits",
+          "source": "https://docs.netlify.com/build/data-and-storage/netlify-database/"
+        },
+        "managed_redis": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; Blobs as basic KV only",
+          "source": "https://docs.netlify.com/build/data-and-storage/netlify-blobs/"
+        },
+        "object_storage": {
+          "has": true,
+          "from": "Free",
+          "text": "Netlify Blobs, every plan",
+          "source": "https://docs.netlify.com/build/data-and-storage/netlify-blobs/"
+        },
+        "multi_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Edge Functions only",
+          "source": "https://docs.netlify.com/build/edge-functions/overview/"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Server (beta) any plan; Functions Pro",
+          "source": "https://docs.netlify.com/build/server/configuration/#region"
+        },
+        "private_networking": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; static IPs on Enterprise",
+          "source": "https://docs.netlify.com/manage/security/private-connectivity/"
+        },
+        "own_cloud": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.netlify.com/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "hosting/netlify-scheduled-function.webp",
+          "width": 1600,
+          "height": 952,
+          "alt": "Netlify function detail for scheduled-function-test with a Scheduled badge, its next execution time, and a function log below showing a received event.",
+          "caption": "A scheduled function with its next run time and its log",
+          "feature": "cron_jobs",
+          "source": "https://docs.netlify.com/build/functions/scheduled-functions/",
+          "image": "https://docs.netlify.com/images/functions-scheduled-functions-function-in-app.png",
+          "credit": "Netlify docs"
+        },
+        {
+          "file": "hosting/netlify-blobs.webp",
+          "width": 1600,
+          "height": 535,
+          "alt": "Netlify site dashboard on the Blobs page, with a store named animals selected and its contents listed: folders cats and dogs and a 4 byte file named bird with a Download link.",
+          "caption": "Browsing a Netlify Blobs store from the site dashboard",
+          "feature": "object_storage",
+          "source": "https://docs.netlify.com/build/data-and-storage/netlify-blobs/",
+          "image": "https://docs.netlify.com/images/blobs-select-store.png",
+          "credit": "Netlify docs"
+        },
+        {
+          "file": "hosting/netlify-deploy-log.webp",
+          "width": 1222,
+          "height": 1231,
+          "alt": "A failed Netlify deploy with a Why did it fail? button, and the deploy log showing a diagnosis of a syntax error in build.js and a suggested package.json fix.",
+          "caption": "A failed deploy's log with a suggested fix",
+          "feature": null,
+          "source": "https://docs.netlify.com/deploy/manage-deploys/manage-deploys-overview/",
+          "image": "https://docs.netlify.com/images/site-deploys-ai-helps-fix-failed-deploys.png",
+          "credit": "Netlify docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Figma",
+          "source": "https://www.netlify.com/customers/"
+        },
+        {
+          "name": "Nike",
+          "source": "https://www.netlify.com/customers/matter-supply-nike-site/"
+        },
+        {
+          "name": "Mattel",
+          "source": "https://www.netlify.com/customers/mattel/"
+        },
+        {
+          "name": "Riot Games",
+          "source": "https://www.netlify.com/customers/"
+        },
+        {
+          "name": "Peloton",
+          "source": "https://www.netlify.com/customers/"
+        },
+        {
+          "name": "Kubernetes",
+          "source": "https://www.netlify.com/customers/"
+        }
+      ],
+      "notes": [
+        "Plans moved from fixed bandwidth allowances to credits: bandwidth costs 20 credits per GB, a production deploy 15 credits.",
+        "The free plan cannot buy more credits, so a site can stop when they run out; the docs do not say exactly what happens.",
+        "The statement that the free plan allows commercial use comes from Netlify's blog, not its terms.",
+        "Credit pack prices: Personal 500 credits for $5, Pro 1,500 credits for $10."
+      ],
+      "sources": [
+        "https://www.netlify.com/pricing/",
+        "https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/",
+        "https://www.netlify.com/blog/introducing-netlify-free-plan.md",
+        "https://www.netlify.com/legal/terms-of-use/",
+        "https://docs.netlify.com/build/data-and-storage/netlify-database/",
+        "https://docs.netlify.com/build/server/real-time/"
+      ]
+    },
+    {
+      "id": "cloudflare-workers-pages",
+      "name": "Cloudflare Workers and Pages",
+      "website": "https://workers.cloudflare.com",
+      "domain": "cloudflare.com",
+      "pricing_url": "https://www.cloudflare.com/plans/developer-platform/",
+      "status": "active",
+      "tagline": "Edge functions and static hosting on Cloudflare's network",
+      "best_for": "You expect traffic spikes and don't want to pay for bandwidth.",
+      "pricing_model": "per request and CPU time, flat monthly minimum",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "100,000 Worker requests/day",
+          "value": 100000,
+          "unit": "requests",
+          "source": "https://www.cloudflare.com/plans/developer-platform/"
+        },
+        "paid_from": {
+          "text": "$5/mo Workers Paid",
+          "value": 5,
+          "shared": "Workers Paid",
+          "source": "https://www.cloudflare.com/plans/developer-platform/"
+        },
+        "bandwidth": {
+          "text": "No bandwidth cap or charge listed",
+          "value": null,
+          "source": "https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/"
+        },
+        "overage": {
+          "text": "None; $0.30 per extra 1M requests",
+          "value": null,
+          "source": "https://www.cloudflare.com/plans/developer-platform/"
+        },
+        "commercial_free": {
+          "text": "Yes, but can't collect card details",
+          "value": null,
+          "source": "https://www.cloudflare.com/terms/"
+        }
+      },
+      "features": {
+        "preview_deploys": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://developers.cloudflare.com/workers/previews/"
+        },
+        "instant_rollback": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks/"
+        },
+        "docker_deploys": {
+          "has": true,
+          "from": "Workers Paid",
+          "text": "Containers, Workers Paid $5 a month",
+          "source": "https://developers.cloudflare.com/containers/"
+        },
+        "websockets": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, via Durable Objects",
+          "source": "https://developers.cloudflare.com/durable-objects/best-practices/websockets/"
+        },
+        "background_workers": {
+          "has": true,
+          "from": "Free",
+          "text": "Queues consumers, every plan",
+          "source": "https://developers.cloudflare.com/queues/platform/pricing/"
+        },
+        "cron_jobs": {
+          "has": true,
+          "from": "Free",
+          "text": "Cron Triggers, every plan",
+          "source": "https://developers.cloudflare.com/workers/configuration/cron-triggers/"
+        },
+        "autoscaling": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://developers.cloudflare.com/workers/"
+        },
+        "persistent_volumes": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; container disk is temporary",
+          "source": "https://developers.cloudflare.com/containers/faq/"
+        },
+        "managed_postgres": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; Hyperdrive connects yours",
+          "source": "https://developers.cloudflare.com/hyperdrive/"
+        },
+        "managed_redis": {
+          "has": true,
+          "from": "Free",
+          "text": "Workers KV, every plan",
+          "source": "https://developers.cloudflare.com/kv/platform/pricing/"
+        },
+        "object_storage": {
+          "has": true,
+          "from": "Free",
+          "text": "R2, every plan",
+          "source": "https://developers.cloudflare.com/r2/pricing/"
+        },
+        "multi_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; runs worldwide",
+          "source": "https://developers.cloudflare.com/workers/configuration/placement/"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "EU jurisdiction for R2, Durable Objects",
+          "source": "https://developers.cloudflare.com/durable-objects/reference/data-location/"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Free",
+          "text": "Workers VPC, every plan",
+          "source": "https://developers.cloudflare.com/workers-vpc/"
+        },
+        "own_cloud": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.cloudflare.com/plans/developer-platform/"
+        }
+      },
+      "shots": [
+        {
+          "file": "hosting/cloudflare-workers-pages-previews.webp",
+          "width": 1600,
+          "height": 874,
+          "alt": "Cloudflare Worker overview with the environment dropdown open, listing Production and preview branches new-feature, d1-migration, fix-button and perf-improvement, beside the Worker's bindings, metrics and deployments.",
+          "caption": "Switching between production and branch Previews of a Worker",
+          "feature": "preview_deploys",
+          "source": "https://developers.cloudflare.com/workers/previews/",
+          "image": "https://developers.cloudflare.com/_astro/previews-dash-overview.BL1UHZHT.png",
+          "credit": "Cloudflare docs"
+        },
+        {
+          "file": "hosting/cloudflare-workers-pages-pr-comment.webp",
+          "width": 1426,
+          "height": 504,
+          "alt": "GitHub pull request comment from the cloudflare-workers-and-pages bot: Deployment successful, with the commit hash and links to a commit preview URL and a branch preview URL.",
+          "caption": "Workers Builds comments preview links on each pull request",
+          "feature": "preview_deploys",
+          "source": "https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/github-integration/",
+          "image": "https://developers.cloudflare.com/_astro/github-pull-request-comment.DIkAC8Yh.png",
+          "credit": "Cloudflare docs"
+        },
+        {
+          "file": "hosting/cloudflare-workers-pages-logs.webp",
+          "width": 1600,
+          "height": 451,
+          "alt": "Cloudflare Workers Logs on a Worker's Observability tab: a query builder, a bar chart of events and errors over an hour, and a table of timestamped log and invocation entries.",
+          "caption": "Querying a Worker's logs and errors over the last hour",
+          "feature": null,
+          "source": "https://developers.cloudflare.com/workers/observability/logs/workers-logs/",
+          "image": "https://developers.cloudflare.com/_astro/wobs_workers_events_122.DvoADmO-.png",
+          "credit": "Cloudflare docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Canva",
+          "source": "https://www.cloudflare.com/case-studies/canva/"
+        },
+        {
+          "name": "Gusto",
+          "source": "https://www.cloudflare.com/case-studies/gusto/"
+        },
+        {
+          "name": "VSCO",
+          "source": "https://www.cloudflare.com/case-studies/vsco/"
+        },
+        {
+          "name": "Liveblocks",
+          "source": "https://www.cloudflare.com/case-studies/liveblocks/"
+        }
+      ],
+      "notes": [
+        "Static asset requests are free and unlimited; only requests that run Worker code count toward the request quota.",
+        "Free Workers get 10 ms CPU per request; Paid includes 10M requests and 30M CPU ms a month.",
+        "Pages still has its own docs and limits (20,000 files per site on Free), and Cloudflare points new static sites toward Workers static assets as a scaling option.",
+        "The Free Services terms forbid collecting card details on a site served under a free plan."
+      ],
+      "sources": [
+        "https://www.cloudflare.com/plans/developer-platform/",
+        "https://www.cloudflare.com/rates/",
+        "https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/",
+        "https://developers.cloudflare.com/pages/platform/limits/",
+        "https://www.cloudflare.com/terms/"
+      ]
+    },
+    {
+      "id": "render",
+      "name": "Render",
+      "website": "https://render.com",
+      "domain": "render.com",
+      "pricing_url": "https://render.com/pricing",
+      "status": "active",
+      "tagline": "Managed web services, databases and static sites",
+      "best_for": "You want a Heroku-style platform with a fixed price for each instance.",
+      "pricing_model": "workspace plan plus per-instance monthly price",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "750 instance hrs/mo, sleeps when idle",
+          "value": 750,
+          "unit": "instance hours",
+          "source": "https://render.com/docs/free"
+        },
+        "paid_from": {
+          "text": "$7/mo web service (workspace $0)",
+          "value": 7,
+          "source": "https://render.com/pricing"
+        },
+        "bandwidth": {
+          "text": "5 GB/mo on Hobby workspace",
+          "value": 5,
+          "source": "https://render.com/pricing"
+        },
+        "overage": {
+          "text": "$0.15/GB",
+          "value": 0.15,
+          "source": "https://render.com/pricing"
+        },
+        "commercial_free": {
+          "text": "No: not for production apps",
+          "value": null,
+          "source": "https://render.com/docs/free"
+        }
+      },
+      "features": {
+        "preview_deploys": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Hobby; full-stack previews on Pro",
+          "source": "https://render.com/pricing"
+        },
+        "instant_rollback": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan; 5 builds kept on Hobby",
+          "source": "https://render.com/docs/rollbacks"
+        },
+        "docker_deploys": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan",
+          "source": "https://render.com/docs/docker"
+        },
+        "websockets": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan",
+          "source": "https://render.com/docs/websocket"
+        },
+        "background_workers": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan; paid instances only",
+          "source": "https://render.com/docs/free"
+        },
+        "cron_jobs": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan; $1 a month minimum per job",
+          "source": "https://render.com/docs/cronjobs"
+        },
+        "autoscaling": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $25 a month plus compute",
+          "source": "https://render.com/docs/scaling"
+        },
+        "persistent_volumes": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Paid instances, $0.25 per GB a month",
+          "source": "https://render.com/pricing"
+        },
+        "managed_postgres": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan; free one expires in 30 days",
+          "source": "https://render.com/docs/free"
+        },
+        "managed_redis": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan; Key Value, Redis-compatible",
+          "source": "https://render.com/docs/key-value"
+        },
+        "object_storage": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://render.com/pricing"
+        },
+        "multi_region": {
+          "has": false,
+          "from": null,
+          "text": "One region per service",
+          "source": "https://render.com/articles/how-do-i-fail-over-to-another-region-if-one-goes-down"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan; Frankfurt",
+          "source": "https://render.com/docs/regions"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan; free services can't receive",
+          "source": "https://render.com/docs/private-network"
+        },
+        "own_cloud": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; Render runs the servers",
+          "source": "https://render.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "hosting/render-preview-environment.webp",
+          "width": 1600,
+          "height": 653,
+          "alt": "A GitHub pull request showing three Render preview environment deployments for PR #8 (database, web server and redis), with a View deployment button, above the Merge pull request box.",
+          "caption": "A pull request with its own preview copy of the database, web server and Redis",
+          "feature": "preview_deploys",
+          "source": "https://render.com/docs/preview-environments",
+          "image": "https://render.com/docs-assets/7f6fcc78662bba5e318bac6747349003421dfbf2e9c574347b32ba3759bc3bd1/preview-env-deployment.png",
+          "credit": "Render docs"
+        },
+        {
+          "file": "hosting/render-rollback.webp",
+          "width": 1600,
+          "height": 855,
+          "alt": "Render deploy history in dark mode listing two auto-deploys, Fix broken button and Revert change, each with commit hash, time and duration, and a Rollback button on the older one.",
+          "caption": "Each earlier deploy in the history has a Rollback button",
+          "feature": "instant_rollback",
+          "source": "https://render.com/docs/rollbacks",
+          "image": "https://render.com/docs-assets/d9f172905e4f03f199577a010e8de81cae16aa6fb41f45a6afbe39c481dbd7ed/trigger-rollback.png",
+          "credit": "Render docs"
+        },
+        {
+          "file": "hosting/render-autoscaling.webp",
+          "width": 1050,
+          "height": 852,
+          "alt": "Render autoscaling settings with Target CPU Utilization set to 75 percent and Target Memory Utilization set to 90 percent, each with a toggle and slider, and Cancel and Save Changes buttons.",
+          "caption": "Autoscaling adds or removes instances around CPU and memory targets",
+          "feature": "autoscaling",
+          "source": "https://render.com/docs/scaling",
+          "image": "https://render.com/docs-assets/053dee9c1c5b83345d4a9eb459446d08400316be72a228cc4047e396bf8fd8e1/autoscaling-utilization.png",
+          "credit": "Render docs"
+        },
+        {
+          "file": "hosting/render-add-disk.webp",
+          "width": 1274,
+          "height": 1104,
+          "alt": "Render Add disk dialog with a Mount path field and a Size picker offering 1, 5, 10, 50 and 100 GB, with 10 GB selected and an Add disk button.",
+          "caption": "Attaching a persistent disk: pick a mount path and a size",
+          "feature": "persistent_volumes",
+          "source": "https://render.com/docs/disks",
+          "image": "https://render.com/docs-assets/59fe724653d7ce9856bfdd51c1f756356ce158bf0ee25f95319774be775a5170/create-disk.png",
+          "credit": "Render docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "OpenAI",
+          "source": "https://render.com/customers/openai"
+        },
+        {
+          "name": "Shopify",
+          "source": "https://render.com/"
+        },
+        {
+          "name": "Bluesky",
+          "source": "https://render.com/"
+        },
+        {
+          "name": "Base44",
+          "source": "https://render.com/"
+        },
+        {
+          "name": "Fortune",
+          "source": "https://render.com/"
+        }
+      ],
+      "notes": [
+        "The Pro workspace costs $25/month and includes 25 GB of bandwidth, plus compute.",
+        "Free web services spin down after 15 minutes without traffic; free Postgres expires after 30 days.",
+        "Render's own text is 'Do not use them for production applications'; the terms of service do not name a commercial-use rule."
+      ],
+      "sources": [
+        "https://render.com/pricing",
+        "https://render.com/docs/free",
+        "https://render.com/terms"
+      ]
+    },
+    {
+      "id": "railway",
+      "name": "Railway",
+      "website": "https://railway.com",
+      "domain": "railway.com",
+      "pricing_url": "https://railway.com/pricing",
+      "status": "active",
+      "tagline": "Deploy apps and databases with usage-based billing",
+      "best_for": "You run several services and databases together and want to pay for what they use.",
+      "pricing_model": "monthly plan fee that includes usage credit, then metered usage",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "$5 usage credit/mo, 3 services",
+          "value": 5,
+          "source": "https://railway.com/pricing"
+        },
+        "paid_from": {
+          "text": "$5/mo Hobby, incl. $5 usage",
+          "value": 5,
+          "source": "https://docs.railway.com/reference/pricing/plans"
+        },
+        "bandwidth": {
+          "text": "None for services; static sites unmetered",
+          "value": null,
+          "source": "https://railway.com/pricing"
+        },
+        "overage": {
+          "text": "$0.05/GB egress",
+          "value": 0.05,
+          "source": "https://railway.com/pricing"
+        },
+        "commercial_free": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "preview_deploys": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; PR environments",
+          "source": "https://railway.com/pricing"
+        },
+        "instant_rollback": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; image kept 24h on Free",
+          "source": "https://docs.railway.com/pricing/plans"
+        },
+        "docker_deploys": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://railway.com/pricing"
+        },
+        "websockets": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.railway.com/networking/public-networking/specs-and-limits"
+        },
+        "background_workers": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; any service with no domain",
+          "source": "https://docs.railway.com/platform/compare-to-northflank"
+        },
+        "cron_jobs": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Hobby, $5 a month; 50 per project",
+          "source": "https://railway.com/pricing"
+        },
+        "autoscaling": {
+          "has": false,
+          "from": null,
+          "text": "Vertical only; replicas set by hand",
+          "source": "https://docs.railway.com/deployments/scaling"
+        },
+        "persistent_volumes": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 0.5 GB on Free",
+          "source": "https://railway.com/pricing"
+        },
+        "managed_postgres": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Hobby; Free runs single-node only",
+          "source": "https://railway.com/pricing"
+        },
+        "managed_redis": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Hobby; Free runs single-node only",
+          "source": "https://railway.com/pricing"
+        },
+        "object_storage": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 10 GB bucket on Free",
+          "source": "https://railway.com/pricing"
+        },
+        "multi_region": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $20 a month",
+          "source": "https://railway.com/pricing"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Hobby; Amsterdam",
+          "source": "https://docs.railway.com/deployments/regions"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://railway.com/pricing"
+        },
+        "own_cloud": {
+          "has": null,
+          "from": null,
+          "text": "Enterprise per sales pages; docs say no",
+          "source": "https://railway.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "hosting/railway-multi-region-replicas.webp",
+          "width": 1370,
+          "height": 934,
+          "alt": "Railway Regions settings panel assigning instances of one service to US East (Virginia), EU West (Amsterdam), Southeast Asia (Singapore) and a US East Metal beta region, with instance counts and an Add Region button.",
+          "caption": "One service with replicas spread across US, EU and Singapore regions",
+          "feature": "multi_region",
+          "source": "https://docs.railway.com/deployments/scaling",
+          "image": "https://res.cloudinary.com/railway/image/upload/v1733386054/multi-region-replicas_zov7rv.png",
+          "credit": "Railway docs"
+        },
+        {
+          "file": "hosting/railway-rollback.webp",
+          "width": 1518,
+          "height": 502,
+          "alt": "Railway deployment history with two removed deployments from GitHub on main, and an open menu on one offering View Logs and Rollback.",
+          "caption": "Rolling back to an earlier deployment from its menu in the history",
+          "feature": "instant_rollback",
+          "source": "https://docs.railway.com/deployments/deployment-actions",
+          "image": "https://res.cloudinary.com/railway/image/upload/v1645149734/docs/rollback_mhww2u.png",
+          "credit": "Railway docs"
+        },
+        {
+          "file": "hosting/railway-postgres-backups.webp",
+          "width": 1365,
+          "height": 766,
+          "alt": "Railway project canvas with a Postgres service and its pgdata volume, and the Postgres panel open on the Backups tab listing dated backups with Restore buttons, the next backup due in 73 minutes, and a Backup manually button.",
+          "caption": "Scheduled Postgres backups, each with a Restore button",
+          "feature": "managed_postgres",
+          "source": "https://docs.railway.com/volumes/backups",
+          "image": "https://res.cloudinary.com/railway/image/upload/v1737785142/docs/the-basics/backups_fdx09o.png",
+          "credit": "Railway docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Intuit",
+          "source": "https://railway.com/customers"
+        },
+        {
+          "name": "Automattic",
+          "source": "https://railway.com/customers"
+        },
+        {
+          "name": "TripAdvisor",
+          "source": "https://railway.com/customers"
+        },
+        {
+          "name": "MGM Resorts",
+          "source": "https://railway.com/customers"
+        },
+        {
+          "name": "Mercado Libre",
+          "source": "https://railway.com/customers"
+        },
+        {
+          "name": "Prisma",
+          "source": "https://railway.com/customers"
+        }
+      ],
+      "notes": [
+        "Railway publishes no commercial-use rule for the Free plan; the plan page and acceptable use policy are silent.",
+        "Free plan services sleep after 5-10 minutes without outbound traffic, and stop when the $5 is used up.",
+        "Free plan container services cannot use custom domains; static websites can.",
+        "Pro is $20/month with $20 of usage included."
+      ],
+      "sources": [
+        "https://railway.com/pricing",
+        "https://docs.railway.com/reference/pricing/plans",
+        "https://docs.railway.com/reference/pricing/free-trial",
+        "https://railway.com/legal/fair-use",
+        "https://railway.com/enterprise",
+        "https://docs.railway.com/enterprise",
+        "https://docs.railway.com/platform/compare-to-northflank"
+      ]
+    },
+    {
+      "id": "fly-io",
+      "name": "Fly.io",
+      "website": "https://fly.io",
+      "domain": "fly.io",
+      "pricing_url": "https://docs.fly.io/about/pricing",
+      "status": "active",
+      "tagline": "Run containers as small VMs close to users worldwide",
+      "best_for": "You want app servers close to users in several regions.",
+      "pricing_model": "per second of machine time plus bandwidth and storage",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "$5 usage/mo once a card is added",
+          "value": 5,
+          "source": "https://docs.fly.io/about/pricing"
+        },
+        "paid_from": {
+          "text": "$2.19/mo smallest Machine",
+          "value": 2.19,
+          "source": "https://docs.fly.io/about/pricing"
+        },
+        "bandwidth": {
+          "text": "None; inbound is free",
+          "value": null,
+          "source": "https://docs.fly.io/about/pricing"
+        },
+        "overage": {
+          "text": "$0.02/GB NA and EU; $0.04 APAC",
+          "value": 0.02,
+          "source": "https://docs.fly.io/about/pricing"
+        },
+        "commercial_free": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "preview_deploys": {
+          "has": true,
+          "from": "Free",
+          "text": "Via a GitHub Action you set up",
+          "source": "https://docs.fly.io/blueprints/review-apps-guide/"
+        },
+        "instant_rollback": {
+          "has": true,
+          "from": "Free",
+          "text": "Redeploy an earlier image; no command",
+          "source": "https://docs.fly.io/blueprints/rollback-guide/"
+        },
+        "docker_deploys": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.fly.io/languages-and-frameworks/dockerfile/"
+        },
+        "websockets": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.fly.io/networking/websockets/"
+        },
+        "background_workers": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; process groups",
+          "source": "https://docs.fly.io/launch/processes/"
+        },
+        "cron_jobs": {
+          "has": true,
+          "from": "Free",
+          "text": "Scheduled Machines or Cron Manager",
+          "source": "https://docs.fly.io/blueprints/task-scheduling/"
+        },
+        "autoscaling": {
+          "has": true,
+          "from": "Free",
+          "text": "Starts stopped Machines as traffic rises",
+          "source": "https://docs.fly.io/launch/autostop-autostart/"
+        },
+        "persistent_volumes": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 5 GB each on Free",
+          "source": "https://docs.fly.io/about/free-plan/"
+        },
+        "managed_postgres": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Developer plan $4 a month",
+          "source": "https://docs.fly.io/about/free-plan/"
+        },
+        "managed_redis": {
+          "has": false,
+          "from": null,
+          "text": "Upstash extension, run by Upstash",
+          "source": "https://docs.fly.io/upstash/redis/"
+        },
+        "object_storage": {
+          "has": false,
+          "from": null,
+          "text": "Tigris extension, run by Tigris",
+          "source": "https://docs.fly.io/tigris/"
+        },
+        "multi_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 17 regions",
+          "source": "https://docs.fly.io/reference/regions/"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 4 EU regions",
+          "source": "https://docs.fly.io/reference/regions/"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; on by default",
+          "source": "https://docs.fly.io/networking/private-networking/"
+        },
+        "own_cloud": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; Fly runs its own servers",
+          "source": "https://docs.fly.io/reference/regions/"
+        }
+      },
+      "shots": [
+        {
+          "file": "hosting/fly-io-create-postgres.webp",
+          "width": 1600,
+          "height": 1073,
+          "alt": "Fly.io Create a Postgres cluster form with a Name field, a Region menu set to iad Ashburn, Virginia, a choice of Basic, Launch and Scale plans with CPU, memory and monthly price, a 10 GB storage field and a Create cluster button.",
+          "caption": "Creating a Managed Postgres cluster: region, plan size and storage",
+          "feature": "managed_postgres",
+          "source": "https://docs.fly.io/postgres/create-and-connect/",
+          "image": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/create-mpg.webp?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=b42b842adf29b95412f3e92ae3d5d900",
+          "credit": "Fly.io docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Supabase",
+          "source": "https://fly.io/"
+        },
+        {
+          "name": "Tailscale",
+          "source": "https://fly.io/"
+        },
+        {
+          "name": "Mercor",
+          "source": "https://fly.io/"
+        },
+        {
+          "name": "Builder.io",
+          "source": "https://fly.io/"
+        },
+        {
+          "name": "Turso",
+          "source": "https://fly.io/customer-stories/turso/"
+        }
+      ],
+      "notes": [
+        "The Free plan, launched 2026-11-23, gives $5 of usage a month once a card is added (new accounts get $1 of credit without one) and allows 3 machines and 1 member.",
+        "On 2026-12-16 Pay As You Go was renamed Developer, still with no monthly fee, and a Team plan was added at $250/month including $150 of usage.",
+        "Africa and India outbound traffic costs $0.12/GB.",
+        "The terms of service do not mention the free plan or commercial use."
+      ],
+      "sources": [
+        "https://docs.fly.io/about/pricing",
+        "https://fly.io/legal/terms-of-service/",
+        "https://fly.io/changelog/introducing-the-free-plan/",
+        "https://fly.io/changelog/new-team-plan-and-pay-as-you-go-is-now-developer/"
+      ]
+    },
+    {
+      "id": "heroku",
+      "name": "Heroku",
+      "website": "https://www.heroku.com",
+      "domain": "heroku.com",
+      "pricing_url": "https://www.heroku.com/pricing",
+      "status": "active",
+      "tagline": "Original git-push platform, run by Salesforce",
+      "best_for": "You already run on Heroku and value stability over new features.",
+      "pricing_model": "flat monthly price per dyno",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "None",
+          "value": null,
+          "source": "https://www.heroku.com/dynos/"
+        },
+        "paid_from": {
+          "text": "$5/mo Eco (1,000 hours shared)",
+          "value": 5,
+          "source": "https://www.heroku.com/dynos/"
+        },
+        "bandwidth": {
+          "text": "2 TB/app/mo soft limit",
+          "value": 2000,
+          "source": "https://devcenter.heroku.com/articles/limits"
+        },
+        "overage": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "commercial_free": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "preview_deploys": {
+          "has": true,
+          "from": "Eco",
+          "text": "Review apps, billed as normal dynos",
+          "source": "https://devcenter.heroku.com/articles/github-integration-review-apps"
+        },
+        "instant_rollback": {
+          "has": true,
+          "from": "Eco",
+          "text": "Every plan; reuses the built slug",
+          "source": "https://devcenter.heroku.com/articles/releases"
+        },
+        "docker_deploys": {
+          "has": true,
+          "from": "Eco",
+          "text": "Every plan, via Container Registry",
+          "source": "https://devcenter.heroku.com/articles/container-registry-and-runtime"
+        },
+        "websockets": {
+          "has": true,
+          "from": "Eco",
+          "text": "Every plan",
+          "source": "https://devcenter.heroku.com/articles/websockets"
+        },
+        "background_workers": {
+          "has": true,
+          "from": "Eco",
+          "text": "Every plan, as worker dynos",
+          "source": "https://devcenter.heroku.com/articles/dynos"
+        },
+        "cron_jobs": {
+          "has": true,
+          "from": "Eco",
+          "text": "Free Scheduler add-on; dyno time billed",
+          "source": "https://devcenter.heroku.com/articles/scheduler"
+        },
+        "autoscaling": {
+          "has": true,
+          "from": "Performance",
+          "text": "Performance dynos, from $250 a month",
+          "source": "https://devcenter.heroku.com/articles/scaling"
+        },
+        "persistent_volumes": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; dyno disk is wiped",
+          "source": "https://devcenter.heroku.com/articles/dynos"
+        },
+        "managed_postgres": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Heroku Postgres, from $5 a month",
+          "source": "https://www.heroku.com/pricing"
+        },
+        "managed_redis": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Key-Value Store, from $3 a month",
+          "source": "https://www.heroku.com/pricing"
+        },
+        "object_storage": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; docs point to S3",
+          "source": "https://devcenter.heroku.com/articles/s3"
+        },
+        "multi_region": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; one region per app",
+          "source": "https://devcenter.heroku.com/articles/regions"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Eco",
+          "text": "Every plan; eu region in Common Runtime",
+          "source": "https://devcenter.heroku.com/articles/regions"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Private",
+          "text": "Private Spaces, dynos from $125 a month",
+          "source": "https://devcenter.heroku.com/articles/private-spaces"
+        },
+        "own_cloud": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; VPC peering only",
+          "source": "https://devcenter.heroku.com/articles/private-spaces"
+        }
+      },
+      "shots": [
+        {
+          "file": "hosting/heroku-review-apps-pipeline.webp",
+          "width": 1600,
+          "height": 862,
+          "alt": "Heroku pipeline for flow-demo in three columns: Review Apps with two pull-request apps and two pull requests offering Create Review App, Staging with an auto-deploying app and a Promote to production button, and Production.",
+          "caption": "A pipeline with a review app per pull request, then staging and production",
+          "feature": "preview_deploys",
+          "source": "https://devcenter.heroku.com/articles/pipelines",
+          "image": "https://assets.devcenter.heroku.com/article-images/1506430656-Screen-Shot-2017-09-18-at-12.04.55.png",
+          "credit": "Heroku Dev Center"
+        },
+        {
+          "file": "hosting/heroku-postgres-overview.webp",
+          "width": 1365,
+          "height": 915,
+          "alt": "Heroku Postgres database overview on the premium-0 plan: health Available, region Virginia, version 15.13, rollback available from an earlier date, 2.71 GB of data in 25 tables, and a connections chart.",
+          "caption": "A Heroku Postgres database's health, region, rollback window and usage",
+          "feature": "managed_postgres",
+          "source": "https://devcenter.heroku.com/articles/heroku-postgresql",
+          "image": "https://assets.devcenter.heroku.com/article-images/1771954120-postgres-overview.png",
+          "credit": "Heroku Dev Center"
+        },
+        {
+          "file": "hosting/heroku-autoscaling.webp",
+          "width": 1162,
+          "height": 257,
+          "alt": "Autoscaling settings for a Performance-M web dyno: a range of 1 to 8 dynos costing $250 to $2,000, a desired p95 response time of 1000 ms with 1,087 ms recommended, and an email notification toggle, with explanatory arrows.",
+          "caption": "Autoscaling a web process between 1 and 8 dynos against a response-time target",
+          "feature": "autoscaling",
+          "source": "https://devcenter.heroku.com/articles/autoscaling",
+          "image": "https://assets.devcenter.heroku.com/article-images/498-imported-1485329072-6759d218-dd84-11e6-843b-97d13211c815.png",
+          "credit": "Heroku Dev Center"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Unsplash",
+          "source": "https://www.heroku.com/customers/unsplash/"
+        },
+        {
+          "name": "Kajabi",
+          "source": "https://www.heroku.com/customers/kajabi/"
+        },
+        {
+          "name": "Everlane",
+          "source": "https://www.heroku.com/customers/everlane/"
+        },
+        {
+          "name": "Envoy",
+          "source": "https://www.heroku.com/customers/envoy/"
+        },
+        {
+          "name": "DocSend",
+          "source": "https://www.heroku.com/customers/docsend/"
+        },
+        {
+          "name": "Live Nation",
+          "source": "https://www.heroku.com/"
+        }
+      ],
+      "notes": [
+        "Heroku's 2026-02-06 announcement, updated on 2026-12-04, says new Enterprise contracts are offered only in limited cases, while anyone can still sign up on heroku.com and pay by card; no shutdown has been announced.",
+        "Basic dynos are $7/month and always on; Eco dynos sleep after 30 minutes and are for personal accounts.",
+        "The limits page calls the 2 TB bandwidth limit soft and gives no overage price.",
+        "Heroku has no free dyno plan on its pricing pages."
+      ],
+      "sources": [
+        "https://www.heroku.com/pricing",
+        "https://www.heroku.com/dynos/",
+        "https://devcenter.heroku.com/articles/limits",
+        "https://www.heroku.com/blog/an-update-on-heroku/",
+        "https://www.heroku.com/blog/march-2026-update/"
+      ]
+    },
+    {
+      "id": "digitalocean-app-platform",
+      "name": "DigitalOcean App Platform",
+      "website": "https://www.digitalocean.com/products/app-platform",
+      "domain": "digitalocean.com",
+      "pricing_url": "https://www.digitalocean.com/pricing/app-platform",
+      "status": "active",
+      "tagline": "Managed app hosting on DigitalOcean's cloud",
+      "best_for": "You want containers at a fixed price with a shared bandwidth pool.",
+      "pricing_model": "per container monthly price, billed by the second",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "3 static apps, 1 GiB transfer each",
+          "value": 3,
+          "unit": "apps",
+          "source": "https://www.digitalocean.com/pricing/app-platform"
+        },
+        "paid_from": {
+          "text": "$5/mo shared 1 vCPU, 512 MiB",
+          "value": 5,
+          "source": "https://www.digitalocean.com/pricing/app-platform"
+        },
+        "bandwidth": {
+          "text": "50 GiB/mo",
+          "value": 50,
+          "source": "https://docs.digitalocean.com/products/app-platform/details/pricing/"
+        },
+        "overage": {
+          "text": "$0.02/GiB",
+          "value": 0.02,
+          "source": "https://docs.digitalocean.com/products/app-platform/details/pricing/"
+        },
+        "commercial_free": {
+          "text": "Not barred in the docs",
+          "value": null,
+          "source": "https://docs.digitalocean.com/products/app-platform/details/pricing/"
+        }
+      },
+      "features": {
+        "preview_deploys": {
+          "has": true,
+          "from": "Paid",
+          "text": "Via DigitalOcean's GitHub Action",
+          "source": "https://docs.digitalocean.com/products/app-platform/how-to/deploy-from-github-actions/"
+        },
+        "instant_rollback": {
+          "has": true,
+          "from": "Paid",
+          "text": "Last 10 successful deploys",
+          "source": "https://docs.digitalocean.com/products/app-platform/details/features/"
+        },
+        "docker_deploys": {
+          "has": true,
+          "from": "Paid",
+          "text": "Dockerfile or registry image",
+          "source": "https://docs.digitalocean.com/products/app-platform/details/features/"
+        },
+        "websockets": {
+          "has": true,
+          "from": "Paid",
+          "text": "Paid instances, from $5 a month",
+          "source": "https://docs.digitalocean.com/developer-center/deploy-an-app-using-websockets-to-app-platform/"
+        },
+        "background_workers": {
+          "has": true,
+          "from": "Paid",
+          "text": "Worker components, from $5 a month",
+          "source": "https://docs.digitalocean.com/products/app-platform/how-to/manage-workers/"
+        },
+        "cron_jobs": {
+          "has": true,
+          "from": "Paid",
+          "text": "Cron jobs, every 15 minutes at most",
+          "source": "https://docs.digitalocean.com/products/app-platform/how-to/manage-jobs/"
+        },
+        "autoscaling": {
+          "has": true,
+          "from": "Paid",
+          "text": "Dedicated CPU, from $29 a month",
+          "source": "https://docs.digitalocean.com/products/app-platform/details/pricing/"
+        },
+        "persistent_volumes": {
+          "has": true,
+          "from": "Add-on",
+          "text": "NFS shares, private preview on request",
+          "source": "https://docs.digitalocean.com/products/app-platform/how-to/mount-nfs-shares/"
+        },
+        "managed_postgres": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Managed Databases, from $15.15 a month",
+          "source": "https://www.digitalocean.com/pricing/managed-databases"
+        },
+        "managed_redis": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Managed Valkey, from $15 a month",
+          "source": "https://www.digitalocean.com/pricing/managed-databases"
+        },
+        "object_storage": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Spaces, from $5 a month",
+          "source": "https://www.digitalocean.com/pricing/spaces-object-storage"
+        },
+        "multi_region": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; one region per app",
+          "source": "https://docs.digitalocean.com/products/app-platform/details/limits/"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Amsterdam, Frankfurt, London",
+          "source": "https://docs.digitalocean.com/products/app-platform/details/availability/"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Paid",
+          "text": "VPC in every region",
+          "source": "https://docs.digitalocean.com/products/app-platform/how-to/enable-vpc/"
+        },
+        "own_cloud": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; runs on DigitalOcean",
+          "source": "https://docs.digitalocean.com/products/app-platform/details/limits/"
+        }
+      },
+      "shots": [
+        {
+          "file": "hosting/digitalocean-app-platform-autoscaling.webp",
+          "width": 1150,
+          "height": 639,
+          "alt": "App Platform Scaling settings with Autoscale switched on, minimum 2 and maximum 4 containers, and the rule Scale on number of requests per second set to 100 rps, with unticked rules for p95 response time and CPU usage.",
+          "caption": "Autoscaling between 2 and 4 containers on requests per second",
+          "feature": "autoscaling",
+          "source": "https://docs.digitalocean.com/products/app-platform/how-to/scale-app/",
+          "image": "https://docs.digitalocean.com/screenshots/app-platform/autoscale-on-requests.2c76da61cd5b8abc88d3bfb95bfa21f15b578da27f40f1fa08dd61abec62e319.png",
+          "credit": "DigitalOcean docs"
+        },
+        {
+          "file": "hosting/digitalocean-app-platform-cron-job.webp",
+          "width": 1150,
+          "height": 493,
+          "alt": "Job Trigger panel set to On a schedule, with the cron expression 0/15 * * * * described as every 15 minutes, the America/Denver time zone, and an empty optional timeout field.",
+          "caption": "A cron job's schedule, time zone and timeout",
+          "feature": "cron_jobs",
+          "source": "https://docs.digitalocean.com/products/app-platform/how-to/manage-jobs/",
+          "image": "https://docs.digitalocean.com/screenshots/app-platform/job-trigger.808551e448f1a5fcc1b1c69f2ba52624418ba806d87d69c7514266fb11ef0f6a.png",
+          "credit": "DigitalOcean docs"
+        },
+        {
+          "file": "hosting/digitalocean-app-platform-rollback.webp",
+          "width": 1150,
+          "height": 552,
+          "alt": "Rollback dialog titled My App After Rollback for example-nodejs: global settings unchanged, the example-job component going back to commit 88e02d0 on main with resource settings changed, and an example-dev-db component.",
+          "caption": "The rollback preview lists what changes in each component",
+          "feature": "instant_rollback",
+          "source": "https://docs.digitalocean.com/products/app-platform/how-to/manage-deployments/",
+          "image": "https://docs.digitalocean.com/screenshots/app-platform/rollback-app.5842d8a359dd78f30fac4f7fbe9d07b130fff8aaaec6c372e9f6d794178a1bed.png",
+          "credit": "DigitalOcean docs"
+        },
+        {
+          "file": "hosting/digitalocean-app-platform-insights.webp",
+          "width": 1115,
+          "height": 897,
+          "alt": "App Platform Insights tab for the app over the last 6 hours, with CPU percent and memory percent charts for two containers, sample-nodejs-0 and sample-nodejs-1.",
+          "caption": "CPU and memory for each container on the Insights tab",
+          "feature": null,
+          "source": "https://docs.digitalocean.com/products/app-platform/concepts/choosing-a-plan/",
+          "image": "https://docs.digitalocean.com/screenshots/app-platform/app-insights.22efee0ede1e7a6b353a88a51c9b3f8eb8c56211e2f504f6643a49d5058d8f31.png",
+          "credit": "DigitalOcean docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Payload",
+          "source": "https://www.digitalocean.com/customers/payload"
+        }
+      ],
+      "notes": [
+        "The transfer allowance is pooled across all apps on a team and does not roll over.",
+        "Each additional static app beyond the free three costs $3/month.",
+        "The pricing docs don't rule out commercial use on free static sites, but recommend them for small projects."
+      ],
+      "sources": [
+        "https://www.digitalocean.com/pricing/app-platform",
+        "https://docs.digitalocean.com/products/app-platform/details/pricing/"
+      ]
+    },
+    {
+      "id": "northflank",
+      "name": "Northflank",
+      "website": "https://northflank.com",
+      "domain": "northflank.com",
+      "pricing_url": "https://northflank.com/pricing",
+      "status": "active",
+      "tagline": "Deploy services, jobs and databases on its cloud or yours",
+      "best_for": "You want one platform now and the option to run it in your own cloud account later.",
+      "pricing_model": "pay as you go by the second, no base fee",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Sandbox: up to $20/mo, 2 services",
+          "value": 20,
+          "source": "https://northflank.com/pricing"
+        },
+        "paid_from": {
+          "text": "$2.70/mo smallest plan, no base fee",
+          "value": 2.7,
+          "source": "https://northflank.com/pricing"
+        },
+        "bandwidth": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "overage": {
+          "text": "$0.06/GB egress",
+          "value": 0.06,
+          "source": "https://northflank.com/pricing"
+        },
+        "commercial_free": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "preview_deploys": {
+          "has": true,
+          "from": "Sandbox",
+          "text": "Preview blueprints; no plan gate shown",
+          "source": "https://northflank.com/docs/v1/application/release/set-up-preview-blueprints"
+        },
+        "instant_rollback": {
+          "has": true,
+          "from": "Sandbox",
+          "text": "Every plan; switch to a stored build",
+          "source": "https://northflank.com/pricing"
+        },
+        "docker_deploys": {
+          "has": true,
+          "from": "Sandbox",
+          "text": "Every plan; Dockerfile or registry image",
+          "source": "https://northflank.com/pricing"
+        },
+        "websockets": {
+          "has": true,
+          "from": "Sandbox",
+          "text": "Every plan, over HTTP and HTTP/2 ports",
+          "source": "https://northflank.com/docs/v1/application/network/configure-ports"
+        },
+        "background_workers": {
+          "has": true,
+          "from": "Sandbox",
+          "text": "Services with no port; Sandbox caps at 2",
+          "source": "https://northflank.com/docs/v1/application/use-cases/run-background-tasks"
+        },
+        "cron_jobs": {
+          "has": true,
+          "from": "Sandbox",
+          "text": "Cron jobs; Sandbox caps at 2",
+          "source": "https://northflank.com/pricing"
+        },
+        "autoscaling": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Pay as you go; not on Sandbox",
+          "source": "https://northflank.com/pricing"
+        },
+        "persistent_volumes": {
+          "has": true,
+          "from": "Sandbox",
+          "text": "Every plan, $0.11657 per GiB a month",
+          "source": "https://northflank.com/pricing"
+        },
+        "managed_postgres": {
+          "has": true,
+          "from": "Sandbox",
+          "text": "Addon; Sandbox includes 1 database",
+          "source": "https://northflank.com/pricing"
+        },
+        "managed_redis": {
+          "has": true,
+          "from": "Sandbox",
+          "text": "Redis addon; Sandbox includes 1",
+          "source": "https://northflank.com/docs/v1/application/databases-and-persistence/deploy-databases-on-northflank/deploy-redis-on-northflank"
+        },
+        "object_storage": {
+          "has": true,
+          "from": "Sandbox",
+          "text": "MinIO addon, S3-compatible",
+          "source": "https://northflank.com/docs/v1/application/databases-and-persistence/deploy-databases-on-northflank/deploy-minio-on-northflank"
+        },
+        "multi_region": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; one region per project",
+          "source": "https://northflank.com/docs/v1/application/run/deploy-to-a-region"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Sandbox",
+          "text": "Frankfurt, Netherlands, Europe West",
+          "source": "https://northflank.com/docs/v1/application/run/deploy-to-a-region"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Sandbox",
+          "text": "Every plan; internal-only ports",
+          "source": "https://northflank.com/docs/v1/application/network/configure-ports"
+        },
+        "own_cloud": {
+          "has": true,
+          "from": "Sandbox",
+          "text": "Sandbox: 1 cluster, up to 12 vCPU",
+          "source": "https://northflank.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "hosting/northflank-preview-blueprint.webp",
+          "width": 1600,
+          "height": 794,
+          "alt": "Northflank preview blueprint fiery-store in the visual editor: a sequential workflow with a Build on trigger node feeding a deployment service named from the preview's arguments, and a node palette offering Subdomain, Subdomain path and Secret inheritance.",
+          "caption": "A preview blueprint that builds each pull request and deploys it as its own service",
+          "feature": "preview_deploys",
+          "source": "https://northflank.com/docs/v1/application/release/set-up-preview-blueprints",
+          "image": "https://assets.northflank.com/documentation/v1/application/getting-started/set-up-environments/configure-preview-blueprint.png",
+          "credit": "Northflank docs"
+        },
+        {
+          "file": "hosting/northflank-autoscaling.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "Northflank service Resources page on the nf-compute-50 plan (0.5 shared vCPU, 1024 MB, $10 a month) with horizontal autoscaling enabled from 1 to 10 instances, scaling on 70 percent CPU and 70 percent memory, and RPS scaling off.",
+          "caption": "Horizontal autoscaling from 1 to 10 instances on CPU and memory thresholds",
+          "feature": "autoscaling",
+          "source": "https://northflank.com/docs/v1/application/scale/autoscale-deployments",
+          "image": "https://assets.northflank.com/documentation/v1/application/scale/autoscale-deployments/horizontal-autoscaling.png",
+          "credit": "Northflank docs"
+        },
+        {
+          "file": "hosting/northflank-volume.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "Attached volumes page of a running service in Europe West, creating a 5 GB SSD volume named production data mounted at /app/data, with a Create and attach volume button.",
+          "caption": "Attaching a persistent SSD volume to a service at a mount path",
+          "feature": "persistent_volumes",
+          "source": "https://northflank.com/docs/v1/application/databases-and-persistence/add-a-volume",
+          "image": "https://assets.northflank.com/documentation/v1/application/databases-and-persistence/add-a-volume/edit-volume.png",
+          "credit": "Northflank docs"
+        },
+        {
+          "file": "hosting/northflank-cron-job.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "Northflank cron job settings with the schedule @monthly, shown as 12:00 AM on day 1 of the month, a Forbid concurrency policy, a retry limit of 0 and a 600 second time limit.",
+          "caption": "A cron job's schedule, concurrency policy, retries and time limit",
+          "feature": "cron_jobs",
+          "source": "https://northflank.com/docs/v1/application/run/run-an-image-once-or-on-a-schedule",
+          "image": "https://assets.northflank.com/documentation/v1/application/run/run-an-image-once-or-on-a-schedule/cron-job-settings.png",
+          "credit": "Northflank docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Sentry",
+          "source": "https://northflank.com/"
+        },
+        {
+          "name": "Figma",
+          "source": "https://northflank.com/"
+        },
+        {
+          "name": "Upwork",
+          "source": "https://northflank.com/blog/upwork-lifted-runs-production-workloads-inside-their-own-vpc-with-northflank"
+        },
+        {
+          "name": "Weights & Biases",
+          "source": "https://northflank.com/"
+        },
+        {
+          "name": "CoreWeave",
+          "source": "https://northflank.com/"
+        },
+        {
+          "name": "Factorio",
+          "source": "https://northflank.com/"
+        }
+      ],
+      "notes": [
+        "Northflank states no included bandwidth allowance; egress is billed from the first GB on Northflank Cloud, and not billed on your own cloud (BYOC).",
+        "The $2.70 plan gives you 0.1 vCPU and 256 MB of memory; 0.5 vCPU and 1 GB is $12.",
+        "The Sandbox needs a payment method and the pricing page does not say whether production use is allowed."
+      ],
+      "sources": [
+        "https://northflank.com/pricing",
+        "https://www.northflank.com/pricing"
+      ]
+    },
+    {
+      "id": "koyeb",
+      "name": "Koyeb",
+      "website": "https://www.koyeb.com",
+      "domain": "koyeb.com",
+      "pricing_url": "https://www.koyeb.com/pricing",
+      "status": "acquired: by Mistral AI, announced 2026-02-17",
+      "tagline": "Serverless platform for deploying apps and AI workloads",
+      "best_for": "You want to deploy worldwide and accept that its roadmap is uncertain.",
+      "pricing_model": "monthly plan fee that includes compute credit, then per-second usage",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No free compute; free Postgres 5h",
+          "value": null,
+          "source": "https://www.koyeb.com/pricing"
+        },
+        "paid_from": {
+          "text": "$29/mo Pro, incl. $10 compute",
+          "value": 29,
+          "source": "https://www.koyeb.com/pricing"
+        },
+        "bandwidth": {
+          "text": "1 TB/mo",
+          "value": 1000,
+          "source": "https://www.koyeb.com/pricing"
+        },
+        "overage": {
+          "text": "$0.02/GB EU/US, $0.04/GB Asia",
+          "value": 0.02,
+          "source": "https://www.koyeb.com/pricing"
+        },
+        "commercial_free": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "preview_deploys": {
+          "has": false,
+          "from": null,
+          "text": "Not built in; DIY with GitHub Actions",
+          "source": "https://www.koyeb.com/tutorials/deploy-preview-environments-on-koyeb-for-github-pull-requests"
+        },
+        "instant_rollback": {
+          "has": true,
+          "from": "Pro",
+          "text": "Redeploy an earlier deployment",
+          "source": "https://www.koyeb.com/docs/build-and-deploy/deploy-with-git"
+        },
+        "docker_deploys": {
+          "has": true,
+          "from": "Pro",
+          "text": "Every plan; Dockerfile or any registry",
+          "source": "https://www.koyeb.com/pricing"
+        },
+        "websockets": {
+          "has": true,
+          "from": "Pro",
+          "text": "Every plan",
+          "source": "https://www.koyeb.com/pricing"
+        },
+        "background_workers": {
+          "has": true,
+          "from": "Pro",
+          "text": "Every plan; Worker services",
+          "source": "https://www.koyeb.com/docs/reference/services"
+        },
+        "cron_jobs": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; cron inside a container",
+          "source": "https://www.koyeb.com/docs/reference/services"
+        },
+        "autoscaling": {
+          "has": true,
+          "from": "Pro",
+          "text": "Every plan; scale to zero too",
+          "source": "https://www.koyeb.com/pricing"
+        },
+        "persistent_volumes": {
+          "has": true,
+          "from": "Pro",
+          "text": "Preview; 1 to 10 GB, one instance",
+          "source": "https://www.koyeb.com/docs/reference/volumes"
+        },
+        "managed_postgres": {
+          "has": true,
+          "from": "Pro",
+          "text": "Serverless Postgres, billed by second",
+          "source": "https://www.koyeb.com/pricing"
+        },
+        "managed_redis": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; Upstash integration only",
+          "source": "https://www.koyeb.com/docs/reference/storage"
+        },
+        "object_storage": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.koyeb.com/docs/reference/storage"
+        },
+        "multi_region": {
+          "has": true,
+          "from": "Pro",
+          "text": "Every plan; pick several regions",
+          "source": "https://www.koyeb.com/docs/reference/regions"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Pro",
+          "text": "Frankfurt and Paris",
+          "source": "https://www.koyeb.com/docs/reference/regions"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Pro",
+          "text": "Every plan; service mesh",
+          "source": "https://www.koyeb.com/pricing"
+        },
+        "own_cloud": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only (BYOC)",
+          "source": "https://www.koyeb.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "hosting/koyeb-overview.webp",
+          "width": 1600,
+          "height": 1036,
+          "alt": "Koyeb control panel Overview page listing services grouped by app, each a web service in Frankfurt with its public koyeb.app address or an internal address such as rabbitmq.celery.internal:5672, beside an Activity feed of deployments.",
+          "caption": "The control panel's overview: services per app, their region, and internal mesh addresses",
+          "feature": "private_networking",
+          "source": "https://www.koyeb.com/blog/new-dashboard-build-run-and-scale-apps-in-minutes-with-a-simple-and-elegant-interface",
+          "image": "https://www.koyeb.com/static/images/blog/new-dashboard/new-overview-page.png",
+          "credit": "Koyeb blog"
+        },
+        {
+          "file": "hosting/koyeb-autoscaling.webp",
+          "width": 1600,
+          "height": 987,
+          "alt": "Koyeb Configure scaling form with Autoscaling selected, a slider for 1 to 5 instances per region, and targets for requests per second, CPU, memory, concurrent requests (20) and maximum response time (300 ms).",
+          "caption": "Autoscaling between 1 and 5 instances per region on concurrency and response-time targets",
+          "feature": "autoscaling",
+          "source": "https://www.koyeb.com/blog/autoscaling-ga-scale-fast-sleep-well-dont-break-the-bank",
+          "image": "https://www.koyeb.com/static/images/blog/autoscaling-form-p95-and-concurrent-requests.png",
+          "credit": "Koyeb blog"
+        },
+        {
+          "file": "hosting/koyeb-regions.webp",
+          "width": 1600,
+          "height": 927,
+          "alt": "Koyeb Create a new service step choosing a CPU Standard instance size and ticking six regions on a world map: Washington D.C., San Francisco, Frankfurt, Paris, Tokyo and Singapore, each with its latency.",
+          "caption": "One service deployed to six regions at once, Frankfurt and Paris among them",
+          "feature": "multi_region",
+          "source": "https://www.koyeb.com/blog/70-faster-deployments-and-high-performance-private-network",
+          "image": "https://www.koyeb.com/static/images/blog/customer-success-story/beavr/scaling-to-new-locations.png",
+          "credit": "Koyeb blog"
+        },
+        {
+          "file": "hosting/koyeb-postgres.webp",
+          "width": 1600,
+          "height": 768,
+          "alt": "Koyeb database page for pulsedb showing Healthy status, Small instance, 29 MiB used, Washington D.C. region and Postgres v16, with connection strings for psql, Prisma, Django and other frameworks.",
+          "caption": "A managed Postgres database with its connection details",
+          "feature": "managed_postgres",
+          "source": "https://www.koyeb.com/blog/serverless-postgres-ga-production-ready-databases-for-large-scale-and-ai-apps",
+          "image": "https://www.koyeb.com/static/images/blog/serverless-postgres-ga/serverless-postgres-database-koyeb.png",
+          "credit": "Koyeb blog"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Kong",
+          "source": "https://www.koyeb.com/blog/kong-konnect-the-world-seamless-global-and-serverless-deployments-powered-by-koyeb"
+        },
+        {
+          "name": "eToro",
+          "source": "https://www.koyeb.com/blog/etoro-accelerates-deployments-for-real-time-applications-with-koyeb"
+        },
+        {
+          "name": "Strapi",
+          "source": "https://www.koyeb.com/blog/the-infrastructure-behind-strapi-cloud-serverless-high-performance-built-on-koyeb"
+        },
+        {
+          "name": "Neon",
+          "source": "https://www.koyeb.com/blog/app-build-by-neon-spawning-of-ai-generated-apps-at-scale-with-koyeb"
+        },
+        {
+          "name": "Scenario",
+          "source": "https://www.koyeb.com/blog/building-models-10x-faster-why-scenario-chose-koyeb"
+        }
+      ],
+      "notes": [
+        "Koyeb announced on 2026-02-17 that it is joining Mistral AI; the pricing page still shows a banner about it and the service still sells plans.",
+        "The current pricing page lists no free web service, but Koyeb's older pricing FAQ still describes one free instance and a Starter plan; the pricing page was treated as current.",
+        "One news report says the free tier was dropped. Koyeb hasn't confirmed it.",
+        "The pricing page lists $0.02 and $0.04 per GB, while its FAQ cites $0.04/GB for outbound traffic."
+      ],
+      "sources": [
+        "https://www.koyeb.com/pricing",
+        "https://www.koyeb.com/docs/faqs/pricing",
+        "https://www.koyeb.com/blog/koyeb-is-joining-mistral-ai-to-build-the-future-of-ai-infrastructure",
+        "https://techcrunch.com/2026/02/17/mistral-ai-buys-koyeb-in-first-acquisition-to-back-its-cloud-ambitions"
+      ]
+    },
+    {
+      "id": "sevalla",
+      "name": "Sevalla",
+      "website": "https://sevalla.com",
+      "domain": "sevalla.com",
+      "pricing_url": "https://sevalla.com/pricing/",
+      "status": "active",
+      "tagline": "App, database and static site hosting with per-process pricing",
+      "best_for": "You want a price per process and free static sites.",
+      "pricing_model": "per process monthly price plus per-GB bandwidth",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Static sites: 100 GB, 600 build min",
+          "value": 100,
+          "unit": "GB",
+          "source": "https://sevalla.com/pricing/"
+        },
+        "paid_from": {
+          "text": "$5/mo smallest app process",
+          "value": 5,
+          "source": "https://docs.sevalla.com/billing/application-pricing"
+        },
+        "bandwidth": {
+          "text": "None for apps (static: 100 GB)",
+          "value": null,
+          "source": "https://docs.sevalla.com/billing/application-pricing"
+        },
+        "overage": {
+          "text": "$0.05/GB",
+          "value": 0.05,
+          "source": "https://docs.sevalla.com/billing/application-pricing"
+        },
+        "commercial_free": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "preview_deploys": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Preview apps per pull request",
+          "source": "https://docs.sevalla.com/pipelines/preview-apps"
+        },
+        "instant_rollback": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Roll back without rebuilding",
+          "source": "https://docs.sevalla.com/applications/deployments"
+        },
+        "docker_deploys": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Dockerfile or prebuilt image",
+          "source": "https://docs.sevalla.com/applications/docker-images"
+        },
+        "websockets": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "On the web process",
+          "source": "https://docs.sevalla.com/platform/limits"
+        },
+        "background_workers": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Background worker processes",
+          "source": "https://docs.sevalla.com/applications/processes"
+        },
+        "cron_jobs": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Cron job processes, billed per run",
+          "source": "https://docs.sevalla.com/applications/processes"
+        },
+        "autoscaling": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "On CPU or memory targets",
+          "source": "https://docs.sevalla.com/applications/scaling"
+        },
+        "persistent_volumes": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "$0.30 per GB a month, one instance",
+          "source": "https://docs.sevalla.com/applications/disks"
+        },
+        "managed_postgres": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "From $5 a month, daily backups",
+          "source": "https://sevalla.com/pricing/"
+        },
+        "managed_redis": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Redis or Valkey",
+          "source": "https://docs.sevalla.com/databases/overview"
+        },
+        "object_storage": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "$0.02 per GB a month, on Cloudflare R2",
+          "source": "https://docs.sevalla.com/object-storage/overview"
+        },
+        "multi_region": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "A copy per region, Geo load balancer",
+          "source": "https://docs.sevalla.com/guides/multi-region-failover"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Frankfurt, Amsterdam, Madrid, Stockholm",
+          "source": "https://docs.sevalla.com/platform/locations"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Internal hostnames per location",
+          "source": "https://docs.sevalla.com/applications/networking"
+        },
+        "own_cloud": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; runs on Sevalla's OCI",
+          "source": "https://docs.sevalla.com/platform/infrastructure"
+        }
+      },
+      "shots": [
+        {
+          "file": "hosting/sevalla-preview-apps.webp",
+          "width": 1600,
+          "height": 867,
+          "alt": "Sevalla pipeline board with a Preview column holding a running app for PR #42 and two pull requests with Create preview app buttons, then a Staging stage with Promote to Production and a Production stage with two apps.",
+          "caption": "A pipeline with a preview app per pull request, staging and production stages",
+          "feature": "preview_deploys",
+          "source": "https://docs.sevalla.com/pipelines/overview",
+          "image": "https://assets.sevalla.com/screenshots/light/pipeline-board-production-apps.png",
+          "credit": "Sevalla docs"
+        },
+        {
+          "file": "hosting/sevalla-app-overview.webp",
+          "width": 1600,
+          "height": 1011,
+          "alt": "Sevalla application Overview for Storefront: Cloudflare networking on the left, then a Web server process with 2 instances, an Order emails worker, a Nightly sitemap cron job and a Database migrations job, with connected services Orders DB and Public API, in Frankfurt.",
+          "caption": "One app's web process, background worker, cron job and job, with its connected database",
+          "feature": "background_workers",
+          "source": "https://docs.sevalla.com/applications/overview",
+          "image": "https://assets.sevalla.com/screenshots/light/app-overview.png",
+          "credit": "Sevalla docs"
+        },
+        {
+          "file": "hosting/sevalla-cron-history.webp",
+          "width": 1536,
+          "height": 1768,
+          "alt": "Sevalla Run history sheet for the Nightly sitemap cron job: 28 of 30 runs succeeded, 2 failed, usually takes 7 min 50 s, next run Mar 13 03:00, a bar chart of the last 30 runs and a list of runs including one failed with exit code 137.",
+          "caption": "A cron job's run history, with failures and the next scheduled run",
+          "feature": "cron_jobs",
+          "source": "https://docs.sevalla.com/applications/processes",
+          "image": "https://assets.sevalla.com/screenshots/light/app-processes-cron-job-run-history.png",
+          "credit": "Sevalla docs"
+        },
+        {
+          "file": "hosting/sevalla-failover.webp",
+          "width": 1600,
+          "height": 1008,
+          "alt": "Sevalla load balancer Failover history showing health over 24 hours for three destinations, with red marks where Storefront and Docs were taken out of rotation, and a list of events such as Taken out of rotation and Back to full traffic.",
+          "caption": "Failover history for a load balancer spreading one app across regions",
+          "feature": "multi_region",
+          "source": "https://docs.sevalla.com/guides/multi-region-failover",
+          "image": "https://assets.sevalla.com/screenshots/light/load-balancer-failover-history.png",
+          "credit": "Sevalla docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Sevalla's pricing page mentions $20 in credits valid for one month for new users.",
+        "Static-site bandwidth beyond 100 GB is also $0.05/GB, and the allowance is shared across all static sites.",
+        "The $5 H1 process cannot use custom domains for web processes.",
+        "Free static hosting is under a fair use policy that the pricing page does not spell out, including for commercial use."
+      ],
+      "sources": [
+        "https://sevalla.com/pricing/",
+        "https://docs.sevalla.com/billing/application-pricing"
+      ]
+    },
+    {
+      "id": "coolify",
+      "name": "Coolify",
+      "website": "https://coolify.io",
+      "domain": "coolify.io",
+      "pricing_url": "https://coolify.io/pricing/",
+      "status": "active",
+      "tagline": "Open-source self-hosted platform to deploy apps on your servers",
+      "best_for": "You are comfortable running your own servers and want Heroku-style deploys on them.",
+      "pricing_model": "free self-hosted; Cloud is a flat fee per connected server",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/coollabsio/coolify",
+        "license": "Apache-2.0"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "Self-hosted, free, all features",
+          "value": null,
+          "source": "https://coolify.io/pricing/"
+        },
+        "paid_from": {
+          "text": "$5/mo Cloud, plus your own servers",
+          "value": 5,
+          "unit": "without servers",
+          "source": "https://coolify.io/pricing/"
+        },
+        "bandwidth": {
+          "text": "Set by your own server provider",
+          "value": null,
+          "source": "https://coolify.io/pricing/"
+        },
+        "overage": {
+          "text": "Not applicable; your host bills it",
+          "value": null,
+          "source": "https://coolify.io/pricing/"
+        },
+        "commercial_free": {
+          "text": "Yes, Apache-2.0 licence",
+          "value": null,
+          "source": "https://github.com/coollabsio/coolify"
+        }
+      },
+      "features": {
+        "preview_deploys": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free; per pull request",
+          "source": "https://coolify.io/docs/applications/sources/github/preview-deploy"
+        },
+        "instant_rollback": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free; images kept on the server",
+          "source": "https://coolify.io/docs/applications/deployments/rollbacks"
+        },
+        "docker_deploys": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Dockerfile, image or Compose",
+          "source": "https://coolify.io/docs/applications/builds/custom-docker-options"
+        },
+        "websockets": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free; proxied on the app's domain",
+          "source": "https://coolify.io/docs/core/networking/domains"
+        },
+        "background_workers": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free; apps with no exposed port",
+          "source": "https://coolify.io/docs/applications/configuration/general"
+        },
+        "cron_jobs": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free; scheduled tasks",
+          "source": "https://coolify.io/docs/core/automation/scheduled-tasks/overview"
+        },
+        "autoscaling": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; servers added by hand",
+          "source": "https://coolify.io/docs/core/infrastructure/scaling/overview"
+        },
+        "persistent_volumes": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free; volume and bind mounts",
+          "source": "https://coolify.io/docs/core/persistent-storage/storage-mounts/overview"
+        },
+        "managed_postgres": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "One-click, on your server, with backups",
+          "source": "https://coolify.io/docs/databases"
+        },
+        "managed_redis": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Redis, KeyDB or Dragonfly; no backups",
+          "source": "https://coolify.io/docs/databases"
+        },
+        "object_storage": {
+          "has": false,
+          "from": null,
+          "text": "Not built in; MinIO or Garage template",
+          "source": "https://coolify.io/docs/services/all"
+        },
+        "multi_region": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Several servers; your own load balancer",
+          "source": "https://coolify.io/docs/core/infrastructure/scaling/multi-server-deployments"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Wherever your servers are",
+          "source": "https://coolify.io/docs/core/selfhosted-cloud-comparison"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free; Docker networks per server",
+          "source": "https://coolify.io/docs/core/networking-in-coolify"
+        },
+        "own_cloud": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Always; your servers, free or Cloud",
+          "source": "https://coolify.io/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "hosting/coolify-new-resource.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "Coolify v4.4.0 Choose a resource screen listing application sources: Public Git Repository, Private Git Repository with Deploy Key, GitHub App, GitLab App, Dockerfile, Docker Compose and Docker Image, each with a Deploy button.",
+          "caption": "New resource picker: Git, Dockerfile, Docker Compose or a prebuilt image",
+          "feature": "docker_deploys",
+          "source": "https://coolify.io/",
+          "image": "https://coolify.io/images/screenshots/new-resource.webp",
+          "credit": "Coolify website"
+        },
+        {
+          "file": "hosting/coolify-preview-deployments.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "Coolify application Preview Deployments settings with a Preview URL Template of {{pr_id}} on a subdomain, a Load Pull Requests button, and PR #1 running with its own domain and Redeploy, Stop and Delete buttons.",
+          "caption": "Preview deployments: each pull request gets its own domain from a URL template",
+          "feature": "preview_deploys",
+          "source": "https://coolify.io/docs/applications/sources/github/preview-deploy",
+          "image": "https://coolify.io/docs/images/applications/ci-cd/github/preview-deploy/4.webp",
+          "credit": "Coolify docs"
+        },
+        {
+          "file": "hosting/coolify-deployment-logs.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "Coolify Deployment Logs for a Dockerfile application: a deployment history row marked Success, then a live build log ending in Rolling update started, New container started and Rolling update completed, with Rollback in the side menu.",
+          "caption": "Deployment history and the live build log of a rolling update",
+          "feature": null,
+          "source": "https://coolify.io/",
+          "image": "https://coolify.io/images/screenshots/deployment-logs.webp",
+          "credit": "Coolify website"
+        },
+        {
+          "file": "hosting/coolify-postgres.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "Coolify settings page for a running Local PostgreSQL database using the postgres:16-alpine image, with credentials, initialization and runtime fields, and Persistent Storage and Backups in the side menu.",
+          "caption": "A one-click PostgreSQL database, with backups and persistent storage in its menu",
+          "feature": "managed_postgres",
+          "source": "https://coolify.io/",
+          "image": "https://coolify.io/images/screenshots/database.webp",
+          "credit": "Coolify website"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Coolify Cloud costs $5/month for two servers and $3/month per extra server, with 20% off annual billing.",
+        "You supply the servers in every case; Cloud only hosts the Coolify control panel.",
+        "Self-hosted support is community-based."
+      ],
+      "sources": [
+        "https://coolify.io/pricing/",
+        "https://github.com/coollabsio/coolify"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2563 @@
+{
+  "id": "forms",
+  "name": "Forms and surveys",
+  "checked_on": "2026-12-21",
+  "summary": "Build forms and surveys, or collect submissions from forms you coded yourself. Check for logic, payments and file uploads, and what it takes to remove the vendor's branding.",
+  "columns": [
+    {
+      "key": "free_tier",
+      "label": "Free tier"
+    },
+    {
+      "key": "paid_from",
+      "label": "Paid plans from"
+    },
+    {
+      "key": "remove_branding",
+      "label": "Remove branding from"
+    },
+    {
+      "key": "payments",
+      "label": "Take payments"
+    },
+    {
+      "key": "file_uploads",
+      "label": "File uploads on free"
+    }
+  ],
+  "features": [
+    {
+      "key": "conditional_logic",
+      "label": "Conditional logic",
+      "group": "Building forms",
+      "about": "Questions appear, hide or skip ahead based on earlier answers, so each person only sees what applies to them."
+    },
+    {
+      "key": "calculations",
+      "label": "Calculations and scoring",
+      "group": "Building forms",
+      "about": "The form adds up answers as people go, for a quiz score, a price quote or a lead score."
+    },
+    {
+      "key": "e_signatures",
+      "label": "Signature field",
+      "group": "Building forms",
+      "about": "People draw or type a signature inside the form, which is enough for waivers, consent and simple agreements."
+    },
+    {
+      "key": "multilingual",
+      "label": "One form, several languages",
+      "group": "Building forms",
+      "about": "You translate a form once and each respondent picks their language, instead of you copying the form per language."
+    },
+    {
+      "key": "partial_responses",
+      "label": "Partial responses",
+      "group": "Collecting responses",
+      "about": "You see what people typed even when they leave before pressing submit, which shows where a form loses them."
+    },
+    {
+      "key": "spam_protection",
+      "label": "CAPTCHA or spam filtering",
+      "group": "Collecting responses",
+      "about": "A CAPTCHA or an automatic filter keeps bot submissions out of your inbox and your response count."
+    },
+    {
+      "key": "html_form_backend",
+      "label": "Backend for your own HTML form",
+      "group": "Collecting responses",
+      "about": "You keep a form you coded yourself and point it at the service, which stores, emails and forwards each submission."
+    },
+    {
+      "key": "custom_domain",
+      "label": "Custom domain",
+      "group": "Branding and data flow",
+      "about": "Forms open on an address you own, such as forms.yourcompany.com, rather than on the vendor's domain."
+    },
+    {
+      "key": "webhooks",
+      "label": "Webhooks",
+      "group": "Branding and data flow",
+      "about": "Each new response is sent to an address you choose the moment it arrives, so your own systems can act on it."
+    },
+    {
+      "key": "google_sheets",
+      "label": "Google Sheets sync",
+      "group": "Branding and data flow",
+      "about": "New responses land as rows in a spreadsheet without a separate automation tool in between."
+    },
+    {
+      "key": "hipaa",
+      "label": "HIPAA with a BAA",
+      "group": "Compliance and control",
+      "about": "US health data needs a vendor that signs a Business Associate Agreement; without one you can't collect patient details."
+    },
+    {
+      "key": "eu_data_residency",
+      "label": "EU data storage",
+      "group": "Compliance and control",
+      "about": "Responses are stored in Europe, which some EU customers and public bodies require before they will use your forms."
+    },
+    {
+      "key": "saml_sso",
+      "label": "Team SSO (SAML)",
+      "group": "Compliance and control",
+      "about": "Your staff sign in to the form tool through your company's identity provider, and lose access when they leave."
+    },
+    {
+      "key": "self_hosting",
+      "label": "Self-hosting",
+      "group": "Compliance and control",
+      "about": "You run the software on your own servers, so responses never pass through a third party."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "static-site-contact-form",
+      "title": "A contact form on a static site",
+      "question": "Which form services take submissions from a form you coded yourself and keep spam out?",
+      "why": "A static or framework-built site has no server to receive a form. A form backend gives you an address to post to, filters bots, and forwards each message where you work, while the form keeps your own markup and styles.",
+      "needs": [
+        "html_form_backend",
+        "spam_protection",
+        "webhooks"
+      ]
+    },
+    {
+      "id": "lead-capture-funnel-forms",
+      "title": "Lead capture funnels",
+      "question": "Which form builders branch on answers, keep half-finished leads and run on your own domain?",
+      "why": "Ad traffic is expensive, so a funnel asks only the questions that fit each visitor and still keeps the contact details of people who drop off. A form on your own domain looks trustworthy, and webhooks get the lead to sales within seconds.",
+      "needs": [
+        "conditional_logic",
+        "partial_responses",
+        "custom_domain",
+        "webhooks"
+      ]
+    },
+    {
+      "id": "patient-intake-forms",
+      "title": "Patient intake and consent forms",
+      "question": "Which form tools will sign a BAA and collect a signature for health practices?",
+      "why": "Intake forms hold protected health information, so in the US the vendor has to sign a Business Associate Agreement. Consent forms also need a signature, and branching keeps a long medical history form short for most patients.",
+      "needs": [
+        "hipaa",
+        "e_signatures",
+        "conditional_logic"
+      ]
+    },
+    {
+      "id": "quiz-and-price-calculator-forms",
+      "title": "Quizzes and price calculators",
+      "question": "Which form builders can score answers or work out a price as people fill the form in?",
+      "why": "A quiz or quote form is only useful if it shows a result at the end. That takes calculations tied to answers, logic to pick the right ending, and somewhere simple, such as a spreadsheet, to collect the results.",
+      "needs": [
+        "calculations",
+        "conditional_logic",
+        "google_sheets"
+      ]
+    },
+    {
+      "id": "eu-customer-feedback-surveys",
+      "title": "Feedback surveys for EU customers",
+      "question": "Which survey tools store responses in Europe and let each customer answer in their own language?",
+      "why": "European customers and public bodies often ask where their answers are stored before they take part. Surveys sent across several countries also get more replies when each person can answer in their own language.",
+      "needs": [
+        "eu_data_residency",
+        "multilingual",
+        "partial_responses"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "typeform",
+      "name": "Typeform",
+      "website": "https://www.typeform.com",
+      "domain": "typeform.com",
+      "pricing_url": "https://www.typeform.com/pricing",
+      "status": "active",
+      "tagline": "One-question-at-a-time form and survey builder",
+      "best_for": "You want polished forms that ask one question at a time.",
+      "pricing_model": "monthly plan by responses a month",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "10 responses/month",
+          "value": 10,
+          "source": "https://www.typeform.com/pricing"
+        },
+        "paid_from": {
+          "text": "$39/mo ($28 billed yearly), Basic",
+          "value": 39,
+          "source": "https://www.typeform.com/pricing"
+        },
+        "remove_branding": {
+          "text": "$79/mo ($56 billed yearly), Plus",
+          "value": 79,
+          "source": "https://www.typeform.com/pricing"
+        },
+        "payments": {
+          "text": "Paid plans only, via Stripe",
+          "value": true,
+          "source": "https://www.typeform.com/pricing"
+        },
+        "file_uploads": {
+          "text": "No",
+          "value": false,
+          "source": "https://www.typeform.com/pricing"
+        }
+      },
+      "features": {
+        "conditional_logic": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.typeform.com/pricing"
+        },
+        "calculations": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; scores and prices",
+          "source": "https://www.typeform.com/pricing"
+        },
+        "e_signatures": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise and Growth plans",
+          "source": "https://www.typeform.com/pricing"
+        },
+        "multilingual": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $129 a month",
+          "source": "https://www.typeform.com/pricing"
+        },
+        "partial_responses": {
+          "has": true,
+          "from": "Basic",
+          "text": "Basic, $39 a month; not with logic",
+          "source": "https://www.typeform.com/pricing"
+        },
+        "spam_protection": {
+          "has": true,
+          "from": "Plus",
+          "text": "reCAPTCHA from Plus, $79 a month",
+          "source": "https://www.typeform.com/pricing"
+        },
+        "html_form_backend": {
+          "has": false,
+          "from": null,
+          "text": "No; forms are built in Typeform",
+          "source": "https://www.typeform.com/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise; subdomain from Basic",
+          "source": "https://www.typeform.com/pricing"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Basic",
+          "text": "Basic and up; Free not stated",
+          "source": "https://www.typeform.com/pricing"
+        },
+        "google_sheets": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.typeform.com/pricing"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://www.typeform.com/pricing"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise: choose US or EU",
+          "source": "https://www.typeform.com/pricing"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://www.typeform.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.typeform.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "forms/typeform-branching-logic.webp",
+          "width": 1600,
+          "height": 1328,
+          "alt": "Typeform Logic panel for question 2a with a Branching section offering Always go to and Add branching rule",
+          "caption": "Branching rules in the Logic panel decide which question comes next",
+          "feature": "conditional_logic",
+          "source": "https://help.typeform.com/hc/en-us/articles/360029116392-What-is-branching-logic",
+          "image": "https://help.typeform.com/hc/article_attachments/53077637570836",
+          "credit": "Typeform help"
+        },
+        {
+          "file": "forms/typeform-partial-submit-point.webp",
+          "width": 1600,
+          "height": 851,
+          "alt": "Typeform content picker with Partial Submit Point highlighted among the Other block types",
+          "caption": "A Partial Submit Point saves answers given up to that point in the form",
+          "feature": "partial_responses",
+          "source": "https://help.typeform.com/hc/en-us/articles/21102221958676-Collect-partial-responses",
+          "image": "https://help.typeform.com/hc/article_attachments/25304459872916",
+          "credit": "Typeform help"
+        },
+        {
+          "file": "forms/typeform-translations.webp",
+          "width": 1408,
+          "height": 976,
+          "alt": "Typeform Translations dialog with Hungarian added and marked Translation needed",
+          "caption": "Each added language is listed with its translation status",
+          "feature": "multilingual",
+          "source": "https://help.typeform.com/hc/en-us/articles/23541138531732-Create-multi-language-forms",
+          "image": "https://help.typeform.com/hc/article_attachments/31444509442964",
+          "credit": "Typeform help"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "WeTransfer",
+          "source": "https://www.typeform.com/blog/ideas-report-wetransfer"
+        }
+      ],
+      "notes": [
+        "Basic includes 100 responses a month, Plus 1,000, Business 10,000 ($129/mo).",
+        "The plan cards put Basic at $39, or $28 billed yearly. The 'Compare all plans' table on the same page says $29 and $25.",
+        "The free plan's FAQ lists file upload and payment questions among features paid plans unlock.",
+        "Growth Flow ($379/mo) and Talent ($169/mo) plans sit beside the core plans."
+      ],
+      "sources": [
+        "https://www.typeform.com/pricing",
+        "https://www.typeform.com/blog/ideas-report-wetransfer"
+      ]
+    },
+    {
+      "id": "tally",
+      "name": "Tally",
+      "website": "https://tally.so",
+      "domain": "tally.so",
+      "pricing_url": "https://tally.so/pricing",
+      "status": "active",
+      "tagline": "Document-style form builder with most features on the free plan",
+      "best_for": "You want unlimited forms, payments and file uploads on the free plan.",
+      "pricing_model": "flat monthly plan, no per-response pricing",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Unlimited (fair use)",
+          "value": null,
+          "source": "https://tally.so/pricing"
+        },
+        "paid_from": {
+          "text": "$29/mo ($290 billed yearly), Pro",
+          "value": 29,
+          "source": "https://tally.so/pricing"
+        },
+        "remove_branding": {
+          "text": "$29/mo, Pro",
+          "value": 29,
+          "source": "https://tally.so/pricing"
+        },
+        "payments": {
+          "text": "Yes, on free",
+          "value": true,
+          "source": "https://tally.so/pricing"
+        },
+        "file_uploads": {
+          "text": "Yes, 10 MB per file",
+          "value": true,
+          "source": "https://tally.so/pricing"
+        }
+      },
+      "features": {
+        "conditional_logic": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://tally.so/pricing"
+        },
+        "calculations": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://tally.so/pricing"
+        },
+        "e_signatures": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://tally.so/pricing"
+        },
+        "multilingual": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $29 a month",
+          "source": "https://tally.so/pricing"
+        },
+        "partial_responses": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $29 a month",
+          "source": "https://tally.so/pricing"
+        },
+        "spam_protection": {
+          "has": true,
+          "from": "Free",
+          "text": "reCAPTCHA on every plan",
+          "source": "https://tally.so/help/recaptcha"
+        },
+        "html_form_backend": {
+          "has": false,
+          "from": null,
+          "text": "No; forms are built in Tally",
+          "source": "https://tally.so/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $29 a month",
+          "source": "https://tally.so/pricing"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://tally.so/pricing"
+        },
+        "google_sheets": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://tally.so/pricing"
+        },
+        "hipaa": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://tally.so/help/tally-a-free-formstack-alternative"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; hosted in the EU",
+          "source": "https://tally.so/pricing"
+        },
+        "saml_sso": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://tally.so/help/tally-a-free-formstack-alternative"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://tally.so/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "forms/tally-calculated-total.webp",
+          "width": 1600,
+          "height": 1100,
+          "alt": "Tally editor with the text The final price is $ @price and a menu offering the calculated field Price",
+          "caption": "A calculated price is dropped into the form text with an @ mention",
+          "feature": "calculations",
+          "source": "https://tally.so/help/form-calculator",
+          "image": "https://app.notion.com/image/attachment%3Aa452b678-da11-45fd-9776-5245f6797dcb%3ACleanShot_2026-06-03_at_16.48.032x.png?table=block&id=3758a570-dd6a-80df-9b27-d7c733ccf337&cache=v2",
+          "credit": "Tally help"
+        },
+        {
+          "file": "forms/tally-signature.webp",
+          "width": 1258,
+          "height": 861,
+          "alt": "Tally submissions table with a Signature column showing three drawn signatures",
+          "caption": "Drawn signatures arrive as a column in the submissions table",
+          "feature": "e_signatures",
+          "source": "https://tally.so/help/electronic-signatures",
+          "image": "https://app.notion.com/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2Fc7def46e-5b1b-431a-b65a-93222e53bf0d%2F83a1ddfd-705f-460d-ad48-99f6208c468e%2FSignature-3.png?table=block&id=0e6dda67-b6d2-4fcd-9149-f9247773d191&cache=v2",
+          "credit": "Tally help"
+        },
+        {
+          "file": "forms/tally-partial.webp",
+          "width": 1258,
+          "height": 862,
+          "alt": "Tally submissions view on the Partial tab, listing one unfinished lead with only a first name filled in",
+          "caption": "The Partial tab lists people who left before submitting",
+          "feature": "partial_responses",
+          "source": "https://tally.so/help/partial-submissions",
+          "image": "https://app.notion.com/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2Fc7def46e-5b1b-431a-b65a-93222e53bf0d%2Fa54a28f7-49a0-484f-a0d9-9c1bfadbcb31%2FPartial-4.png?table=block&id=43bf2a7c-9667-4b8e-939d-07b5749c13a6&cache=v2",
+          "credit": "Tally help"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Notion",
+          "source": "https://tally.so/"
+        },
+        {
+          "name": "Pret A Manger",
+          "source": "https://tally.so/"
+        },
+        {
+          "name": "Granola",
+          "source": "https://tally.so/"
+        },
+        {
+          "name": "Ghost",
+          "source": "https://tally.so/"
+        },
+        {
+          "name": "Make",
+          "source": "https://tally.so/customers"
+        },
+        {
+          "name": "Brevo",
+          "source": "https://tally.so/"
+        }
+      ],
+      "notes": [
+        "The plan cards show yearly rates: $24 a month for Pro and $74 for Business. Paid monthly, they're $29 and $89.",
+        "Free submissions are unlimited within Tally's fair usage guidelines, which the pricing page doesn't define.",
+        "Pro removes the 10 MB per-file upload limit."
+      ],
+      "sources": [
+        "https://tally.so/pricing"
+      ]
+    },
+    {
+      "id": "fillout",
+      "name": "Fillout",
+      "website": "https://www.fillout.com",
+      "domain": "fillout.com",
+      "pricing_url": "https://www.fillout.com/pricing",
+      "status": "active",
+      "tagline": "Form builder with a large free response allowance and app integrations",
+      "best_for": "You need 1,000 free responses a month, with payments and uploads included.",
+      "pricing_model": "monthly plan by responses a month, unlimited seats",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "1,000 responses/month",
+          "value": 1000,
+          "source": "https://www.fillout.com/pricing"
+        },
+        "paid_from": {
+          "text": "$19/mo ($15 billed yearly), Starter",
+          "value": 19,
+          "source": "https://www.fillout.com/pricing"
+        },
+        "remove_branding": {
+          "text": "$49/mo ($40 billed yearly), Pro",
+          "value": 49,
+          "source": "https://www.fillout.com/pricing"
+        },
+        "payments": {
+          "text": "Yes, on free",
+          "value": true,
+          "source": "https://www.fillout.com/pricing"
+        },
+        "file_uploads": {
+          "text": "Yes, 20 MB max file",
+          "value": true,
+          "source": "https://www.fillout.com/pricing"
+        }
+      },
+      "features": {
+        "conditional_logic": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.fillout.com/pricing"
+        },
+        "calculations": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.fillout.com/pricing"
+        },
+        "e_signatures": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter, $19 a month",
+          "source": "https://www.fillout.com/pricing"
+        },
+        "multilingual": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $89 a month",
+          "source": "https://fillout.com/help/make-a-form-in-any-language"
+        },
+        "partial_responses": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $89 a month",
+          "source": "https://fillout.com/help/partial-submissions"
+        },
+        "spam_protection": {
+          "has": true,
+          "from": "Starter",
+          "text": "CAPTCHA from Starter, $19 a month",
+          "source": "https://www.fillout.com/pricing"
+        },
+        "html_form_backend": {
+          "has": false,
+          "from": null,
+          "text": "No; forms are built in Fillout",
+          "source": "https://www.fillout.com/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $89 a month",
+          "source": "https://www.fillout.com/pricing"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.fillout.com/pricing"
+        },
+        "google_sheets": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.fillout.com/pricing"
+        },
+        "hipaa": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": "https://fillout.com/help/security-and-legal"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Team",
+          "text": "Team plan, $300 a month",
+          "source": "https://fillout.com/help/deployment-region"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://fillout.com/help/saml-sso"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.fillout.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "forms/fillout-translations.webp",
+          "width": 1600,
+          "height": 376,
+          "alt": "Fillout language settings with Enable translations on and English and Japanese listed as up to date",
+          "caption": "Translations let respondents pick English or Japanese for the same form",
+          "feature": "multilingual",
+          "source": "https://fillout.com/help/make-a-form-in-any-language",
+          "image": "https://mintcdn.com/fillout-005a867b/QR4ZyiMBBt2h77-P/images/form-translations-enabled.png",
+          "credit": "Fillout help"
+        },
+        {
+          "file": "forms/fillout-calculation-preview.webp",
+          "width": 1208,
+          "height": 679,
+          "alt": "A Fillout coffee order form with Large and 2 chosen, showing Your total: $8 above the Submit button",
+          "caption": "A calculation shows the order total as the respondent fills the form in",
+          "feature": "calculations",
+          "source": "https://fillout.com/help/calculations",
+          "image": "https://mintcdn.com/fillout-005a867b/QfUrsiwoNdn2nEDT/images/calculations-preview-total.png",
+          "credit": "Fillout help"
+        },
+        {
+          "file": "forms/fillout-webhook.webp",
+          "width": 1600,
+          "height": 587,
+          "alt": "Fillout webhook setup in Simple mode with a webhook URL field and a Test button",
+          "caption": "Each response can be posted to a webhook URL, with a test button",
+          "feature": "webhooks",
+          "source": "https://fillout.com/help/webhook",
+          "image": "https://mintcdn.com/fillout-005a867b/OITdhMnwpgc7Rzuu/images/webhook-simple-setup.png",
+          "credit": "Fillout help"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Domino's",
+          "source": "https://www.fillout.com/"
+        },
+        {
+          "name": "Bombas",
+          "source": "https://www.fillout.com/"
+        },
+        {
+          "name": "Fairfax County",
+          "source": "https://www.fillout.com/"
+        }
+      ],
+      "notes": [
+        "The page shows yearly billing: $180, $480 or $900 a year. Paid monthly, a year comes to $228, $588 or $1,068.",
+        "Starter keeps 'light branding'; Pro is the first plan with no Fillout branding.",
+        "Business ($75/mo yearly) has unlimited responses."
+      ],
+      "sources": [
+        "https://www.fillout.com/pricing"
+      ]
+    },
+    {
+      "id": "jotform",
+      "name": "Jotform",
+      "website": "https://www.jotform.com",
+      "domain": "jotform.com",
+      "pricing_url": "https://www.jotform.com/pricing/",
+      "status": "active",
+      "tagline": "Long-running form builder with templates, payments and PDF tools",
+      "best_for": "You need many payment gateways and templates, and can live with tight free limits.",
+      "pricing_model": "monthly plan by submissions, storage and payment submissions",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "100 submissions/month",
+          "value": 100,
+          "source": "https://www.jotform.com/pricing/"
+        },
+        "paid_from": {
+          "text": "$39/mo ($34 billed yearly), Bronze",
+          "value": 39,
+          "source": "https://www.jotform.com/pricing/"
+        },
+        "remove_branding": {
+          "text": "$39/mo, Bronze",
+          "value": 39,
+          "source": "https://www.jotform.com/pricing/"
+        },
+        "payments": {
+          "text": "Yes, 10 payments/month on free",
+          "value": true,
+          "source": "https://www.jotform.com/pricing/"
+        },
+        "file_uploads": {
+          "text": "Yes, 100 MB storage",
+          "value": true,
+          "source": "https://www.jotform.com/pricing/"
+        }
+      },
+      "features": {
+        "conditional_logic": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.jotform.com/features/conditional-logic/"
+        },
+        "calculations": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; calculation widget",
+          "source": "https://www.jotform.com/help/259-how-to-perform-form-calculation-using-a-widget/"
+        },
+        "e_signatures": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 10 signed docs free",
+          "source": "https://www.jotform.com/pricing/"
+        },
+        "multilingual": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.jotform.com/features/translate-forms/"
+        },
+        "partial_responses": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": "https://www.jotform.com/features/save-and-continue/"
+        },
+        "spam_protection": {
+          "has": true,
+          "from": "Free",
+          "text": "reCAPTCHA on every plan",
+          "source": "https://www.jotform.com/features/enable-google-recaptcha/"
+        },
+        "html_form_backend": {
+          "has": true,
+          "from": "Free",
+          "text": "Form Backend, free Starter plan",
+          "source": "https://www.jotform.com/agents/form-backend/"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://www.jotform.com/pricing/"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.jotform.com/help/245-how-to-setup-a-webhook-with-jotform/"
+        },
+        "google_sheets": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.jotform.com/help/228-how-to-get-form-submissions-into-google-sheets/"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Gold",
+          "text": "Gold, $129 a month",
+          "source": "https://www.jotform.com/pricing/"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "Any plan; servers in Frankfurt",
+          "source": "https://www.jotform.com/gdpr-compliance/"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://www.jotform.com/pricing/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.jotform.com/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "forms/jotform-conditions.webp",
+          "width": 1366,
+          "height": 768,
+          "alt": "Jotform form settings on the Conditions tab listing Show/Hide Field, Update/Calculate Field, Skip To/Hide a Page and other condition types",
+          "caption": "Conditions show or hide fields, skip pages, calculate values and route emails",
+          "feature": "conditional_logic",
+          "source": "https://www.jotform.com/help/57-smart-forms-using-conditional-logic/",
+          "image": "https://www.jotform.com/blog/wp-content/uploads/2010/09/form-builder-conditions-min-1.png",
+          "credit": "Jotform help"
+        },
+        {
+          "file": "forms/jotform-calculation-widget.webp",
+          "width": 1440,
+          "height": 810,
+          "alt": "Jotform cake order form beside the Form Calculation Widget, with the Quantity field added to a formula keypad",
+          "caption": "The Form Calculation Widget builds a formula from other fields",
+          "feature": "calculations",
+          "source": "https://www.jotform.com/help/259-how-to-perform-form-calculation-using-a-widget/",
+          "image": "https://www.jotform.com/blog/wp-content/uploads/2014/01/jotform-how-to-perform-calculations-using-a-widget-adding-and-setting-up-the-form-calculation-widget-form-field-in-calculation.png",
+          "credit": "Jotform help"
+        },
+        {
+          "file": "forms/jotform-webhook.webp",
+          "width": 1440,
+          "height": 810,
+          "alt": "Jotform Webhooks integration screen with a webhook URL entered and a Complete Integration button",
+          "caption": "A webhook URL in form settings receives each submission",
+          "feature": "webhooks",
+          "source": "https://www.jotform.com/help/245-how-to-setup-a-webhook-with-jotform/",
+          "image": "https://www.jotform.com/blog/wp-content/uploads/2013/09/jotform-how-to-send-submissions-data-via-a-webhook-form-settings-webhook-integration-window.png",
+          "credit": "Jotform help"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Red Bull",
+          "source": "https://www.jotform.com/enterprise/"
+        },
+        {
+          "name": "Ford",
+          "source": "https://www.jotform.com/enterprise/"
+        },
+        {
+          "name": "Netflix",
+          "source": "https://www.jotform.com/enterprise/"
+        },
+        {
+          "name": "Armani",
+          "source": "https://www.jotform.com/enterprise/"
+        },
+        {
+          "name": "Sydney Opera House",
+          "source": "https://www.jotform.com/enterprise/"
+        },
+        {
+          "name": "Financial Times",
+          "source": "https://www.jotform.com/enterprise/"
+        }
+      ],
+      "notes": [
+        "Bronze includes 1,000 submissions and 100 payment submissions a month; Silver ($49) 2,500; Gold ($129) 10,000.",
+        "The free Starter plan shows 'Jotform branding included'."
+      ],
+      "sources": [
+        "https://www.jotform.com/pricing/"
+      ]
+    },
+    {
+      "id": "google-forms",
+      "name": "Google Forms",
+      "website": "https://www.google.com/forms/about/",
+      "domain": "google.com",
+      "pricing_url": "https://www.google.com/intx/en/forms/about/",
+      "status": "active",
+      "tagline": "Free form and quiz builder that saves responses to Google Sheets",
+      "best_for": "You have a Google account and need a simple form for your team or the public.",
+      "pricing_model": "free with a Google account; part of Google Workspace per user",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Free, no published response cap",
+          "value": null,
+          "source": "https://www.google.com/intx/en/forms/about/"
+        },
+        "paid_from": {
+          "text": "$8.40/user/mo ($7 yearly), Workspace",
+          "value": 8.4,
+          "unit": "user",
+          "source": "https://knowledge.workspace.google.com/admin/billing/ai-features-and-pricing-updates-for-google-workspace-business-editions"
+        },
+        "remove_branding": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "payments": {
+          "text": "No payment question type",
+          "value": false,
+          "source": "https://support.google.com/docs/answer/7322334?hl=en"
+        },
+        "file_uploads": {
+          "text": "Yes, respondents must sign in",
+          "value": true,
+          "source": "https://support.google.com/docs/answer/7322334?hl=en"
+        }
+      },
+      "features": {
+        "conditional_logic": {
+          "has": true,
+          "from": "Free",
+          "text": "Go to section based on answer",
+          "source": "https://support.google.com/docs/answer/141062"
+        },
+        "calculations": {
+          "has": true,
+          "from": "Free",
+          "text": "Quiz points only, no formulas",
+          "source": "https://support.google.com/docs/answer/7032287"
+        },
+        "e_signatures": {
+          "has": false,
+          "from": null,
+          "text": "No signature question",
+          "source": "https://support.google.com/docs/answer/7322334"
+        },
+        "multilingual": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "partial_responses": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "spam_protection": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "html_form_backend": {
+          "has": false,
+          "from": null,
+          "text": "No",
+          "source": "https://support.google.com/docs/answer/7322334"
+        },
+        "custom_domain": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Forms API watches via Pub/Sub",
+          "source": "https://developers.google.com/workspace/forms/api/guides/push-notifications"
+        },
+        "google_sheets": {
+          "has": true,
+          "from": "Free",
+          "text": "Built in",
+          "source": "https://support.google.com/docs/answer/7322334"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Workspace",
+          "text": "Workspace, under Google's BAA",
+          "source": "https://docs.cloud.google.com/docs/security/compliance/hipaa"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Business Standard",
+          "text": "Workspace Business Standard and up",
+          "source": "https://knowledge.workspace.google.com/admin/compliance/data-covered-by-data-regions"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Workspace",
+          "text": "Through Workspace with your own IdP",
+          "source": "https://knowledge.workspace.google.com/admin/apps/about-sso"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://support.google.com/docs/answer/7322334"
+        }
+      },
+      "shots": [
+        {
+          "file": "forms/google-forms-section-logic.webp",
+          "width": 1153,
+          "height": 600,
+          "alt": "Google Forms multiple choice question Rate your experience with us, with a menu offering Continue to next section, Go to section 1 and Submit Form",
+          "caption": "Each answer can send the respondent to a section or straight to submit",
+          "feature": "conditional_logic",
+          "source": "https://www.google.com/forms/about/",
+          "image": "https://lh3.googleusercontent.com/GlxsdZl5sG87aDJcbFaGC_wAvtIKgHs85OURF8V8FyUWx_sQ44MfVmVrlGHWsXvYuOHgKvd6YrqAMgIZd8hxPmZaLmTmiMRTDcT7oA=e365-pa-nu-rw-w1368",
+          "credit": "Google Forms"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "RSPCA",
+          "source": "https://www.google.com/forms/about/"
+        }
+      ],
+      "notes": [
+        "Forms has no paid plan of its own; the paid figure is Google Workspace Business Starter.",
+        "Google does not publish a way to remove Google Forms branding.",
+        "Uploaded files go to the owner's Google Drive; responders must sign in to a Google Account to answer a file upload question."
+      ],
+      "sources": [
+        "https://www.google.com/intx/en/forms/about/",
+        "https://support.google.com/docs/answer/7322334?hl=en",
+        "https://workspace.google.com/products/forms/",
+        "https://knowledge.workspace.google.com/admin/billing/ai-features-and-pricing-updates-for-google-workspace-business-editions"
+      ]
+    },
+    {
+      "id": "formbricks",
+      "name": "Formbricks",
+      "website": "https://formbricks.com",
+      "domain": "formbricks.com",
+      "pricing_url": "https://formbricks.com/pricing?type=cloud",
+      "status": "active",
+      "tagline": "Open-source survey platform for in-app, website and link surveys",
+      "best_for": "You want in-product surveys you can self-host under an open-source licence.",
+      "pricing_model": "cloud plan by responses a month; self-hosted licences quoted",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/formbricks/formbricks",
+        "license": "AGPL-3.0 (enterprise code under a separate licence)"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "100 responses/month (cloud)",
+          "value": 100,
+          "source": "https://formbricks.com/pricing?type=cloud"
+        },
+        "paid_from": {
+          "text": "$79/mo ($59 billed yearly), Pro",
+          "value": 79,
+          "source": "https://formbricks.com/pricing?type=cloud"
+        },
+        "remove_branding": {
+          "text": "$79/mo, Pro",
+          "value": 79,
+          "source": "https://formbricks.com/pricing?type=cloud"
+        },
+        "payments": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "file_uploads": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "conditional_logic": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://formbricks.com/pricing?type=cloud"
+        },
+        "calculations": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; variables and expressions",
+          "source": "https://formbricks.com/docs/surveys/general-features/set-value"
+        },
+        "e_signatures": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://formbricks.com/docs/surveys/question-type/signature"
+        },
+        "multilingual": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; AI translation on Pro",
+          "source": "https://formbricks.com/pricing?type=cloud"
+        },
+        "partial_responses": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://formbricks.com/docs/self-hosting/advanced/license"
+        },
+        "spam_protection": {
+          "has": true,
+          "from": "Pro",
+          "text": "Cloud Pro $79; free Lite key self-hosted",
+          "source": "https://formbricks.com/docs/surveys/general-features/spam-protection"
+        },
+        "html_form_backend": {
+          "has": false,
+          "from": null,
+          "text": "No; surveys are built in Formbricks",
+          "source": "https://formbricks.com/pricing?type=cloud"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "When self-hosted on your domain",
+          "source": "https://formbricks.com/docs/self-hosting/configuration/domain-configuration"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://formbricks.com/docs/self-hosting/advanced/license"
+        },
+        "google_sheets": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://formbricks.com/docs/platform/features/integrations/google-sheets"
+        },
+        "hipaa": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "EU Cloud, hosted in Frankfurt",
+          "source": "https://formbricks.com/pricing?type=cloud"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "By contract; OIDC with a Pro key",
+          "source": "https://formbricks.com/docs/self-hosting/advanced/license"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free under AGPLv3",
+          "source": "https://formbricks.com/docs/self-hosting/advanced/license"
+        }
+      },
+      "shots": [
+        {
+          "file": "forms/formbricks-logic-rule.webp",
+          "width": 1600,
+          "height": 303,
+          "alt": "A Formbricks logic rule: if fee_clarity is 2 or less and fee_surprise equals Yes, jump to the Callback block",
+          "caption": "A logic rule combines two answers to send unhappy respondents to a callback block",
+          "feature": "conditional_logic",
+          "source": "https://formbricks.com/docs/surveys/general-features/conditional-logic",
+          "image": "https://mintcdn.com/formbricks/zBoX1TaNg8EWd53N/images/surveys/general-features/conditional-logic/logic-rule.webp",
+          "credit": "Formbricks docs"
+        },
+        {
+          "file": "forms/formbricks-translations.webp",
+          "width": 1600,
+          "height": 1417,
+          "alt": "Formbricks Manage translations dialog with English labels beside French translations and a Translate with AI button",
+          "caption": "Each survey text gets a translation, typed in or filled by AI",
+          "feature": "multilingual",
+          "source": "https://formbricks.com/docs/surveys/general-features/multi-language-surveys",
+          "image": "https://mintcdn.com/formbricks/Koemloh9DXbbDxed/images/surveys/general-features/multi-language-surveys/manage-translations.webp",
+          "credit": "Formbricks docs"
+        },
+        {
+          "file": "forms/formbricks-language-switch.webp",
+          "width": 1340,
+          "height": 820,
+          "alt": "A running Formbricks survey with a language menu open, offering American English, German and Arabic",
+          "caption": "Respondents switch the survey language from a menu in the corner",
+          "feature": "multilingual",
+          "source": "https://formbricks.com/docs/surveys/general-features/multi-language-surveys",
+          "image": "https://mintcdn.com/formbricks/Koemloh9DXbbDxed/images/surveys/general-features/multi-language-surveys/language-switch.webp",
+          "credit": "Formbricks docs"
+        },
+        {
+          "file": "forms/formbricks-partial-submissions.webp",
+          "width": 1344,
+          "height": 396,
+          "alt": "Formbricks survey summary showing impressions, starts, responses, drop-offs and drop-offs per question",
+          "caption": "Drop-offs per question show where partial respondents stopped",
+          "feature": "partial_responses",
+          "source": "https://formbricks.com/docs/surveys/general-features/partial-submissions",
+          "image": "https://mintcdn.com/formbricks/fuXjoDPfwirx9kHD/images/surveys/general-features/partial-submissions/step-one.webp",
+          "credit": "Formbricks docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "DigitalService",
+          "source": "https://formbricks.com/customers"
+        },
+        {
+          "name": "WeRoad",
+          "source": "https://formbricks.com/customers"
+        },
+        {
+          "name": "Themeisle",
+          "source": "https://formbricks.com/customers"
+        }
+      ],
+      "notes": [
+        "Self-hosting the AGPLv3 Community edition is free with unlimited surveys, responses and members; a free Lite licence adds two-factor login, spam protection and 1 GB uploads.",
+        "Hiding branding when self-hosting needs the paid Pro licence; the licence docs say its price is on formbricks.com, but the pricing page shows none. The larger Experience Suite is quoted by sales, and a managed version is marked coming soon.",
+        "Hobby, the old Pro and Scale cloud plans remain only for existing customers.",
+        "Neither payment collection nor free-plan file uploads are mentioned on the cloud pricing page."
+      ],
+      "sources": [
+        "https://formbricks.com/pricing?type=cloud",
+        "https://formbricks.com/pricing",
+        "https://formbricks.com/docs/self-hosting/advanced/license",
+        "https://github.com/formbricks/formbricks"
+      ]
+    },
+    {
+      "id": "youform",
+      "name": "Youform",
+      "website": "https://youform.com",
+      "domain": "youform.com",
+      "pricing_url": "https://youform.com/pricing",
+      "status": "active",
+      "tagline": "Typeform-style form builder with unlimited free responses",
+      "best_for": "You want conversational forms for free, with a low price to remove the branding.",
+      "pricing_model": "flat monthly plan",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Unlimited text responses",
+          "value": null,
+          "source": "https://youform.com/pricing"
+        },
+        "paid_from": {
+          "text": "$29/mo ($20 billed yearly), Pro",
+          "value": 29,
+          "source": "https://youform.com/pricing"
+        },
+        "remove_branding": {
+          "text": "$29/mo, Pro",
+          "value": 29,
+          "source": "https://youform.com/pricing"
+        },
+        "payments": {
+          "text": "Pro and up, via Stripe",
+          "value": true,
+          "source": "https://youform.com/pricing"
+        },
+        "file_uploads": {
+          "text": "Yes, 10 MB per file",
+          "value": true,
+          "source": "https://youform.com/pricing"
+        }
+      },
+      "features": {
+        "conditional_logic": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://youform.com/pricing"
+        },
+        "calculations": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://youform.com/pricing"
+        },
+        "e_signatures": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://youform.com/pricing"
+        },
+        "multilingual": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $29 a month",
+          "source": "https://help.youform.com/how-to-add-multiple-languages-in-youform-2ur8l"
+        },
+        "partial_responses": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $29 a month",
+          "source": "https://youform.com/pricing"
+        },
+        "spam_protection": {
+          "has": true,
+          "from": null,
+          "text": "reCAPTCHA; plan not stated",
+          "source": "https://help.youform.com/add-captcha-in-youform-67o52"
+        },
+        "html_form_backend": {
+          "has": false,
+          "from": null,
+          "text": "No; forms are built in Youform",
+          "source": "https://youform.com/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $29 a month",
+          "source": "https://youform.com/pricing"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://youform.com/pricing"
+        },
+        "google_sheets": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://youform.com/pricing"
+        },
+        "hipaa": {
+          "has": false,
+          "from": null,
+          "text": "Not HIPAA compliant yet",
+          "source": "https://help.youform.com/is-youform-hipaa-compliant-58n5f"
+        },
+        "eu_data_residency": {
+          "has": false,
+          "from": null,
+          "text": "Hosted in Ireland, no EU-only promise",
+          "source": "https://help.youform.com/gdpr-3pfig"
+        },
+        "saml_sso": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://youform.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "forms/youform-logic-score.webp",
+          "width": 1600,
+          "height": 1188,
+          "alt": "Youform Add Logic panel: if Which do you prefer? is Option 1, then add 1 to @score",
+          "caption": "A logic rule adds a point to a score variable when an answer matches",
+          "feature": "calculations",
+          "source": "https://help.youform.com/adding-logic-to-forms-r567b",
+          "image": "https://files.ferndesk.com/orgs/org_01KWTRHW8Y10ARVETH5K8Y3ZZ9/asset_01M7TWDNFNH5V55PW06J4PGKVD/file-01kymer5ms239tj2rjp8e9k06v.png",
+          "credit": "Youform help"
+        },
+        {
+          "file": "forms/youform-signature-block.webp",
+          "width": 1600,
+          "height": 1417,
+          "alt": "Youform Choose your block dialog with the Signature block selected and a drawn signature in its preview",
+          "caption": "The Signature block asks respondents to sign inside the form",
+          "feature": "e_signatures",
+          "source": "https://help.youform.com/how-to-create-a-signature-form-8h2qa",
+          "image": "https://files.ferndesk.com/orgs/org_01KWTRHW8Y10ARVETH5K8Y3ZZ9/asset_01M7TWDNFP27V312V3SMZH1K0H/file-01kymerac2fmhrz1cmb8qj0tja.png",
+          "credit": "Youform help"
+        },
+        {
+          "file": "forms/youform-languages.webp",
+          "width": 931,
+          "height": 415,
+          "alt": "Youform Add multiple languages settings marked PRO, with English as default and Spanish and Dutch needing translation",
+          "caption": "Extra languages are added in settings, translated by AI or by hand",
+          "feature": "multilingual",
+          "source": "https://help.youform.com/how-to-add-multiple-languages-in-youform-2ur8l",
+          "image": "https://files.ferndesk.com/orgs/org_01KWTRHW8Y10ARVETH5K8Y3ZZ9/asset_01M7TWDNG0C7KR2HTDT3K1KZEE/file-01kyrzcqd35fk6wp10tckgzts8.png",
+          "credit": "Youform help"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Amazon",
+          "source": "https://youform.com/"
+        },
+        {
+          "name": "ByteDance",
+          "source": "https://youform.com/"
+        },
+        {
+          "name": "Razorpay",
+          "source": "https://youform.com/"
+        },
+        {
+          "name": "Honeybadger",
+          "source": "https://youform.com/"
+        }
+      ],
+      "notes": [
+        "Video and audio responses on free are capped at 25 a month per organisation.",
+        "Business is $89/mo ($60 billed yearly)."
+      ],
+      "sources": [
+        "https://youform.com/pricing"
+      ]
+    },
+    {
+      "id": "paperform",
+      "name": "Paperform",
+      "website": "https://paperform.com",
+      "domain": "paperform.com",
+      "pricing_url": "https://paperform.com/pricing/",
+      "status": "active",
+      "tagline": "Form builder with payments, bookings and price calculations",
+      "best_for": "You sell a service or product directly through the form.",
+      "pricing_model": "monthly plan by features; submissions unlimited on paid plans",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "30 submissions/month",
+          "value": 30,
+          "source": "https://paperform.com/pricing/"
+        },
+        "paid_from": {
+          "text": "$59/mo ($49 billed yearly), Pro",
+          "value": 59,
+          "source": "https://paperform.com/pricing/"
+        },
+        "remove_branding": {
+          "text": "$59/mo, Pro",
+          "value": 59,
+          "source": "https://paperform.com/pricing/"
+        },
+        "payments": {
+          "text": "Yes, on free",
+          "value": true,
+          "source": "https://paperform.com/pricing/"
+        },
+        "file_uploads": {
+          "text": "Yes, 100 MB storage",
+          "value": true,
+          "source": "https://paperform.com/pricing/"
+        }
+      },
+      "features": {
+        "conditional_logic": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://paperform.com/pricing/"
+        },
+        "calculations": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $59 a month",
+          "source": "https://paperform.com/pricing/"
+        },
+        "e_signatures": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 3 Papersign docs free",
+          "source": "https://paperform.com/pricing/"
+        },
+        "multilingual": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": "https://paperform.com/pricing/"
+        },
+        "partial_responses": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $59 a month",
+          "source": "https://paperform.com/pricing/"
+        },
+        "spam_protection": {
+          "has": true,
+          "from": "Free",
+          "text": "reCAPTCHA on every plan",
+          "source": "https://paperform.com/pricing/"
+        },
+        "html_form_backend": {
+          "has": false,
+          "from": null,
+          "text": "No; forms are built in Paperform",
+          "source": "https://paperform.com/pricing/"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro plus a $20 a month add-on",
+          "source": "https://paperform.com/pricing/"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $59 a month",
+          "source": "https://paperform.com/pricing/"
+        },
+        "google_sheets": {
+          "has": true,
+          "from": "Free",
+          "text": "Direct integration; plan not named",
+          "source": "https://paperform.com/integrations/google-sheets/"
+        },
+        "hipaa": {
+          "has": false,
+          "from": null,
+          "text": "Not yet; planned for 2027",
+          "source": "https://paperform.com/pricing/"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://paperform.com/pricing/"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $149 a month",
+          "source": "https://paperform.com/pricing/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://paperform.com/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "forms/paperform-visibility-logic.webp",
+          "width": 1340,
+          "height": 1340,
+          "alt": "Paperform question visibility logic switched on, with two conditions joined by And: Favourite fast food is Pizza and Pineapple on pizza is a chosen answer",
+          "caption": "A question shows only when both conditions are met",
+          "feature": "conditional_logic",
+          "source": "https://paperform.com/conditional-logic-forms/",
+          "image": "https://paperform.com/media/img/survey-conditionallogic-2x.png",
+          "credit": "Paperform"
+        },
+        {
+          "file": "forms/paperform-order-total.webp",
+          "width": 1340,
+          "height": 1340,
+          "alt": "Paperform order form with delivery options priced $10, $15 and $20, an additional $15 fee and a Confirm Order button for $25",
+          "caption": "The order total updates from the delivery choice and a location-based fee",
+          "feature": "calculations",
+          "source": "https://paperform.com/calculator-forms/",
+          "image": "https://paperform.com/media/img/orderform-shipping-2x.png",
+          "credit": "Paperform"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Accor",
+          "source": "https://paperform.co/"
+        },
+        {
+          "name": "AXA",
+          "source": "https://paperform.co/"
+        },
+        {
+          "name": "Danone",
+          "source": "https://paperform.co/"
+        },
+        {
+          "name": "Deloitte",
+          "source": "https://paperform.co/"
+        },
+        {
+          "name": "Michelin",
+          "source": "https://paperform.co/"
+        },
+        {
+          "name": "UNESCO",
+          "source": "https://paperform.co/"
+        }
+      ],
+      "notes": [
+        "paperform.co now redirects to paperform.com.",
+        "Free takes payments via Stripe, Square, Braintree and PayPal; product sales and subscriptions need Pro.",
+        "Paid plans have 'unlimited' submissions under a fair use policy.",
+        "New accounts start on a 7-day Pro trial."
+      ],
+      "sources": [
+        "https://paperform.com/pricing/"
+      ]
+    },
+    {
+      "id": "heyflow",
+      "name": "Heyflow",
+      "website": "https://heyflow.com",
+      "domain": "heyflow.com",
+      "pricing_url": "https://heyflow.com/pricing",
+      "status": "active",
+      "tagline": "Multi-step lead generation funnels and quiz forms, priced in euros",
+      "best_for": "You run paid ads and want lead funnels with conversion tools built in.",
+      "pricing_model": "monthly plan by responses and funnels, priced in EUR",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "None; 14-day trial",
+          "value": 0,
+          "source": "https://heyflow.com/pricing"
+        },
+        "paid_from": {
+          "text": "EUR 19/mo, Starter (50 responses)",
+          "value": null,
+          "source": "https://heyflow.com/pricing"
+        },
+        "remove_branding": {
+          "text": "EUR 89/mo, Growth",
+          "value": null,
+          "source": "https://heyflow.com/pricing"
+        },
+        "payments": {
+          "text": "Growth and up",
+          "value": true,
+          "source": "https://heyflow.com/pricing"
+        },
+        "file_uploads": {
+          "text": "No free plan",
+          "value": null,
+          "source": "https://heyflow.com/pricing"
+        }
+      },
+      "features": {
+        "conditional_logic": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan, from EUR 19 a month",
+          "source": "https://heyflow.com/pricing"
+        },
+        "calculations": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, EUR 89 a month",
+          "source": "https://heyflow.com/pricing"
+        },
+        "e_signatures": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, EUR 89 a month",
+          "source": "https://heyflow.com/pricing"
+        },
+        "multilingual": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "partial_responses": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "spam_protection": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "html_form_backend": {
+          "has": false,
+          "from": null,
+          "text": "No; flows are built in Heyflow",
+          "source": "https://heyflow.com/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, EUR 89, or EUR 40 add-on",
+          "source": "https://heyflow.com/pricing"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, EUR 89, or EUR 40 add-on",
+          "source": "https://heyflow.com/pricing"
+        },
+        "google_sheets": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://heyflow.com/pricing"
+        },
+        "hipaa": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; data stays in Europe",
+          "source": "https://heyflow.com/pricing"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://heyflow.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://heyflow.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "forms/heyflow-editor.webp",
+          "width": 1528,
+          "height": 720,
+          "alt": "Heyflow builder with a page list on the left, a home valuation step asking what type of house you have, and a content panel on the right",
+          "caption": "The flow builder: pages on the left, the live step in the middle",
+          "feature": null,
+          "source": "https://help.heyflow.help/en/articles/883556-logic-map",
+          "image": "https://heyflow.intercom-attachments.eu/i/o/o6i6ks89/198951796/2f6577388b1b058b27c7cabb94d9/Logic%2BMap%2BEN.gif",
+          "credit": "Heyflow help"
+        },
+        {
+          "file": "forms/heyflow-formula.webp",
+          "width": 768,
+          "height": 576,
+          "alt": "Heyflow text editor with a Formula button and the formula @condition*2+@size*4 under the heading We evaluated your property",
+          "caption": "A formula built from earlier answers can be shown in any text",
+          "feature": "calculations",
+          "source": "https://help.heyflow.help/en/articles/883628-how-to-add-calculations-formulas-in-heyflow",
+          "image": "https://heyflow.intercom-attachments.eu/i/o/o6i6ks89/215263842/7552ae13e0bef909a7d1c1f04c1d/upload_8582116430287610035.png",
+          "credit": "Heyflow help"
+        },
+        {
+          "file": "forms/heyflow-webhooks.webp",
+          "width": 1348,
+          "height": 720,
+          "alt": "Heyflow Connect tab on the Hooks page with an Add webhook button and a note allowing up to 10 hooks per flow",
+          "caption": "Webhooks are added per flow on the Connect tab",
+          "feature": "webhooks",
+          "source": "https://help.heyflow.help/en/articles/883664-connect-heyflow-with-a-webhook",
+          "image": "https://heyflow.intercom-attachments.eu/i/o/o6i6ks89/198949965/c344d0d02e7ff81df73199b1a3a2/webhook.gif",
+          "credit": "Heyflow help"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Pernod Ricard",
+          "source": "https://heyflow.com/"
+        },
+        {
+          "name": "Rocket Mortgage",
+          "source": "https://heyflow.com/customer-success-stories/"
+        },
+        {
+          "name": "Octopus Energy",
+          "source": "https://heyflow.com/"
+        },
+        {
+          "name": "BCG Digital Ventures",
+          "source": "https://heyflow.com/"
+        }
+      ],
+      "notes": [
+        "Prices are shown in euros only; yearly billing saves 'up to 34%' with no per-plan figure.",
+        "Growth includes 250 responses a month, Scale (EUR 239) 1,000.",
+        "Stripe payments come in the Conversion bundle (EUR 40/mo), included in Growth and Scale.",
+        "An upload block takes files up to 2 GB; the pricing page doesn't say which plans include it."
+      ],
+      "sources": [
+        "https://heyflow.com/pricing",
+        "https://heyflow.com/blog/collect-document-uploads-quiz-funnel/"
+      ]
+    },
+    {
+      "id": "surveymonkey",
+      "name": "SurveyMonkey",
+      "website": "https://www.surveymonkey.com",
+      "domain": "surveymonkey.com",
+      "pricing_url": "https://www.surveymonkey.com/pricing/individual/",
+      "status": "active",
+      "tagline": "Established survey platform with analysis tools and a respondent panel",
+      "best_for": "You run research surveys and need analysis and a panel of respondents.",
+      "pricing_model": "per user, mostly billed yearly; per-response overage",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Capped responses per survey",
+          "value": null,
+          "source": "https://www.surveymonkey.com/pricing/individual/"
+        },
+        "paid_from": {
+          "text": "$300/yr (Standard Annual, US)",
+          "value": 25,
+          "source": "https://www.surveymonkey.com/pricing.md"
+        },
+        "remove_branding": {
+          "text": "$1,668/yr (Premier, white label)",
+          "value": 139,
+          "source": "https://www.surveymonkey.com/pricing.md"
+        },
+        "payments": {
+          "text": "Advantage ($468/yr) and up",
+          "value": true,
+          "source": "https://www.surveymonkey.com/pricing/individual/"
+        },
+        "file_uploads": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "conditional_logic": {
+          "has": true,
+          "from": "Free",
+          "text": "Skip logic on every plan",
+          "source": "https://www.surveymonkey.com/pricing.md"
+        },
+        "calculations": {
+          "has": true,
+          "from": null,
+          "text": "Quiz scoring; plan not stated",
+          "source": "https://www.surveymonkey.com/pricing/details/"
+        },
+        "e_signatures": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "multilingual": {
+          "has": true,
+          "from": "Premier",
+          "text": "Premier, $1,668 a year",
+          "source": "https://www.surveymonkey.com/pricing/individual/"
+        },
+        "partial_responses": {
+          "has": true,
+          "from": null,
+          "text": "Kept as partial; plan not stated",
+          "source": "https://help.surveymonkey.com/en/surveymonkey/analyze/filter-rules/"
+        },
+        "spam_protection": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "html_form_backend": {
+          "has": false,
+          "from": null,
+          "text": "No; surveys are built in SurveyMonkey",
+          "source": "https://www.surveymonkey.com/pricing/individual/"
+        },
+        "custom_domain": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": "https://www.surveymonkey.com/pricing/details/"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "API webhooks need no paid plan",
+          "source": "https://api.surveymonkey.com/v3/docs"
+        },
+        "google_sheets": {
+          "has": true,
+          "from": "Standard",
+          "text": "Add-on on paid plans",
+          "source": "https://help.surveymonkey.com/en/surveymonkey/integrations/google-add-ons/"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise add-on",
+          "source": "https://www.surveymonkey.com/learn/trust-center/"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://www.surveymonkey.com/pricing/details/"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://www.surveymonkey.com/pricing/details/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.surveymonkey.com/pricing/individual/"
+        }
+      },
+      "shots": [
+        {
+          "file": "forms/surveymonkey-quiz-summary.webp",
+          "width": 960,
+          "height": 540,
+          "alt": "SurveyMonkey Quiz Summary with an average score of 85%, a bar chart of respondents by score band and lowest, median and highest scores",
+          "caption": "Quiz results show the average score and how respondents spread across score bands",
+          "feature": "calculations",
+          "source": "https://help.surveymonkey.com/articles/en_US/kb/Quizzes",
+          "image": "https://prod.smassets.net/assets/content/help/Quiz-Summary.gif",
+          "credit": "SurveyMonkey help"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Uber",
+          "source": "https://www.surveymonkey.com/product/enterprise/"
+        },
+        {
+          "name": "adidas",
+          "source": "https://www.surveymonkey.com/product/enterprise/"
+        },
+        {
+          "name": "Samsung",
+          "source": "https://www.surveymonkey.com/product/enterprise/"
+        },
+        {
+          "name": "Ryanair",
+          "source": "https://www.surveymonkey.com/product/enterprise/"
+        },
+        {
+          "name": "HP",
+          "source": "https://www.surveymonkey.com/product/enterprise/"
+        },
+        {
+          "name": "Sephora",
+          "source": "https://www.surveymonkey.com/product/enterprise/"
+        }
+      ],
+      "notes": [
+        "SurveyMonkey shows local prices, so yours may differ from these US ones. Standard Monthly is $149 a month.",
+        "SurveyMonkey's price reference caps Basic at 10 responses; the plan page shows the cap only after you sign up. Basic surveys are limited to 10 questions.",
+        "The plan comparison marks file upload and payment questions as available on Basic, while the plan page lists 'Accept payments' from Advantage.",
+        "Paid plans charge $0.15 per response over the limit."
+      ],
+      "sources": [
+        "https://www.surveymonkey.com/pricing/individual/",
+        "https://www.surveymonkey.com/pricing.md"
+      ]
+    },
+    {
+      "id": "formspree",
+      "name": "Formspree",
+      "website": "https://formspree.io",
+      "domain": "formspree.io",
+      "pricing_url": "https://formspree.io/plans",
+      "status": "active",
+      "tagline": "Form backend: point your own HTML form at an endpoint",
+      "best_for": "You write your own form markup and need submissions stored and emailed.",
+      "pricing_model": "monthly plan by submissions",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "50 submissions/month",
+          "value": 50,
+          "source": "https://formspree.io/plans"
+        },
+        "paid_from": {
+          "text": "$15/mo ($10 billed yearly), Personal",
+          "value": 15,
+          "source": "https://formspree.io/plans"
+        },
+        "remove_branding": {
+          "text": "$90/mo (Business: own email templates)",
+          "value": 90,
+          "source": "https://formspree.io/plans"
+        },
+        "payments": {
+          "text": "Professional ($30) and up, Stripe",
+          "value": true,
+          "source": "https://formspree.io/plans"
+        },
+        "file_uploads": {
+          "text": "No (0 GB)",
+          "value": false,
+          "source": "https://formspree.io/plans"
+        }
+      },
+      "features": {
+        "conditional_logic": {
+          "has": false,
+          "from": null,
+          "text": "No form builder",
+          "source": "https://formspree.io/plans"
+        },
+        "calculations": {
+          "has": false,
+          "from": null,
+          "text": "No form builder",
+          "source": "https://formspree.io/plans"
+        },
+        "e_signatures": {
+          "has": false,
+          "from": null,
+          "text": "No form builder",
+          "source": "https://formspree.io/plans"
+        },
+        "multilingual": {
+          "has": false,
+          "from": null,
+          "text": "No form builder",
+          "source": "https://formspree.io/plans"
+        },
+        "partial_responses": {
+          "has": false,
+          "from": null,
+          "text": "Only submitted forms arrive",
+          "source": "https://formspree.io/plans"
+        },
+        "spam_protection": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; filter and reCAPTCHA",
+          "source": "https://formspree.io/plans"
+        },
+        "html_form_backend": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://formspree.io/plans"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Free",
+          "text": "Forms sit on your own site",
+          "source": "https://formspree.io/plans"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $30 a month",
+          "source": "https://help.formspree.io/hc/en-us/articles/44775790301331-Plugins"
+        },
+        "google_sheets": {
+          "has": true,
+          "from": "Personal",
+          "text": "Personal, $15 a month",
+          "source": "https://formspree.io/plans"
+        },
+        "hipaa": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "eu_data_residency": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "saml_sso": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://formspree.io/plans"
+        }
+      },
+      "shots": [
+        {
+          "file": "forms/formspree-new-form.webp",
+          "width": 1600,
+          "height": 920,
+          "alt": "Formspree dashboard for My New Form on the Integration tab, showing a form endpoint URL with a Copy button and the instruction to put it in the form action attribute",
+          "caption": "Each form gets an endpoint URL you paste into your own HTML form",
+          "feature": "html_form_backend",
+          "source": "https://formspree.io/blog/lead-capture-forms/",
+          "image": "https://formspree.io/blog/lead-capture-forms/formspree-new-form.png",
+          "credit": "Formspree blog"
+        },
+        {
+          "file": "forms/formspree-formshield.webp",
+          "width": 1600,
+          "height": 920,
+          "alt": "Formspree Formshield Settings dialog with spam classifiers such as Crypto Related and Spammy URLs ticked and a Relaxed to Aggressive slider",
+          "caption": "Formshield filters spam by category, with an adjustable strictness",
+          "feature": "spam_protection",
+          "source": "https://formspree.io/blog/lead-capture-forms/",
+          "image": "https://formspree.io/blog/lead-capture-forms/formspree-formshield.png",
+          "credit": "Formspree blog"
+        },
+        {
+          "file": "forms/formspree-webhook.webp",
+          "width": 1186,
+          "height": 1080,
+          "alt": "Formspree Connect Webhook dialog with Target URL, Protocol and Authentication fields",
+          "caption": "A webhook can be signed with HMAC or a bearer token",
+          "feature": "webhooks",
+          "source": "https://formspree.io/blog/discord-form-notifications/",
+          "image": "https://formspree.io/blog/discord-form-notifications/formspree-webhook-setup.png",
+          "credit": "Formspree blog"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Mikkeller",
+          "source": "https://formspree.io/customers/mikkeller/"
+        }
+      ],
+      "notes": [
+        "Forms are your own markup, so branding applies to emails and the default thank-you page; custom email templates that 'replace the Formspree branding' start on Business.",
+        "A custom thank-you redirect is available from Personal.",
+        "The page shows $10 and $20 in plan cards (yearly rates) and $15 and $30 elsewhere (monthly)."
+      ],
+      "sources": [
+        "https://formspree.io/plans"
+      ]
+    },
+    {
+      "id": "basin",
+      "name": "Basin",
+      "website": "https://usebasin.com",
+      "domain": "usebasin.com",
+      "pricing_url": "https://usebasin.com/pricing",
+      "status": "active",
+      "tagline": "Form backend for static sites, with spam filtering and integrations",
+      "best_for": "You have a static site and want an endpoint that accepts file uploads.",
+      "pricing_model": "monthly plan by submissions; overage per 1,000",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "50 submissions/month",
+          "value": 50,
+          "source": "https://usebasin.com/pricing"
+        },
+        "paid_from": {
+          "text": "$15/mo ($12.50 billed yearly), Starter",
+          "value": 15,
+          "source": "https://usebasin.com/pricing"
+        },
+        "remove_branding": {
+          "text": "$29/mo (Growth: emails, success page)",
+          "value": 29,
+          "source": "https://usebasin.com/pricing"
+        },
+        "payments": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "file_uploads": {
+          "text": "Yes, 100 MB",
+          "value": true,
+          "source": "https://usebasin.com/pricing"
+        }
+      },
+      "features": {
+        "conditional_logic": {
+          "has": true,
+          "from": "Free",
+          "text": "Form Studio builder, every plan",
+          "source": "https://docs.usebasin.com/creating-forms/form-studio/"
+        },
+        "calculations": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "e_signatures": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "multilingual": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "partial_responses": {
+          "has": true,
+          "from": "Agency",
+          "text": "Agency, $130 a month",
+          "source": "https://usebasin.com/pricing"
+        },
+        "spam_protection": {
+          "has": true,
+          "from": "Free",
+          "text": "reCAPTCHA, hCaptcha, Turnstile, all",
+          "source": "https://usebasin.com/pricing"
+        },
+        "html_form_backend": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://usebasin.com/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $49 a month",
+          "source": "https://usebasin.com/pricing"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, $29 a month",
+          "source": "https://usebasin.com/pricing"
+        },
+        "google_sheets": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, $29 a month",
+          "source": "https://usebasin.com/pricing"
+        },
+        "hipaa": {
+          "has": false,
+          "from": null,
+          "text": "No BAA; not for health data",
+          "source": "https://docs.usebasin.com/faq/"
+        },
+        "eu_data_residency": {
+          "has": false,
+          "from": null,
+          "text": "No region choice; run from Canada",
+          "source": "https://docs.usebasin.com/faq/"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Agency",
+          "text": "Agency, $130 a month",
+          "source": "https://usebasin.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://usebasin.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "forms/basin-webhook-settings.webp",
+          "width": 1600,
+          "height": 878,
+          "alt": "Basin New Webhook settings with a webhook URL, JSON payload format, and triggers for non-spam submissions and abandoned multistep submissions",
+          "caption": "A webhook can also fire for abandoned multi-step submissions",
+          "feature": "webhooks",
+          "source": "https://docs.usebasin.com/advanced-features/progressive-capture/",
+          "image": "https://docs.usebasin.com/img/docs/progressive-webhooks.png",
+          "credit": "Basin docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Airbnb",
+          "source": "https://usebasin.com/"
+        },
+        {
+          "name": "RudderStack",
+          "source": "https://usebasin.com/"
+        },
+        {
+          "name": "Fullstory",
+          "source": "https://usebasin.com/"
+        },
+        {
+          "name": "Marqeta",
+          "source": "https://usebasin.com/"
+        },
+        {
+          "name": "Getaround",
+          "source": "https://usebasin.com/"
+        },
+        {
+          "name": "Carter's",
+          "source": "https://usebasin.com/"
+        }
+      ],
+      "notes": [
+        "The pricing page does not say any plan removes all Basin branding; Growth adds branded emails and a brandable success page.",
+        "Collecting payments from form submitters is not mentioned; the page's only payment text is about paying Basin.",
+        "Pro ($49/mo) and Agency ($130/mo) show 50% off for six months for new customers with a coupon.",
+        "Extra submissions cost $5.25 per 1,000 at the lowest tier."
+      ],
+      "sources": [
+        "https://usebasin.com/pricing"
+      ]
+    },
+    {
+      "id": "zoho-forms",
+      "name": "Zoho Forms",
+      "website": "https://www.zoho.com/forms/",
+      "domain": "zoho.com",
+      "pricing_url": "https://www.zoho.com/forms/pricing.html",
+      "status": "active",
+      "tagline": "Form builder in the Zoho suite with many payment gateways",
+      "best_for": "You already use Zoho, or want payments on a generous free plan.",
+      "pricing_model": "monthly plan by submissions and users",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "500 submissions/month",
+          "value": 500,
+          "source": "https://www.zoho.com/forms/pricing.html"
+        },
+        "paid_from": {
+          "text": "$12/mo ($10 billed yearly), Basic",
+          "value": 12,
+          "source": "https://www.zohowebstatic.com/sites/zweb/json/pricing/forms-pricing-val.json"
+        },
+        "remove_branding": {
+          "text": "$12/mo, any paid plan",
+          "value": 12,
+          "source": "https://www.zoho.com/forms/pricing.html"
+        },
+        "payments": {
+          "text": "Yes, 10 payments on free",
+          "value": true,
+          "source": "https://www.zoho.com/forms/pricing.html"
+        },
+        "file_uploads": {
+          "text": "Yes, 200 MB storage",
+          "value": true,
+          "source": "https://www.zoho.com/forms/pricing.html"
+        }
+      },
+      "features": {
+        "conditional_logic": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; advanced rules Basic",
+          "source": "https://www.zoho.com/forms/pricing.html"
+        },
+        "calculations": {
+          "has": true,
+          "from": "Free",
+          "text": "Formula field on every plan",
+          "source": "https://www.zoho.com/forms/pricing.html"
+        },
+        "e_signatures": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.zoho.com/forms/pricing.html"
+        },
+        "multilingual": {
+          "has": true,
+          "from": "Basic",
+          "text": "Basic, $12 a month",
+          "source": "https://www.zoho.com/forms/pricing.html"
+        },
+        "partial_responses": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": "https://www.zoho.com/forms/pricing.html"
+        },
+        "spam_protection": {
+          "has": true,
+          "from": "Free",
+          "text": "Zoho CAPTCHA; reCAPTCHA from Basic",
+          "source": "https://www.zoho.com/forms/pricing.html"
+        },
+        "html_form_backend": {
+          "has": true,
+          "from": "Free",
+          "text": "Download a form's HTML to host",
+          "source": "https://www.zoho.com/forms/pricing.html"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Basic",
+          "text": "Basic, $12 a month",
+          "source": "https://www.zoho.com/forms/pricing.html"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.zoho.com/forms/pricing.html"
+        },
+        "google_sheets": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.zoho.com/forms/pricing.html"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Premium",
+          "text": "Premium, $110 a month",
+          "source": "https://www.zoho.com/forms/pricing.html"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "Any plan; EU data centres",
+          "source": "https://www.zoho.com/know-your-datacenter.html"
+        },
+        "saml_sso": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.zoho.com/forms/pricing.html"
+        }
+      },
+      "shots": [
+        {
+          "file": "forms/zoho-forms-new-rule.webp",
+          "width": 1600,
+          "height": 965,
+          "alt": "Zoho Forms New Rule named Airport pick up: if Do you require Airport pick up? is Yes, then show the Time of arrival field",
+          "caption": "A field rule shows Time of arrival only to people who need a pickup",
+          "feature": "conditional_logic",
+          "source": "https://www.zoho.com/forms/conditional-logic.html",
+          "image": "https://www.zohowebstatic.com/sites/zweb/images/forms/images/easily_configure_rules_for_an_intuitive_form.png",
+          "credit": "Zoho Forms"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Zoho sets prices by region, so yours may differ from these US dollar ones.",
+        "The FAQ says the 'Powered by Zoho' footer is removed on any paid plan.",
+        "Basic allows 10,000 submissions a month for one user."
+      ],
+      "sources": [
+        "https://www.zoho.com/forms/pricing.html",
+        "https://www.zohowebstatic.com/sites/zweb/json/pricing/forms-pricing-val.json"
+      ]
+    }
+  ]
+}

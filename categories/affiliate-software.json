@@ -1,0 +1,1869 @@
+{
+  "id": "affiliate-software",
+  "name": "Affiliate and referral software",
+  "checked_on": "2026-12-21",
+  "summary": "Track the people who send you customers and pay them. Check that your billing provider is supported, how payouts work, and what happens when partner revenue passes the plan's cap.",
+  "columns": [
+    {
+      "key": "paid_from",
+      "label": "Paid plans from"
+    },
+    {
+      "key": "revenue_cap",
+      "label": "Affiliate revenue cap on entry plan"
+    },
+    {
+      "key": "payout_fee",
+      "label": "Fee on payouts"
+    },
+    {
+      "key": "billing",
+      "label": "Billing providers"
+    },
+    {
+      "key": "free_plan",
+      "label": "Free plan or trial"
+    }
+  ],
+  "features": [
+    {
+      "key": "coupon_tracking",
+      "label": "Coupon code tracking",
+      "group": "Tracking",
+      "about": "A sale counts for a partner when the customer enters their code at checkout, even without clicking a link, which is how podcast and video audiences tend to buy."
+    },
+    {
+      "key": "pay_per_lead",
+      "label": "Pay per sign-up or lead",
+      "group": "Tracking",
+      "about": "Partners can earn a fixed amount when someone signs up, starts a trial or books a demo, before any payment, which suits products with long sales cycles."
+    },
+    {
+      "key": "fraud_detection",
+      "label": "Fraud detection",
+      "group": "Tracking",
+      "about": "Self-referrals, shared IP addresses and similar warning signs are flagged so you can hold a commission before you pay it."
+    },
+    {
+      "key": "double_sided",
+      "label": "Double-sided rewards",
+      "group": "Rewards",
+      "about": "The person referred also gets something, usually a discount, which makes a partner's link easier to share."
+    },
+    {
+      "key": "multi_tier",
+      "label": "Multi-tier commissions",
+      "group": "Rewards",
+      "about": "Partners also earn a share when partners they recruited make sales, sometimes called two-tier or sub-affiliate commissions."
+    },
+    {
+      "key": "in_app_referrals",
+      "label": "Referral widget in your app",
+      "group": "Rewards",
+      "about": "Your signed-in users see their referral link and rewards inside your product, without opening a separate partner account."
+    },
+    {
+      "key": "custom_domain",
+      "label": "Portal on your own domain",
+      "group": "Partner portal",
+      "about": "The page where partners sign up and check their earnings runs on your own address, such as partners.yoursite.com."
+    },
+    {
+      "key": "white_label",
+      "label": "No vendor branding",
+      "group": "Partner portal",
+      "about": "Partners see only your brand, with the tool's name and its 'powered by' link removed."
+    },
+    {
+      "key": "marketplace",
+      "label": "Affiliate marketplace listing",
+      "group": "Partner portal",
+      "about": "Your program is listed in a directory where affiliates look for programs to promote, so some of them find you."
+    },
+    {
+      "key": "managed_payouts",
+      "label": "Payouts handled for you",
+      "group": "Payouts",
+      "about": "You pay one invoice and the service pays each partner by PayPal, bank transfer or wire, usually for a percentage fee."
+    },
+    {
+      "key": "tax_forms",
+      "label": "Tax form collection",
+      "group": "Payouts",
+      "about": "Partners submit W-9 or W-8BEN forms before their first payout, and some services also file US 1099 forms for you."
+    },
+    {
+      "key": "webhooks",
+      "label": "Webhooks",
+      "group": "Building it",
+      "about": "Your server is told when a partner joins, a referral signs up or a commission is created, so your own systems can react."
+    },
+    {
+      "key": "mcp_server",
+      "label": "MCP server",
+      "group": "Building it",
+      "about": "You can connect the program to an AI assistant or coding agent and ask about partners, or change settings, in plain language."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "saas-in-app-user-referrals",
+      "title": "Referrals from inside a SaaS app",
+      "question": "Which affiliate tools put a referral widget inside your app, reward the friend too, and catch self-referrals?",
+      "why": "Your happiest users are already signed in, so asking them to create a separate partner account loses most of them. A reward for the friend makes the invite feel fair, and in-app programs attract people referring themselves for the discount.",
+      "needs": [
+        "in_app_referrals",
+        "double_sided",
+        "fraud_detection"
+      ]
+    },
+    {
+      "id": "creator-affiliate-program-with-coupons",
+      "title": "Affiliate program for creators and podcasters",
+      "question": "Which affiliate tools track coupon codes and pay creators around the world, tax forms included?",
+      "why": "Listeners and viewers type a code instead of clicking a link, so links alone miss most creator sales. Creators live in many countries, and paying each one yourself, with the right tax form on file, quickly becomes a part-time job.",
+      "needs": [
+        "coupon_tracking",
+        "managed_payouts",
+        "tax_forms"
+      ]
+    },
+    {
+      "id": "b2b-saas-affiliate-recruitment",
+      "title": "Finding affiliates for a B2B SaaS",
+      "question": "Which affiliate tools list your program where affiliates browse, and pay for leads before a deal closes?",
+      "why": "A new B2B program has no affiliates yet, and a marketplace listing brings some to you. Business deals take weeks to close, so paying a little per qualified lead keeps partners interested while they wait for the sale.",
+      "needs": [
+        "marketplace",
+        "pay_per_lead"
+      ]
+    },
+    {
+      "id": "branded-partner-portal",
+      "title": "A partner portal under your own brand",
+      "question": "Which affiliate tools run the partner portal on your domain with their own branding removed?",
+      "why": "Partners trust a sign-up page that looks like part of your product, and links to another company's name can make them hesitate. Check which plan removes the branding: it is often not the cheapest one.",
+      "needs": [
+        "custom_domain",
+        "white_label"
+      ]
+    },
+    {
+      "id": "developer-wired-affiliate-program",
+      "title": "An affiliate program wired into your own code",
+      "question": "Which affiliate tools send webhooks to your backend and connect to AI coding agents?",
+      "why": "If you grant credits, unlock features or update a CRM when a referral converts, your server needs to hear about it as it happens. An MCP server lets an AI agent set up and check the integration for you, or answer questions about the program later.",
+      "needs": [
+        "webhooks",
+        "mcp_server"
+      ]
+    },
+    {
+      "id": "ambassador-program-partners-recruit-partners",
+      "title": "Ambassador program where partners recruit partners",
+      "question": "Which affiliate tools pay partners on sales from people they recruited, and reward sign-ups as well as sales?",
+      "why": "Ambassador and reseller programs grow when existing partners bring in new ones, which needs a second tier of commission. Rewarding sign-ups keeps newer partners motivated before their first sale arrives.",
+      "needs": [
+        "multi_tier",
+        "pay_per_lead"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "rewardful",
+      "name": "Rewardful",
+      "website": "https://www.rewardful.com",
+      "domain": "rewardful.com",
+      "pricing_url": "https://www.rewardful.com/pricing",
+      "status": "active",
+      "tagline": "Affiliate and referral tracking for SaaS billed through Stripe",
+      "best_for": "You bill through Stripe and want a long-running tool that takes no cut of affiliate revenue.",
+      "pricing_model": "monthly plan by affiliate-attributed revenue",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "paid_from": {
+          "text": "$49 (Starter)",
+          "value": 49,
+          "source": "https://www.rewardful.com/pricing"
+        },
+        "revenue_cap": {
+          "text": "$7,500/month",
+          "value": 7500,
+          "source": "https://www.rewardful.com/pricing"
+        },
+        "payout_fee": {
+          "text": "3% if Rewardful pays out (optional)",
+          "value": 3,
+          "source": "https://www.rewardful.com/pricing"
+        },
+        "billing": {
+          "text": "Stripe, Paddle Classic only",
+          "value": null,
+          "source": "https://www.rewardful.com/paddle"
+        },
+        "free_plan": {
+          "text": "14-day trial",
+          "value": true,
+          "source": "https://www.rewardful.com/pricing"
+        }
+      },
+      "features": {
+        "coupon_tracking": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://www.rewardful.com/pricing"
+        },
+        "pay_per_lead": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; commissions are on sales",
+          "source": "https://www.rewardful.com/features"
+        },
+        "fraud_detection": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; self-referrals only",
+          "source": "https://www.rewardful.com/pricing"
+        },
+        "double_sided": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://www.rewardful.com/pricing"
+        },
+        "multi_tier": {
+          "has": false,
+          "from": null,
+          "text": "Not listed",
+          "source": "https://www.rewardful.com/pricing"
+        },
+        "in_app_referrals": {
+          "has": false,
+          "from": null,
+          "text": "Not listed",
+          "source": "https://www.rewardful.com/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, $99 a month",
+          "source": "https://www.rewardful.com/pricing"
+        },
+        "white_label": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, $99 a month",
+          "source": "https://help.rewardful.com/en/articles/14793591-how-to-customize-your-affiliate-portal-branding"
+        },
+        "marketplace": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.rewardful.com/articles/firstpromoter-vs-cello-vs-reditus"
+        },
+        "managed_payouts": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; 3% of payouts",
+          "source": "https://www.rewardful.com/pricing"
+        },
+        "tax_forms": {
+          "has": true,
+          "from": "Starter",
+          "text": "With Managed Payouts",
+          "source": "https://help.rewardful.com/en/articles/11930744-merchants-faq-managed-payouts"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://help.rewardful.com/en/articles/3987783-webhooks"
+        },
+        "mcp_server": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; a Claude skill instead",
+          "source": "https://www.rewardful.com/articles/rewardful-vs-refgrow"
+        }
+      },
+      "shots": [
+        {
+          "file": "affiliate-software/rewardful-promo-codes.webp",
+          "width": 1600,
+          "height": 725,
+          "alt": "Rewardful step 2 of enabling affiliate discounts: toggles to apply the discount via unique promo codes generated for every affiliate, limited to new customers, and via referral links, with a Next: Review and confirm button.",
+          "caption": "Discounts applied through per-affiliate promo codes or straight through referral links",
+          "feature": "coupon_tracking",
+          "source": "https://help.rewardful.com/en/articles/9336630-how-to-use-promotion-codes-for-referral-tracking",
+          "image": "https://downloads.intercomcdn.com/i/o/t8wjma3y/2527829860/c7bb4c5690e63c4c9598ee665f16/image.png",
+          "credit": "Rewardful help center"
+        },
+        {
+          "file": "affiliate-software/rewardful-portal-branding.webp",
+          "width": 634,
+          "height": 600,
+          "alt": "Rewardful Company settings on the Affiliate portal tab, with fields for subdomain, logo, favicon and accent colour, and a switch to hide Powered by Rewardful links.",
+          "caption": "Portal settings: subdomain, logo, colour, and a switch to hide the Rewardful links",
+          "feature": "white_label",
+          "source": "https://help.rewardful.com/en/articles/14793591-how-to-customize-your-affiliate-portal-branding",
+          "image": "https://downloads.intercomcdn.com/i/o/t8wjma3y/2327201258/4ff64177ae94ec14cb2b4bcf308a/927b4dd2-d155-425d-9bd5-62a2ecaae5a2",
+          "credit": "Rewardful help center"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Podia",
+          "source": "https://www.rewardful.com/case-studies"
+        }
+      ],
+      "notes": [
+        "0% transaction fee on affiliate-attributed revenue on every plan.",
+        "Paddle support covers Paddle Classic, not Paddle Billing, and cannot run alongside Stripe in one account.",
+        "Growth is $99 for up to $15,000/month; Enterprise starts at $149 for up to $30,000/month.",
+        "Polar and Lemon Squeezy are not listed as integrations."
+      ],
+      "sources": [
+        "https://www.rewardful.com/pricing",
+        "https://www.rewardful.com/integrations",
+        "https://www.rewardful.com/paddle"
+      ]
+    },
+    {
+      "id": "tolt",
+      "name": "Tolt",
+      "website": "https://tolt.com",
+      "domain": "tolt.com",
+      "pricing_url": "https://tolt.com/pricing",
+      "status": "active",
+      "tagline": "Affiliate program software for SaaS on Stripe, Paddle or Chargebee",
+      "best_for": "You bill through Paddle or Chargebee and want native sync, with a 2% fee on payouts.",
+      "pricing_model": "monthly plan by partner revenue, plus 2% of payouts",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "paid_from": {
+          "text": "$99 (Growth)",
+          "value": 99,
+          "source": "https://tolt.com/pricing"
+        },
+        "revenue_cap": {
+          "text": "$20,000/month",
+          "value": 20000,
+          "source": "https://tolt.com/pricing"
+        },
+        "payout_fee": {
+          "text": "2% of payouts",
+          "value": 2,
+          "source": "https://tolt.com/pricing"
+        },
+        "billing": {
+          "text": "Stripe, Paddle",
+          "value": null,
+          "source": "https://tolt.com/integrations"
+        },
+        "free_plan": {
+          "text": "14-day trial, no card",
+          "value": true,
+          "source": "https://tolt.com/pricing"
+        }
+      },
+      "features": {
+        "coupon_tracking": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan",
+          "source": "https://tolt.com/"
+        },
+        "pay_per_lead": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan; fixed amount on sign-up",
+          "source": "https://help.tolt.com/en/articles/17693269-pay-a-commission-on-sign-up"
+        },
+        "fraud_detection": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $199 a month",
+          "source": "https://tolt.com/pricing"
+        },
+        "double_sided": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan",
+          "source": "https://tolt.com/pricing"
+        },
+        "multi_tier": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan, set up as a flow",
+          "source": "https://help.tolt.com/en/articles/17887910-let-partners-recruit-other-partners"
+        },
+        "in_app_referrals": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan",
+          "source": "https://tolt.com/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan",
+          "source": "https://tolt.com/pricing"
+        },
+        "white_label": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $199 a month",
+          "source": "https://tolt.com/pricing"
+        },
+        "marketplace": {
+          "has": false,
+          "from": null,
+          "text": "Not listed",
+          "source": "https://tolt.com/pricing"
+        },
+        "managed_payouts": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan; 2% of payouts",
+          "source": "https://tolt.com/pricing"
+        },
+        "tax_forms": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan; W-9, W-8 and 1099 filing",
+          "source": "https://tolt.com/pricing"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Growth",
+          "text": "Signed webhooks with retries",
+          "source": "https://tolt.com/"
+        },
+        "mcp_server": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan",
+          "source": "https://tolt.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "affiliate-software/tolt-signup-commission.webp",
+          "width": 1600,
+          "height": 992,
+          "alt": "Tolt Create flow dialog at step 2, Determine the flow trigger, with New signup selected over New payment: run the flow when a referred customer signs up as a lead or free user.",
+          "caption": "A commission flow triggered by a new sign-up rather than a payment",
+          "feature": "pay_per_lead",
+          "source": "https://help.tolt.com/en/articles/17693269-pay-a-commission-on-sign-up",
+          "image": "https://downloads.intercomcdn.com/i/o/satkmf6i/2758074988/f6a51c931520ac0c47a3457b48ea/pay-a-commission-on-sign-up-3.png",
+          "credit": "Tolt help center"
+        },
+        {
+          "file": "affiliate-software/tolt-recruit-partners.webp",
+          "width": 1600,
+          "height": 992,
+          "alt": "Tolt Program settings on Partner permissions, with the Recruit other partners switch turned on: partners get a link to invite other partners and earn on the sales they bring in.",
+          "caption": "Partners get a recruit link and earn on the sales of partners they bring in",
+          "feature": "multi_tier",
+          "source": "https://help.tolt.com/en/articles/17887910-let-partners-recruit-other-partners",
+          "image": "https://downloads.intercomcdn.com/i/o/satkmf6i/2782267984/e222874afa05f4b26f8b5e3c919e/let-partners-recruit-other-partners-1.png",
+          "credit": "Tolt help center"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Vapi",
+          "source": "https://tolt.com/customers"
+        },
+        {
+          "name": "OpusClip",
+          "source": "https://tolt.com/customers"
+        },
+        {
+          "name": "Speak",
+          "source": "https://tolt.com/customers"
+        },
+        {
+          "name": "Retell",
+          "source": "https://tolt.com/customers"
+        },
+        {
+          "name": "OpenArt",
+          "source": "https://tolt.com/customers"
+        },
+        {
+          "name": "Creately",
+          "source": "https://tolt.com/customers"
+        }
+      ],
+      "notes": [
+        "Pro is $199 for up to $50,000/month; Enterprise has no revenue limit.",
+        "Yearly billing gives two months free.",
+        "Chargebee is also native; other billing systems send conversions by webhook or API.",
+        "Polar and Lemon Squeezy are not mentioned."
+      ],
+      "sources": [
+        "https://tolt.com/pricing",
+        "https://tolt.com/integrations"
+      ]
+    },
+    {
+      "id": "firstpromoter",
+      "name": "FirstPromoter",
+      "website": "https://firstpromoter.com",
+      "domain": "firstpromoter.com",
+      "pricing_url": "https://firstpromoter.com/pricing",
+      "status": "active",
+      "tagline": "Affiliate and referral tracking for SaaS with five billing integrations",
+      "best_for": "You bill through Chargebee, Recurly or Braintree as well as Stripe or Paddle.",
+      "pricing_model": "monthly plan by affiliate revenue",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "paid_from": {
+          "text": "$49 (Starter)",
+          "value": 49,
+          "source": "https://firstpromoter.com/pricing"
+        },
+        "revenue_cap": {
+          "text": "$5,000/month",
+          "value": 5000,
+          "source": "https://firstpromoter.com/pricing"
+        },
+        "payout_fee": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "billing": {
+          "text": "Stripe, Paddle",
+          "value": null,
+          "source": "https://firstpromoter.com/integrations"
+        },
+        "free_plan": {
+          "text": "14-day trial",
+          "value": true,
+          "source": "https://firstpromoter.com/pricing"
+        }
+      },
+      "features": {
+        "coupon_tracking": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://firstpromoter.com/pricing"
+        },
+        "pay_per_lead": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; cost-per-lead rates",
+          "source": "https://firstpromoter.com/pricing"
+        },
+        "fraud_detection": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://firstpromoter.com/pricing"
+        },
+        "double_sided": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://firstpromoter.com/pricing"
+        },
+        "multi_tier": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; up to 3 levels",
+          "source": "https://firstpromoter.com/pricing"
+        },
+        "in_app_referrals": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $99; embedded dashboard",
+          "source": "https://firstpromoter.com/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $99 a month",
+          "source": "https://firstpromoter.com/pricing"
+        },
+        "white_label": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise, custom price",
+          "source": "https://firstpromoter.com/pricing"
+        },
+        "marketplace": {
+          "has": false,
+          "from": null,
+          "text": "Not listed",
+          "source": "https://firstpromoter.com/pricing"
+        },
+        "managed_payouts": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise; approval required",
+          "source": "https://firstpromoter.com/pricing"
+        },
+        "tax_forms": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; W-9 and W-8BEN uploads",
+          "source": "https://firstpromoter.com/pricing"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://firstpromoter.com/pricing"
+        },
+        "mcp_server": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan, in beta",
+          "source": "https://firstpromoter.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "affiliate-software/firstpromoter-promoter-overview.webp",
+          "width": 1600,
+          "height": 1064,
+          "alt": "FirstPromoter promoter profile in dark mode: contact details, a note on the partner, amounts due, unpaid and paid, tabs including Sub-affiliates and Postbacks, and a daily revenue bar chart.",
+          "caption": "One promoter's earnings and revenue, with a tab for the sub-affiliates they recruited",
+          "feature": "multi_tier",
+          "source": "https://firstpromoter.com/features",
+          "image": "https://webcdn.firstpromoter.com/cdn-cgi/image/format=auto,quality=80,metadata=none/prod/2026/11/promoter-overview-dark-2036x1354-1.png",
+          "credit": "FirstPromoter website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Hostinger",
+          "source": "https://firstpromoter.com/"
+        },
+        {
+          "name": "Ghost",
+          "source": "https://firstpromoter.com/"
+        },
+        {
+          "name": "JustCall",
+          "source": "https://firstpromoter.com/"
+        },
+        {
+          "name": "Submagic",
+          "source": "https://firstpromoter.com/"
+        }
+      ],
+      "notes": [
+        "The pricing page lists no transaction or payout fee.",
+        "Business is $99 for up to $15,000/month; Enterprise is custom above that.",
+        "Also integrates Chargebee, Recurly and Braintree; Polar and Lemon Squeezy are not listed.",
+        "One-click PayPal payouts are Business and above, per FirstPromoter's own comparison page."
+      ],
+      "sources": [
+        "https://firstpromoter.com/pricing",
+        "https://firstpromoter.com/integrations",
+        "https://firstpromoter.com/compare/firstpromoter-vs-rewardful"
+      ]
+    },
+    {
+      "id": "dub-partners",
+      "name": "Dub Partners",
+      "website": "https://dub.co",
+      "domain": "dub.co",
+      "pricing_url": "https://dub.co/pricing",
+      "status": "active",
+      "tagline": "Affiliate and referral program built into the Dub link platform",
+      "best_for": "You already shorten links with Dub and want partners and payouts in the same tool.",
+      "pricing_model": "monthly plan capped by partner payouts, plus a payout fee",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "paid_from": {
+          "text": "$90 (Business)",
+          "value": 90,
+          "source": "https://dub.co/pricing"
+        },
+        "revenue_cap": {
+          "text": "$2,500/month in payouts, not revenue",
+          "value": null,
+          "source": "https://dub.co/pricing"
+        },
+        "payout_fee": {
+          "text": "5% by ACH, 8% by card",
+          "value": 5,
+          "source": "https://dub.co/help/article/partner-payouts"
+        },
+        "billing": {
+          "text": "Stripe; others by API",
+          "value": null,
+          "source": "https://dub.co/docs/conversions/sales/introduction"
+        },
+        "free_plan": {
+          "text": "14-day trial; free plan has no partners",
+          "value": true,
+          "source": "https://dub.co/pricing"
+        }
+      },
+      "features": {
+        "coupon_tracking": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $90 a month",
+          "source": "https://dub.co/help/article/dual-sided-incentives"
+        },
+        "pay_per_lead": {
+          "has": true,
+          "from": "Business",
+          "text": "Business; lead and click rewards",
+          "source": "https://dub.co/help/article/dub-partners"
+        },
+        "fraud_detection": {
+          "has": true,
+          "from": "Advanced",
+          "text": "Advanced, $300 a month",
+          "source": "https://dub.co/help/article/fraud-detection"
+        },
+        "double_sided": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $90 a month",
+          "source": "https://dub.co/pricing"
+        },
+        "multi_tier": {
+          "has": true,
+          "from": "Advanced",
+          "text": "Advanced; partner referral rewards",
+          "source": "https://dub.co/pricing"
+        },
+        "in_app_referrals": {
+          "has": true,
+          "from": "Advanced",
+          "text": "Advanced, $300 a month",
+          "source": "https://dub.co/pricing"
+        },
+        "custom_domain": {
+          "has": false,
+          "from": null,
+          "text": "Portal runs on partners.dub.co",
+          "source": "https://dub.co/help/article/migrating-from-rewardful"
+        },
+        "white_label": {
+          "has": true,
+          "from": "Advanced",
+          "text": "Advanced, through the embedded dashboard",
+          "source": "https://dub.co/pricing"
+        },
+        "marketplace": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise, custom price",
+          "source": "https://dub.co/pricing"
+        },
+        "managed_payouts": {
+          "has": true,
+          "from": "Business",
+          "text": "Every plan; 5% fee (3% Enterprise)",
+          "source": "https://dub.co/pricing"
+        },
+        "tax_forms": {
+          "has": true,
+          "from": "Business",
+          "text": "Every plan; W-9, W-8 and 1099",
+          "source": "https://dub.co/pricing"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Business",
+          "text": "Every plan",
+          "source": "https://dub.co/pricing"
+        },
+        "mcp_server": {
+          "has": true,
+          "from": "Business",
+          "text": "Every plan",
+          "source": "https://dub.co/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "affiliate-software/dub-partners-risk-center.webp",
+          "width": 1600,
+          "height": 869,
+          "alt": "Dub Partner Program Risk Center listing pending risk events, such as self-referral, shared payment card, paid traffic, matching customer email and duplicate account, each with the partner and date detected.",
+          "caption": "Risk Center: self-referrals, shared cards and paid traffic flagged per partner",
+          "feature": "fraud_detection",
+          "source": "https://dub.co/help/article/fraud-detection",
+          "image": "https://mintcdn.com/dub/PqNov-c_aMjGLqt1/images/dub-partners/risk-table.png",
+          "credit": "Dub help center"
+        },
+        {
+          "file": "affiliate-software/dub-partners-discount-code.webp",
+          "width": 1529,
+          "height": 774,
+          "alt": "Dub partner profile with a referral link and a discount code STEVEN tied to it, beside the partner's rewards: $3 per lead, 20% per sale for a year, and 30% off for new users for 3 months.",
+          "caption": "A partner's discount code next to their lead, sale and new-user rewards",
+          "feature": "coupon_tracking",
+          "source": "https://dub.co/help/article/dual-sided-incentives",
+          "image": "https://assets.dub.co/cms/partner-code-created.png",
+          "credit": "Dub help center"
+        },
+        {
+          "file": "affiliate-software/dub-partners-payouts.webp",
+          "width": 1007,
+          "height": 437,
+          "alt": "Dub payouts table listing a period, partner, status of Pending or Completed, the date paid and the amount for each partner.",
+          "caption": "Partner payouts by period, pending or completed, paid out by Dub",
+          "feature": "managed_payouts",
+          "source": "https://dub.co/help/article/partner-payouts",
+          "image": "https://mintcdn.com/dub/ekwYpueVEM-7sKVr/images/dub-partners/payouts-table.png",
+          "credit": "Dub help center"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Framer",
+          "source": "https://dub.co/partners"
+        },
+        {
+          "name": "Perplexity",
+          "source": "https://dub.co/partners"
+        },
+        {
+          "name": "Superhuman",
+          "source": "https://dub.co/partners"
+        },
+        {
+          "name": "Polymarket",
+          "source": "https://dub.co/partners"
+        },
+        {
+          "name": "Clay",
+          "source": "https://dub.co/partners"
+        },
+        {
+          "name": "beehiiv",
+          "source": "https://dub.co/partners"
+        }
+      ],
+      "notes": [
+        "Dub caps what you pay out to partners each month, not the revenue they bring; once the cap is hit, payouts wait for the next billing period. Every paid plan has a 14-day trial.",
+        "Advanced is $300 for $15,000/month in payouts; Enterprise is uncapped with 3% (ACH) or 6% (card) payout fees.",
+        "Native sale tracking covers Stripe and Shopify; Paddle, Polar and Lemon Squeezy send sales through the API.",
+        "Dub's open-source repository covers its link platform, not the partner program."
+      ],
+      "sources": [
+        "https://dub.co/pricing",
+        "https://dub.co/partners",
+        "https://dub.co/help/article/partner-payouts",
+        "https://dub.co/docs/conversions/sales/introduction",
+        "https://github.com/dubinc/dub/blob/main/LICENSE.md"
+      ]
+    },
+    {
+      "id": "affonso",
+      "name": "Affonso",
+      "website": "https://affonso.io",
+      "domain": "affonso.io",
+      "pricing_url": "https://affonso.io/pricing",
+      "status": "active",
+      "tagline": "Affiliate program software for SaaS, priced in euros",
+      "best_for": "You are based in the EU and bill through Stripe, Paddle or Polar.",
+      "pricing_model": "monthly plan by partner revenue, priced in EUR",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "paid_from": {
+          "text": "EUR 19 (Launch)",
+          "value": null,
+          "source": "https://affonso.io/pricing"
+        },
+        "revenue_cap": {
+          "text": "$1,000/month",
+          "value": 1000,
+          "source": "https://affonso.io/pricing"
+        },
+        "payout_fee": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "billing": {
+          "text": "Stripe, Paddle, Polar",
+          "value": null,
+          "source": "https://affonso.io/integrations"
+        },
+        "free_plan": {
+          "text": "14-day trial",
+          "value": true,
+          "source": "https://affonso.io/pricing"
+        }
+      },
+      "features": {
+        "coupon_tracking": {
+          "has": true,
+          "from": "Launch",
+          "text": "Every plan",
+          "source": "https://affonso.io/pricing"
+        },
+        "pay_per_lead": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth plan and up",
+          "source": "https://affonso.io/pricing"
+        },
+        "fraud_detection": {
+          "has": true,
+          "from": "Launch",
+          "text": "Every plan",
+          "source": "https://affonso.io/pricing"
+        },
+        "double_sided": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth plan and up",
+          "source": "https://affonso.io/pricing"
+        },
+        "multi_tier": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth plan and up",
+          "source": "https://affonso.io/pricing"
+        },
+        "in_app_referrals": {
+          "has": true,
+          "from": "Launch",
+          "text": "Every plan; embedded dashboard",
+          "source": "https://affonso.io/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth plan and up",
+          "source": "https://affonso.io/pricing"
+        },
+        "white_label": {
+          "has": true,
+          "from": "Elite",
+          "text": "Elite plan only",
+          "source": "https://affonso.io/pricing"
+        },
+        "marketplace": {
+          "has": true,
+          "from": "Launch",
+          "text": "Every plan",
+          "source": "https://affonso.io/pricing"
+        },
+        "managed_payouts": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth and up; fee not stated",
+          "source": "https://affonso.io/pricing"
+        },
+        "tax_forms": {
+          "has": true,
+          "from": "Elite",
+          "text": "Elite plan only",
+          "source": "https://affonso.io/pricing"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Launch",
+          "text": "Every plan",
+          "source": "https://affonso.io/pricing"
+        },
+        "mcp_server": {
+          "has": true,
+          "from": "Launch",
+          "text": "Every plan",
+          "source": "https://affonso.io/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "affiliate-software/affonso-refer-and-earn.webp",
+          "width": 1600,
+          "height": 1306,
+          "alt": "Affonso Refer and Earn modal over a dashboard: earn 20% recurring commission, your referral gets $10 off, and an invite link with a Copy Link button.",
+          "caption": "The referral modal shown inside a product, with a discount for the friend",
+          "feature": "in_app_referrals",
+          "source": "https://affonso.io/changelog",
+          "image": "https://files.affonso.io/assets/img/changelog/refer-and-earn-modal.png",
+          "credit": "Affonso changelog"
+        },
+        {
+          "file": "affiliate-software/affonso-affiliate-detail.webp",
+          "width": 1600,
+          "height": 1272,
+          "alt": "Affonso affiliate detail page for Tom: contact details, affiliate link, a coupon code giving 50% off, and a performance snapshot of earnings, conversion, revenue and referrals with a monthly chart.",
+          "caption": "An affiliate's link and coupon code beside their earnings and referrals",
+          "feature": "coupon_tracking",
+          "source": "https://affonso.io/changelog",
+          "image": "https://files.affonso.io/changelog/wx3lyncxhd.png",
+          "credit": "Affonso changelog"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Affonso prices in euros and may show you pounds instead, depending on where you are. Yearly billing brings Launch to EUR 15 a month.",
+        "Managed payouts on Growth and Elite say fees may apply but give no amount.",
+        "Growth is EUR 29 for $10,000/month; Elite is EUR 79 for $30,000/month.",
+        "Also integrates Creem and Dodo Payments; Lemon Squeezy is not listed."
+      ],
+      "sources": [
+        "https://affonso.io/pricing",
+        "https://affonso.io/integrations"
+      ]
+    },
+    {
+      "id": "partnero",
+      "name": "Partnero",
+      "website": "https://www.partnero.com",
+      "domain": "partnero.com",
+      "pricing_url": "https://www.partnero.com/pricing",
+      "status": "active",
+      "tagline": "Affiliate, referral and newsletter referral programs with no revenue cap",
+      "best_for": "You want a flat price that stays put when partner revenue grows.",
+      "pricing_model": "flat monthly plan; optional managed payouts at 7%",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "paid_from": {
+          "text": "$59 (Starter)",
+          "value": 59,
+          "source": "https://www.partnero.com/pricing"
+        },
+        "revenue_cap": {
+          "text": "None",
+          "value": null,
+          "source": "https://www.partnero.com/pricing"
+        },
+        "payout_fee": {
+          "text": "7% if Partnero pays out (optional)",
+          "value": 7,
+          "source": "https://www.partnero.com/pricing"
+        },
+        "billing": {
+          "text": "Stripe, Paddle",
+          "value": null,
+          "source": "https://www.partnero.com/integrations"
+        },
+        "free_plan": {
+          "text": "30-day trial, no card",
+          "value": true,
+          "source": "https://www.partnero.com/pricing"
+        }
+      },
+      "features": {
+        "coupon_tracking": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://www.partnero.com/pricing"
+        },
+        "pay_per_lead": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; sign-up based rewards",
+          "source": "https://www.partnero.com/pricing"
+        },
+        "fraud_detection": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://www.partnero.com/pricing"
+        },
+        "double_sided": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://www.partnero.com/pricing"
+        },
+        "multi_tier": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; up to 5 levels",
+          "source": "https://www.partnero.com/pricing"
+        },
+        "in_app_referrals": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; embeddable widget",
+          "source": "https://www.partnero.com/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://www.partnero.com/pricing"
+        },
+        "white_label": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://www.partnero.com/pricing"
+        },
+        "marketplace": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; PartneroList",
+          "source": "https://www.partnero.com/pricing"
+        },
+        "managed_payouts": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; optional, 7% fee",
+          "source": "https://www.partnero.com/pricing"
+        },
+        "tax_forms": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; W-9 and W-8BEN",
+          "source": "https://www.partnero.com/pricing"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://www.partnero.com/pricing"
+        },
+        "mcp_server": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://www.partnero.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "affiliate-software/partnero-partner-portal.webp",
+          "width": 1600,
+          "height": 919,
+          "alt": "A partner portal branded BaseAI, with a share link and Copy URL button, totals for clicks, signups, sales and revenue, and a recent activity table of sales and signups.",
+          "caption": "The partner portal under your own brand, with link, totals and recent activity",
+          "feature": "white_label",
+          "source": "https://www.partnero.com/features/partner-portal",
+          "image": "https://www.partnero.com/a/1mmGaZkwxcLM13zxDdwKGs/partner-portal-example.webp",
+          "credit": "Partnero website"
+        },
+        {
+          "file": "affiliate-software/partnero-refer-a-friend.webp",
+          "width": 1600,
+          "height": 1423,
+          "alt": "A Refer A Friend page: invite friends for a $50 credit on sign-up while you get $50 when they upgrade, an email invite box, a unique link, and stats for friends signed up, upgraded and credits earned.",
+          "caption": "A refer-a-friend page where both the friend and the referrer get $50",
+          "feature": "double_sided",
+          "source": "https://www.partnero.com/features/partner-portal",
+          "image": "https://www.partnero.com/a/6fRZPRTltHU7eLirR6kw79/referral-dashboard.webp",
+          "credit": "Partnero website"
+        },
+        {
+          "file": "affiliate-software/partnero-coupon-details.webp",
+          "width": 1600,
+          "height": 823,
+          "alt": "Partnero Coupon details for WELCOME10, 10% off for life, with a promotion code assigned to John Smith and automatic promotion code settings below.",
+          "caption": "A coupon with promotion codes assigned to partners and generated automatically",
+          "feature": "coupon_tracking",
+          "source": "https://www.partnero.com/features/coupon-code-tracking",
+          "image": "https://www.partnero.com/a/1UFpmrf56cyqKOaMb4NzPy/partnero-coupons-tracking.webp",
+          "credit": "Partnero website"
+        },
+        {
+          "file": "affiliate-software/partnero-managed-payouts.webp",
+          "width": 1600,
+          "height": 1275,
+          "alt": "Managed payouts by Partnero dialog: Partnero pays affiliates on schedule and sends one invoice, with payout method, monthly frequency, day of the month, and minimum and maximum amounts.",
+          "caption": "Managed payouts: Partnero pays partners on a schedule and bills you once",
+          "feature": "managed_payouts",
+          "source": "https://www.partnero.com/features/managed-payouts",
+          "image": "https://www.partnero.com/a/3XpLEYmdMfxUKEME1mqWs5/partnero-payouts.webp",
+          "credit": "Partnero website"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "No revenue caps on any plan; payouts through your own PayPal or Wise carry no Partnero fee.",
+        "Yearly billing brings Starter to $49/month; Partner is $199 monthly or $159 yearly.",
+        "Also integrates Chargebee and RevenueCat; Polar and Lemon Squeezy are not listed."
+      ],
+      "sources": [
+        "https://www.partnero.com/pricing",
+        "https://www.partnero.com/integrations"
+      ]
+    },
+    {
+      "id": "reditus",
+      "name": "Reditus",
+      "website": "https://www.getreditus.com",
+      "domain": "getreditus.com",
+      "pricing_url": "https://www.getreditus.com/pricing",
+      "status": "active",
+      "tagline": "B2B SaaS affiliate program with a marketplace of affiliates",
+      "best_for": "You sell B2B SaaS and want a marketplace of affiliates as well as tracking.",
+      "pricing_model": "plan by affiliate-sourced ARR, plus a payout fee",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "paid_from": {
+          "text": "$149 (Growth; $99 billed yearly)",
+          "value": 149,
+          "source": "https://www.getreditus.com/pricing"
+        },
+        "revenue_cap": {
+          "text": "$60,000 ARR",
+          "value": null,
+          "source": "https://www.getreditus.com/pricing"
+        },
+        "payout_fee": {
+          "text": "2% by invoice, 5% by card",
+          "value": 2,
+          "source": "https://www.getreditus.com/pricing"
+        },
+        "billing": {
+          "text": "Stripe, Paddle",
+          "value": null,
+          "source": "https://www.getreditus.com/integrations"
+        },
+        "free_plan": {
+          "text": "14-day trial, no card",
+          "value": true,
+          "source": "https://www.getreditus.com/pricing"
+        }
+      },
+      "features": {
+        "coupon_tracking": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan; Stripe coupons",
+          "source": "https://www.getreditus.com/pricing"
+        },
+        "pay_per_lead": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; a share of payments",
+          "source": "https://getreditus.com/help/how-to-set-up-multiple-tiers"
+        },
+        "fraud_detection": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan; auto-reject",
+          "source": "https://www.getreditus.com/pricing"
+        },
+        "double_sided": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan, in-app program",
+          "source": "https://www.getreditus.com/pricing"
+        },
+        "multi_tier": {
+          "has": false,
+          "from": null,
+          "text": "Not supported, by design",
+          "source": "https://getreditus.com/help/how-to-set-up-multiple-tiers"
+        },
+        "in_app_referrals": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan",
+          "source": "https://www.getreditus.com/pricing"
+        },
+        "custom_domain": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "white_label": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "marketplace": {
+          "has": true,
+          "from": "Scale Up",
+          "text": "Scale Up, $399 a month, yearly",
+          "source": "https://www.getreditus.com/pricing"
+        },
+        "managed_payouts": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan; 2% invoice, 5% card",
+          "source": "https://www.getreditus.com/pricing"
+        },
+        "tax_forms": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan",
+          "source": "https://www.getreditus.com/pricing"
+        },
+        "mcp_server": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        }
+      },
+      "shots": [
+        {
+          "file": "affiliate-software/reditus-in-app-referral.webp",
+          "width": 1600,
+          "height": 956,
+          "alt": "Reditus demo dashboard dimmed behind an in-app modal titled Spread the word and earn rewards, offering 40% for 12 months, with steps to share, track and receive rewards and a Join Referral Program button.",
+          "caption": "The in-app referral prompt a user sees inside the product",
+          "feature": "in_app_referrals",
+          "source": "https://www.getreditus.com/",
+          "image": "https://www.getreditus.com/assets/interactive-demo/referral.png",
+          "credit": "Reditus website"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "The cap is quoted as annual recurring revenue, not monthly.",
+        "The $149 monthly price is shown struck through beside $99 billed yearly ($1,188); Reditus replaced its free plan with the trial.",
+        "Scale Up ($399) and Enterprise (from $799) are billed yearly on 12-month plans.",
+        "Chargebee is also supported; other processors connect through the API."
+      ],
+      "sources": [
+        "https://www.getreditus.com/pricing",
+        "https://www.getreditus.com/integrations"
+      ]
+    },
+    {
+      "id": "tapfiliate",
+      "name": "Tapfiliate",
+      "website": "https://tapfiliate.com",
+      "domain": "tapfiliate.com",
+      "pricing_url": "https://tapfiliate.com/pricing/",
+      "status": "active",
+      "tagline": "Affiliate tracking for SaaS and e-commerce, with high revenue limits",
+      "best_for": "You expect large affiliate revenue and need high limits on each plan.",
+      "pricing_model": "monthly plan by affiliate revenue",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "paid_from": {
+          "text": "$99 (Launch)",
+          "value": 99,
+          "source": "https://tapfiliate.com/pricing/"
+        },
+        "revenue_cap": {
+          "text": "$25,000/month",
+          "value": 25000,
+          "source": "https://tapfiliate.com/pricing/"
+        },
+        "payout_fee": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "billing": {
+          "text": "Stripe",
+          "value": null,
+          "source": "https://tapfiliate.com/integrations/"
+        },
+        "free_plan": {
+          "text": "14-day trial, card required",
+          "value": true,
+          "source": "https://tapfiliate.com/pricing/"
+        }
+      },
+      "features": {
+        "coupon_tracking": {
+          "has": true,
+          "from": "Launch",
+          "text": "Every plan",
+          "source": "https://tapfiliate.com/pricing/"
+        },
+        "pay_per_lead": {
+          "has": true,
+          "from": "Launch",
+          "text": "Every plan; rewards for actions",
+          "source": "https://tapfiliate.com/pricing/"
+        },
+        "fraud_detection": {
+          "has": true,
+          "from": "Launch",
+          "text": "Every plan",
+          "source": "https://tapfiliate.com/pricing/"
+        },
+        "double_sided": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "multi_tier": {
+          "has": true,
+          "from": "Launch",
+          "text": "Every plan",
+          "source": "https://tapfiliate.com/pricing/"
+        },
+        "in_app_referrals": {
+          "has": false,
+          "from": null,
+          "text": "Not listed",
+          "source": "https://tapfiliate.com/pricing/"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Launch",
+          "text": "Every plan",
+          "source": "https://tapfiliate.com/pricing/"
+        },
+        "white_label": {
+          "has": true,
+          "from": "Launch",
+          "text": "Every plan",
+          "source": "https://tapfiliate.com/pricing/"
+        },
+        "marketplace": {
+          "has": true,
+          "from": "Launch",
+          "text": "Every plan",
+          "source": "https://tapfiliate.com/pricing/"
+        },
+        "managed_payouts": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise, on request",
+          "source": "https://tapfiliate.com/pricing/"
+        },
+        "tax_forms": {
+          "has": false,
+          "from": null,
+          "text": "Not listed",
+          "source": "https://tapfiliate.com/pricing/"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Launch",
+          "text": "Every plan",
+          "source": "https://tapfiliate.com/pricing/"
+        },
+        "mcp_server": {
+          "has": true,
+          "from": "Launch",
+          "text": "Every plan",
+          "source": "https://tapfiliate.com/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "affiliate-software/tapfiliate-signup-page.webp",
+          "width": 1400,
+          "height": 788,
+          "alt": "A Tapfiliate affiliate sign-up page with placeholder brand logo and name, a short program description, and a sign-up form on a blue panel, with no Tapfiliate branding.",
+          "caption": "An affiliate sign-up page carrying only your brand",
+          "feature": "white_label",
+          "source": "https://tapfiliate.com/",
+          "image": "https://tapfiliate.com/_astro/img-white-label-1-7bf869.CEQuArCA_2aCjQ6.webp",
+          "credit": "Tapfiliate website"
+        },
+        {
+          "file": "affiliate-software/tapfiliate-affiliate-coupon.webp",
+          "width": 1400,
+          "height": 788,
+          "alt": "Tapfiliate Affiliates list beside one affiliate's profile, showing their program, referral link, an approved coupon VIP100, and an MLM section with parent affiliate and recruitment link.",
+          "caption": "An affiliate's coupon code, with their MLM parent and recruitment link below",
+          "feature": "coupon_tracking",
+          "source": "https://tapfiliate.com/",
+          "image": "https://tapfiliate.com/_astro/img-coupons.png.Cyoq9dpG_Z1a4077.webp",
+          "credit": "Tapfiliate website"
+        },
+        {
+          "file": "affiliate-software/tapfiliate-ai-analyst.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "Tapfiliate AI agent result: an agent query that created a chart, totals for top 5 net profit, top 5 revenue and blended margin, and a bar chart of net profit by partner.",
+          "caption": "An AI agent's answer about top partners, built from program data",
+          "feature": "mcp_server",
+          "source": "https://tapfiliate.com/",
+          "image": "https://tapfiliate.com/_astro/08adc115-4a41-4fba-a417-21804a2048e2-e543ec.BVvssoXK_Oowur.webp",
+          "credit": "Tapfiliate website"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "No transaction fees; the pricing page does not mention payout fees.",
+        "Launch has one user and one program; Scale is $199 for $100,000/month, Business $599, and Enterprise starts at $2,000/month.",
+        "Billing integrations listed are Stripe, PayPal and Moonclerk; Paddle, Polar and Lemon Squeezy are not."
+      ],
+      "sources": [
+        "https://tapfiliate.com/pricing/",
+        "https://tapfiliate.com/integrations/"
+      ]
+    },
+    {
+      "id": "promotekit",
+      "name": "PromoteKit",
+      "website": "https://promotekit.com",
+      "domain": "promotekit.com",
+      "pricing_url": "https://promotekit.com/pricing",
+      "status": "active",
+      "tagline": "Affiliate program software for SaaS billed through Stripe",
+      "best_for": "You bill through Stripe only and want to test a program on a free plan.",
+      "pricing_model": "monthly plan by affiliate revenue; optional managed payouts",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "paid_from": {
+          "text": "$39 (Pro)",
+          "value": 39,
+          "source": "https://promotekit.com/pricing"
+        },
+        "revenue_cap": {
+          "text": "$10,000/month",
+          "value": 10000,
+          "source": "https://promotekit.com/pricing"
+        },
+        "payout_fee": {
+          "text": "5% by bank, 8% by card (optional)",
+          "value": 5,
+          "source": "https://promotekit.com/pricing"
+        },
+        "billing": {
+          "text": "Stripe only",
+          "value": null,
+          "source": "https://www.promotekit.com/llms-full.txt"
+        },
+        "free_plan": {
+          "text": "Free plan (3 referrals); 14-day trial",
+          "value": true,
+          "source": "https://promotekit.com/pricing"
+        }
+      },
+      "features": {
+        "coupon_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, Free included",
+          "source": "https://promotekit.com/pricing"
+        },
+        "pay_per_lead": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; commissions on payments",
+          "source": "https://promotekit.com/pricing"
+        },
+        "fraud_detection": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $39 a month",
+          "source": "https://promotekit.com/pricing"
+        },
+        "double_sided": {
+          "has": true,
+          "from": "Free",
+          "text": "Through affiliate promo codes",
+          "source": "https://www.promotekit.com/llms-full.txt"
+        },
+        "multi_tier": {
+          "has": false,
+          "from": null,
+          "text": "Not supported",
+          "source": "https://www.promotekit.com/llms-full.txt"
+        },
+        "in_app_referrals": {
+          "has": false,
+          "from": null,
+          "text": "Not listed",
+          "source": "https://promotekit.com/pricing"
+        },
+        "custom_domain": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $39 a month",
+          "source": "https://promotekit.com/pricing"
+        },
+        "white_label": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $39 a month",
+          "source": "https://promotekit.com/pricing"
+        },
+        "marketplace": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.promotekit.com/llms-full.txt"
+        },
+        "managed_payouts": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro; 5% by bank, 8% by card",
+          "source": "https://promotekit.com/pricing"
+        },
+        "tax_forms": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro; files 1099-NEC forms",
+          "source": "https://promotekit.com/pricing"
+        },
+        "webhooks": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $39 a month",
+          "source": "https://promotekit.com/pricing"
+        },
+        "mcp_server": {
+          "has": false,
+          "from": null,
+          "text": "Not listed",
+          "source": "https://www.promotekit.com/llms-full.txt"
+        }
+      },
+      "shots": [],
+      "used_by": [],
+      "notes": [
+        "The free plan allows up to 3 referrals and one campaign.",
+        "Yearly billing brings Pro to $29/month.",
+        "The docs say it does not suit businesses billing through Paddle, Lemon Squeezy or PayPal."
+      ],
+      "sources": [
+        "https://promotekit.com/pricing",
+        "https://www.promotekit.com/llms-full.txt"
+      ]
+    },
+    {
+      "id": "cello",
+      "name": "Cello",
+      "website": "https://cello.so",
+      "domain": "cello.so",
+      "pricing_url": "https://cello.so/pricing",
+      "status": "active",
+      "tagline": "In-app user referral and affiliate programs for B2B SaaS",
+      "best_for": "You sell B2B SaaS and want users to refer others from inside the product.",
+      "pricing_model": "monthly plan; affiliate plans take a transaction fee",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "paid_from": {
+          "text": "$80 (Affiliates Plus)",
+          "value": 80,
+          "source": "https://cello.so/pricing"
+        },
+        "revenue_cap": {
+          "text": "None; 25 transacting partners",
+          "value": null,
+          "source": "https://cello.so/pricing"
+        },
+        "payout_fee": {
+          "text": "3.5% transaction fee",
+          "value": 3.5,
+          "source": "https://cello.so/pricing"
+        },
+        "billing": {
+          "text": "Stripe; Chargebee; others by API",
+          "value": null,
+          "source": "https://docs.cello.so/integrations/introduction"
+        },
+        "free_plan": {
+          "text": "Free plan, 5 partners, 5% fee",
+          "value": true,
+          "source": "https://cello.so/pricing"
+        }
+      },
+      "features": {
+        "coupon_tracking": {
+          "has": false,
+          "from": null,
+          "text": "Not listed; links only",
+          "source": "https://docs.cello.so/llms.txt"
+        },
+        "pay_per_lead": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; signup bonus",
+          "source": "https://docs.cello.so/guides/campaigns/setting-up-campaigns"
+        },
+        "fraud_detection": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://cello.so/pricing"
+        },
+        "double_sided": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; new-user discount",
+          "source": "https://docs.cello.so/guides/campaigns/setting-up-campaigns"
+        },
+        "multi_tier": {
+          "has": false,
+          "from": null,
+          "text": "Not listed",
+          "source": "https://docs.cello.so/llms.txt"
+        },
+        "in_app_referrals": {
+          "has": true,
+          "from": "Grow",
+          "text": "User Referrals, from $200 a month",
+          "source": "https://cello.so/pricing"
+        },
+        "custom_domain": {
+          "has": false,
+          "from": null,
+          "text": "Portal on partners.cello.so",
+          "source": "https://docs.cello.so/guides/partners/partner-portal"
+        },
+        "white_label": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "marketplace": {
+          "has": false,
+          "from": null,
+          "text": "Not listed",
+          "source": "https://docs.cello.so/llms.txt"
+        },
+        "managed_payouts": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 3.5% fee (5% on Free)",
+          "source": "https://cello.so/pricing"
+        },
+        "tax_forms": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://cello.so/pricing"
+        },
+        "webhooks": {
+          "has": false,
+          "from": null,
+          "text": "Not listed; it only receives events",
+          "source": "https://docs.cello.so/llms.txt"
+        },
+        "mcp_server": {
+          "has": true,
+          "from": null,
+          "text": "Offered; plan not stated",
+          "source": "https://docs.cello.so/mcp/introduction"
+        }
+      },
+      "shots": [
+        {
+          "file": "affiliate-software/cello-referral-widget.webp",
+          "width": 1512,
+          "height": 1036,
+          "alt": "Cello referral widget open inside an example app: spread the word and earn $50, your friend gets $50 off, an invite link marked Link copied, and an email invite marked Sent.",
+          "caption": "The referral widget inside an app, with the link copied and an invite sent",
+          "feature": "in_app_referrals",
+          "source": "https://cello.so/",
+          "image": "https://cello.so/_astro/how-it-works-sharing.Bic9GZJw_2eDxGq.webp",
+          "credit": "Cello website"
+        },
+        {
+          "file": "affiliate-software/cello-campaign-rewards.webp",
+          "width": 1600,
+          "height": 1525,
+          "alt": "Cello campaign Rewards card: the referrer gets 20% capped at $200, new users get 30% off for 3 months, and signup and first-purchase bonuses are not active.",
+          "caption": "A campaign's reward for the referrer, discount for the new user, and bonuses",
+          "feature": "double_sided",
+          "source": "https://docs.cello.so/guides/campaigns/setting-up-campaigns",
+          "image": "https://mintcdn.com/cello/mDvVTB0oQ1f5bQtI/guides/campaigns/campaign-rewards-card.png",
+          "credit": "Cello docs"
+        },
+        {
+          "file": "affiliate-software/cello-fraud-review.webp",
+          "width": 1600,
+          "height": 1150,
+          "alt": "Cello Referrals page on the Review tab: referrals flagged as suspicious, each with the referred and referring emails, amount, time and number of flags, and a Review button.",
+          "caption": "Referrals flagged as suspicious, with rewards held until you review them",
+          "feature": "fraud_detection",
+          "source": "https://docs.cello.so/guides/fraud-detection",
+          "image": "https://mintcdn.com/cello/mDvVTB0oQ1f5bQtI/guides/fraud-detection-review-table.png",
+          "credit": "Cello docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Miro",
+          "source": "https://cello.so/"
+        },
+        {
+          "name": "Pleo",
+          "source": "https://cello.so/"
+        },
+        {
+          "name": "Visma",
+          "source": "https://cello.so/"
+        },
+        {
+          "name": "Typeform",
+          "source": "https://cello.so/customers"
+        },
+        {
+          "name": "VEED",
+          "source": "https://cello.so/customers"
+        }
+      ],
+      "notes": [
+        "The $80 price is shown as 20% off and the page does not say which billing period it applies to.",
+        "User Referrals, the in-app product, starts at $200 (Grow) for up to $50,000 referral ARR, with no transaction fee.",
+        "The page calls the 3.5% a transaction fee; it is the cost on affiliate plans, not a payout-processor fee.",
+        "Stripe and Chargebee have ready-made webhooks; Paddle and any other billing system go through the REST API."
+      ],
+      "sources": [
+        "https://cello.so/pricing",
+        "https://docs.cello.so/integrations/introduction"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3580 @@
+{
+  "checked_on": "2026-12-21",
+  "features": [
+    {
+      "key": "hosted_checkout",
+      "label": "Hosted checkout page",
+      "group": "Taking payments",
+      "about": "A payment page run for you, opened by redirect or over your own site, so you never build or secure a card form yourself."
+    },
+    {
+      "key": "payment_links",
+      "label": "Payment links",
+      "group": "Taking payments",
+      "about": "You make a link in the dashboard with no code and send it by email or chat; whoever opens it can pay."
+    },
+    {
+      "key": "local_payment_methods",
+      "label": "Local payment methods",
+      "group": "Taking payments",
+      "about": "Buyers can pay the way people do in their country, such as iDEAL in the Netherlands, Pix in Brazil or UPI in India, not only by card."
+    },
+    {
+      "key": "in_person_payments",
+      "label": "In-person payments",
+      "group": "Taking payments",
+      "about": "You can take payments face to face with a card reader or a phone, and see them beside your online sales."
+    },
+    {
+      "key": "subscriptions",
+      "label": "Subscriptions",
+      "group": "Subscriptions and billing",
+      "about": "Customers are charged automatically every month or year until they cancel."
+    },
+    {
+      "key": "usage_billing",
+      "label": "Usage-based billing",
+      "group": "Subscriptions and billing",
+      "about": "You report what each customer used, such as API calls or AI tokens, and their bill for the period is worked out from it."
+    },
+    {
+      "key": "invoicing",
+      "label": "Invoices",
+      "group": "Subscriptions and billing",
+      "about": "You send a customer an invoice to pay later by card or bank transfer, which business buyers often need for their own approvals."
+    },
+    {
+      "key": "customer_portal",
+      "label": "Customer portal",
+      "group": "Subscriptions and billing",
+      "about": "A page where your customers update their card, change or cancel their plan and download invoices without emailing you."
+    },
+    {
+      "key": "dunning",
+      "label": "Failed payment recovery",
+      "group": "Subscriptions and billing",
+      "about": "When a renewal charge fails, it is retried on a schedule and the customer is asked to update their card, so an expired card doesn't quietly end a subscription."
+    },
+    {
+      "key": "merchant_of_record",
+      "label": "Merchant of record",
+      "group": "Tax and risk",
+      "about": "The provider sells to your customers in its own name, so it, not you, is responsible for charging and paying sales tax and VAT around the world, usually for a higher fee."
+    },
+    {
+      "key": "tax_calculation",
+      "label": "Sales tax and VAT at checkout",
+      "group": "Tax and risk",
+      "about": "The right sales tax or VAT for where the buyer lives is worked out and added at checkout. Unless the provider is the merchant of record, filing and paying it is still up to you."
+    },
+    {
+      "key": "fraud_tools",
+      "label": "Fraud screening",
+      "group": "Tax and risk",
+      "about": "Payments are checked for signs of fraud, and risky ones are blocked before they turn into chargebacks."
+    },
+    {
+      "key": "marketplace_payouts",
+      "label": "Payouts to other sellers",
+      "group": "Platforms and software",
+      "about": "Money from a sale can be split and paid out to other people, such as the sellers on your marketplace or a co-creator."
+    },
+    {
+      "key": "license_keys",
+      "label": "License keys",
+      "group": "Platforms and software",
+      "about": "Buyers of your software get a key when they pay, and your app can ask the provider whether a key is valid."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "saas-subscription-billing",
+      "title": "Billing for a SaaS subscription",
+      "question": "Which payment products run subscriptions with a customer portal, failed payment recovery and invoices?",
+      "why": "A subscription business lives on renewals, so a failed or expired card should lead to retries and an email rather than a quiet cancellation. Customers expect to change plans themselves, and business buyers ask for invoices.",
+      "needs": [
+        "subscriptions",
+        "customer_portal",
+        "dunning",
+        "invoicing"
+      ]
+    },
+    {
+      "id": "digital-product-worldwide-sales",
+      "title": "Selling software or digital products worldwide",
+      "question": "Which payment products handle sales tax and VAT for you as merchant of record, and issue license keys?",
+      "why": "Selling digital goods abroad can make you liable for other countries' VAT and sales tax; a seller outside the EU owes EU VAT from the first sale. A merchant of record registers, collects and files for you, and license keys let a desktop app or plugin check that the buyer paid.",
+      "needs": [
+        "merchant_of_record",
+        "tax_calculation",
+        "license_keys"
+      ]
+    },
+    {
+      "id": "ai-api-usage-billing",
+      "title": "Usage billing for an AI or API product",
+      "question": "Which payment products bill customers for what they used, on top of a subscription?",
+      "why": "AI and API products cost more to run the more each customer uses them, so a flat price loses money on heavy users or overcharges light ones. Metered billing charges for actual use, often on top of a base plan, and larger customers pay by invoice.",
+      "needs": [
+        "usage_billing",
+        "subscriptions",
+        "invoicing"
+      ]
+    },
+    {
+      "id": "marketplace-seller-payouts",
+      "title": "Payments for a marketplace",
+      "question": "Which payment products split a sale and pay out to the sellers on your platform?",
+      "why": "A marketplace takes the buyer's money, keeps its fee and passes the rest to the seller, so the provider has to onboard and pay those sellers. Several merchant-of-record products don't allow marketplaces at all, and money passing between strangers attracts fraud.",
+      "needs": [
+        "marketplace_payouts",
+        "fraud_tools",
+        "local_payment_methods"
+      ]
+    },
+    {
+      "id": "shop-online-and-in-person",
+      "title": "Selling online and in person",
+      "question": "Which payment products take card payments face to face as well as online?",
+      "why": "A shop, studio or event business that also sells online wants one account for both, so sales, refunds and payouts sit in one place. Payment links cover the orders that arrive by message.",
+      "needs": [
+        "in_person_payments",
+        "payment_links",
+        "hosted_checkout"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "website": "https://stripe.com",
+      "pricing_url": "https://stripe.com/pricing",
+      "kind": "psp",
+      "status": "active",
+      "card_fee": {
+        "percent": 2.9,
+        "fixed": 0.3,
+        "currency": "USD",
+        "applies_to": "US domestic cards, online, standard pricing",
+        "source": "https://stripe.com/payments/pricing"
+      },
+      "extra_fees": [
+        {
+          "name": "international card",
+          "percent": 1.5,
+          "fixed": null,
+          "basis": "added to the domestic rate for international cards",
+          "source": "https://stripe.com/payments/pricing"
+        },
+        {
+          "name": "currency conversion",
+          "percent": 1.0,
+          "fixed": null,
+          "basis": "added when currency conversion is required",
+          "source": "https://stripe.com/payments/pricing"
+        },
+        {
+          "name": "manually entered card",
+          "percent": 0.5,
+          "fixed": null,
+          "basis": "added for manually entered cards",
+          "source": "https://stripe.com/payments/pricing"
+        },
+        {
+          "name": "subscription billing (Stripe Billing)",
+          "percent": 0.7,
+          "fixed": null,
+          "basis": "of Billing volume, pay as you go; pay-monthly plans start at $620/month on a 1-year contract",
+          "source": "https://stripe.com/billing/subscriptions/pricing"
+        },
+        {
+          "name": "invoicing (Stripe Invoicing)",
+          "percent": 0.4,
+          "fixed": null,
+          "basis": "per paid invoice",
+          "source": "https://stripe.com/pricing"
+        },
+        {
+          "name": "tax calculation (Stripe Tax, no-code)",
+          "percent": 0.5,
+          "fixed": null,
+          "basis": "per transaction where you are registered to collect tax",
+          "source": "https://stripe.com/tax/pricing"
+        },
+        {
+          "name": "tax calculation (Stripe Tax, API)",
+          "percent": null,
+          "fixed": 0.5,
+          "basis": "per transaction where you are registered to collect tax",
+          "source": "https://stripe.com/tax/pricing"
+        },
+        {
+          "name": "tax compliance (Stripe Tax Complete)",
+          "percent": null,
+          "fixed": 90.0,
+          "basis": "per month, starting price, includes registrations, calculations and filings",
+          "source": "https://stripe.com/tax/pricing"
+        },
+        {
+          "name": "dispute received",
+          "percent": null,
+          "fixed": 15.0,
+          "basis": "per dispute received",
+          "source": "https://stripe.com/payments/pricing"
+        },
+        {
+          "name": "dispute countered",
+          "percent": null,
+          "fixed": 15.0,
+          "basis": "per dispute responded to manually; returned if the dispute is won",
+          "source": "https://stripe.com/payments/pricing"
+        },
+        {
+          "name": "instant payout",
+          "percent": 1.5,
+          "fixed": null,
+          "basis": "of Instant Payouts volume, minimum $0.50; standard-schedule payouts are free",
+          "source": "https://stripe.com/payments/pricing"
+        }
+      ],
+      "handles_tax": {
+        "value": "add-on",
+        "detail": "Stripe Tax calculates and collects tax; you remain the seller. Tax Complete adds registrations and filings.",
+        "source": "https://stripe.com/tax/pricing"
+      },
+      "seller_availability": {
+        "summary": "51 countries/regions listed, including India and Indonesia in preview and five African countries in an 'extended network'.",
+        "source": "https://stripe.com/global"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You want to build your own checkout, billing model or payout flow on one API.",
+      "notes": [
+        "Stripe's fees depend on your country; these are for US businesses.",
+        "Custom and IC+ pricing available for large volumes (contact sales).",
+        "Stripe points usage-based billing to Metronome on its pricing page.",
+        "Stripe Billing and Stripe Tax are optional add-ons charged on top of card processing."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Stripe Checkout, hosted page",
+          "source": "https://docs.stripe.com/payments/checkout"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Created in the Dashboard",
+          "source": "https://docs.stripe.com/payment-links"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "iDEAL, ACH, Pix, Klarna; 125+ methods",
+          "source": "https://stripe.com/payments/payment-methods"
+        },
+        "in_person_payments": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Terminal readers and Tap to Pay",
+          "source": "https://docs.stripe.com/terminal"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Billing, 0.7% of billing volume",
+          "source": "https://stripe.com/billing/subscriptions/pricing"
+        },
+        "usage_billing": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Billing meters or Metronome",
+          "source": "https://docs.stripe.com/billing/subscriptions/usage-based"
+        },
+        "invoicing": {
+          "has": true,
+          "from": "Add-on",
+          "text": "0.4% per paid invoice",
+          "source": "https://stripe.com/invoicing/pricing"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Included with Billing",
+          "source": "https://stripe.com/billing/subscriptions/pricing"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Smart Retries and reminders, in Billing",
+          "source": "https://stripe.com/billing/subscriptions/pricing"
+        },
+        "merchant_of_record": {
+          "has": false,
+          "from": null,
+          "text": "You are the seller; see Managed Payments",
+          "source": "https://docs.stripe.com/payments/managed-payments"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Stripe Tax, 0.5% per transaction",
+          "source": "https://stripe.com/tax/pricing"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Radar Lite included; paid tiers $10/mo",
+          "source": "https://stripe.com/radar/pricing"
+        },
+        "marketplace_payouts": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Connect; fees if you set pricing",
+          "source": "https://stripe.com/connect/pricing"
+        },
+        "license_keys": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.stripe.com/billing"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/stripe-hosted-checkout.webp",
+          "width": 1600,
+          "height": 1232,
+          "alt": "Stripe-hosted checkout page on checkout.stripe.com: product and $65.00 price on the left, Link and Apple Pay buttons, shipping address fields, and a choice of card, bank or Klarna on the right.",
+          "caption": "Stripe Checkout: a hosted payment page with wallets, card, bank and Klarna",
+          "feature": "hosted_checkout",
+          "source": "https://docs.stripe.com/payments/checkout",
+          "image": "https://b.stripecdn.com/docs-statics-srv/assets/checkout-hosted-hover.6ee5a154986ffc216c034a47b7b0d65e.png",
+          "credit": "Stripe docs"
+        },
+        {
+          "file": "payments/stripe-hosted-invoice.webp",
+          "width": 1600,
+          "height": 1201,
+          "alt": "Stripe hosted invoice page for a $107.42 invoice from Rocket Rides with due date, memo, and a payment method picker for card, bank transfer or Giropay above a Pay button.",
+          "caption": "Hosted invoice page where a customer pays an invoice by card or bank transfer",
+          "feature": "invoicing",
+          "source": "https://docs.stripe.com/invoicing/hosted-invoice-page",
+          "image": "https://b.stripecdn.com/docs-statics-srv/assets/hosted-invoice-page.3f79f6d4ded5d51047ae2b16270c2c42.png",
+          "credit": "Stripe docs"
+        },
+        {
+          "file": "payments/stripe-terminal-readers.webp",
+          "width": 1600,
+          "height": 853,
+          "alt": "Stripe Dashboard Terminal page listing card readers by name, status, serial number and location, with a side panel showing one S700 reader's details and last transaction.",
+          "caption": "Terminal in the Dashboard: register, locate and monitor in-person card readers",
+          "feature": "in_person_payments",
+          "source": "https://stripe.com/terminal",
+          "image": "https://images.stripeassets.com/fzn2n1nzq965/2llp4uLkmHjmPBb42wnfyM/b2a6d4c81ce7979a7d00db79230f1d7e/device_management_en-us.png",
+          "credit": "Stripe homepage"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "OpenAI",
+          "source": "https://stripe.com/"
+        },
+        {
+          "name": "Anthropic",
+          "source": "https://stripe.com/"
+        },
+        {
+          "name": "Shopify",
+          "source": "https://stripe.com/"
+        },
+        {
+          "name": "Amazon",
+          "source": "https://stripe.com/"
+        },
+        {
+          "name": "Figma",
+          "source": "https://stripe.com/"
+        },
+        {
+          "name": "Uber",
+          "source": "https://stripe.com/"
+        }
+      ]
+    },
+    {
+      "id": "stripe-managed-payments",
+      "name": "Stripe Managed Payments",
+      "website": "https://stripe.com/managed-payments",
+      "pricing_url": "https://stripe.com/managed-payments/pricing",
+      "kind": "mor",
+      "status": "active",
+      "card_fee": {
+        "percent": 2.9,
+        "fixed": 0.3,
+        "currency": "USD",
+        "applies_to": "standard Stripe processing for US domestic cards; the 3.5% merchant-of-record fee is charged on top",
+        "source": "https://stripe.com/managed-payments/pricing"
+      },
+      "extra_fees": [
+        {
+          "name": "merchant of record",
+          "percent": 3.5,
+          "fixed": null,
+          "basis": "per successful Managed Payments transaction, added to standard Stripe processing fees",
+          "source": "https://stripe.com/managed-payments/pricing"
+        }
+      ],
+      "handles_tax": {
+        "value": "yes (merchant of record)",
+        "detail": "Stripe takes on indirect tax calculation, collection, filing and remittance in supported countries (stated as 80+).",
+        "source": "https://stripe.com/managed-payments/pricing"
+      },
+      "seller_availability": {
+        "summary": "Businesses based in 37 locations on the eligibility page: CA and US, 31 European countries, and AU, HK, JP, SG; subject to an eligibility review. Stripe's 2026-04-22 general-availability changelog says 39 countries.",
+        "source": "https://docs.stripe.com/payments/managed-payments/eligibility"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You sell SaaS or digital products on Stripe and want it to handle tax, fraud, disputes and buyer support.",
+      "notes": [
+        "Lemon Squeezy directs its merchants here.",
+        "Digital products only; physical goods, professional services and live events are excluded.",
+        "Not available to Connect platforms or Express accounts; subscriptions need Stripe Billing.",
+        "Standard Stripe card surcharges (international, currency conversion) aren't on the Managed Payments page, which says 'standard payments pricing' applies. High-volume businesses can ask for custom pricing."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Stripe Checkout only",
+          "source": "https://docs.stripe.com/payments/managed-payments"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Dashboard or API",
+          "source": "https://docs.stripe.com/payments/managed-payments/use-payment-links"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Pix, UPI, Bancontact, Klarna and more",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works#payment-method-availability"
+        },
+        "in_person_payments": {
+          "has": false,
+          "from": null,
+          "text": "Digital products only",
+          "source": "https://docs.stripe.com/payments/managed-payments/eligibility"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Through Stripe Billing",
+          "source": "https://docs.stripe.com/payments/managed-payments"
+        },
+        "usage_billing": {
+          "has": null,
+          "from": null,
+          "text": "Not documented either way",
+          "source": "https://docs.stripe.com/payments/managed-payments"
+        },
+        "invoicing": {
+          "has": false,
+          "from": null,
+          "text": "One-off invoices not supported",
+          "source": "https://docs.stripe.com/payments/managed-payments"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Link account plus Customer Portal",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Failed-payment emails, set in Dashboard",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        },
+        "merchant_of_record": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "3.5% on top of standard fees",
+          "source": "https://stripe.com/managed-payments/pricing"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Included, 80+ countries",
+          "source": "https://docs.stripe.com/payments/managed-payments/tax-compliance"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Included, Radar run by Stripe",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        },
+        "marketplace_payouts": {
+          "has": false,
+          "from": null,
+          "text": "Connect not supported",
+          "source": "https://docs.stripe.com/payments/managed-payments"
+        },
+        "license_keys": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.stripe.com/payments/managed-payments"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/stripe-managed-payments-checkout.webp",
+          "width": 1600,
+          "height": 1300,
+          "alt": "Managed Payments checkout page for a $19.00 monthly subscription to Togethere Pro, with Apple Pay and Google Pay buttons, card, Klarna and Cash App Pay options, and a 'Sold through Link' label under the Subscribe button.",
+          "caption": "Managed Payments checkout, sold through Link as merchant of record",
+          "feature": "merchant_of_record",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works",
+          "image": "https://b.stripecdn.com/docs-statics-srv/assets/checkout-session.b964acf452ecb2f0f0555ab9c92c810f.png",
+          "credit": "Stripe docs"
+        },
+        {
+          "file": "payments/stripe-managed-payments-mobile-subscription.webp",
+          "width": 1600,
+          "height": 1180,
+          "alt": "Two phone screens: an app paywall offering monthly and yearly plans with a Subscribe Now button, then a Stripe checkout page for a $19.99 premium subscription with Apple Pay and 'Sold through Link'.",
+          "caption": "In-app subscription handed off to a Managed Payments checkout page",
+          "feature": "subscriptions",
+          "source": "https://docs.stripe.com/payments/managed-payments/set-up-mobile",
+          "image": "https://b.stripecdn.com/docs-statics-srv/assets/recurring-hero.00968928fbe5564c9964922965c8b3c1.png",
+          "credit": "Stripe docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Lovable",
+          "source": "https://stripe.com/managed-payments"
+        },
+        {
+          "name": "Unity",
+          "source": "https://stripe.com/managed-payments"
+        },
+        {
+          "name": "Ahrefs",
+          "source": "https://stripe.com/managed-payments"
+        },
+        {
+          "name": "Goodnotes",
+          "source": "https://stripe.com/managed-payments"
+        },
+        {
+          "name": "Razer",
+          "source": "https://stripe.com/managed-payments"
+        },
+        {
+          "name": "Malwarebytes",
+          "source": "https://stripe.com/managed-payments"
+        }
+      ]
+    },
+    {
+      "id": "polar",
+      "name": "Polar",
+      "website": "https://polar.sh",
+      "pricing_url": "https://polar.sh/docs/merchant-of-record/fees",
+      "kind": "mor",
+      "status": "active",
+      "card_fee": {
+        "percent": 5.0,
+        "fixed": 0.5,
+        "currency": "USD",
+        "applies_to": "Starter plan (free), per transaction, calculated on the total paid including tax",
+        "source": "https://polar.sh/docs/merchant-of-record/fees"
+      },
+      "extra_fees": [
+        {
+          "name": "international card",
+          "percent": 1.5,
+          "fixed": null,
+          "basis": "added for cards issued outside the US, including cards saved in Link",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        },
+        {
+          "name": "subscription billing",
+          "percent": 0.5,
+          "fixed": null,
+          "basis": "Early Member rate only; Starter, Pro, Growth and Scale have no subscription fee",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        },
+        {
+          "name": "dispute",
+          "percent": null,
+          "fixed": 15.0,
+          "basis": "per dispute, whatever the outcome",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        },
+        {
+          "name": "payout",
+          "percent": 0.25,
+          "fixed": 0.25,
+          "basis": "per payout, Stripe's fee passed on without markup",
+          "source": "https://polar.sh/docs/features/finance/payouts"
+        },
+        {
+          "name": "cross-border payout",
+          "percent": null,
+          "fixed": null,
+          "basis": "between 0% and 1.25% of the payout depending on payout country (0.25% for euro countries and the UK)",
+          "source": "https://polar.sh/docs/features/finance/payouts"
+        },
+        {
+          "name": "inactive payout account",
+          "percent": null,
+          "fixed": 2.0,
+          "basis": "on a payout when there was no other payout in the previous 30 days",
+          "source": "https://polar.sh/docs/features/finance/payouts"
+        }
+      ],
+      "handles_tax": {
+        "value": "yes (merchant of record)",
+        "detail": "Polar takes on liability for sales tax in every country you sell to.",
+        "source": "https://polar.sh/docs/merchant-of-record/supported-countries"
+      },
+      "seller_availability": {
+        "summary": "Payouts via Stripe Connect Express to 118 listed countries, including India and others where Stripe Payments is invite-only.",
+        "source": "https://polar.sh/docs/merchant-of-record/supported-countries"
+      },
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/polarsource/polar"
+      },
+      "best_for": "You sell software and want subscriptions and usage billing with sales tax handled worldwide.",
+      "notes": [
+        "Paid plans lower the rate: Pro $20/mo at 3.8% + 40¢, Growth $100/mo at 3.6% + 35¢, Scale $400/mo at 3.4% + 30¢.",
+        "Organizations created before May 27, 2026 keep an Early Member rate of 4% + 40¢ plus 0.5% on subscriptions.",
+        "Polar may pass on new fees Stripe introduces.",
+        "Custom terms beyond Scale on request."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Starter",
+          "text": "Hosted page or embedded overlay",
+          "source": "https://polar.sh/docs/features/checkout/session"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Starter",
+          "text": "Checkout Links, no code",
+          "source": "https://polar.sh/docs/features/checkout/links"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Starter",
+          "text": "iDEAL, Bancontact, EPS, UPI, Kakao Pay",
+          "source": "https://polar.sh/docs/features/checkout/payment-methods"
+        },
+        "in_person_payments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://polar.sh/docs/features/checkout/payment-methods"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Starter",
+          "text": "No subscription fee on current plans",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        },
+        "usage_billing": {
+          "has": true,
+          "from": "Starter",
+          "text": "Events, meters and credits",
+          "source": "https://polar.sh/docs/features/usage-based-billing/introduction"
+        },
+        "invoicing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://polar.sh/docs/features/customer-portal/introduction"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Starter",
+          "text": "Plans, cards, invoices, usage",
+          "source": "https://polar.sh/docs/features/customer-portal/introduction"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Starter",
+          "text": "4 retries over 21 days, plus email",
+          "source": "https://polar.sh/docs/features/subscriptions/failed-payments"
+        },
+        "merchant_of_record": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://polar.sh/docs/merchant-of-record/introduction"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Starter",
+          "text": "Collected and remitted by Polar",
+          "source": "https://polar.sh/docs/features/finance/taxes"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Starter",
+          "text": "Transaction monitoring, risk scores",
+          "source": "https://polar.sh/docs/merchant-of-record/account-reviews"
+        },
+        "marketplace_payouts": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://polar.sh/docs/merchant-of-record/acceptable-use/introduction"
+        },
+        "license_keys": {
+          "has": true,
+          "from": "Starter",
+          "text": "Keys as a benefit, validation API",
+          "source": "https://polar.sh/docs/features/benefits/license-keys"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/polar-checkout.webp",
+          "width": 1600,
+          "height": 1042,
+          "alt": "Polar hosted checkout for a product called Unicorn AI with a choice between two monthly plans on the left, and email, card, Apple Pay, Cash App Pay and US bank account options with card fields and billing country on the right",
+          "caption": "Hosted checkout letting the buyer switch between two products before paying",
+          "feature": "hosted_checkout",
+          "source": "https://polar.sh/docs/changelog/recent",
+          "image": "https://mintcdn.com/polar/Ut0vPUvE1pIdMcH2/assets/features/checkout/session/checkout_multiple_products.light.png",
+          "credit": "Polar docs"
+        },
+        {
+          "file": "payments/polar-meter.webp",
+          "width": 1440,
+          "height": 900,
+          "alt": "Polar dashboard Meters page with an Edit Meter panel open, filtering events named events_ingested, aggregating by count, and setting a custom unit label of million tokens with a multiplier of 1,000,000",
+          "caption": "Meter setup for usage billing: filter events, pick an aggregation, set a custom unit",
+          "feature": "usage_billing",
+          "source": "https://polar.sh/docs/changelog/recent",
+          "image": "https://mintcdn.com/polar/tELcn60QeU54jL3T/assets/changelog/2026-04-14/meter-units.png",
+          "credit": "Polar docs"
+        },
+        {
+          "file": "payments/polar-license-keys.webp",
+          "width": 1440,
+          "height": 900,
+          "alt": "Polar dashboard Benefits page showing a license key benefit with a License Keys table and a status filter open listing Any status, Granted, Disabled and Revoked",
+          "caption": "License keys issued as a product benefit, filterable by granted, disabled or revoked",
+          "feature": "license_keys",
+          "source": "https://polar.sh/docs/changelog/recent",
+          "image": "https://mintcdn.com/polar/tELcn60QeU54jL3T/assets/changelog/2026-04-22/license-keys-filter.png",
+          "credit": "Polar docs"
+        },
+        {
+          "file": "payments/polar-dashboard-metrics.webp",
+          "width": 1440,
+          "height": 900,
+          "alt": "Polar dashboard home with a Customize Overview Metrics dialog listing selected metrics such as Revenue, Monthly Recurring Revenue, Active Subscriptions, Orders and Checkouts Conversion",
+          "caption": "Dashboard overview where the seller picks which revenue and subscription metrics to chart",
+          "feature": null,
+          "source": "https://polar.sh/docs/changelog/recent",
+          "image": "https://mintcdn.com/polar/tELcn60QeU54jL3T/assets/changelog/2026-03-31/customizable-dashboard-charts.png",
+          "credit": "Polar docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "FastAPI",
+          "source": "https://polar.sh/"
+        }
+      ]
+    },
+    {
+      "id": "paddle",
+      "name": "Paddle",
+      "website": "https://www.paddle.com",
+      "pricing_url": "https://www.paddle.com/pricing",
+      "kind": "mor",
+      "status": "active",
+      "card_fee": {
+        "percent": 5.0,
+        "fixed": 0.5,
+        "currency": "USD",
+        "applies_to": "per Checkout transaction, pay-as-you-go",
+        "source": "https://www.paddle.com/pricing"
+      },
+      "extra_fees": [
+        {
+          "name": "payout (SWIFT)",
+          "percent": null,
+          "fixed": 15.0,
+          "basis": "$/€/£15 wire fee when payout currency differs from the bank's country currency; same-currency ACH/SEPA/local payouts typically free",
+          "source": "https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts"
+        },
+        {
+          "name": "currency conversion",
+          "percent": 1.5,
+          "fixed": null,
+          "basis": "up to 1.5% margin when payout currency differs from balance currency",
+          "source": "https://www.paddle.com/help/manage/get-paid/is-there-a-fee-taken-for-payouts"
+        }
+      ],
+      "handles_tax": {
+        "value": "yes (merchant of record)",
+        "detail": "Paddle collects tax, tracks deadlines and files and pays sales tax returns.",
+        "source": "https://www.paddle.com/pricing"
+      },
+      "seller_availability": {
+        "summary": "Software businesses anywhere except a listed set of sanctioned or unsupported countries (e.g. Cuba, Iran, North Korea, Russia, Syria).",
+        "source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You sell SaaS or a mobile app and want subscriptions, payments and tax compliance from one seller of record.",
+      "notes": [
+        "Page states no monthly, migration or hidden fees.",
+        "Custom pricing for high-volume businesses; bespoke pricing for products under $10.",
+        "Pricing page does not list an international-card or currency-conversion surcharge on sales."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Overlay or inline, hosted by Paddle",
+          "source": "https://developer.paddle.com/concepts/sell/overlay-checkout"
+        },
+        "payment_links": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://developer.paddle.com/build/transactions/default-payment-link"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "iDEAL, Pix, UPI, BLIK and more",
+          "source": "https://developer.paddle.com/concepts/payment-methods"
+        },
+        "in_person_payments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://developer.paddle.com/concepts/payment-methods"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Included in the base rate",
+          "source": "https://www.paddle.com/pricing"
+        },
+        "usage_billing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://developer.paddle.com/changelog/2026/usage-based-billing-sandbox"
+        },
+        "invoicing": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Extra service, price on request",
+          "source": "https://www.paddle.com/pricing"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Plans, payments, payment methods",
+          "source": "https://developer.paddle.com/concepts/customer-portal"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Up to 7 retries over 30 days",
+          "source": "https://developer.paddle.com/changelog/2025/default-dunning-payment-recovery"
+        },
+        "merchant_of_record": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Every account",
+          "source": "https://www.paddle.com/pricing"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Collected, filed and paid by Paddle",
+          "source": "https://www.paddle.com/pricing"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Included, card-attack screening",
+          "source": "https://www.paddle.com/pricing"
+        },
+        "marketplace_payouts": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle"
+        },
+        "license_keys": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://developer.paddle.com/changelog/2026/agent-skills-claude-code-plugin"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/paddle-checkout.webp",
+          "width": 1600,
+          "height": 1165,
+          "alt": "Paddle one-page checkout for a product called AeroEdit: order summary with a Pro plan, a monthly addon, subtotal, tax and total on the left, and card, PayPal and Apple Pay options with card fields, country and ZIP and a Subscribe now button on the right",
+          "caption": "One-page checkout showing tax in the total and card, PayPal and Apple Pay options",
+          "feature": "hosted_checkout",
+          "source": "https://developer.paddle.com/concepts/sell/overlay-checkout",
+          "image": "https://developer.paddle.com/_astro/overlay-checkout-one-page.VgCjipa4.svg",
+          "credit": "Paddle docs"
+        },
+        {
+          "file": "payments/paddle-customer-portal.webp",
+          "width": 1600,
+          "height": 996,
+          "alt": "Paddle customer portal for AeroEdit Pro showing an active monthly subscription with a Cancel subscription button, the next payment and saved Visa card, past renewal payments, and a next payment summary with tax",
+          "caption": "Customer portal where buyers see renewals, change their card or cancel",
+          "feature": "customer_portal",
+          "source": "https://developer.paddle.com/concepts/customer-portal",
+          "image": "https://developer.paddle.com/_astro/subscription-page.D9F2EL1-.svg",
+          "credit": "Paddle docs"
+        },
+        {
+          "file": "payments/paddle-invoice.webp",
+          "width": 1600,
+          "height": 992,
+          "alt": "Paddle invoice marked Unpaid for US$2,904.31, with invoice to and from addresses, tax numbers, PO number, billing period, and a transaction table with tax rates per line",
+          "caption": "Invoice sent to a business customer with PO number, tax rates and payment due later",
+          "feature": "invoicing",
+          "source": "https://developer.paddle.com/concepts/sell/sales-assisted-invoice",
+          "image": "https://developer.paddle.com/_astro/invoices-hero-20240814.CXtdIR--.svg",
+          "credit": "Paddle docs"
+        },
+        {
+          "file": "payments/paddle-payment-recovery.webp",
+          "width": 1600,
+          "height": 973,
+          "alt": "Paddle payment recovery form over a blurred app page, saying a $100 payment failed on 2/14/2025 and offering Apple Pay, PayPal or new card details with an Update card details button",
+          "caption": "Payment recovery form asking the customer to update the card after a failed renewal",
+          "feature": "dunning",
+          "source": "https://developer.paddle.com/concepts/retain/payment-recovery-dunning",
+          "image": "https://developer.paddle.com/_astro/payment-recovery-hero-20250107.DMd3Ep1o.svg",
+          "credit": "Paddle docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "n8n",
+          "source": "https://www.paddle.com/customers"
+        },
+        {
+          "name": "Tailwind Labs",
+          "source": "https://www.paddle.com/customers"
+        },
+        {
+          "name": "Letterboxd",
+          "source": "https://www.paddle.com/customers"
+        },
+        {
+          "name": "GeoGuessr",
+          "source": "https://www.paddle.com/customers"
+        },
+        {
+          "name": "Goodnotes",
+          "source": "https://www.paddle.com/customers"
+        },
+        {
+          "name": "Fortinet",
+          "source": "https://www.paddle.com/customers"
+        }
+      ]
+    },
+    {
+      "id": "lemon-squeezy",
+      "name": "Lemon Squeezy",
+      "website": "https://www.lemonsqueezy.com",
+      "pricing_url": "https://www.lemonsqueezy.com/pricing",
+      "kind": "mor",
+      "status": "closing: no new sign-ups since 2026-11-16; stops processing payments 2027-03-31",
+      "card_fee": {
+        "percent": 5.0,
+        "fixed": 0.5,
+        "currency": "USD",
+        "applies_to": "per transaction, calculated on total order value",
+        "source": "https://docs.lemonsqueezy.com/help/getting-started/fees"
+      },
+      "extra_fees": [
+        {
+          "name": "international",
+          "percent": 1.5,
+          "fixed": null,
+          "basis": "added for transactions outside the US",
+          "source": "https://docs.lemonsqueezy.com/help/getting-started/fees"
+        },
+        {
+          "name": "PayPal",
+          "percent": 1.5,
+          "fixed": null,
+          "basis": "added for PayPal transactions",
+          "source": "https://docs.lemonsqueezy.com/help/getting-started/fees"
+        },
+        {
+          "name": "subscription billing",
+          "percent": 0.5,
+          "fixed": null,
+          "basis": "added for subscription payments",
+          "source": "https://docs.lemonsqueezy.com/help/getting-started/fees"
+        },
+        {
+          "name": "payout (Stripe, non-US bank)",
+          "percent": 1.0,
+          "fixed": null,
+          "basis": "per payout; free to US bank accounts",
+          "source": "https://docs.lemonsqueezy.com/help/getting-started/fees"
+        },
+        {
+          "name": "payout (PayPal, US)",
+          "percent": null,
+          "fixed": 0.5,
+          "basis": "flat per payout",
+          "source": "https://docs.lemonsqueezy.com/help/getting-started/fees"
+        },
+        {
+          "name": "payout (PayPal, non-US)",
+          "percent": 3.0,
+          "fixed": null,
+          "basis": "per payout, capped at $30",
+          "source": "https://docs.lemonsqueezy.com/help/getting-started/fees"
+        },
+        {
+          "name": "abandoned cart recovery",
+          "percent": 5.0,
+          "fixed": null,
+          "basis": "added on payments recovered through abandoned cart emails",
+          "source": "https://docs.lemonsqueezy.com/help/getting-started/fees"
+        },
+        {
+          "name": "affiliate referral (merchant)",
+          "percent": 3.0,
+          "fixed": null,
+          "basis": "added on affiliate referrals",
+          "source": "https://docs.lemonsqueezy.com/help/getting-started/fees"
+        }
+      ],
+      "handles_tax": {
+        "value": "yes (merchant of record)",
+        "detail": "Lemon Squeezy is the merchant of record and takes on tax collection and liability.",
+        "source": "https://www.lemonsqueezy.com/pricing"
+      },
+      "seller_availability": {
+        "summary": "Closed to new sign-ups. Existing merchants can process until March 31, 2027 and are told to move to Stripe Managed Payments where it is available.",
+        "source": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You already sell on it and need to plan a move; it no longer accepts new sellers.",
+      "notes": [
+        "Shutting down: announced November 16, 2026; payment processing ends March 31, 2027.",
+        "The team joined Stripe; footer reads 'Sold through Link, LLC f/k/a Lemon Squeezy LLC'.",
+        "Affiliates pay a further 2% on affiliate payouts.",
+        "Custom pricing for large businesses and products under $10."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Hosted page or overlay",
+          "source": "https://docs.lemonsqueezy.com/help/checkout/hosted-checkout"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Checkout link from the Share menu",
+          "source": "https://docs.lemonsqueezy.com/help/products/sharing-products"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Alipay, WeChat Pay, ACH bank debits",
+          "source": "https://docs.lemonsqueezy.com/help/checkout/payment-methods"
+        },
+        "in_person_payments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.lemonsqueezy.com/help/checkout/payment-methods"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Add-on",
+          "text": "+0.5% per subscription payment",
+          "source": "https://docs.lemonsqueezy.com/help/getting-started/fees"
+        },
+        "usage_billing": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Metered plans, +0.5% subscription fee",
+          "source": "https://docs.lemonsqueezy.com/help/products/usage-based-billing"
+        },
+        "invoicing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.lemonsqueezy.com/help/orders/generate-invoice"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Plans, cards, invoices, license keys",
+          "source": "https://docs.lemonsqueezy.com/help/online-store/customer-portal"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "4 retries over two weeks, free",
+          "source": "https://docs.lemonsqueezy.com/help/online-store/recovery-dunning"
+        },
+        "merchant_of_record": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Every store",
+          "source": "https://docs.lemonsqueezy.com/help/payments/merchant-of-record"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Included",
+          "source": "https://docs.lemonsqueezy.com/help/payments/sales-tax-vat"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "AI fraud protection, included",
+          "source": "https://www.lemonsqueezy.com/pricing"
+        },
+        "marketplace_payouts": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.lemonsqueezy.com/help/getting-started/prohibited-products"
+        },
+        "license_keys": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Generated on purchase, validation API",
+          "source": "https://docs.lemonsqueezy.com/help/licensing"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/lemon-squeezy-checkout-link.webp",
+          "width": 1280,
+          "height": 1090,
+          "alt": "Lemon Squeezy Share Product panel with Checkout Link and Checkout Overlay tabs, toggles for store logo, product media, description, name field and discount code, and a copyable checkout URL, beside a preview of the hosted checkout page with a Pay $1.00 button",
+          "caption": "Share panel that turns a product into a hosted checkout link or overlay",
+          "feature": "payment_links",
+          "source": "https://docs.lemonsqueezy.com/help/checkout/hosted-checkout",
+          "image": "https://docs.lemonsqueezy.com/content/help/07-checkout/hosted-checkout.webp",
+          "credit": "Lemon Squeezy docs"
+        },
+        {
+          "file": "payments/lemon-squeezy-payment-methods.webp",
+          "width": 1280,
+          "height": 1150,
+          "alt": "Lemon Squeezy checkout payment details with Pay by Card and Pay with PayPal tabs, method buttons for Card, Google Pay and Afterpay, and a dropdown listing Alipay, Klarna, US bank account and WeChat Pay",
+          "caption": "Checkout offering local methods such as Alipay, Klarna and US bank account",
+          "feature": "local_payment_methods",
+          "source": "https://docs.lemonsqueezy.com/help/checkout/payment-methods",
+          "image": "https://docs.lemonsqueezy.com/content/help/07-checkout/payment-methods.webp",
+          "credit": "Lemon Squeezy docs"
+        },
+        {
+          "file": "payments/lemon-squeezy-customer-portal.webp",
+          "width": 1280,
+          "height": 1226,
+          "alt": "Lemon Squeezy customer portal for a demo store showing an active subscription with renewal date, card and license key, billing information fields, saved payment methods and billing history",
+          "caption": "Customer portal for managing a subscription, card, billing details and invoices",
+          "feature": "customer_portal",
+          "source": "https://docs.lemonsqueezy.com/help/online-store/customer-portal",
+          "image": "https://docs.lemonsqueezy.com/content/help/08-online-store/customer-portal.webp",
+          "credit": "Lemon Squeezy docs"
+        },
+        {
+          "file": "payments/lemon-squeezy-license-keys.webp",
+          "width": 1280,
+          "height": 620,
+          "alt": "Lemon Squeezy product setting with Generate license keys switched on, a license length of 1 year and an activation limit of 5, with options to make either unlimited",
+          "caption": "Product setting that issues a license key per purchase with length and activation limits",
+          "feature": "license_keys",
+          "source": "https://docs.lemonsqueezy.com/help/licensing/generating-license-keys",
+          "image": "https://docs.lemonsqueezy.com/content/help/16-licensing/generating-license-keys.webp",
+          "credit": "Lemon Squeezy docs"
+        }
+      ],
+      "used_by": []
+    },
+    {
+      "id": "creem",
+      "name": "Creem",
+      "website": "https://www.creem.io",
+      "pricing_url": "https://www.creem.io/pricing",
+      "kind": "mor",
+      "status": "active",
+      "card_fee": {
+        "percent": 3.9,
+        "fixed": 0.4,
+        "currency": "USD",
+        "applies_to": "per successful transaction, calculated on total order value",
+        "source": "https://www.creem.io/pricing"
+      },
+      "extra_fees": [
+        {
+          "name": "payout (bank transfer)",
+          "percent": 1.0,
+          "fixed": 7.0,
+          "basis": "7 USD/EUR or 1% of the payout, whichever is higher",
+          "source": "https://docs.creem.io/merchant-of-record/finance/payouts"
+        },
+        {
+          "name": "payout (USDC stablecoin)",
+          "percent": 2.0,
+          "fixed": null,
+          "basis": "of payout volume, via Polygon",
+          "source": "https://docs.creem.io/merchant-of-record/finance/payouts"
+        },
+        {
+          "name": "currency conversion",
+          "percent": null,
+          "fixed": null,
+          "basis": "banking-partner conversion fee when payout bank currency differs from charge currency; amount not stated",
+          "source": "https://docs.creem.io/merchant-of-record/finance/payouts"
+        },
+        {
+          "name": "revenue splits",
+          "percent": 2.0,
+          "fixed": null,
+          "basis": "added when using split payments",
+          "source": "https://docs.creem.io/merchant-of-record/finance/payouts"
+        },
+        {
+          "name": "affiliate platform",
+          "percent": 2.0,
+          "fixed": null,
+          "basis": "added on transactions through Creem's affiliate platform",
+          "source": "https://docs.creem.io/merchant-of-record/finance/payouts"
+        },
+        {
+          "name": "abandoned cart recovery",
+          "percent": 5.0,
+          "fixed": null,
+          "basis": "added on recovered transactions",
+          "source": "https://docs.creem.io/merchant-of-record/finance/payouts"
+        }
+      ],
+      "handles_tax": {
+        "value": "yes (merchant of record)",
+        "detail": "Creem collects and remits VAT, GST and sales tax (pricing page says 50+ countries).",
+        "source": "https://www.creem.io/pricing"
+      },
+      "seller_availability": {
+        "summary": "Merchants in 143 countries and territories.",
+        "source": "https://docs.creem.io/merchant-of-record/supported-countries"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You sell software or digital products worldwide and want a merchant of record.",
+      "notes": [
+        "Pricing page states no international card fees and no monthly or setup fees.",
+        "Payouts on the 1st and 15th of each month; minimum balance 50 USD/EUR.",
+        "Custom 'Partner' pricing for higher volumes.",
+        "Pricing page says 'no hidden fees', but the docs list payout and feature fees above."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Hosted page or embedded overlay",
+          "source": "https://docs.creem.io/features/checkout/checkout-customization"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Payment link from the product page",
+          "source": "https://docs.creem.io/features/checkout/checkout-link"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "iDEAL, Alipay, Alipay HK",
+          "source": "https://docs.creem.io/merchant-of-record/finance/payment-methods"
+        },
+        "in_person_payments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.creem.io/merchant-of-record/finance/payment-methods"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Included in the base rate",
+          "source": "https://www.creem.io/pricing"
+        },
+        "usage_billing": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Meters settled against prepaid credits",
+          "source": "https://docs.creem.io/features/usage-based-billing"
+        },
+        "invoicing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.creem.io/features/customer-portal"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Plans, card, invoices, license keys",
+          "source": "https://docs.creem.io/features/customer-portal"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Automatic payment retries",
+          "source": "https://docs.creem.io/features/subscriptions/introduction"
+        },
+        "merchant_of_record": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Every account",
+          "source": "https://docs.creem.io/merchant-of-record/what-is"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "VAT, GST and sales tax included",
+          "source": "https://www.creem.io/pricing"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Fraud detection on every transaction",
+          "source": "https://www.creem.io/pricing"
+        },
+        "marketplace_payouts": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Revenue splits, +2% per payment",
+          "source": "https://docs.creem.io/features/split-payments"
+        },
+        "license_keys": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Activate, validate, deactivate API",
+          "source": "https://docs.creem.io/features/addons/licenses"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/creem-checkout.webp",
+          "width": 1070,
+          "height": 1186,
+          "alt": "Creem hosted checkout in dark mode for HeadshotPro with two monthly plans to choose from on the left, and email, card or Google Pay, billing country, a 22% VAT line and a Pay $193.98 button on the right",
+          "caption": "Branded hosted checkout adding VAT for the buyer's country before payment",
+          "feature": "hosted_checkout",
+          "source": "https://docs.creem.io/features/checkout/checkout-customization",
+          "image": "https://nucn5fajkcc6sgrd.public.blob.vercel-storage.com/Screenshot%202025-05-07%20at%2022.54.09-yY6OBPt5K5S0Ek9WmsA3AXk3p06awN.png",
+          "credit": "Creem docs"
+        },
+        {
+          "file": "payments/creem-customer-portal.webp",
+          "width": 1600,
+          "height": 2040,
+          "alt": "Creem customer portal for a store called Plainform showing an active yearly subscription with Update card and Cancel subscription buttons, a past purchase, billing with invoice downloads, and help questions",
+          "caption": "Customer portal for updating the card, cancelling and downloading invoices",
+          "feature": "customer_portal",
+          "source": "https://docs.creem.io/features/customer-portal",
+          "image": "https://mintcdn.com/creem/loE_Wb4Svk8A6Ezl/images/customer-portal/store-page.png",
+          "credit": "Creem docs"
+        },
+        {
+          "file": "payments/creem-revenue-split.webp",
+          "width": 1600,
+          "height": 661,
+          "alt": "Creem dashboard Revenue Split Details form choosing a store and product, with a preview splitting a 100 euro monthly product 60% to the store and 40% to a second recipient",
+          "caption": "Revenue split that pays a share of each sale to another recipient",
+          "feature": "marketplace_payouts",
+          "source": "https://docs.creem.io/features/split-payments",
+          "image": "https://nucn5fajkcc6sgrd.public.blob.vercel-storage.com/Screenshot%202025-08-25%20at%2013.01.07.png",
+          "credit": "Creem docs"
+        },
+        {
+          "file": "payments/creem-license-key-receipt.webp",
+          "width": 798,
+          "height": 1155,
+          "alt": "Creem email receipt for an order of 12.08 euros with subtotal, discount and 22% VAT lines, followed by the customer's license key and a View Order button",
+          "caption": "Receipt email that delivers the license key generated for the purchase",
+          "feature": "license_keys",
+          "source": "https://docs.creem.io/features/addons/licenses",
+          "image": "https://nucn5fajkcc6sgrd.public.blob.vercel-storage.com/license-key-email-receipt-3ZvZMimmpwgfxWV2ToQV5bTFvRP5oK.png",
+          "credit": "Creem docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "daisyUI",
+          "source": "https://www.creem.io/"
+        }
+      ]
+    },
+    {
+      "id": "dodo-payments",
+      "name": "Dodo Payments",
+      "website": "https://dodopayments.com",
+      "pricing_url": "https://dodopayments.com/pricing",
+      "kind": "mor",
+      "status": "active",
+      "card_fee": {
+        "percent": 4.0,
+        "fixed": 0.4,
+        "currency": "USD",
+        "applies_to": "US domestic cards and wallets, Standard plan",
+        "source": "https://dodopayments.com/pricing"
+      },
+      "extra_fees": [
+        {
+          "name": "international card",
+          "percent": 1.5,
+          "fixed": null,
+          "basis": "added for cards and alternative payment methods outside the US",
+          "source": "https://dodopayments.com/pricing"
+        },
+        {
+          "name": "PayPal / BNPL",
+          "percent": 3.0,
+          "fixed": null,
+          "basis": "added for PayPal, Klarna and Afterpay/Clearpay",
+          "source": "https://dodopayments.com/pricing"
+        },
+        {
+          "name": "subscription billing",
+          "percent": 0.5,
+          "fixed": null,
+          "basis": "added for subscriptions, add-ons and usage-based billing",
+          "source": "https://dodopayments.com/pricing"
+        },
+        {
+          "name": "refund",
+          "percent": null,
+          "fixed": 1.0,
+          "basis": "per refund",
+          "source": "https://dodopayments.com/pricing"
+        },
+        {
+          "name": "dispute",
+          "percent": null,
+          "fixed": 30.0,
+          "basis": "per dispute",
+          "source": "https://dodopayments.com/pricing"
+        },
+        {
+          "name": "payout",
+          "percent": null,
+          "fixed": 5.0,
+          "basis": "if payout is under $1,000; otherwise free; standard FX on non-USD settlement",
+          "source": "https://dodopayments.com/pricing"
+        },
+        {
+          "name": "payout (USD SWIFT)",
+          "percent": null,
+          "fixed": 25.0,
+          "basis": "international wire for non-US businesses",
+          "source": "https://dodopayments.com/pricing"
+        },
+        {
+          "name": "currency conversion (Adaptive Currency)",
+          "percent": 0.0,
+          "fixed": null,
+          "basis": "0% to the seller; 2-4% FX fee charged to the customer",
+          "source": "https://dodopayments.com/pricing"
+        },
+        {
+          "name": "revenue recovery",
+          "percent": 5.0,
+          "fixed": null,
+          "basis": "on revenue recovered through abandoned cart, dunning or retries",
+          "source": "https://dodopayments.com/pricing"
+        }
+      ],
+      "handles_tax": {
+        "value": "yes (merchant of record)",
+        "detail": "Tax calculation, filing and reporting included (page says 190+ countries).",
+        "source": "https://dodopayments.com/pricing"
+      },
+      "seller_availability": {
+        "summary": "Merchant accounts and payouts in 177 listed countries and territories; eligibility follows the country of the verifying ID document.",
+        "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You charge by credits, usage or subscription and sell to buyers in many countries.",
+      "notes": [
+        "India domestic (INR cards and UPI): 4% + 15¢.",
+        "ACH and SEPA Direct Debit one-time payments: 1.5% capped at $15/€15.",
+        "Visa RDR $18, Ethoca alerts $27, dispute deflection $15 (only when they stop a dispute).",
+        "Enterprise pricing is custom."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Standard",
+          "text": "Hosted page, overlay or inline",
+          "source": "https://docs.dodopayments.com/features/checkout"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Standard",
+          "text": "Static links per product, no code",
+          "source": "https://docs.dodopayments.com/developer-resources/integration-guide"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Standard",
+          "text": "UPI, Pix, iDEAL, SEPA; 40+ methods",
+          "source": "https://docs.dodopayments.com/features/payment-methods"
+        },
+        "in_person_payments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.dodopayments.com/introduction"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Add-on",
+          "text": "+0.5% per transaction",
+          "source": "https://dodopayments.com/pricing"
+        },
+        "usage_billing": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Meters; +0.5% per transaction",
+          "source": "https://dodopayments.com/pricing"
+        },
+        "invoicing": {
+          "has": true,
+          "from": "Standard",
+          "text": "Hosted invoice page, payment terms",
+          "source": "https://docs.dodopayments.com/features/invoice-based-billing"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Standard",
+          "text": "Plans, cards, invoices, license keys",
+          "source": "https://docs.dodopayments.com/features/customer-portal"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Retries and emails, 5% of recovered",
+          "source": "https://dodopayments.com/pricing"
+        },
+        "merchant_of_record": {
+          "has": true,
+          "from": "Standard",
+          "text": "Every plan",
+          "source": "https://docs.dodopayments.com/features/mor-introduction"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Standard",
+          "text": "Included, 190+ countries",
+          "source": "https://dodopayments.com/pricing"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Standard",
+          "text": "Built-in screening, Visa RDR, Ethoca",
+          "source": "https://docs.dodopayments.com/features/mor-vs-pg"
+        },
+        "marketplace_payouts": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.dodopayments.com/features/affiliates"
+        },
+        "license_keys": {
+          "has": true,
+          "from": "Standard",
+          "text": "Activate, validate, deactivate API",
+          "source": "https://docs.dodopayments.com/features/license-keys"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/dodo-payments-checkout.webp",
+          "width": 1050,
+          "height": 755,
+          "alt": "Dodo Payments single page checkout with an order summary and sales tax line on the left, and Apple Pay, Google Pay, card fields and other payment methods such as ACH Direct Debit on the right",
+          "caption": "Hosted single page checkout with tax line, wallets and local methods",
+          "feature": "hosted_checkout",
+          "source": "https://docs.dodopayments.com/features/checkout",
+          "image": "https://mintcdn.com/dodopayments/BgNHdF-IjEx41CmK/images/single-page-checkout/cover.png?fit=max&auto=format&n=BgNHdF-IjEx41CmK&q=85&s=2e93dfd6129d45e02f61e18636671a98",
+          "credit": "Dodo Payments docs"
+        },
+        {
+          "file": "payments/dodo-payments-customer-portal.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "Dodo Payments customer portal listing an active Pro Plan subscription, a saved Visa card and billing history with an invoice download button",
+          "caption": "Hosted customer portal: manage the subscription, cards and invoice downloads",
+          "feature": "customer_portal",
+          "source": "https://docs.dodopayments.com/features/customer-portal",
+          "image": "https://mintcdn.com/dodopayments/jgvl1TRrwCDBx_5l/images/customer-portal/new-portal.png?fit=max&auto=format&n=jgvl1TRrwCDBx_5l&q=85&s=a27fdfca4a441ea5ea56bc9aaec908b5",
+          "credit": "Dodo Payments docs"
+        },
+        {
+          "file": "payments/dodo-payments-create-invoice.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "Dodo Payments dashboard Create invoice form with a customer, one line item, a due date selector and a live PDF preview of the invoice",
+          "caption": "Create an invoice with a due date and a live PDF preview",
+          "feature": "invoicing",
+          "source": "https://docs.dodopayments.com/features/invoice-based-billing",
+          "image": "https://mintcdn.com/dodopayments/zNfOIS6SDNIn-sKL/images/invoice-based-billing/create-invoice.png?fit=max&auto=format&n=zNfOIS6SDNIn-sKL&q=85&s=c6b4daca831ed3d42ad5e31ad6ac3fa8",
+          "credit": "Dodo Payments docs"
+        },
+        {
+          "file": "payments/dodo-payments-license-keys.webp",
+          "width": 1600,
+          "height": 911,
+          "alt": "Dodo Payments New license key panel with name, automatic or manual fulfillment, license length, activations limit and activation message fields",
+          "caption": "Set up license keys with expiry and an activation limit per key",
+          "feature": "license_keys",
+          "source": "https://docs.dodopayments.com/features/license-keys",
+          "image": "https://mintcdn.com/dodopayments/jQ0wIuNyS_wvwcSo/images/entitlements/license-keys/create.png?fit=max&auto=format&n=jQ0wIuNyS_wvwcSo&q=85&s=c059be801289f3de2c9631229d1733e9",
+          "credit": "Dodo Payments docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Healthify",
+          "source": "https://dodopayments.com/"
+        },
+        {
+          "name": "Scira",
+          "source": "https://dodopayments.com/"
+        },
+        {
+          "name": "Parakeet AI",
+          "source": "https://dodopayments.com/"
+        }
+      ]
+    },
+    {
+      "id": "fastspring",
+      "name": "FastSpring",
+      "website": "https://fastspring.com",
+      "pricing_url": "https://fastspring.com/pricing/",
+      "kind": "mor",
+      "status": "active",
+      "card_fee": {
+        "percent": null,
+        "fixed": null,
+        "currency": null,
+        "applies_to": "not published: pricing is a revenue share quoted by sales and varies with transaction volume",
+        "source": "https://fastspring.com/pricing/"
+      },
+      "extra_fees": [
+        {
+          "name": "currency conversion",
+          "percent": 2.5,
+          "fixed": null,
+          "basis": "when store currency differs from payout currency",
+          "source": "https://developer.fastspring.com/docs/when-and-how-to-receive-payouts"
+        }
+      ],
+      "handles_tax": {
+        "value": "yes (merchant of record)",
+        "detail": "FastSpring collects and remits VAT and sales tax as merchant of record.",
+        "source": "https://fastspring.com/pricing/"
+      },
+      "seller_availability": {
+        "summary": "Not published; payouts in USD, EUR, GBP, AUD or CAD.",
+        "source": "https://developer.fastspring.com/docs/when-and-how-to-receive-payouts"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You sell software, video or games and want a merchant of record covering payments, subscriptions and tax.",
+      "notes": [
+        "No public rate: fees 'vary depending on the transaction volume' and require a quote.",
+        "Discounted rates for ACH and wire transactions.",
+        "No minimum transaction volume.",
+        "45-day monitoring hold before the first payout, 14-day settlement delay, $100 default minimum payout."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Web or popup checkout",
+          "source": "https://developer.fastspring.com/docs/choose-a-checkout-experience"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Web and product checkout URLs",
+          "source": "https://developer.fastspring.com/docs/access-checkout-urls"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "iDEAL, Pix, UPI, SEPA, Alipay and more",
+          "source": "https://developer.fastspring.com/docs/payment-methods-accepted-by-fastspring"
+        },
+        "in_person_payments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://fastspring.com/pricing/"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Included in flat rate",
+          "source": "https://fastspring.com/pricing/"
+        },
+        "usage_billing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://fastspring.com/subscription-management/"
+        },
+        "invoicing": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "B2B invoices and quotes",
+          "source": "https://developer.fastspring.com/docs/digital-invoicing-overview"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Cards, cancel, orders, license keys",
+          "source": "https://developer.fastspring.com/docs/account-management-portal"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Retries and overdue reminder emails",
+          "source": "https://fastspring.com/subscription-management/"
+        },
+        "merchant_of_record": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Every account",
+          "source": "https://developer.fastspring.com/docs/welcome-to-fastspring"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "VAT, GST and US sales tax",
+          "source": "https://developer.fastspring.com/docs/about-vat-and-sales-tax"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Machine-learning engine with Sift",
+          "source": "https://developer.fastspring.com/docs/machine-learning-fraud-engine"
+        },
+        "marketplace_payouts": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Split Partner Accounts",
+          "source": "https://developer.fastspring.com/docs/split-partner-accounts"
+        },
+        "license_keys": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://developer.fastspring.com/docs/license-key-fulfillments"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/fastspring-web-checkout.webp",
+          "width": 1024,
+          "height": 645,
+          "alt": "FastSpring hosted web checkout store page for Your Example Store listing two products with Buy Now buttons, a country selector, a gift purchase option and a coupon code field",
+          "caption": "Hosted web checkout storefront with country selector and coupon field",
+          "feature": "hosted_checkout",
+          "source": "https://developer.fastspring.com/docs/create-a-web-checkout",
+          "image": "https://fastspring.com/wp-content/uploads/2022/02/image-12-1024x645.png",
+          "credit": "FastSpring docs"
+        },
+        {
+          "file": "payments/fastspring-account-portal.webp",
+          "width": 1139,
+          "height": 602,
+          "alt": "FastSpring Account Management Portal Subscriptions tab showing two active subscriptions with renewal terms, card ending 4242, next charge dates and Manage and Pay Now buttons",
+          "caption": "Account Management Portal where buyers manage subscriptions and payment",
+          "feature": "customer_portal",
+          "source": "https://developer.fastspring.com/docs/account-management-portal",
+          "image": "https://files.readme.io/b1ba7e84019ec6596ffa2fca1f0d3dacd083542fbb81e0cc45a83460e78a0cb1-amp_active-subscriptions.png",
+          "credit": "FastSpring docs"
+        },
+        {
+          "file": "payments/fastspring-quote.webp",
+          "width": 940,
+          "height": 950,
+          "alt": "FastSpring hosted quote for a managed subscription with recipient and seller details, a discount, estimated sales tax, total and an Accept and Continue button",
+          "caption": "B2B quote a buyer can accept to pay now or generate an invoice",
+          "feature": "invoicing",
+          "source": "https://developer.fastspring.com/docs/create-and-send-a-quote",
+          "image": "https://fastspring.com/wp-content/uploads/2022/02/sample-quote.png",
+          "credit": "FastSpring docs"
+        },
+        {
+          "file": "payments/fastspring-dashboard.webp",
+          "width": 1600,
+          "height": 1221,
+          "alt": "FastSpring app home dashboard with net sales chart, account balance and next payout, 30-day orders, net sales, MRR and average order value, and a recent refunds table",
+          "caption": "Seller dashboard with net sales, MRR, payouts and recent refunds",
+          "feature": null,
+          "source": "https://developer.fastspring.com/docs/home-dashboard-overview",
+          "image": "https://files.readme.io/ba7e8432bccabdcbbcd6c77711a201a8ff6d311ef9ab080b12fbbe69ccbfc7a6-dashboard_home-overview.png",
+          "credit": "FastSpring docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Adobe",
+          "source": "https://fastspring.com/"
+        },
+        {
+          "name": "Intel",
+          "source": "https://fastspring.com/"
+        },
+        {
+          "name": "Rovio",
+          "source": "https://fastspring.com/"
+        },
+        {
+          "name": "TechSmith",
+          "source": "https://fastspring.com/"
+        },
+        {
+          "name": "Capture One",
+          "source": "https://fastspring.com/customers/"
+        },
+        {
+          "name": "Avid",
+          "source": "https://fastspring.com/customers/"
+        }
+      ]
+    },
+    {
+      "id": "gumroad",
+      "name": "Gumroad",
+      "website": "https://gumroad.com",
+      "pricing_url": "https://gumroad.com/pricing",
+      "kind": "mor",
+      "status": "active",
+      "card_fee": {
+        "percent": 2.9,
+        "fixed": 0.3,
+        "currency": "USD",
+        "applies_to": "credit card processing, charged in addition to Gumroad's 10% + $0.50 platform fee on direct sales",
+        "source": "https://gumroad.com/help/article/66-gumroads-fees"
+      },
+      "extra_fees": [
+        {
+          "name": "platform fee (direct sales)",
+          "percent": 10.0,
+          "fixed": 0.5,
+          "basis": "per sale via your profile or direct links; drops to 5% + $0.50 after $20,000 in paid sales in a calendar month",
+          "source": "https://gumroad.com/help/article/66-gumroads-fees"
+        },
+        {
+          "name": "platform fee (Discover marketplace)",
+          "percent": 30.0,
+          "fixed": null,
+          "basis": "flat, includes all processing fees",
+          "source": "https://gumroad.com/help/article/66-gumroads-fees"
+        },
+        {
+          "name": "payout (PayPal)",
+          "percent": 2.0,
+          "fixed": null,
+          "basis": "per PayPal payout",
+          "source": "https://gumroad.com/help/article/13-getting-paid"
+        },
+        {
+          "name": "instant payout",
+          "percent": 3.0,
+          "fixed": null,
+          "basis": "US creators only, up to $10K",
+          "source": "https://gumroad.com/help/article/13-getting-paid"
+        }
+      ],
+      "handles_tax": {
+        "value": "yes (merchant of record)",
+        "detail": "Since January 1, 2025 Gumroad collects and remits sales tax worldwide where it has obligations.",
+        "source": "https://gumroad.com/pricing"
+      },
+      "seller_availability": {
+        "summary": "Bank payouts in 120 listed countries; PayPal payouts elsewhere where PayPal allows receiving.",
+        "source": "https://gumroad.com/help/article/13-getting-paid"
+      },
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/antiwork/gumroad"
+      },
+      "best_for": "You sell downloads, memberships or courses and want a page that takes money right away.",
+      "notes": [
+        "PayPal fees are also excluded from the 10% + $0.50.",
+        "$100 standard minimum payout; some countries have higher local minimums.",
+        "Sales through your own connected Stripe or PayPal account are handled differently."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Product page, overlay or embed",
+          "source": "https://gumroad.com/help/article/44-build-gumroad-into-your-website"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Every product has a shareable URL",
+          "source": "https://gumroad.com/help/article/136-find-your-products-url"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "ACH Direct Debit, US only, opt-in",
+          "source": "https://gumroad.com/help/article/351-ach-direct-debit-at-checkout"
+        },
+        "in_person_payments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://gumroad.com/pricing"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Memberships with tiers and trials",
+          "source": "https://gumroad.com/help/article/82-membership-products"
+        },
+        "usage_billing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://gumroad.com/help/article/82-membership-products"
+        },
+        "invoicing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://gumroad.com/help/article/194-i-need-an-invoice"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Manage membership: card, tier, cancel",
+          "source": "https://gumroad.com/help/article/278-guide-to-memberships"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Retries soft declines, emails buyer",
+          "source": "https://github.com/antiwork/gumroad/blob/main/app/models/subscription.rb"
+        },
+        "merchant_of_record": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "All sales since January 2025",
+          "source": "https://gumroad.com/help/article/121-sales-tax-on-gumroad"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Collected and remitted worldwide",
+          "source": "https://gumroad.com/help/article/121-sales-tax-on-gumroad"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Own risk checks plus Stripe and PayPal",
+          "source": "https://gumroad.com/help/article/283-fraudulent-purchases"
+        },
+        "marketplace_payouts": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Collaborators get a cut of each sale",
+          "source": "https://gumroad.com/help/article/341-collaborations"
+        },
+        "license_keys": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Keys per sale, verify API",
+          "source": "https://gumroad.com/help/article/76-license-keys"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/gumroad-overlay.webp",
+          "width": 1295,
+          "height": 743,
+          "alt": "Gumroad Widgets page with Modal Overlay selected, a product picker, button text field, Buy on Gumroad button preview and embed code to copy",
+          "caption": "Overlay widget that opens Gumroad's hosted checkout on your own site",
+          "feature": "hosted_checkout",
+          "source": "https://gumroad.com/help/article/44-build-gumroad-into-your-website",
+          "image": "https://d33v4339jhl8k0.cloudfront.net/docs/assets/5c4657ad2c7d3a66e32d763f/images/63535eed927a2c1634dfcde0/file-qio7Gsctoh.gif",
+          "credit": "Gumroad help center"
+        },
+        {
+          "file": "payments/gumroad-manage-membership.webp",
+          "width": 902,
+          "height": 1140,
+          "alt": "Gumroad Manage membership page with card and PayPal options, a Use a different card link, contact details, an Update membership button and a Cancel membership button marked by an arrow",
+          "caption": "Buyer's Manage membership page: change card, update or cancel",
+          "feature": "customer_portal",
+          "source": "https://gumroad.com/help/article/192-how-do-i-cancel-my-membership",
+          "image": "https://d33v4339jhl8k0.cloudfront.net/docs/assets/5c4657ad2c7d3a66e32d763f/images/65abf1d551f0473afc686fb0/file-AYQj94rlcf.png",
+          "credit": "Gumroad help center"
+        },
+        {
+          "file": "payments/gumroad-collaborators.webp",
+          "width": 1600,
+          "height": 1136,
+          "alt": "Gumroad New collaborator form with an email field and a table of products, each with an enable toggle, a percentage cut and a Show as co-creator checkbox",
+          "caption": "Collaborators: pay another creator a set cut of each product's sales",
+          "feature": "marketplace_payouts",
+          "source": "https://gumroad.com/help/article/341-collaborations",
+          "image": "https://d33v4339jhl8k0.cloudfront.net/docs/assets/5c4657ad2c7d3a66e32d763f/images/6604f21d6b58437311e410a4/file-dHcAqw7Ujo.png",
+          "credit": "Gumroad help center"
+        },
+        {
+          "file": "payments/gumroad-license-key.webp",
+          "width": 1600,
+          "height": 580,
+          "alt": "Gumroad product content editor with the License key block inserted, showing a sample key and the product ID used to verify licenses through the API",
+          "caption": "License key block with the product ID used to verify keys by API",
+          "feature": "license_keys",
+          "source": "https://gumroad.com/help/article/76-license-keys",
+          "image": "https://d33v4339jhl8k0.cloudfront.net/docs/assets/5c4657ad2c7d3a66e32d763f/images/65c9df7c5d8fe340f348195c/file-aPZY2hVKhU.png",
+          "credit": "Gumroad help center"
+        }
+      ],
+      "used_by": []
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "website": "https://www.paypal.com/us/business",
+      "pricing_url": "https://www.paypal.com/us/business/paypal-business-fees",
+      "kind": "psp",
+      "status": "active",
+      "card_fee": {
+        "percent": 2.89,
+        "fixed": 0.29,
+        "currency": "USD",
+        "applies_to": "US domestic, Advanced Credit and Debit Card Payments (cards processed in your own checkout)",
+        "source": "https://www.paypal.com/us/business/paypal-business-fees"
+      },
+      "extra_fees": [
+        {
+          "name": "PayPal wallet checkout",
+          "percent": 3.49,
+          "fixed": 0.49,
+          "basis": "PayPal Checkout / Guest Checkout / Venmo, replaces the card rate",
+          "source": "https://www.paypal.com/us/business/paypal-business-fees"
+        },
+        {
+          "name": "standard card payments",
+          "percent": 2.99,
+          "fixed": 0.49,
+          "basis": "Standard Credit and Debit Card Payments (cards via PayPal buttons)",
+          "source": "https://www.paypal.com/us/business/paypal-business-fees"
+        },
+        {
+          "name": "international",
+          "percent": 1.5,
+          "fixed": null,
+          "basis": "added to the domestic rate for international commercial transactions",
+          "source": "https://www.paypal.com/us/business/paypal-business-fees"
+        },
+        {
+          "name": "currency conversion",
+          "percent": 3.0,
+          "fixed": null,
+          "basis": "spread on most conversions; 4.00% in some cases",
+          "source": "https://www.paypal.com/us/business/paypal-business-fees"
+        },
+        {
+          "name": "chargeback",
+          "percent": null,
+          "fixed": 20.0,
+          "basis": "per chargeback (USD)",
+          "source": "https://www.paypal.com/us/business/paypal-business-fees"
+        },
+        {
+          "name": "instant transfer",
+          "percent": 1.5,
+          "fixed": null,
+          "basis": "of amount withdrawn, minimum $0.50; standard withdrawals free without conversion",
+          "source": "https://www.paypal.com/us/business/paypal-business-fees"
+        }
+      ],
+      "handles_tax": {
+        "value": "no",
+        "detail": "No tax calculation or merchant-of-record service listed on the fees page.",
+        "source": "https://www.paypal.com/us/business/paypal-business-fees"
+      },
+      "seller_availability": {
+        "summary": "Country selector lists PayPal sites across every region; which merchant features are available varies by country.",
+        "source": "https://www.paypal.com/us/webapps/mpp/country-worldwide"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "Your buyers expect PayPal or Venmo at checkout.",
+      "notes": [
+        "Fees page last updated November 4, 2026.",
+        "Fixed fee differs by currency received.",
+        "Pay Later: 4.99% + fixed fee."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "PayPal Checkout, hosted flow",
+          "source": "https://www.paypal.com/us/business/accept-payments/checkout"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Links and QR codes, no website",
+          "source": "https://www.paypal.com/us/business/accept-payments/payment-links"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "ACH, iDEAL, Bancontact, Pix and more",
+          "source": "https://www.paypal.com/us/business/accept-payments/payment-methods"
+        },
+        "in_person_payments": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "PayPal POS card reader, Tap to Pay",
+          "source": "https://www.paypal.com/us/business/pos-system"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "No monthly fee, 3.49% + $0.49",
+          "source": "https://www.paypal.com/us/business/accept-payments/recurring-payments"
+        },
+        "usage_billing": {
+          "has": false,
+          "from": null,
+          "text": "Only volume and tier pricing",
+          "source": "https://www.paypal.com/us/business/accept-payments/recurring-payments"
+        },
+        "invoicing": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Free to send; payment fees apply",
+          "source": "https://www.paypal.com/us/business/accept-payments/invoice"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Buyers cancel in their PayPal account",
+          "source": "https://www.paypal.com/us/business/accept-payments/recurring-payments"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Automatic retries, then suspends",
+          "source": "https://www.paypal.com/us/business/accept-payments/recurring-payments"
+        },
+        "merchant_of_record": {
+          "has": false,
+          "from": null,
+          "text": "You are the seller",
+          "source": "https://www.paypal.com/us/business/paypal-business-fees"
+        },
+        "tax_calculation": {
+          "has": false,
+          "from": null,
+          "text": "Manual tax rates only",
+          "source": "https://www.paypal.com/us/business/accept-payments/invoice"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Fraud Protection; Advanced $0.07/txn",
+          "source": "https://www.paypal.com/us/business/risk-management"
+        },
+        "marketplace_payouts": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "PayPal Complete Payments for platforms",
+          "source": "https://developer.paypal.com/docs/multiparty/"
+        },
+        "license_keys": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.paypal.com/us/business"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/paypal-payment-link-ready.webp",
+          "width": 1600,
+          "height": 2329,
+          "alt": "PayPal app screen confirming 'Your Payment Link for Yoga Lesson $35 is ready', with a 'Link copied to clipboard' toast and Share Link and Create New Link buttons.",
+          "caption": "A payment link created in the PayPal app, ready to share",
+          "feature": "payment_links",
+          "source": "https://www.paypal.com/us/business/accept-payments/payment-links",
+          "image": "https://www.paypalobjects.com/marketing/web23/us/business/payment-links/new/updates/payment-links-product-value-04-all.png",
+          "credit": "PayPal homepage"
+        },
+        {
+          "file": "payments/paypal-payment-link-settings.webp",
+          "width": 1347,
+          "height": 1422,
+          "alt": "Payment link settings listing payment methods with toggles: Pay Later and Venmo on, Apple Pay off, standard credit and debit cards active, and a PayPal button message toggle.",
+          "caption": "Choosing which payment methods a payment link offers",
+          "feature": "payment_links",
+          "source": "https://www.paypal.com/us/business/accept-payments/payment-links",
+          "image": "https://www.paypalobjects.com/marketing/web23/us/business/payment-links/new/updates/product-value-03-new-all.png",
+          "credit": "PayPal homepage"
+        },
+        {
+          "file": "payments/paypal-pos-dashboard.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "PayPal point of sale dashboard on a tablet showing deposits, total sales volume of $6,513, 163 transactions, top selling products and a sales chart.",
+          "caption": "PayPal POS overview with daily sales, transactions and top products",
+          "feature": "in_person_payments",
+          "source": "https://www.paypal.com/us/business/pos-system",
+          "image": "https://www.paypalobjects.com/marketing/web23/us/en/quantum-leap/smb/pos-system/stack-section-desktop-point-of-sale-system.jpg",
+          "credit": "PayPal homepage"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Microsoft",
+          "source": "https://www.paypal.com/us/business"
+        },
+        {
+          "name": "Netflix",
+          "source": "https://www.paypal.com/us/business"
+        },
+        {
+          "name": "Spotify",
+          "source": "https://www.paypal.com/us/business"
+        },
+        {
+          "name": "Adobe",
+          "source": "https://www.paypal.com/us/business"
+        },
+        {
+          "name": "Epic Games",
+          "source": "https://www.paypal.com/us/business"
+        },
+        {
+          "name": "Dropbox",
+          "source": "https://www.paypal.com/us/business"
+        }
+      ]
+    },
+    {
+      "id": "mollie",
+      "name": "Mollie",
+      "website": "https://www.mollie.com",
+      "pricing_url": "https://www.mollie.com/pricing",
+      "kind": "psp",
+      "status": "active",
+      "card_fee": {
+        "percent": 1.8,
+        "fixed": 0.25,
+        "currency": "EUR",
+        "applies_to": "EEA consumer Visa/Mastercard, online",
+        "source": "https://www.mollie.com/pricing"
+      },
+      "extra_fees": [
+        {
+          "name": "international card (non-EEA)",
+          "percent": 3.25,
+          "fixed": 0.25,
+          "basis": "replaces the EEA rate for cards issued outside the EEA",
+          "source": "https://www.mollie.com/pricing"
+        },
+        {
+          "name": "EEA commercial card",
+          "percent": 2.9,
+          "fixed": 0.25,
+          "basis": "replaces the consumer rate for EEA business cards",
+          "source": "https://www.mollie.com/pricing"
+        },
+        {
+          "name": "currency conversion",
+          "percent": 2.0,
+          "fixed": null,
+          "basis": "standard conversion fee when Mollie converts a payment",
+          "source": "https://www.mollie.com/pricing"
+        },
+        {
+          "name": "payout",
+          "percent": null,
+          "fixed": 0.25,
+          "basis": "per payout after 5 per month, for merchants under €500,000 per year",
+          "source": "https://www.mollie.com/pricing"
+        },
+        {
+          "name": "payout in another currency",
+          "percent": 1.0,
+          "fixed": null,
+          "basis": "of payout amount, for multi-currency payouts",
+          "source": "https://www.mollie.com/pricing"
+        }
+      ],
+      "handles_tax": {
+        "value": "no",
+        "detail": "No tax calculation or merchant-of-record service listed on the pricing page.",
+        "source": "https://www.mollie.com/pricing"
+      },
+      "seller_availability": {
+        "summary": "Companies based in the EEA, Switzerland or the UK (32 countries listed); IBAN or UK bank account required.",
+        "source": "https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollie-s-services-in-my-country"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You sell in Europe, online or in person, and want local payment methods.",
+      "notes": [
+        "No monthly or setup fees for online payments.",
+        "Volume pricing on request above €100,000.",
+        "Amex 2.90% + €0.25; iDEAL | Wero €0.32 per transaction."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Mollie Checkout hosted page",
+          "source": "https://docs.mollie.com/docs/hosted-checkout"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Free to create, standard rates",
+          "source": "https://docs.mollie.com/docs/payment-links"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "iDEAL, Bancontact, SEPA, Klarna and more",
+          "source": "https://www.mollie.com/pricing"
+        },
+        "in_person_payments": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Terminals and Tap apps",
+          "source": "https://www.mollie.com/pricing"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Subscriptions API",
+          "source": "https://docs.mollie.com/docs/recurring-payments"
+        },
+        "usage_billing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.mollie.com/products/recurring"
+        },
+        "invoicing": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Free invoicing, pay by link",
+          "source": "https://www.mollie.com/products/invoicing"
+        },
+        "customer_portal": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.mollie.com/docs/recurring-payments"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Retries failed charge up to 5 times",
+          "source": "https://docs.mollie.com/docs/recurring-payments"
+        },
+        "merchant_of_record": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.mollie.com/pricing"
+        },
+        "tax_calculation": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.mollie.com/pricing"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Acceptance & Risk, ML screening",
+          "source": "https://www.mollie.com/products/fraud-acceptance-risk"
+        },
+        "marketplace_payouts": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Connect split payments, on request",
+          "source": "https://docs.mollie.com/docs/connect-route-and-split-payments"
+        },
+        "license_keys": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.mollie.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/mollie-hosted-checkout.webp",
+          "width": 1600,
+          "height": 866,
+          "alt": "Mollie hosted checkout on a phone listing Apple Pay, Klarna, credit card, iDEAL, PayPal, bank transfer and Bancontact, beside the card entry form with a Pay button",
+          "caption": "Hosted checkout with iDEAL, Bancontact, Klarna and card payment",
+          "feature": "hosted_checkout",
+          "source": "https://docs.mollie.com/docs/hosted-checkout",
+          "image": "https://files.readme.io/3537c9e-Hosted_checkout2x.png",
+          "credit": "Mollie docs"
+        },
+        {
+          "file": "payments/mollie-payment-link.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "Mollie Dashboard Create link form with amount and currency, a Customer sets the price toggle, description, expiry date and a Reusable toggle",
+          "caption": "Create a payment link with a fixed or customer-set amount",
+          "feature": "payment_links",
+          "source": "https://docs.mollie.com/docs/payment-links",
+          "image": "https://files.readme.io/278d91696f76e812f9d4a6505f7c909a6a18936e7833e4f033385b9ac4da53ce-image_8.png",
+          "credit": "Mollie docs"
+        },
+        {
+          "file": "payments/mollie-invoice.webp",
+          "width": 1600,
+          "height": 1414,
+          "alt": "Mollie Invoicing editor for a one-off invoice with a customer, a 30 day payment term, a line item with 21% VAT and totals",
+          "caption": "Invoicing: one-off or recurring invoices with payment terms and VAT",
+          "feature": "invoicing",
+          "source": "https://docs.mollie.com/docs/payment-links",
+          "image": "https://files.readme.io/d6814f9e116aad46093bc1c6f6ae43d8c6a40a2b9daa0a3debadb40f6767692f-image_7.png",
+          "credit": "Mollie docs"
+        },
+        {
+          "file": "payments/mollie-tap-terminal.webp",
+          "width": 1600,
+          "height": 1013,
+          "alt": "Mollie Tap Terminal device showing an amount entry keypad for 45.99 euros with a Charge button",
+          "caption": "Tap Terminal for in-person contactless and card payments",
+          "feature": "in_person_payments",
+          "source": "https://docs.mollie.com/docs/tap-terminal",
+          "image": "https://files.readme.io/3b528208899db6afceafb9517c44c6310042b05f066bfca9ebc4d15c50c92d28-image3.png",
+          "credit": "Mollie docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Kärcher",
+          "source": "https://www.mollie.com/success-stories/kaercher"
+        },
+        {
+          "name": "Maisons du Monde",
+          "source": "https://www.mollie.com/success-stories/maisons-du-monde"
+        },
+        {
+          "name": "Dermalogica",
+          "source": "https://www.mollie.com/success-stories/dermalogica"
+        },
+        {
+          "name": "Q-Park",
+          "source": "https://www.mollie.com/success-stories/q-park"
+        },
+        {
+          "name": "Otrium",
+          "source": "https://www.mollie.com/success-stories/otrium"
+        },
+        {
+          "name": "Veloretti",
+          "source": "https://www.mollie.com/success-stories/veloretti"
+        }
+      ]
+    },
+    {
+      "id": "adyen",
+      "name": "Adyen",
+      "website": "https://www.adyen.com",
+      "pricing_url": "https://www.adyen.com/pricing",
+      "kind": "psp",
+      "status": "active",
+      "card_fee": {
+        "percent": 0.6,
+        "fixed": 0.13,
+        "currency": "USD",
+        "applies_to": "Visa and Mastercard: $0.13 processing fee + 0.60% markup + interchange and scheme fees passed through at cost (variable, not included in these numbers)",
+        "source": "https://www.adyen.com/pricing"
+      },
+      "extra_fees": [
+        {
+          "name": "minimum invoice",
+          "percent": null,
+          "fixed": null,
+          "basis": "a minimum invoice applies depending on industry or business model; amount not published",
+          "source": "https://www.adyen.com/pricing"
+        }
+      ],
+      "handles_tax": {
+        "value": "no",
+        "detail": "No tax calculation or merchant-of-record service listed on the pricing page.",
+        "source": "https://www.adyen.com/pricing"
+      },
+      "seller_availability": {
+        "summary": "Not stated as a single list for direct merchants; the pricing page refers to eligibility criteria and sales contact.",
+        "source": "https://www.adyen.com/pricing"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You run payments at enterprise scale and want online, in-store and financial products on one platform.",
+      "notes": [
+        "Fees are indicative; custom pricing on request.",
+        "No setup, monthly, integration or closure fees.",
+        "Interchange++ means the all-in card cost cannot be given as a single number."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Hosted Checkout redirect",
+          "source": "https://docs.adyen.com/standard/integration/hosted-checkout"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Pay by Link in the Customer Area",
+          "source": "https://docs.adyen.com/unified-commerce/pay-by-link/create-payment-links/customer-area"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "iDEAL, Pix, BLIK; 200+ methods",
+          "source": "https://www.adyen.com/payment-methods"
+        },
+        "in_person_payments": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Adyen terminals and Tap to Pay",
+          "source": "https://docs.adyen.com/point-of-sale"
+        },
+        "subscriptions": {
+          "has": false,
+          "from": null,
+          "text": "Tokens; you trigger each charge",
+          "source": "https://docs.adyen.com/online-payments/tokenization"
+        },
+        "usage_billing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.adyen.com/online-payments/tokenization"
+        },
+        "invoicing": {
+          "has": false,
+          "from": null,
+          "text": "Pay by Link only, no invoices",
+          "source": "https://docs.adyen.com/unified-commerce/pay-by-link"
+        },
+        "customer_portal": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.adyen.com/llms.txt"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Auto Rescue retries refused renewals",
+          "source": "https://docs.adyen.com/online-payments/auto-rescue"
+        },
+        "merchant_of_record": {
+          "has": false,
+          "from": null,
+          "text": "You are the seller",
+          "source": "https://www.adyen.com/pricing"
+        },
+        "tax_calculation": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.adyen.com/llms.txt"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Protect, on by default",
+          "source": "https://docs.adyen.com/risk-management"
+        },
+        "marketplace_payouts": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Split payments, Adyen for Platforms",
+          "source": "https://docs.adyen.com/marketplaces/split-transactions"
+        },
+        "license_keys": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.adyen.com/llms.txt"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/adyen-pay-by-link.webp",
+          "width": 1592,
+          "height": 1000,
+          "alt": "Adyen Pay by Link payment page for MyStore, EUR 125.00 for black sneakers, with iDEAL selected, a bank picker and a 'Continue to your bank' button above a credit card option.",
+          "caption": "Pay by Link page where the shopper pays with iDEAL or card",
+          "feature": "payment_links",
+          "source": "https://docs.adyen.com/unified-commerce/pay-by-link/create-payment-links",
+          "image": "https://docs.adyen.com/media/1490481466243c2afc62b576474323f21686f410091452ae26e6986fea9fe04e.png",
+          "credit": "Adyen docs"
+        },
+        {
+          "file": "payments/adyen-hosted-checkout.webp",
+          "width": 644,
+          "height": 1446,
+          "alt": "Adyen-hosted payment page on a phone for MyStore, EUR 2,000.00, with a card form and Pay button, plus iDEAL and SEPA Direct Debit options and language and terms links.",
+          "caption": "Adyen-hosted payment page with card, iDEAL and SEPA Direct Debit",
+          "feature": "hosted_checkout",
+          "source": "https://docs.adyen.com/online-payments/build-your-integration/sessions-flow",
+          "image": "https://docs.adyen.com/media/08cca71e46f2e4685f1d0527ae5f934f9e7cf3d378516343d3c29417884601a3.png",
+          "credit": "Adyen docs"
+        },
+        {
+          "file": "payments/adyen-tap-to-pay.webp",
+          "width": 1600,
+          "height": 981,
+          "alt": "Three iPhone screens from Tap to Pay: 'Hold Here to Pay' for $17.25, a Done screen, and an Approved confirmation.",
+          "caption": "Tap to Pay on iPhone taking a contactless card payment",
+          "feature": "in_person_payments",
+          "source": "https://docs.adyen.com/point-of-sale/mobile-ios/build/tap-to-pay",
+          "image": "https://docs.adyen.com/media/3a5e74dc6fe88f0981903ea9904ffb76958a6e61f48016d27c0a3fc5186ef19d.png",
+          "credit": "Adyen docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "OpenAI",
+          "source": "https://www.adyen.com"
+        },
+        {
+          "name": "Uber",
+          "source": "https://www.adyen.com/customers"
+        },
+        {
+          "name": "Microsoft",
+          "source": "https://www.adyen.com/customers"
+        },
+        {
+          "name": "eBay",
+          "source": "https://www.adyen.com/customers"
+        },
+        {
+          "name": "Spotify",
+          "source": "https://www.adyen.com/customers"
+        },
+        {
+          "name": "Booking.com",
+          "source": "https://www.adyen.com/customers"
+        }
+      ]
+    },
+    {
+      "id": "chargebee",
+      "name": "Chargebee",
+      "website": "https://www.chargebee.com",
+      "pricing_url": "https://www.chargebee.com/pricing/",
+      "kind": "billing",
+      "status": "active",
+      "card_fee": {
+        "percent": null,
+        "fixed": null,
+        "currency": null,
+        "applies_to": "not a processor: card fees are charged by the connected gateway (40+ integrations)",
+        "source": "https://www.chargebee.com/pricing/"
+      },
+      "extra_fees": [
+        {
+          "name": "platform fee",
+          "percent": 0.8,
+          "fixed": 0.0,
+          "basis": "of monthly invoicing volume with $0 base (Flow plan pricing slider)",
+          "source": "https://www.chargebee.com/pricing/"
+        },
+        {
+          "name": "platform fee (alternative)",
+          "percent": 0.65,
+          "fixed": 99.0,
+          "basis": "$99/month + 0.65% of monthly invoicing volume; breakeven shown at $66K/month",
+          "source": "https://www.chargebee.com/pricing/"
+        }
+      ],
+      "handles_tax": {
+        "value": "add-on",
+        "detail": "Sales tax (US, EU VAT and global) calculation included in plans; Flow includes Anrok. Seller stays liable.",
+        "source": "https://www.chargebee.com/pricing/"
+      },
+      "seller_availability": {
+        "summary": "Not applicable as a seller platform; availability depends on the payment gateway connected.",
+        "source": "https://www.chargebee.com/pricing/"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You have several plans, add-ons or usage prices and want billing kept separate from the payment processor.",
+      "notes": [
+        "Flow includes 100M usage events per month.",
+        "Enterprise pricing via demo only.",
+        "The two Flow price points come from an interactive slider and are not labelled as separate plans."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Flow",
+          "text": "Hosted or iframe payment pages",
+          "source": "https://www.chargebee.com/pricing/"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Flow",
+          "text": "No-code plan checkout links",
+          "source": "https://www.chargebee.com/docs/billing/2.0/hosted-capabilities/checkout-integration"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Flow",
+          "text": "ACH, SEPA, iDEAL, UPI via your gateway",
+          "source": "https://www.chargebee.com/pricing/"
+        },
+        "in_person_payments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.chargebee.com/pricing/"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Flow",
+          "text": "Every plan",
+          "source": "https://www.chargebee.com/pricing/"
+        },
+        "usage_billing": {
+          "has": true,
+          "from": "Flow",
+          "text": "Every plan; 100M events a month",
+          "source": "https://www.chargebee.com/pricing/"
+        },
+        "invoicing": {
+          "has": true,
+          "from": "Flow",
+          "text": "Offline invoicing, every plan",
+          "source": "https://www.chargebee.com/pricing/"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Flow",
+          "text": "Hosted self-serve portal",
+          "source": "https://www.chargebee.com/pricing/"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Flow",
+          "text": "Retries and emails; smart dunning",
+          "source": "https://www.chargebee.com/pricing/"
+        },
+        "merchant_of_record": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.chargebee.com/pricing/"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Flow",
+          "text": "US sales tax, EU VAT; Anrok on Flow",
+          "source": "https://www.chargebee.com/pricing/"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Flow",
+          "text": "Stripe Radar alerts, via Stripe",
+          "source": "https://www.chargebee.com/pricing/"
+        },
+        "marketplace_payouts": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.chargebee.com/pricing/"
+        },
+        "license_keys": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.chargebee.com/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/chargebee-hosted-checkout.webp",
+          "width": 1062,
+          "height": 928,
+          "alt": "Chargebee full-page checkout with a plan and two add-ons on the left and an order summary with tax, coupon field and a Pay and Subscribe button on the right",
+          "caption": "Hosted full-page checkout with add-ons, tax, coupon and usage-based charges",
+          "feature": "hosted_checkout",
+          "source": "https://www.chargebee.com/docs/billing/2.0/hosted-capabilities/hosted-checkout",
+          "image": "https://chargebee.com/docs/assets/screenshots/billing/chargebee-checkout-portal-v4/full-page-checkout.png",
+          "credit": "Chargebee docs"
+        },
+        {
+          "file": "payments/chargebee-payment-link.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "Chargebee settings dialog titled Integrate with Chargebee on the Via Payment Link tab, with product family, checkout type, plan, currency and frequency menus and a generated checkout URL",
+          "caption": "Generating a no-code payment link for a plan, currency and billing frequency",
+          "feature": "payment_links",
+          "source": "https://www.chargebee.com/docs/billing/2.0/hosted-capabilities/checkout-integration",
+          "image": "https://chargebee.com/docs/assets/screenshots/billing/new-checkout/payment-link.png",
+          "credit": "Chargebee docs"
+        },
+        {
+          "file": "payments/chargebee-customer-portal.webp",
+          "width": 1600,
+          "height": 878,
+          "alt": "Three Chargebee self-serve portal screens: subscription details with edit and cancel links, an edit subscription screen with add-ons and coupons, and a change plan screen with billing frequencies",
+          "caption": "Customer portal where subscribers edit, change or cancel their subscription",
+          "feature": "customer_portal",
+          "source": "https://www.chargebee.com/docs/billing/2.0/hosted-capabilities/self-serve-portal",
+          "image": "https://chargebee.com/docs/assets/screenshots/billing/customer_portal/portal-change-subscription.png",
+          "credit": "Chargebee docs"
+        },
+        {
+          "file": "payments/chargebee-dunning.webp",
+          "width": 1024,
+          "height": 676,
+          "alt": "Chargebee Online Dunning settings for cards and e-wallets, with a retry period in days, a custom retry schedule of days 1, 4 and 9, preferred weekdays and a time window",
+          "caption": "Dunning settings: retry period, retry schedule and preferred retry days",
+          "feature": "dunning",
+          "source": "https://www.chargebee.com/docs/payments/2.0/dunning/dunning-v2",
+          "image": "https://chargebee.com/docs/assets/screenshots/payments/dunning_v2/online-dunning-cards.png",
+          "credit": "Chargebee docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Zapier",
+          "source": "https://www.chargebee.com/customers/"
+        },
+        {
+          "name": "Condé Nast",
+          "source": "https://www.chargebee.com/customers/"
+        },
+        {
+          "name": "LegalZoom",
+          "source": "https://www.chargebee.com/customers/"
+        },
+        {
+          "name": "Typeform",
+          "source": "https://www.chargebee.com/customers/"
+        },
+        {
+          "name": "Pret A Manger",
+          "source": "https://www.chargebee.com/customers/"
+        },
+        {
+          "name": "Gorgias",
+          "source": "https://www.chargebee.com/customers/"
+        }
+      ]
+    },
+    {
+      "id": "lago",
+      "name": "Lago",
+      "website": "https://www.getlago.com",
+      "pricing_url": "https://www.getlago.com/pricing",
+      "kind": "billing",
+      "status": "active",
+      "card_fee": {
+        "percent": null,
+        "fixed": null,
+        "currency": null,
+        "applies_to": "not a processor: card fees are charged by your payment provider (Stripe, Adyen, GoCardless integrations)",
+        "source": "https://www.getlago.com/pricing"
+      },
+      "extra_fees": [
+        {
+          "name": "platform fee (Launch)",
+          "percent": 0.7,
+          "fixed": null,
+          "basis": "of processed billings after the first $100,000 (free, one-time)",
+          "source": "https://www.getlago.com/pricing"
+        },
+        {
+          "name": "usage events (Launch)",
+          "percent": null,
+          "fixed": 20.0,
+          "basis": "per million accepted production events after the first 5 million (free, one-time)",
+          "source": "https://www.getlago.com/pricing"
+        },
+        {
+          "name": "platform fee (Scale)",
+          "percent": 0.6,
+          "fixed": null,
+          "basis": "from 0.6%, decreasing with volume; $12,000/year minimum commitment",
+          "source": "https://www.getlago.com/pricing"
+        }
+      ],
+      "handles_tax": {
+        "value": "add-on",
+        "detail": "Tax via Anrok or Avalara integrations, or community-maintained Lago EU Taxes.",
+        "source": "https://getlago.com/docs/integrations/introduction"
+      },
+      "seller_availability": {
+        "summary": "Not applicable as a seller platform; Lago Cloud runs in the US and EU, and the open-source edition is self-hosted.",
+        "source": "https://www.getlago.com/pricing"
+      },
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/getlago/lago"
+      },
+      "best_for": "You bill by usage and need to meter it, mix pricing models and send the invoice.",
+      "notes": [
+        "Open-source edition is AGPLv3, free, self-hosted and run by your team.",
+        "Enterprise terms are custom."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Via Stripe, Adyen or GoCardless",
+          "source": "https://getlago.com/docs/guide/payments/overview"
+        },
+        "payment_links": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://getlago.com/docs/guide/payments/payment-retries"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "SEPA, ACH, Bacs, Boleto via Stripe",
+          "source": "https://getlago.com/docs/integrations/payments/stripe/payments"
+        },
+        "in_person_payments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://getlago.com/docs/guide/payments/overview"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Every edition",
+          "source": "https://getlago.com/docs/guide/lago-self-hosted"
+        },
+        "usage_billing": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Every edition; Cloud $20 per 1M events",
+          "source": "https://www.getlago.com/pricing"
+        },
+        "invoicing": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Every edition",
+          "source": "https://getlago.com/docs/guide/invoicing/overview"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Invoices, usage, credits, details",
+          "source": "https://getlago.com/docs/guide/customers/customer-portal"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Automatic dunning: premium, on request",
+          "source": "https://getlago.com/docs/guide/dunning/automatic-dunning"
+        },
+        "merchant_of_record": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.getlago.com/pricing"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "EU VAT built in; Anrok, Avalara premium",
+          "source": "https://getlago.com/docs/integrations/introduction"
+        },
+        "fraud_tools": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.getlago.com/pricing"
+        },
+        "marketplace_payouts": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://getlago.com/docs/guide/payments/overview"
+        },
+        "license_keys": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.getlago.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/lago-usage-and-invoice.webp",
+          "width": 1600,
+          "height": 571,
+          "alt": "Lago interface panels side by side: billable metrics list, a real-time usage chart with an alert table, an invoice with subscription, usage overage and credit top-up lines and tax, and a credits ledger",
+          "caption": "Billable metrics, real-time usage and the invoice they produce",
+          "feature": "usage_billing",
+          "source": "https://github.com/getlago/lago",
+          "image": "https://raw.githubusercontent.com/getlago/lago/main/docs/images/readme-hero-assets/lago-product-platform.png",
+          "credit": "Lago GitHub"
+        },
+        {
+          "file": "payments/lago-customer-portal.webp",
+          "width": 1600,
+          "height": 981,
+          "alt": "Lago customer portal usage page showing the plan, its renewal date, lifetime usage against billing thresholds and current usage by charge",
+          "caption": "Customer portal showing a customer's plan, renewal date and current usage",
+          "feature": "customer_portal",
+          "source": "https://getlago.com/docs/guide/customers/customer-portal",
+          "image": "https://mintcdn.com/lago-docs/x0ux42rCkjpwz1jk/guide/images/plans-usage-portal.png",
+          "credit": "Lago docs"
+        },
+        {
+          "file": "payments/lago-invoices.webp",
+          "width": 1524,
+          "height": 772,
+          "alt": "Lago Invoices list filtered to Outstanding, with pending, failed and overdue invoices and an open menu offering Resend for collection",
+          "caption": "Invoice list with outstanding and overdue invoices resent for collection",
+          "feature": "invoicing",
+          "source": "https://getlago.com/docs/guide/payments/payment-retries",
+          "image": "https://mintcdn.com/lago-docs/ugh-mbZn6BFsC-Za/guide/payments/images/retry-payment.png",
+          "credit": "Lago docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Mistral AI",
+          "source": "https://github.com/getlago/lago"
+        },
+        {
+          "name": "Groq",
+          "source": "https://github.com/getlago/lago"
+        },
+        {
+          "name": "PayPal",
+          "source": "https://github.com/getlago/lago"
+        },
+        {
+          "name": "Synthesia",
+          "source": "https://github.com/getlago/lago"
+        },
+        {
+          "name": "Blacksmith",
+          "source": "https://github.com/getlago/lago"
+        }
+      ]
+    },
+    {
+      "id": "orb",
+      "name": "Orb",
+      "website": "https://www.withorb.com",
+      "pricing_url": "https://www.withorb.com/pricing",
+      "kind": "billing",
+      "status": "acquired: by Adyen, 2026-07-01",
+      "card_fee": {
+        "percent": null,
+        "fixed": null,
+        "currency": null,
+        "applies_to": "not a processor: card fees are charged by the connected processor (Adyen and Stripe integrations)",
+        "source": "https://www.withorb.com/pricing"
+      },
+      "extra_fees": [
+        {
+          "name": "platform fee (Business)",
+          "percent": null,
+          "fixed": 6.0,
+          "basis": "per credit, less with volume discounts",
+          "source": "https://www.withorb.com/pricing"
+        },
+        {
+          "name": "platform fee (credit equivalent)",
+          "percent": 0.6,
+          "fixed": null,
+          "basis": "Orb's FAQ says one credit works out to 0.60% of billing volume, plus event ingestion and other metered dimensions",
+          "source": "https://www.withorb.com/pricing"
+        }
+      ],
+      "handles_tax": {
+        "value": "add-on",
+        "detail": "Tax via integrations (Avalara, Anrok, Numeral, Sphere, Stripe Tax, TaxJar).",
+        "source": "https://www.withorb.com/pricing"
+      },
+      "seller_availability": {
+        "summary": "Not applicable as a seller platform; availability depends on the processor connected.",
+        "source": "https://www.withorb.com/pricing"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You bill by usage and expect to change your pricing as the product changes.",
+      "notes": [
+        "No permanent free plan; 100 free credits on Business sign-up.",
+        "Enterprise pricing is custom.",
+        "Adyen bought Orb; the purchase closed on 1 July 2026."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Business",
+          "text": "Invoice payment page, via your gateway",
+          "source": "https://docs.withorb.com/invoicing/invoice-portal"
+        },
+        "payment_links": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.withorb.com/pricing"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Business",
+          "text": "ACH, Klarna, Bancontact via gateway",
+          "source": "https://docs.withorb.com/integrations-and-exports/adyen"
+        },
+        "in_person_payments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.withorb.com/pricing"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Business",
+          "text": "Seat and hybrid plans",
+          "source": "https://www.withorb.com/pricing"
+        },
+        "usage_billing": {
+          "has": true,
+          "from": "Business",
+          "text": "Every plan",
+          "source": "https://www.withorb.com/pricing"
+        },
+        "invoicing": {
+          "has": true,
+          "from": "Business",
+          "text": "Orb Invoicing, every plan",
+          "source": "https://www.withorb.com/pricing"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Business",
+          "text": "Invoices, usage, pay and save card",
+          "source": "https://docs.withorb.com/invoicing/invoice-portal"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Business",
+          "text": "Retries day 1, 4, 9; custom: Enterprise",
+          "source": "https://docs.withorb.com/financial-operations/essential-dunning"
+        },
+        "merchant_of_record": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.withorb.com/pricing"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Avalara, Anrok, Stripe Tax and more",
+          "source": "https://docs.withorb.com/integrations-and-exports/tax/index"
+        },
+        "fraud_tools": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.withorb.com/pricing"
+        },
+        "marketplace_payouts": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.withorb.com/pricing"
+        },
+        "license_keys": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.withorb.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/orb-customer-portal.webp",
+          "width": 1600,
+          "height": 841,
+          "alt": "Orb customer portal overview with account information, three unpaid invoices each with a Pay invoice button, and an upcoming draft invoice",
+          "caption": "Customer portal listing unpaid invoices the customer can pay directly",
+          "feature": "customer_portal",
+          "source": "https://docs.withorb.com/invoicing/invoice-portal",
+          "image": "https://mintcdn.com/orb-9bba378a/1ewos8sGkSia5Ki-/images/customer-portal.png",
+          "credit": "Orb docs"
+        },
+        {
+          "file": "payments/orb-invoice-portal.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "Orb invoice portal showing a draft invoice total, due date, bill-to details and line items for API requests by endpoint and tiered monthly accounts",
+          "caption": "Hosted invoice page breaking a usage bill into metered and tiered charges",
+          "feature": "usage_billing",
+          "source": "https://docs.withorb.com/invoicing/invoice-portal",
+          "image": "https://mintcdn.com/orb-9bba378a/F9ngcZyo4srLeBYe/images/invoice-portal.png",
+          "credit": "Orb docs"
+        },
+        {
+          "file": "payments/orb-dunning.webp",
+          "width": 1600,
+          "height": 1164,
+          "alt": "Orb Settings page for Payments and collections with toggles for automatic emails and payment attempts, a default collection schedule and email templates",
+          "caption": "Collections settings: automatic emails, payment retries and collection schedules",
+          "feature": "dunning",
+          "source": "https://docs.withorb.com/financial-operations/essential-dunning",
+          "image": "https://mintcdn.com/orb-9bba378a/1ewos8sGkSia5Ki-/images/essential-dunning.png",
+          "credit": "Orb docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Vercel",
+          "source": "https://www.withorb.com/pricing"
+        },
+        {
+          "name": "Supabase",
+          "source": "https://www.withorb.com/pricing"
+        },
+        {
+          "name": "Glean",
+          "source": "https://www.withorb.com/pricing"
+        },
+        {
+          "name": "Redis",
+          "source": "https://www.withorb.com/pricing"
+        },
+        {
+          "name": "LaunchDarkly",
+          "source": "https://www.withorb.com/pricing"
+        },
+        {
+          "name": "Neo4j",
+          "source": "https://www.withorb.com/pricing"
+        }
+      ]
+    },
+    {
+      "id": "razorpay",
+      "name": "Razorpay",
+      "website": "https://razorpay.com",
+      "pricing_url": "https://razorpay.com/pricing/",
+      "kind": "psp",
+      "status": "active",
+      "card_fee": {
+        "percent": 2.0,
+        "fixed": 0.0,
+        "currency": "INR",
+        "applies_to": "Indian domestic cards, UPI, netbanking and wallets: 2% platform fee + GST per successful transaction",
+        "source": "https://razorpay.com/pricing/"
+      },
+      "extra_fees": [
+        {
+          "name": "international card",
+          "percent": 3.0,
+          "fixed": null,
+          "basis": "platform fee on international cards, replaces the domestic rate; plus FX charges",
+          "source": "https://razorpay.com/pricing/"
+        },
+        {
+          "name": "international chargeback protection",
+          "percent": 1.0,
+          "fixed": null,
+          "basis": "added on international card payments",
+          "source": "https://razorpay.com/pricing/"
+        },
+        {
+          "name": "subscription billing (recurring cards)",
+          "percent": 0.9,
+          "fixed": null,
+          "basis": "added to platform fees per recurring card transaction",
+          "source": "https://razorpay.com/pricing/"
+        },
+        {
+          "name": "credit card on UPI",
+          "percent": 2.15,
+          "fixed": null,
+          "basis": "platform fee + GST, replaces the 2% rate",
+          "source": "https://razorpay.com/pricing/"
+        },
+        {
+          "name": "GST on fees",
+          "percent": null,
+          "fixed": null,
+          "basis": "GST is added to platform fees; rate not stated on the pricing page",
+          "source": "https://razorpay.com/pricing/"
+        }
+      ],
+      "handles_tax": {
+        "value": "no",
+        "detail": "No merchant-of-record or sales-tax service on the pricing page; GST is charged on Razorpay's own fees.",
+        "source": "https://razorpay.com/pricing/"
+      },
+      "seller_availability": {
+        "summary": "Documentation covers India, Singapore, the United States and Malaysia; the pricing page is for India.",
+        "source": "https://razorpay.com/docs/llms.txt"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You sell in India and need UPI, cards, netbanking and wallets.",
+      "notes": [
+        "Promotion: 0% platform fee on eligible domestic transactions for 90 days or until ₹5 lakh, whichever comes first.",
+        "No setup or annual maintenance fee.",
+        "Custom plans for funded startups and merchants over ₹5L/month."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Popup or redirect; redirect India only",
+          "source": "https://razorpay.com/docs/payments/payment-gateway/web-integration/hosted"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Dashboard or API; email, SMS",
+          "source": "https://razorpay.com/docs/payments/payment-links"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "UPI, netbanking, wallets, Pay Later",
+          "source": "https://razorpay.com/docs/payments/payment-gateway/web-integration/hosted"
+        },
+        "in_person_payments": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Razorpay POS devices, India only",
+          "source": "https://razorpay.com/docs/pos"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on, 0.9% on recurring cards",
+          "source": "https://razorpay.com/pricing/"
+        },
+        "usage_billing": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Subscription add-ons, variable charges",
+          "source": "https://razorpay.com/docs/payments/subscriptions"
+        },
+        "invoicing": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "GST invoices; India and Malaysia",
+          "source": "https://razorpay.com/docs/payments/invoices"
+        },
+        "customer_portal": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://razorpay.com/docs/payments/subscriptions/payment-retries"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Auto retries plus card-update email",
+          "source": "https://razorpay.com/docs/payments/subscriptions/payment-retries"
+        },
+        "merchant_of_record": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://razorpay.com/pricing/"
+        },
+        "tax_calculation": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://razorpay.com/docs/payments/invoices"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Fraud detection on all payments",
+          "source": "https://razorpay.com/docs/security/customers"
+        },
+        "marketplace_payouts": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Route; India and Malaysia",
+          "source": "https://razorpay.com/docs/payments/route"
+        },
+        "license_keys": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://razorpay.com/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "payments/razorpay-hosted-checkout.webp",
+          "width": 1600,
+          "height": 813,
+          "alt": "Razorpay Hosted Checkout page for Acme Corp showing an amount in rupees, a list of methods (debit card, credit card, netbanking, wallet, UPI) and a card form with a Pay Now button",
+          "caption": "Hosted checkout page with cards, netbanking, wallets and UPI",
+          "feature": "hosted_checkout",
+          "source": "https://razorpay.com/docs/payments/payment-gateway/web-integration/hosted",
+          "image": "https://razorpay.com/docs/build/browser/assets/images/hosted-payments.jpg",
+          "credit": "Razorpay docs"
+        },
+        {
+          "file": "payments/razorpay-payment-links.webp",
+          "width": 1600,
+          "height": 514,
+          "alt": "Razorpay Dashboard Payment Links list with filters and rows showing link ID, amount in rupees, short rzp.io link with a copy button and statuses Expired, Paid and Issued",
+          "caption": "Payment Links in the Dashboard, each with a short link to copy and share",
+          "feature": "payment_links",
+          "source": "https://razorpay.com/docs/payments/payment-links/create",
+          "image": "https://razorpay.com/docs/build/browser/assets/images/pl-dashboard-test-payment.jpg",
+          "credit": "Razorpay docs"
+        },
+        {
+          "file": "payments/razorpay-invoice.webp",
+          "width": 1252,
+          "height": 1675,
+          "alt": "Razorpay invoice editor showing a tax invoice with billing and shipping addresses, place of supply, line items with CGST and SGST at 9 percent, totals and a Finalize and Issue button",
+          "caption": "Invoice editor with GST line items, ready to finalize and send",
+          "feature": "invoicing",
+          "source": "https://razorpay.com/docs/payments/invoices/create",
+          "image": "https://razorpay.com/docs/build/browser/assets/images/inv_cus_5.jpg",
+          "credit": "Razorpay docs"
+        },
+        {
+          "file": "payments/razorpay-failed-payment.webp",
+          "width": 1600,
+          "height": 1087,
+          "alt": "Razorpay subscription page for a customer showing a failed charge notice, the next retry date, the card on file and a prompt to switch to UPI or eMandate",
+          "caption": "Failed subscription charge page where the customer updates the payment method",
+          "feature": "dunning",
+          "source": "https://razorpay.com/docs/payments/subscriptions/payment-retries",
+          "image": "https://razorpay.com/docs/build/browser/assets/images/sub-update-payment-method.jpg",
+          "credit": "Razorpay docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Swiggy",
+          "source": "https://razorpay.com/"
+        },
+        {
+          "name": "Zomato",
+          "source": "https://razorpay.com/"
+        },
+        {
+          "name": "CRED",
+          "source": "https://razorpay.com/"
+        },
+        {
+          "name": "IndiGo",
+          "source": "https://razorpay.com/"
+        },
+        {
+          "name": "Zerodha",
+          "source": "https://razorpay.com/"
+        },
+        {
+          "name": "BookMyShow",
+          "source": "https://razorpay.com/"
+        }
+      ]
+    }
+  ]
+}

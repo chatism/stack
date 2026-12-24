@@ -1,0 +1,2230 @@
+{
+  "id": "identity",
+  "name": "Identity verification",
+  "checked_on": "2026-12-19",
+  "summary": "Check a person's ID document and selfie before you let them in. Look at the countries and documents covered, the screening on offer, and whether you can start without a sales call.",
+  "columns": [
+    {
+      "key": "per_check",
+      "label": "Price per verification"
+    },
+    {
+      "key": "free_tier",
+      "label": "Free tier"
+    },
+    {
+      "key": "minimum",
+      "label": "Minimum spend or contract"
+    },
+    {
+      "key": "coverage",
+      "label": "Coverage"
+    },
+    {
+      "key": "self_serve",
+      "label": "Self-serve sign-up"
+    }
+  ],
+  "features": [
+    {
+      "key": "nfc_chip",
+      "label": "NFC chip reading",
+      "group": "Checks",
+      "about": "The phone reads the chip inside a passport or ID card, which is far harder to forge than the printed page a camera sees."
+    },
+    {
+      "key": "database_check",
+      "label": "Database checks",
+      "group": "Checks",
+      "about": "The name, birth date or ID number someone gives is matched against government, credit or other official records."
+    },
+    {
+      "key": "age_estimation",
+      "label": "Age estimation from a selfie",
+      "group": "Checks",
+      "about": "A selfie alone tells you whether someone looks over an age limit, with no ID document needed."
+    },
+    {
+      "key": "proof_of_address",
+      "label": "Proof of address documents",
+      "group": "Checks",
+      "about": "A utility bill or bank statement is read and checked to confirm where someone lives, which many money-related licences require."
+    },
+    {
+      "key": "duplicate_detection",
+      "label": "Duplicate and repeat-fraud detection",
+      "group": "Checks",
+      "about": "You are warned when one person is behind several sign-ups, by matching faces or shared details such as an ID number."
+    },
+    {
+      "key": "aml_screening",
+      "label": "Sanctions and PEP screening",
+      "group": "Compliance",
+      "about": "People are checked against sanctions lists and lists of politically exposed persons, as anti-money-laundering rules require."
+    },
+    {
+      "key": "ongoing_monitoring",
+      "label": "Ongoing watchlist monitoring",
+      "group": "Compliance",
+      "about": "People you already verified are rescreened over time, and you are told if one later appears on a watchlist."
+    },
+    {
+      "key": "business_verification",
+      "label": "Business verification (KYB)",
+      "group": "Compliance",
+      "about": "A company is checked against its official registry, and the people who own or run it can be identified and verified."
+    },
+    {
+      "key": "eu_data_residency",
+      "label": "EU data storage",
+      "group": "Compliance",
+      "about": "ID images and personal data can be stored on servers in the European Union."
+    },
+    {
+      "key": "hosted_flow",
+      "label": "Hosted verification link",
+      "group": "Building it",
+      "about": "You send people a link to a ready verification page, so you can start checking IDs without building anything."
+    },
+    {
+      "key": "mobile_sdk",
+      "label": "Native mobile SDKs",
+      "group": "Building it",
+      "about": "Libraries for iOS and Android run the document and selfie capture inside your own app."
+    },
+    {
+      "key": "workflow_builder",
+      "label": "No-code workflow builder",
+      "group": "Building it",
+      "about": "You arrange the verification steps and the rules that decide pass, fail or review in a visual editor, without writing code."
+    },
+    {
+      "key": "case_management",
+      "label": "Manual review tools",
+      "group": "Building it",
+      "about": "Your own team can open flagged verifications, look at the images and data, and approve or reject them."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "fintech-app-kyc-aml",
+      "title": "KYC for a fintech or crypto app",
+      "question": "Which identity verification products cover sanctions screening, ongoing monitoring and proof of address for a regulated money app?",
+      "why": "Anyone holding or moving money for customers must screen them against sanctions and PEP lists, keep screening them, and often confirm their address. Buying these from one vendor keeps every result on one record.",
+      "needs": [
+        "aml_screening",
+        "ongoing_monitoring",
+        "proof_of_address",
+        "database_check"
+      ]
+    },
+    {
+      "id": "age-restricted-app-age-check",
+      "title": "Age checks for an age-restricted app",
+      "question": "Which identity verification products can estimate age from a selfie and send people a ready-made check?",
+      "why": "Gaming, dating and adult platforms increasingly have to check age, but asking everyone for an ID loses users. A selfie estimate clears most adults in seconds and leaves the ID check for those near the limit.",
+      "needs": [
+        "age_estimation",
+        "hosted_flow",
+        "mobile_sdk"
+      ]
+    },
+    {
+      "id": "marketplace-seller-kyb",
+      "title": "Verifying sellers on a marketplace",
+      "question": "Which identity verification products verify both business sellers and the people behind them?",
+      "why": "Marketplaces and payment platforms onboard companies as well as individuals, so they need registry checks, owner screening and a way for their team to handle the cases automation cannot decide.",
+      "needs": [
+        "business_verification",
+        "aml_screening",
+        "case_management",
+        "hosted_flow"
+      ]
+    },
+    {
+      "id": "gig-platform-repeat-signups",
+      "title": "Stopping repeat sign-ups on a gig or community platform",
+      "question": "Which identity verification products catch the same person opening several accounts?",
+      "why": "Banned users, bonus abusers and fraud rings come back under new names. Matching faces and shared details across sign-ups catches them, and your team needs a place to review the matches.",
+      "needs": [
+        "duplicate_detection",
+        "case_management",
+        "mobile_sdk"
+      ]
+    },
+    {
+      "id": "eu-regulated-onboarding",
+      "title": "Regulated onboarding in the EU",
+      "question": "Which identity verification products read ID chips and keep data in the EU?",
+      "why": "EU regulators increasingly expect chip reading for high-assurance onboarding, and European customers ask where their data is stored. Pair both with sanctions screening for an AML-ready flow.",
+      "needs": [
+        "nfc_chip",
+        "eu_data_residency",
+        "aml_screening"
+      ]
+    },
+    {
+      "id": "no-code-id-check-flows",
+      "title": "ID checks your ops team can change without engineers",
+      "question": "Which identity verification products let a non-engineer build and change the verification flow?",
+      "why": "Fraud patterns and rules change faster than release cycles. A visual builder lets the risk team add a step or change a threshold the same day, and a hosted link means engineering is not needed to start.",
+      "needs": [
+        "workflow_builder",
+        "hosted_flow",
+        "case_management"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "stripe-identity",
+      "name": "Stripe Identity",
+      "website": "https://stripe.com/identity",
+      "domain": "stripe.com",
+      "pricing_url": "https://stripe.com/identity#pricing",
+      "status": "active",
+      "tagline": "ID document and selfie checks built into Stripe's dashboard and API",
+      "best_for": "You already use Stripe and want an ID check with no separate contract.",
+      "pricing_model": "per completed verification",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "per_check": {
+          "text": "£1.25 (UK page; USD not shown)",
+          "value": null,
+          "source": "https://stripe.com/identity"
+        },
+        "free_tier": {
+          "text": "First 50 verifications free",
+          "value": 50,
+          "source": "https://stripe.com/identity"
+        },
+        "minimum": {
+          "text": "None stated",
+          "value": null,
+          "source": "https://stripe.com/identity"
+        },
+        "coverage": {
+          "text": "120+ countries; businesses in 34, most beta",
+          "value": null,
+          "source": "https://docs.stripe.com/identity/use-cases"
+        },
+        "self_serve": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://docs.stripe.com/identity"
+        }
+      },
+      "features": {
+        "nfc_chip": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.stripe.com/identity/verification-checks"
+        },
+        "database_check": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "US only: SSN check, extra fee",
+          "source": "https://docs.stripe.com/identity/verification-checks?type=id-number"
+        },
+        "age_estimation": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.stripe.com/identity/verification-checks"
+        },
+        "proof_of_address": {
+          "has": false,
+          "from": null,
+          "text": "Records-based address check only",
+          "source": "https://docs.stripe.com/identity/verification-checks?type=address"
+        },
+        "duplicate_detection": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Duplicate selfies flagged; blocklist",
+          "source": "https://docs.stripe.com/identity/review-tools"
+        },
+        "aml_screening": {
+          "has": false,
+          "from": null,
+          "text": "Not part of Identity",
+          "source": "https://docs.stripe.com/identity/verification-checks"
+        },
+        "ongoing_monitoring": {
+          "has": false,
+          "from": null,
+          "text": "Not part of Identity",
+          "source": "https://docs.stripe.com/identity/verification-checks"
+        },
+        "business_verification": {
+          "has": false,
+          "from": null,
+          "text": "Not part of Identity",
+          "source": "https://docs.stripe.com/identity/verification-checks"
+        },
+        "eu_data_residency": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "hosted_flow": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Stripe-hosted page or link",
+          "source": "https://docs.stripe.com/identity/verify-identity-documents?platform=web&type=redirect"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "iOS, Android, React Native",
+          "source": "https://docs.stripe.com/identity/verify-identity-documents"
+        },
+        "workflow_builder": {
+          "has": false,
+          "from": null,
+          "text": "Saved flow settings, no rules editor",
+          "source": "https://docs.stripe.com/identity/verification-flows"
+        },
+        "case_management": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Review and override in the Dashboard",
+          "source": "https://docs.stripe.com/identity/review-tools"
+        }
+      },
+      "shots": [],
+      "used_by": [
+        {
+          "name": "Discord",
+          "source": "https://stripe.com/identity"
+        },
+        {
+          "name": "Shippo",
+          "source": "https://stripe.com/identity"
+        },
+        {
+          "name": "Peerspace",
+          "source": "https://stripe.com/identity"
+        }
+      ],
+      "notes": [
+        "The pricing page showed pounds (£1.25 for document plus selfie, 35p for a US SSN lookup); no USD price was visible.",
+        "Over 2,000 verifications a month, or an unusual business model, goes to custom pricing through sales.",
+        "The docs list 34 countries where the business using it can be based, generally available in the US, the UK and Japan, and in public beta in the other 31, including Canada, Australia, New Zealand and most of the EU."
+      ],
+      "sources": [
+        "https://stripe.com/identity",
+        "https://stripe.com/en-us/pricing",
+        "https://docs.stripe.com/identity"
+      ]
+    },
+    {
+      "id": "persona",
+      "name": "Persona",
+      "website": "https://withpersona.com",
+      "domain": "withpersona.com",
+      "pricing_url": "https://withpersona.com/pricing",
+      "status": "active",
+      "tagline": "Configurable identity verification and fraud workflows, sold in tiers",
+      "best_for": "You want to design your own verification flow and can commit for 12 months.",
+      "pricing_model": "plan fee plus pay per successful verification",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "per_check": {
+          "text": "Not published",
+          "value": null,
+          "source": null
+        },
+        "free_tier": {
+          "text": "No; startup program gives a free year",
+          "value": null,
+          "source": "https://withpersona.com/pricing"
+        },
+        "minimum": {
+          "text": "Essential from $250/month, 12-month term",
+          "value": 250,
+          "source": "https://withpersona.com/pricing"
+        },
+        "coverage": {
+          "text": "Not stated on pricing page",
+          "value": null,
+          "source": null
+        },
+        "self_serve": {
+          "text": "Yes (Essential only)",
+          "value": null,
+          "source": "https://withpersona.com/pricing"
+        }
+      },
+      "features": {
+        "nfc_chip": {
+          "has": true,
+          "from": null,
+          "text": "Offered; plan not on pricing page",
+          "source": "https://withpersona.com/product/verifications/nfc"
+        },
+        "database_check": {
+          "has": true,
+          "from": "Essential",
+          "text": "US on Essential; others add-on",
+          "source": "https://withpersona.com/pricing"
+        },
+        "age_estimation": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Essential add-on; in Growth",
+          "source": "https://withpersona.com/pricing"
+        },
+        "proof_of_address": {
+          "has": true,
+          "from": "Essential",
+          "text": "Limited on Essential; full on Growth",
+          "source": "https://withpersona.com/pricing"
+        },
+        "duplicate_detection": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Graph, add-on from Growth",
+          "source": "https://withpersona.com/pricing"
+        },
+        "aml_screening": {
+          "has": true,
+          "from": "Essential",
+          "text": "Every plan",
+          "source": "https://withpersona.com/pricing"
+        },
+        "ongoing_monitoring": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, quoted by sales",
+          "source": "https://withpersona.com/pricing"
+        },
+        "business_verification": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth; US registry add-on below",
+          "source": "https://withpersona.com/pricing"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Growth add-on; in Enterprise",
+          "source": "https://withpersona.com/pricing"
+        },
+        "hosted_flow": {
+          "has": true,
+          "from": "Essential",
+          "text": "Hosted flow, every plan",
+          "source": "https://docs.withpersona.com/hosted-flow"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Essential",
+          "text": "iOS, Android, React Native",
+          "source": "https://docs.withpersona.com/llms.txt"
+        },
+        "workflow_builder": {
+          "has": true,
+          "from": "Essential",
+          "text": "Limited on Essential; full on Growth",
+          "source": "https://withpersona.com/pricing"
+        },
+        "case_management": {
+          "has": true,
+          "from": "Essential",
+          "text": "3 case templates on Essential",
+          "source": "https://withpersona.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "identity/persona-flow-editor.webp",
+          "width": 1152,
+          "height": 832,
+          "alt": "Persona flow editor titled Government ID and Selfie / Flow, with screens for getting started, choosing a country, uploading a photo ID and verifying a bank account, branching to Passed and Retry paths.",
+          "caption": "The flow editor, with screens linked into a flow that branches on the result",
+          "feature": "workflow_builder",
+          "source": "https://withpersona.com/",
+          "image": "https://withpersona-marketing.com/_astro/dynamic-flow.CgoFpFjv_Z16YBfr.png",
+          "credit": "Persona website"
+        },
+        {
+          "file": "identity/persona-nfc-step.webp",
+          "width": 1152,
+          "height": 832,
+          "alt": "Persona mobile verification start screen asking for clear photos of a document, beside a checklist of Digital ID, Government ID, Selfie liveness and NFC chip, each ticked.",
+          "caption": "A verification that adds an NFC chip read to the ID and selfie checks",
+          "feature": "nfc_chip",
+          "source": "https://withpersona.com/",
+          "image": "https://assets.withpersona.com/f_auto,q_auto/marketing-website/pages/platform-verifications.png",
+          "credit": "Persona website"
+        },
+        {
+          "file": "identity/persona-case-review.webp",
+          "width": 746,
+          "height": 832,
+          "alt": "Persona case panel for case L1-183645 in dark mode, with an AI case reviewer summarising a high beneficiary dispersion rule hit and shared device IDs.",
+          "caption": "A review case with an AI summary of why the account was flagged",
+          "feature": "case_management",
+          "source": "https://withpersona.com/",
+          "image": "https://withpersona-marketing.com/_astro/cases-workflows.D_lfRJvr_1pMahd.png",
+          "credit": "Persona website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "OpenAI",
+          "source": "https://withpersona.com/customers/openai"
+        },
+        {
+          "name": "Brex",
+          "source": "https://withpersona.com/customers/brex"
+        },
+        {
+          "name": "Coursera",
+          "source": "https://withpersona.com/customers/coursera"
+        },
+        {
+          "name": "Lime",
+          "source": "https://withpersona.com/customers/lime"
+        },
+        {
+          "name": "Twilio",
+          "source": "https://withpersona.com/customers/twilio"
+        }
+      ],
+      "notes": [
+        "Persona says it bills per successful verification and not for drop-offs, but gives no rate.",
+        "Growth and Enterprise tiers need a sales call and show no minimums.",
+        "The Persona Startup Program gives eligible startups a year of free services on selected products."
+      ],
+      "sources": [
+        "https://withpersona.com/pricing"
+      ]
+    },
+    {
+      "id": "onfido-entrust",
+      "name": "Onfido (Entrust)",
+      "website": "https://www.entrust.com/products/identity-verification",
+      "domain": "entrust.com",
+      "pricing_url": null,
+      "status": "acquired: Entrust, completed 2024; now sold as Entrust Identity Verification",
+      "tagline": "Former Onfido document and biometric checks, now under the Entrust brand",
+      "best_for": "You are a regulated firm that wants an enterprise vendor and will go through sales.",
+      "pricing_model": "quote only",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "per_check": {
+          "text": "Not published",
+          "value": null,
+          "source": null
+        },
+        "free_tier": {
+          "text": "Free trial; terms not published",
+          "value": null,
+          "source": "https://documentation.identity.entrust.com/getting-started/workflow-studio-product"
+        },
+        "minimum": {
+          "text": "Not published",
+          "value": null,
+          "source": null
+        },
+        "coverage": {
+          "text": "Claims 195 countries, 2,500+ documents",
+          "value": null,
+          "source": "https://www.entrust.com/resources/learn/entrust-vs-veriff"
+        },
+        "self_serve": {
+          "text": "Trial sign-up; otherwise sales",
+          "value": null,
+          "source": "https://documentation.identity.entrust.com/getting-started/workflow-studio-product"
+        }
+      },
+      "features": {
+        "nfc_chip": {
+          "has": true,
+          "from": "Custom",
+          "text": "Sold by quote",
+          "source": "https://documentation.identity.entrust.com/guide/document-report-nfc"
+        },
+        "database_check": {
+          "has": true,
+          "from": "Custom",
+          "text": "Identity report; licence data check",
+          "source": "https://documentation.identity.entrust.com/getting-started/workflow-studio-product"
+        },
+        "age_estimation": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "proof_of_address": {
+          "has": true,
+          "from": "Custom",
+          "text": "Proof of Address report",
+          "source": "https://documentation.identity.entrust.com/guide/proof-of-address-report"
+        },
+        "duplicate_detection": {
+          "has": true,
+          "from": "Custom",
+          "text": "Known Faces report",
+          "source": "https://documentation.identity.entrust.com/guide/known-faces-report"
+        },
+        "aml_screening": {
+          "has": true,
+          "from": "Custom",
+          "text": "Watchlist reports",
+          "source": "https://documentation.identity.entrust.com/guide/watchlist-reports"
+        },
+        "ongoing_monitoring": {
+          "has": true,
+          "from": "Custom",
+          "text": "On Standard and AML watchlists",
+          "source": "https://documentation.identity.entrust.com/guide/watchlist-reports"
+        },
+        "business_verification": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Custom",
+          "text": "EU API region",
+          "source": "https://documentation.identity.entrust.com/llms.txt"
+        },
+        "hosted_flow": {
+          "has": true,
+          "from": "Custom",
+          "text": "Smart Capture Link",
+          "source": "https://documentation.identity.entrust.com/getting-started/smart-capture-link"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Custom",
+          "text": "iOS, Android, React Native, Flutter",
+          "source": "https://documentation.identity.entrust.com/llms.txt"
+        },
+        "workflow_builder": {
+          "has": true,
+          "from": "Custom",
+          "text": "Workflow Studio, drag and drop",
+          "source": "https://documentation.identity.entrust.com/getting-started/workflow-studio-product"
+        },
+        "case_management": {
+          "has": true,
+          "from": "Custom",
+          "text": "Manual decision step only",
+          "source": "https://documentation.identity.entrust.com/getting-started/workflow-studio-product"
+        }
+      },
+      "shots": [
+        {
+          "file": "identity/onfido-entrust-workflow-studio.webp",
+          "width": 1031,
+          "height": 815,
+          "alt": "Onfido Studio workflow named Onboarding v2: profile and document capture, a document report and face capture with a facial similarity report, then an if/else condition leading to Approve applicant or Review applicant.",
+          "caption": "A Workflow Studio flow that sends failed document or face checks to review",
+          "feature": "workflow_builder",
+          "source": "https://documentation.identity.entrust.com/getting-started/workflow-studio-product",
+          "image": "https://documentation.identity.entrust.com/getting-started/workflow-studio-product/workflows_a.png",
+          "credit": "Entrust Identity Verification docs"
+        },
+        {
+          "file": "identity/onfido-entrust-studio-tasks.webp",
+          "width": 1037,
+          "height": 819,
+          "alt": "Onfido Studio task picker listing a document suite, a biometrics suite with facial similarity reports, and a database suite with driver's licence data verification, identity report and watchlist report.",
+          "caption": "Studio's task list, including database and watchlist checks",
+          "feature": "database_check",
+          "source": "https://documentation.identity.entrust.com/getting-started/workflow-studio-product",
+          "image": "https://documentation.identity.entrust.com/getting-started/workflow-studio-product/verification-tasks.png",
+          "credit": "Entrust Identity Verification docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Entrust's product page labels it 'Formerly Onfido IDV' and points to sales; its docs link a free trial sign-up on the Onfido dashboard, with no trial terms stated.",
+        "The coverage figure comes from an Entrust comparison page, which is marketing copy."
+      ],
+      "sources": [
+        "https://entrust.com/products/identity-verification",
+        "https://www.entrust.com/resources/learn/entrust-vs-veriff",
+        "https://www.entrust.com/company/onfido-is-now-entrust",
+        "https://documentation.identity.entrust.com/getting-started/workflow-studio-product"
+      ]
+    },
+    {
+      "id": "veriff",
+      "name": "Veriff",
+      "website": "https://www.veriff.com",
+      "domain": "veriff.com",
+      "pricing_url": "https://www.veriff.com/pricing",
+      "status": "active",
+      "tagline": "Document and selfie verification with published self-serve plans",
+      "best_for": "You run under 5,000 checks a month and want to try it before you commit.",
+      "pricing_model": "per verification with a monthly minimum",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "per_check": {
+          "text": "$0.80 Essential, $1.39 Plus, $1.89 Premium",
+          "value": 0.8,
+          "source": "https://www.veriff.com/pricing"
+        },
+        "free_tier": {
+          "text": "15-day trial, up to 50 live checks",
+          "value": null,
+          "source": "https://www.veriff.com/pricing"
+        },
+        "minimum": {
+          "text": "$49 / $99 / $209 a month by plan",
+          "value": 49,
+          "source": "https://www.veriff.com/pricing"
+        },
+        "coverage": {
+          "text": "Documents from 230+ countries and territories",
+          "value": null,
+          "source": "https://www.veriff.com/pricing"
+        },
+        "self_serve": {
+          "text": "Yes (under 5,000 checks/month)",
+          "value": null,
+          "source": "https://www.veriff.com/pricing"
+        }
+      },
+      "features": {
+        "nfc_chip": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise; not on self-serve plans",
+          "source": "https://devdocs.veriff.com/docs/ios-sdk-nfc-data-listener"
+        },
+        "database_check": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise; country registries",
+          "source": "https://devdocs.veriff.com/docs/registries"
+        },
+        "age_estimation": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise; not on self-serve plans",
+          "source": "https://devdocs.veriff.com/docs/age-estimation"
+        },
+        "proof_of_address": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise; not on self-serve plans",
+          "source": "https://devdocs.veriff.com/docs/proof-of-address-verification"
+        },
+        "duplicate_detection": {
+          "has": true,
+          "from": "Plus",
+          "text": "Plus, $1.39 a check (FaceBlock)",
+          "source": "https://www.veriff.com/pricing"
+        },
+        "aml_screening": {
+          "has": true,
+          "from": "Add-on",
+          "text": "+$0.64 a check on any plan",
+          "source": "https://www.veriff.com/pricing"
+        },
+        "ongoing_monitoring": {
+          "has": true,
+          "from": "Add-on",
+          "text": "+$0.09 a check on any plan",
+          "source": "https://www.veriff.com/pricing"
+        },
+        "business_verification": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise; not on self-serve plans",
+          "source": "https://www.veriff.com/product/business-verification"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Essential",
+          "text": "Stored in Ireland by default",
+          "source": "https://www.veriff.com/get-verified"
+        },
+        "hosted_flow": {
+          "has": true,
+          "from": "Essential",
+          "text": "Every plan",
+          "source": "https://www.veriff.com/pricing"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Essential",
+          "text": "iOS, Android, React Native, Flutter",
+          "source": "https://devdocs.veriff.com/llms.txt"
+        },
+        "workflow_builder": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "case_management": {
+          "has": true,
+          "from": "Essential",
+          "text": "Review sessions in Customer Portal",
+          "source": "https://devdocs.veriff.com/docs/how-to-review-verification-in-veriff-customer-portal"
+        }
+      },
+      "shots": [
+        {
+          "file": "identity/veriff-session-review.webp",
+          "width": 1600,
+          "height": 1192,
+          "alt": "Veriff session marked Approved with extracted first name, last name, personal number, document country, type and number, the session's selfie and both sides of a driver's licence, beside a phone showing the Take a selfie screen.",
+          "caption": "An approved session with extracted data and the captured selfie and ID",
+          "feature": "case_management",
+          "source": "https://www.veriff.com/",
+          "image": "https://www.veriff.com/wp-content/uploads/2026/08/veriff-identity_verification-platform.webp",
+          "credit": "Veriff website"
+        },
+        {
+          "file": "identity/veriff-proof-of-address.webp",
+          "width": 1600,
+          "height": 1067,
+          "alt": "Veriff mobile screen capturing a cable bill showing the customer's name and address, with a progress spinner over the document.",
+          "caption": "Capturing a utility bill for proof of address",
+          "feature": "proof_of_address",
+          "source": "https://www.veriff.com/product/proof-of-address",
+          "image": "https://www.veriff.com/wp-content/uploads/2026/04/poa_2-document-validated.png",
+          "credit": "Veriff website"
+        },
+        {
+          "file": "identity/veriff-age-estimation.webp",
+          "width": 1338,
+          "height": 892,
+          "alt": "Veriff mobile selfie screen with labels reading 36 years old and Age estimated.",
+          "caption": "Age estimated from a selfie, with no ID document",
+          "feature": "age_estimation",
+          "source": "https://www.veriff.com/product/age-estimation",
+          "image": "https://www.veriff.com/wp-content/uploads/2026/05/26-steps-age-estimation-results.webp",
+          "credit": "Veriff website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Bolt",
+          "source": "https://www.veriff.com/case-studies/veriff-bolt-announcement"
+        },
+        {
+          "name": "Deel",
+          "source": "https://www.veriff.com/case-studies/deel-veriff-partnership-announcement"
+        },
+        {
+          "name": "Webull",
+          "source": "https://www.veriff.com/case-studies/veriff-and-webull"
+        },
+        {
+          "name": "Blockchain.com",
+          "source": "https://www.veriff.com/case-studies/blockchain-veriff-making-crypto-safe-and-accessible"
+        },
+        {
+          "name": "Preply",
+          "source": "https://www.veriff.com/case-studies/preply-language-learning"
+        },
+        {
+          "name": "Uphold",
+          "source": "https://www.veriff.com/case-studies/interview-with-uphold-cio"
+        }
+      ],
+      "notes": [
+        "Self-serve is capped at 10,000 sessions a month and 15 a minute; above 5,000 a month Veriff points to Enterprise.",
+        "Add-ons are extra: sanctions and PEP screening +$0.64, extended retention +$0.30.",
+        "The $0.80 is the list price on Essential, the cheapest plan."
+      ],
+      "sources": [
+        "https://www.veriff.com/pricing"
+      ]
+    },
+    {
+      "id": "sumsub",
+      "name": "Sumsub",
+      "website": "https://sumsub.com",
+      "domain": "sumsub.com",
+      "pricing_url": "https://sumsub.com/pricing/",
+      "status": "active",
+      "tagline": "KYC, AML screening and fraud checks with self-serve plans",
+      "best_for": "You run a crypto or fintech product and need KYC and AML screening from the first day.",
+      "pricing_model": "per successful verification with a monthly minimum",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "per_check": {
+          "text": "$1.35 Basic, $1.85 Compliance",
+          "value": 1.35,
+          "source": "https://sumsub.com/pricing/"
+        },
+        "free_tier": {
+          "text": "14-day trial, 50 free checks",
+          "value": null,
+          "source": "https://sumsub.com/pricing/"
+        },
+        "minimum": {
+          "text": "$149 / $299 a month by plan",
+          "value": 149,
+          "source": "https://sumsub.com/pricing/"
+        },
+        "coverage": {
+          "text": "Basic works in any country; no list",
+          "value": null,
+          "source": "https://sumsub.com/pricing/"
+        },
+        "self_serve": {
+          "text": "Yes (Basic, Compliance)",
+          "value": null,
+          "source": "https://sumsub.com/pricing/"
+        }
+      },
+      "features": {
+        "nfc_chip": {
+          "has": true,
+          "from": null,
+          "text": "Offered; plan not on pricing page",
+          "source": "https://docs.sumsub.com/docs/nfc-based-id-verification"
+        },
+        "database_check": {
+          "has": true,
+          "from": "Custom",
+          "text": "Custom plan",
+          "source": "https://sumsub.com/pricing/"
+        },
+        "age_estimation": {
+          "has": true,
+          "from": null,
+          "text": "Offered; plan not on pricing page",
+          "source": "https://docs.sumsub.com/docs/age-estimation"
+        },
+        "proof_of_address": {
+          "has": true,
+          "from": "Compliance",
+          "text": "Compliance, $1.85 a check",
+          "source": "https://sumsub.com/pricing/"
+        },
+        "duplicate_detection": {
+          "has": true,
+          "from": null,
+          "text": "Duplicate Search; plan not shown",
+          "source": "https://sumsub.com/pricing/"
+        },
+        "aml_screening": {
+          "has": true,
+          "from": "Compliance",
+          "text": "Compliance, $1.85 a check",
+          "source": "https://sumsub.com/pricing/"
+        },
+        "ongoing_monitoring": {
+          "has": true,
+          "from": "Compliance",
+          "text": "Compliance, $1.85 a check",
+          "source": "https://sumsub.com/pricing/"
+        },
+        "business_verification": {
+          "has": true,
+          "from": "Custom",
+          "text": "Custom plan",
+          "source": "https://sumsub.com/pricing/"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Basic",
+          "text": "Stored in Germany by default",
+          "source": "https://sumsub.com/privacy-notice-service/"
+        },
+        "hosted_flow": {
+          "has": true,
+          "from": "Basic",
+          "text": "WebSDK verification links",
+          "source": "https://docs.sumsub.com/docs/generate-websdk-permalink"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Basic",
+          "text": "iOS, Android, React Native, Flutter",
+          "source": "https://docs.sumsub.com/llms.txt"
+        },
+        "workflow_builder": {
+          "has": true,
+          "from": null,
+          "text": "Workflow Builder; plan not shown",
+          "source": "https://sumsub.com/workflow-builder/"
+        },
+        "case_management": {
+          "has": true,
+          "from": null,
+          "text": "Case Management; plan not shown",
+          "source": "https://sumsub.com/case-management/"
+        }
+      },
+      "shots": [
+        {
+          "file": "identity/sumsub-workflow-builder.webp",
+          "width": 1600,
+          "height": 1214,
+          "alt": "Sumsub Active Workflow canvas linking level steps and conditions, such as If applicant country equals Germany sending people to a Germany eID step, beside a palette of Level Step, Condition, Action, Review step and Transfer step.",
+          "caption": "The workflow builder branching by country, with review steps in the palette",
+          "feature": "workflow_builder",
+          "source": "https://sumsub.com/workflow-builder/",
+          "image": "https://sumsub.com/wp/wp-content/uploads/2026/08/3-1.png",
+          "credit": "Sumsub website"
+        },
+        {
+          "file": "identity/sumsub-case-management.webp",
+          "width": 1344,
+          "height": 1020,
+          "alt": "Sumsub Case management overview with tabs Awaiting your decision, Escalated and Assigned, a list of AML screening hit and suspicious activity cases with deadlines, open cases by blueprint and the team's online reviewers.",
+          "caption": "Case queues with deadlines, blueprints and reviewers",
+          "feature": "case_management",
+          "source": "https://sumsub.com/case-management/",
+          "image": "https://sumsub.com/wp/wp-content/uploads/2026/05/dedicated-workspace-for-investigators.jpg",
+          "credit": "Sumsub website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Duolingo",
+          "source": "https://sumsub.com/customers/"
+        },
+        {
+          "name": "Bybit",
+          "source": "https://sumsub.com/customers/"
+        },
+        {
+          "name": "Wirex",
+          "source": "https://sumsub.com/customers/wirex/"
+        },
+        {
+          "name": "Paysend",
+          "source": "https://sumsub.com/customers/paysend/"
+        }
+      ],
+      "notes": [
+        "Only successful verifications are charged; credit card is the only payment method on self-serve plans.",
+        "The FAQ mentions 'Growing' and 'Enterprise' plans that do not match the plan cards, so confirm plan names before buying."
+      ],
+      "sources": [
+        "https://sumsub.com/pricing/"
+      ]
+    },
+    {
+      "id": "jumio",
+      "name": "Jumio",
+      "website": "https://www.jumio.com",
+      "domain": "jumio.com",
+      "pricing_url": null,
+      "status": "active",
+      "tagline": "Enterprise ID verification and AML, sold through sales",
+      "best_for": "You run checks at large volume and want to negotiate a contract.",
+      "pricing_model": "quote only",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "per_check": {
+          "text": "Not published",
+          "value": null,
+          "source": null
+        },
+        "free_tier": {
+          "text": "Not published",
+          "value": null,
+          "source": null
+        },
+        "minimum": {
+          "text": "Not published",
+          "value": null,
+          "source": null
+        },
+        "coverage": {
+          "text": "5K+ ID types (claimed)",
+          "value": null,
+          "source": "https://www.jumio.com/"
+        },
+        "self_serve": {
+          "text": "No (contact form only)",
+          "value": null,
+          "source": "https://www.jumio.com/"
+        }
+      },
+      "features": {
+        "nfc_chip": {
+          "has": true,
+          "from": "Custom",
+          "text": "Sold by quote",
+          "source": "https://github.com/Jumio/mobile-sdk-ios"
+        },
+        "database_check": {
+          "has": true,
+          "from": "Custom",
+          "text": "Sold by quote",
+          "source": "https://www.jumio.com/products/government-database-checks/"
+        },
+        "age_estimation": {
+          "has": true,
+          "from": "Custom",
+          "text": "Sold by quote",
+          "source": "https://www.jumio.com/use-case/age-verification/"
+        },
+        "proof_of_address": {
+          "has": true,
+          "from": "Custom",
+          "text": "Doc Proof; sold by quote",
+          "source": "https://www.jumio.com/products/document-verification/"
+        },
+        "duplicate_detection": {
+          "has": true,
+          "from": "Custom",
+          "text": "Cross-Transaction Risk",
+          "source": "https://www.jumio.com/products/cross-transaction-risk/"
+        },
+        "aml_screening": {
+          "has": true,
+          "from": "Custom",
+          "text": "Sold by quote",
+          "source": "https://www.jumio.com/products/screening/"
+        },
+        "ongoing_monitoring": {
+          "has": true,
+          "from": "Custom",
+          "text": "Sold by quote",
+          "source": "https://www.jumio.com/products/screening/"
+        },
+        "business_verification": {
+          "has": false,
+          "from": null,
+          "text": "Not in the product list",
+          "source": "https://www.jumio.com/products/"
+        },
+        "eu_data_residency": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "hosted_flow": {
+          "has": true,
+          "from": "Custom",
+          "text": "Hosted web client",
+          "source": "https://www.jumio.com/platform/"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Custom",
+          "text": "iOS, Android, React Native, Flutter",
+          "source": "https://github.com/Jumio"
+        },
+        "workflow_builder": {
+          "has": true,
+          "from": "Custom",
+          "text": "Orchestration rules editor",
+          "source": "https://www.jumio.com/platform/"
+        },
+        "case_management": {
+          "has": true,
+          "from": "Custom",
+          "text": "Investigation views in Jumio Portal",
+          "source": "https://www.jumio.com/products/jumio-watch/"
+        }
+      },
+      "shots": [
+        {
+          "file": "identity/jumio-mobile-sdk.webp",
+          "width": 960,
+          "height": 540,
+          "alt": "Three Jumio mobile SDK screens: Start Verification with tips and a consent toggle, ID Verification with country Brazil and document types Passport, Driver License, Identity Card and Digital ID, and a camera view capturing the photo side of an ID.",
+          "caption": "The mobile SDK's start, document choice and capture screens",
+          "feature": "mobile_sdk",
+          "source": "https://github.com/Jumio/mobile-sdk-ios",
+          "image": "https://raw.githubusercontent.com/Jumio/mobile-sdk-ios/master/docs/images/images_overview/images_overview.png",
+          "credit": "Jumio on GitHub"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Alaska Airlines",
+          "source": "https://www.jumio.com/case-study-alaska-airlines/"
+        }
+      ],
+      "notes": [
+        "Jumio has no public pricing page. You reach sales through a contact form."
+      ],
+      "sources": [
+        "https://www.jumio.com/",
+        "https://www.jumio.com/pricing/"
+      ]
+    },
+    {
+      "id": "didit",
+      "name": "Didit",
+      "website": "https://didit.me",
+      "domain": "didit.me",
+      "pricing_url": "https://didit.me/pricing",
+      "status": "active",
+      "tagline": "Low-priced ID verification with a monthly free credit",
+      "best_for": "You are starting out and want to begin without a contract.",
+      "pricing_model": "per finished session",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "per_check": {
+          "text": "$0.33 full KYC session",
+          "value": 0.33,
+          "source": "https://didit.me/pricing"
+        },
+        "free_tier": {
+          "text": "$10 credit a month (about 30 checks)",
+          "value": null,
+          "source": "https://didit.me/pricing"
+        },
+        "minimum": {
+          "text": "None; Enterprise from $15,000 a year",
+          "value": null,
+          "source": "https://didit.me/pricing"
+        },
+        "coverage": {
+          "text": "220+ countries",
+          "value": null,
+          "source": "https://didit.me/pricing"
+        },
+        "self_serve": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://didit.me/pricing"
+        }
+      },
+      "features": {
+        "nfc_chip": {
+          "has": true,
+          "from": "Free",
+          "text": "$0.15 a check",
+          "source": "https://docs.didit.me/core-technology/nfc-verification/overview"
+        },
+        "database_check": {
+          "has": true,
+          "from": "Free",
+          "text": "Priced per country",
+          "source": "https://docs.didit.me/getting-started/database-validation-pricing"
+        },
+        "age_estimation": {
+          "has": true,
+          "from": "Free",
+          "text": "$0.10 a check",
+          "source": "https://docs.didit.me/core-technology/age-estimation/overview"
+        },
+        "proof_of_address": {
+          "has": true,
+          "from": "Free",
+          "text": "$0.20 a check",
+          "source": "https://didit.me/pricing"
+        },
+        "duplicate_detection": {
+          "has": true,
+          "from": "Free",
+          "text": "Face search, $0.05 a check",
+          "source": "https://docs.didit.me/core-technology/face-search/overview"
+        },
+        "aml_screening": {
+          "has": true,
+          "from": "Free",
+          "text": "$0.20 a person or company",
+          "source": "https://didit.me/pricing"
+        },
+        "ongoing_monitoring": {
+          "has": true,
+          "from": "Free",
+          "text": "$0.07 a user a year",
+          "source": "https://docs.didit.me/llms.txt"
+        },
+        "business_verification": {
+          "has": true,
+          "from": "Free",
+          "text": "From $2.00 a company",
+          "source": "https://didit.me/pricing"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "EU (Ireland) by default",
+          "source": "https://docs.didit.me/console/data-retention"
+        },
+        "hosted_flow": {
+          "has": true,
+          "from": "Free",
+          "text": "Hosted flow link",
+          "source": "https://docs.didit.me/getting-started/quick-start"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Free",
+          "text": "iOS, Android, React Native, Flutter",
+          "source": "https://docs.didit.me/integration/native-sdks/overview"
+        },
+        "workflow_builder": {
+          "has": true,
+          "from": "Free",
+          "text": "Visual builder on every plan",
+          "source": "https://docs.didit.me/console/workflows"
+        },
+        "case_management": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, $99 a month: 1 blueprint",
+          "source": "https://didit.me/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "identity/didit-workflow-builder.webp",
+          "width": 1600,
+          "height": 834,
+          "alt": "Didit node-based workflow named Driver Verification: ID verification, liveness and face match nodes feeding a final status node with declined, in review and approved branches, and a panel choosing countries and allowed ID documents.",
+          "caption": "A node-based workflow ending in approve, review or decline",
+          "feature": "workflow_builder",
+          "source": "https://docs.didit.me/console/workflows",
+          "image": "https://mintcdn.com/didit-0f962782/z6T2GHM4Zh-iSj-K/images/node-based-workflow.png",
+          "credit": "Didit docs"
+        },
+        {
+          "file": "identity/didit-duplicate-faces.webp",
+          "width": 1600,
+          "height": 1068,
+          "alt": "Didit liveness result showing a selfie, a 60% liveness score, an estimated age of 31, two blocklisted faces and two duplicated faces matched to earlier sessions.",
+          "caption": "A session matched against blocklisted and duplicated faces",
+          "feature": "duplicate_detection",
+          "source": "https://docs.didit.me/core-technology/face-search/overview",
+          "image": "https://mintcdn.com/didit-0f962782/z6T2GHM4Zh-iSj-K/images/face-search-liveness.png",
+          "credit": "Didit docs"
+        },
+        {
+          "file": "identity/didit-age-range.webp",
+          "width": 1321,
+          "height": 603,
+          "alt": "Didit age range setting: declined under 18, approved over 18, and an ID required for estimated ages between 15 and 25, set on a slider from 0 to 100.",
+          "caption": "Age estimation thresholds, asking for ID only near the limit",
+          "feature": "age_estimation",
+          "source": "https://docs.didit.me/core-technology/age-estimation/overview",
+          "image": "https://mintcdn.com/didit-0f962782/z6T2GHM4Zh-iSj-K/images/age-estimation-thresholds.png",
+          "credit": "Didit docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Firecrawl",
+          "source": "https://didit.me/"
+        },
+        {
+          "name": "Slash",
+          "source": "https://didit.me/"
+        },
+        {
+          "name": "Bit2Me",
+          "source": "https://didit.me/"
+        }
+      ],
+      "notes": [
+        "The $0.33 session covers document, liveness, face match and device/IP analysis; Growth is 4% off, Scale 10% off.",
+        "Free credit applies to work-email sign-ups and does not roll over; sandbox is free on every plan.",
+        "ID-number and database checks are priced by country on separate lists."
+      ],
+      "sources": [
+        "https://didit.me/pricing"
+      ]
+    },
+    {
+      "id": "plaid-identity-verification",
+      "name": "Plaid Identity Verification",
+      "website": "https://plaid.com/docs/identity-verification/",
+      "domain": "plaid.com",
+      "pricing_url": "https://plaid.com/docs/account/billing/",
+      "status": "active",
+      "tagline": "Document, selfie and data-source checks from Plaid",
+      "best_for": "You already link bank accounts through Plaid and want KYC from the same vendor.",
+      "pricing_model": "base fee per attempt plus fees per check type",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "per_check": {
+          "text": "Not published; shown when you apply",
+          "value": null,
+          "source": "https://plaid.com/docs/account/billing/"
+        },
+        "free_tier": {
+          "text": "Sandbox only",
+          "value": null,
+          "source": "https://plaid.com/docs/identity-verification/"
+        },
+        "minimum": {
+          "text": "Not published",
+          "value": null,
+          "source": null
+        },
+        "coverage": {
+          "text": "Nearly 190 countries; data checks in 40",
+          "value": null,
+          "source": "https://plaid.com/docs/identity-verification/"
+        },
+        "self_serve": {
+          "text": "No (sandbox; production by request)",
+          "value": null,
+          "source": "https://plaid.com/docs/identity-verification/"
+        }
+      },
+      "features": {
+        "nfc_chip": {
+          "has": false,
+          "from": null,
+          "text": "Not among the documented checks",
+          "source": "https://plaid.com/docs/identity-verification/"
+        },
+        "database_check": {
+          "has": true,
+          "from": "Custom",
+          "text": "Data Source Verification",
+          "source": "https://plaid.com/docs/identity-verification/"
+        },
+        "age_estimation": {
+          "has": false,
+          "from": null,
+          "text": "Age check needs an ID document",
+          "source": "https://plaid.com/docs/identity-verification/"
+        },
+        "proof_of_address": {
+          "has": false,
+          "from": null,
+          "text": "Documents check name and birth date only",
+          "source": "https://plaid.com/docs/identity-verification/"
+        },
+        "duplicate_detection": {
+          "has": false,
+          "from": null,
+          "text": "Repeat devices raise risk; no match",
+          "source": "https://plaid.com/docs/identity-verification/"
+        },
+        "aml_screening": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Through Monitor, a separate product",
+          "source": "https://plaid.com/docs/monitor/"
+        },
+        "ongoing_monitoring": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Monitor daily rescans",
+          "source": "https://plaid.com/docs/monitor/"
+        },
+        "business_verification": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "eu_data_residency": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "hosted_flow": {
+          "has": true,
+          "from": "Custom",
+          "text": "Verification links from the Dashboard",
+          "source": "https://plaid.com/docs/identity-verification/"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Custom",
+          "text": "Plaid Link mobile SDKs",
+          "source": "https://plaid.com/docs/identity-verification/"
+        },
+        "workflow_builder": {
+          "has": true,
+          "from": "Custom",
+          "text": "Template editor with conditional checks",
+          "source": "https://plaid.com/docs/identity-verification/"
+        },
+        "case_management": {
+          "has": true,
+          "from": "Custom",
+          "text": "Dashboard review and step overrides",
+          "source": "https://plaid.com/docs/identity-verification/"
+        }
+      },
+      "shots": [
+        {
+          "file": "identity/plaid-identity-verification-workflow-editor.webp",
+          "width": 1497,
+          "height": 1470,
+          "alt": "Plaid Workflow Management card with tabs for United States, Canada and UK, choosing to collect the last 4 or full 9 digits of a Social Security number, and document options driver's license, passport, ID card and residency permit.",
+          "caption": "Per-country settings in the no-code workflow editor",
+          "feature": "workflow_builder",
+          "source": "https://plaid.com/products/identity-verification/",
+          "image": "https://images.ctfassets.net/ss5kfr270og3/6wQf0CyTUZ2Lrc7EuB5ahl/13ef2a85999d3f131232e9af35fce5e5/No-code-editor.png",
+          "credit": "Plaid website"
+        },
+        {
+          "file": "identity/plaid-identity-verification-session.webp",
+          "width": 1497,
+          "height": 1470,
+          "alt": "Plaid session for Rich Abe marked In progress, with a Link to Verification action and results: financial verification pass, SMS verification no match, Lightning verification pass.",
+          "caption": "A session with its shareable verification link and step results",
+          "feature": "hosted_flow",
+          "source": "https://plaid.com/products/identity-verification/",
+          "image": "https://images.ctfassets.net/ss5kfr270og3/3jgTPZZs5Ash6h37tj3bwM/a2d45e2b6cc3ff9a44a0b86d6e4bf64d/User-and-session-information.png",
+          "credit": "Plaid website"
+        },
+        {
+          "file": "identity/plaid-identity-verification-ssn-step.webp",
+          "width": 753,
+          "height": 1428,
+          "alt": "Plaid mobile screen titled ID Information asking for an SSN in an encrypted field, with a Continue button.",
+          "caption": "The step that collects an ID number for the database check",
+          "feature": "database_check",
+          "source": "https://plaid.com/docs/identity-verification/",
+          "image": "https://plaid.com/assets/img/docs/idv/tour/idv-link-8.png",
+          "credit": "Plaid docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Your company must be based in the US, Canada or the UK to integrate.",
+        "Plaid shows Pay-as-you-go and Growth prices only inside its Production access request form."
+      ],
+      "sources": [
+        "https://plaid.com/docs/identity-verification/",
+        "https://plaid.com/docs/account/billing/"
+      ]
+    },
+    {
+      "id": "footprint",
+      "name": "Footprint",
+      "website": "https://www.onefootprint.com",
+      "domain": "onefootprint.com",
+      "pricing_url": null,
+      "status": "active",
+      "tagline": "KYC and compliance agent platform for banks and fintechs",
+      "best_for": "You are a fintech or bank that wants KYC with compliance automation.",
+      "pricing_model": "quote only",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "per_check": {
+          "text": "Not published",
+          "value": null,
+          "source": null
+        },
+        "free_tier": {
+          "text": "Not published",
+          "value": null,
+          "source": null
+        },
+        "minimum": {
+          "text": "Not published",
+          "value": null,
+          "source": null
+        },
+        "coverage": {
+          "text": "Not stated; US bank focus",
+          "value": null,
+          "source": "https://www.onefootprint.com/"
+        },
+        "self_serve": {
+          "text": "No (Get Demo only)",
+          "value": null,
+          "source": "https://www.onefootprint.com/"
+        }
+      },
+      "features": {
+        "nfc_chip": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "database_check": {
+          "has": true,
+          "from": "Custom",
+          "text": "US KYC against official records",
+          "source": "https://docs.onefootprint.com/articles/guides/playbooks-building-playbooks"
+        },
+        "age_estimation": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "proof_of_address": {
+          "has": true,
+          "from": "Custom",
+          "text": "Document upload step",
+          "source": "https://docs.onefootprint.com/articles/guides/playbooks-building-playbooks"
+        },
+        "duplicate_detection": {
+          "has": true,
+          "from": "Custom",
+          "text": "Rules on shared SSN, phone, document",
+          "source": "https://docs.onefootprint.com/articles/guides/labels"
+        },
+        "aml_screening": {
+          "has": true,
+          "from": "Custom",
+          "text": "OFAC, PEP and adverse media",
+          "source": "https://docs.onefootprint.com/articles/guides/playbooks-building-playbooks"
+        },
+        "ongoing_monitoring": {
+          "has": true,
+          "from": "Custom",
+          "text": "Optional monthly rescreening",
+          "source": "https://docs.onefootprint.com/articles/guides/playbooks-building-playbooks"
+        },
+        "business_verification": {
+          "has": true,
+          "from": "Custom",
+          "text": "Through Middesk or Baselayer",
+          "source": "https://docs.onefootprint.com/articles/guides/playbooks-building-playbooks"
+        },
+        "eu_data_residency": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "hosted_flow": {
+          "has": true,
+          "from": "Custom",
+          "text": "Shareable playbook link",
+          "source": "https://docs.onefootprint.com/articles/integrate/no-code"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Custom",
+          "text": "Swift, Android, React Native, Flutter",
+          "source": "https://docs.onefootprint.com/llms.txt"
+        },
+        "workflow_builder": {
+          "has": true,
+          "from": "Custom",
+          "text": "Visual playbook builder",
+          "source": "https://docs.onefootprint.com/articles/guides/playbooks-building-playbooks"
+        },
+        "case_management": {
+          "has": true,
+          "from": "Custom",
+          "text": "Review Platform with queues",
+          "source": "https://docs.onefootprint.com/articles/guides/manual-review-platform-introduction"
+        }
+      },
+      "shots": [
+        {
+          "file": "identity/footprint-playbook.webp",
+          "width": 1600,
+          "height": 980,
+          "alt": "Footprint playbook graph: identity information collection, US KYC verification checks, KYC rules, then a branch on the KYC result to Fail, Fail and raise manual review, or Pass actions.",
+          "caption": "A playbook that branches on the KYC result, including a manual review path",
+          "feature": "workflow_builder",
+          "source": "https://docs.onefootprint.com/articles/guides/playbooks-building-playbooks",
+          "image": "https://docs.onefootprint.com/playbooks/light/playbook-graph.png",
+          "credit": "Footprint docs"
+        },
+        {
+          "file": "identity/footprint-verification-checks.webp",
+          "width": 1000,
+          "height": 1776,
+          "alt": "Footprint Verification checks panel with US KYC database checks switched on, an Enhanced AML screening toggle, and fraud checks for synthetic fraud and behavioural fraud.",
+          "caption": "Turning on database checks and AML screening in a playbook",
+          "feature": "database_check",
+          "source": "https://docs.onefootprint.com/articles/guides/playbooks-building-playbooks",
+          "image": "https://docs.onefootprint.com/playbooks/light/verification-checks.png",
+          "credit": "Footprint docs"
+        },
+        {
+          "file": "identity/footprint-shareable-link.webp",
+          "width": 1600,
+          "height": 519,
+          "alt": "Footprint Playbooks list with a Simple KYC playbook marked Enabled and a menu open on Get shareable link.",
+          "caption": "Copying a shareable link to a playbook, with no integration",
+          "feature": "hosted_flow",
+          "source": "https://docs.onefootprint.com/articles/integrate/no-code",
+          "image": "https://docs.onefootprint.com/no-code/light/shareable-link.png",
+          "credit": "Footprint docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "The home page now pitches 'The AI Operating System For Risk' and shows only a demo link; it lists a Series B (Sep 16, 2026).",
+        "Footprint has no public pricing page."
+      ],
+      "sources": [
+        "https://www.onefootprint.com/",
+        "https://www.onefootprint.com/pricing"
+      ]
+    },
+    {
+      "id": "idenfy",
+      "name": "iDenfy",
+      "website": "https://www.idenfy.com",
+      "domain": "idenfy.com",
+      "pricing_url": "https://www.idenfy.com/pricing/",
+      "status": "active",
+      "tagline": "Lithuanian ID verification with pay-as-you-go pricing",
+      "best_for": "You have a small team and want a trial first, with add-ons later.",
+      "pricing_model": "per verification with a monthly minimum",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "per_check": {
+          "text": "$1.35 pay-as-you-go",
+          "value": 1.35,
+          "source": "https://www.idenfy.com/pricing/"
+        },
+        "free_tier": {
+          "text": "14-day trial, 10 free checks",
+          "value": null,
+          "source": "https://www.idenfy.com/pricing/"
+        },
+        "minimum": {
+          "text": "$135 a month; Enterprise is annual",
+          "value": 135,
+          "source": "https://www.idenfy.com/pricing/"
+        },
+        "coverage": {
+          "text": "3,000+ document types, 200+ countries",
+          "value": null,
+          "source": "https://www.idenfy.com/pricing/"
+        },
+        "self_serve": {
+          "text": "Yes (Basic, Premium)",
+          "value": null,
+          "source": "https://www.idenfy.com/pricing/"
+        }
+      },
+      "features": {
+        "nfc_chip": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://idenfy.com/pricing-plans/"
+        },
+        "database_check": {
+          "has": true,
+          "from": "Add-on",
+          "text": "US AAMVA +$1.90; registries Enterprise",
+          "source": "https://idenfy.com/pricing-plans/"
+        },
+        "age_estimation": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://idenfy.com/pricing-plans/"
+        },
+        "proof_of_address": {
+          "has": true,
+          "from": "Add-on",
+          "text": "+$0.45 a check",
+          "source": "https://idenfy.com/pricing-plans/"
+        },
+        "duplicate_detection": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Face and document duplicates, +$0.10",
+          "source": "https://idenfy.com/pricing-plans/"
+        },
+        "aml_screening": {
+          "has": true,
+          "from": "Add-on",
+          "text": "+$0.50 a check",
+          "source": "https://idenfy.com/pricing-plans/"
+        },
+        "ongoing_monitoring": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://idenfy.com/pricing-plans/"
+        },
+        "business_verification": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://idenfy.com/pricing-plans/"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": null,
+          "text": "All data stored in the EU",
+          "source": "https://idenfy.com/security/"
+        },
+        "hosted_flow": {
+          "has": true,
+          "from": "Premium",
+          "text": "Magic links and redirect",
+          "source": "https://documentation.idenfy.com/guides/dashboard/kyc/verification-via-magic-link"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Premium",
+          "text": "iOS, Android, React Native, Flutter",
+          "source": "https://documentation.idenfy.com/sdks/overview"
+        },
+        "workflow_builder": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "case_management": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        }
+      },
+      "shots": [
+        {
+          "file": "identity/idenfy-kyb-dashboard.webp",
+          "width": 696,
+          "height": 480,
+          "alt": "Stylised iDenfy dashboard with counts of approved, denied and pending verifications, a company data card with name, registration number and address, and a compliance list of a company and its CEO.",
+          "caption": "Business verification with company data and the people behind it",
+          "feature": "business_verification",
+          "source": "https://idenfy.com/",
+          "image": "https://idenfy.com/wp-content/uploads/2023/10/KYB-product-preview.png",
+          "credit": "iDenfy website"
+        },
+        {
+          "file": "identity/idenfy-watchlist-results.webp",
+          "width": 696,
+          "height": 480,
+          "alt": "Stylised iDenfy watchlist results showing a person flagged on a PEP watchlist, a sanctions list and two adverse media items, above recent applicants with their statuses.",
+          "caption": "Watchlist results for PEP, sanctions and adverse media",
+          "feature": "aml_screening",
+          "source": "https://idenfy.com/",
+          "image": "https://idenfy.com/wp-content/uploads/2023/10/AML-product-preview.png",
+          "credit": "iDenfy website"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "The FAQ says Enterprise can go as low as $0.50 a check.",
+        "The page's calculator total ($1,215 for 100 checks) contradicts its own $1.35 rate; confirm before budgeting.",
+        "Add-ons: sanctions/PEP +$0.45, proof of address +$0.90, 3D liveness +$0.20."
+      ],
+      "sources": [
+        "https://www.idenfy.com/pricing/"
+      ]
+    },
+    {
+      "id": "incode",
+      "name": "Incode",
+      "website": "https://www.incode.com",
+      "domain": "incode.com",
+      "pricing_url": null,
+      "status": "active",
+      "tagline": "Biometric ID verification and fraud prevention for enterprises",
+      "best_for": "You operate in Latin America or at large scale, and can start with a demo.",
+      "pricing_model": "quote only",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "per_check": {
+          "text": "Not published",
+          "value": null,
+          "source": null
+        },
+        "free_tier": {
+          "text": "Not published",
+          "value": null,
+          "source": null
+        },
+        "minimum": {
+          "text": "Not published",
+          "value": null,
+          "source": null
+        },
+        "coverage": {
+          "text": "190+ countries, 4,900+ document types",
+          "value": null,
+          "source": "https://www.incode.com/"
+        },
+        "self_serve": {
+          "text": "No (demo request)",
+          "value": null,
+          "source": "https://www.incode.com/"
+        }
+      },
+      "features": {
+        "nfc_chip": {
+          "has": true,
+          "from": "Custom",
+          "text": "Sold by quote",
+          "source": "https://www.incode.com/platform/nfc-scan/"
+        },
+        "database_check": {
+          "has": true,
+          "from": "Custom",
+          "text": "Registries, bureaus and DMV records",
+          "source": "https://www.incode.com/products/non-document-verification/"
+        },
+        "age_estimation": {
+          "has": true,
+          "from": "Custom",
+          "text": "Runs on the user's phone",
+          "source": "https://www.incode.com/products/on-device-age-estimation/"
+        },
+        "proof_of_address": {
+          "has": true,
+          "from": "Custom",
+          "text": "Sold by quote",
+          "source": "https://www.incode.com/products/non-id-document-validation/"
+        },
+        "duplicate_detection": {
+          "has": true,
+          "from": "Custom",
+          "text": "TrustGraph repeat-fraud network",
+          "source": "https://www.incode.com/platform/trustgraph/"
+        },
+        "aml_screening": {
+          "has": true,
+          "from": "Custom",
+          "text": "Sanctions and PEP in the same flow",
+          "source": "https://www.incode.com/products/non-document-verification/"
+        },
+        "ongoing_monitoring": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "business_verification": {
+          "has": true,
+          "from": "Custom",
+          "text": "Sold by quote",
+          "source": "https://www.incode.com/products/know-your-business/"
+        },
+        "eu_data_residency": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "hosted_flow": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Custom",
+          "text": "iOS, Android, React Native, Flutter",
+          "source": "https://www.incode.com/platform/nfc-scan/"
+        },
+        "workflow_builder": {
+          "has": true,
+          "from": "Custom",
+          "text": "Drag-and-drop flow canvas",
+          "source": "https://www.incode.com/platform/workflow-builder/"
+        },
+        "case_management": {
+          "has": true,
+          "from": "Custom",
+          "text": "Queues, assignment, audit trail",
+          "source": "https://www.incode.com/platform/case-management/"
+        }
+      },
+      "shots": [
+        {
+          "file": "identity/incode-nfc-scan.webp",
+          "width": 780,
+          "height": 1688,
+          "alt": "Incode mobile screen titled Let's scan your passport chip, telling the user to hold the phone close to the front cover, with a Start scanning button.",
+          "caption": "The prompt to scan a passport chip with the phone",
+          "feature": "nfc_chip",
+          "source": "https://www.incode.com/platform/nfc-scan/",
+          "image": "https://media.incode.com/apps/website/public/product-snapshots/core-lab/nfc-tutorial-passport.webp",
+          "credit": "Incode website"
+        },
+        {
+          "file": "identity/incode-kyb-owners.webp",
+          "width": 780,
+          "height": 1688,
+          "alt": "Incode mobile form at its last step asking for a beneficial owner's first and last name, with an option to add another owner and a section for the director.",
+          "caption": "Business verification collecting the beneficial owners and directors",
+          "feature": "business_verification",
+          "source": "https://www.incode.com/products/know-your-business/",
+          "image": "https://media.incode.com/apps/website/public/product-snapshots/core-lab/ekyb-owners-directorFilled.webp",
+          "credit": "Incode website"
+        },
+        {
+          "file": "identity/incode-age-estimation.webp",
+          "width": 574,
+          "height": 1222,
+          "alt": "Incode phone screen with a face inside a circular frame and the words Get ready, during an on-device age check.",
+          "caption": "The selfie capture for on-device age estimation",
+          "feature": "age_estimation",
+          "source": "https://www.incode.com/products/on-device-age-estimation/",
+          "image": "https://media.incode.com/apps/website/public/product-snapshots/core/age-estimation/step-3.png",
+          "credit": "Incode website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Airbnb",
+          "source": "https://www.incode.com/case-studies/airbnb/"
+        },
+        {
+          "name": "TikTok",
+          "source": "https://www.incode.com/case-studies/tiktok/"
+        },
+        {
+          "name": "Chime",
+          "source": "https://www.incode.com/case-studies/chime/"
+        },
+        {
+          "name": "FanDuel",
+          "source": "https://www.incode.com/case-studies/fanduel/"
+        },
+        {
+          "name": "BetMGM",
+          "source": "https://www.incode.com/case-studies/betmgm/"
+        },
+        {
+          "name": "Lemonade",
+          "source": "https://www.incode.com/case-studies/lemonade/"
+        }
+      ],
+      "notes": [
+        "Incode has no public pricing page. You book a demo or contact sales.",
+        "Incode bought Identiq in June 2026 and committed $100M to privacy infrastructure; no price change was reported."
+      ],
+      "sources": [
+        "https://www.incode.com/",
+        "https://www.incode.com/press/incode-acquires-identiq-commits-100m-to-privacy-first-identity-tech"
+      ]
+    },
+    {
+      "id": "ondato",
+      "name": "Ondato",
+      "website": "https://www.ondato.com",
+      "domain": "ondato.com",
+      "pricing_url": "https://www.ondato.com/pricing/",
+      "status": "active",
+      "tagline": "Lithuanian KYC provider with a euro price range per check",
+      "best_for": "You are an EU company that is fine booking a demo and paying in euros.",
+      "pricing_model": "per completed verification",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "per_check": {
+          "text": "EUR 0.50 to 1.40, by volume",
+          "value": null,
+          "source": "https://www.ondato.com/pricing/"
+        },
+        "free_tier": {
+          "text": "Not published (sandbox is free)",
+          "value": null,
+          "source": "https://www.ondato.com/pricing/"
+        },
+        "minimum": {
+          "text": "Not published",
+          "value": null,
+          "source": null
+        },
+        "coverage": {
+          "text": "Not stated on pricing page",
+          "value": null,
+          "source": null
+        },
+        "self_serve": {
+          "text": "No (demo booking)",
+          "value": null,
+          "source": "https://www.ondato.com/pricing/"
+        }
+      },
+      "features": {
+        "nfc_chip": {
+          "has": true,
+          "from": "Custom",
+          "text": "Offered; price not published",
+          "source": "https://ondato.com/identity-verification/nfc-identity-verification/"
+        },
+        "database_check": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "age_estimation": {
+          "has": true,
+          "from": "Custom",
+          "text": "Age products from EUR 0.01",
+          "source": "https://ondato.com/age-verification/"
+        },
+        "proof_of_address": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "duplicate_detection": {
+          "has": true,
+          "from": "Every account",
+          "text": "Included in every account",
+          "source": "https://ondato.com/identity-verification-pricing/"
+        },
+        "aml_screening": {
+          "has": true,
+          "from": "Custom",
+          "text": "From EUR 0.50",
+          "source": "https://ondato.com/identity-verification-pricing/"
+        },
+        "ongoing_monitoring": {
+          "has": true,
+          "from": "Custom",
+          "text": "Price not published",
+          "source": "https://ondato.com/sanctions-screening-and-monitoring/"
+        },
+        "business_verification": {
+          "has": true,
+          "from": "Custom",
+          "text": "From EUR 600",
+          "source": "https://ondato.com/identity-verification-pricing/"
+        },
+        "eu_data_residency": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "hosted_flow": {
+          "has": true,
+          "from": "Every account",
+          "text": "Static verification URL",
+          "source": "https://ondato.com/identity-verification/"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Every account",
+          "text": "Web and mobile SDKs",
+          "source": "https://ondato.com/identity-verification-pricing/"
+        },
+        "workflow_builder": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "case_management": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        }
+      },
+      "shots": [
+        {
+          "file": "identity/ondato-kyb-form.webp",
+          "width": 670,
+          "height": 377,
+          "alt": "Ondato KYB form with fields for legal entity code, company name, tax country and legal address, labelled with conditional logic, branding options and pre-filled fields.",
+          "caption": "A configurable business verification form",
+          "feature": "business_verification",
+          "source": "https://ondato.com/business-verification-services/",
+          "image": "https://ondato.com/wp-content/uploads/2025/07/v03_KYB_Flow-1.webp",
+          "credit": "Ondato website"
+        },
+        {
+          "file": "identity/ondato-static-url.webp",
+          "width": 536,
+          "height": 536,
+          "alt": "Ondato Static URL panel with an active identity verification link, a Show QR Code option and a Copy button.",
+          "caption": "A static verification link to share without an integration",
+          "feature": "hosted_flow",
+          "source": "https://ondato.com/identity-verification/",
+          "image": "https://ondato.com/wp-content/uploads/2025/07/v05_KYC_Integrations_URL.webp",
+          "credit": "Ondato website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "OnlyFans",
+          "source": "https://ondato.com/case-studies/onlyfans-case-study/"
+        },
+        {
+          "name": "Ooredoo",
+          "source": "https://ondato.com/case-studies/ooredoo-case-study/"
+        },
+        {
+          "name": "Luminor",
+          "source": "https://ondato.com/case-studies/luminor-kyb-case-study/"
+        }
+      ],
+      "notes": [
+        "Priced in euros only.",
+        "Incomplete verifications are not charged; payment by bank transfer, card or crypto.",
+        "Every call to action on the pricing page leads to a demo booking."
+      ],
+      "sources": [
+        "https://www.ondato.com/pricing/"
+      ]
+    }
+  ]
+}

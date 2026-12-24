@@ -1,0 +1,2547 @@
+{
+  "id": "analytics",
+  "name": "Analytics",
+  "checked_on": "2026-12-19",
+  "summary": "Some count visits and others follow what people do inside your product. Decide whether you need cookies and a consent banner, where the data is stored, and whether you want to host it yourself.",
+  "columns": [
+    {
+      "key": "free_tier",
+      "label": "Free tier"
+    },
+    {
+      "key": "paid_from",
+      "label": "Paid plans from"
+    },
+    {
+      "key": "cookie_free",
+      "label": "Cookie-free by default"
+    },
+    {
+      "key": "self_host",
+      "label": "Self-hostable"
+    },
+    {
+      "key": "eu_hosting",
+      "label": "EU data hosting"
+    }
+  ],
+  "features": [
+    {
+      "key": "custom_events",
+      "label": "Custom events",
+      "group": "Website stats",
+      "about": "Count your own actions, such as a sign-up click or a file download, not just page views."
+    },
+    {
+      "key": "revenue_tracking",
+      "label": "Revenue tracking",
+      "group": "Website stats",
+      "about": "Attach an order value to a conversion and see how much money each traffic source brought in."
+    },
+    {
+      "key": "public_dashboard",
+      "label": "Shareable dashboard",
+      "group": "Website stats",
+      "about": "Give anyone a read-only link to your stats, or embed them on a page, without making them an account."
+    },
+    {
+      "key": "ga_import",
+      "label": "Google Analytics import",
+      "group": "Website stats",
+      "about": "Bring your past Google Analytics numbers across, so switching tools doesn't reset your history to zero."
+    },
+    {
+      "key": "funnels",
+      "label": "Funnels",
+      "group": "Product analytics",
+      "about": "Set out the steps to a goal, such as pricing page to sign-up to purchase, and see where people drop off."
+    },
+    {
+      "key": "retention",
+      "label": "Retention",
+      "group": "Product analytics",
+      "about": "Group people by when they first arrived and see how many come back in the weeks after."
+    },
+    {
+      "key": "user_profiles",
+      "label": "User profiles",
+      "group": "Product analytics",
+      "about": "Link events to a signed-in person, so you can look up everything one customer did."
+    },
+    {
+      "key": "session_replay",
+      "label": "Session replay",
+      "group": "Product analytics",
+      "about": "Watch recordings of real visits, with clicks and scrolling, to see what confused people."
+    },
+    {
+      "key": "heatmaps",
+      "label": "Heatmaps",
+      "group": "Product analytics",
+      "about": "See where visitors click and how far they scroll, drawn as colour over the page itself."
+    },
+    {
+      "key": "experiments",
+      "label": "A/B tests",
+      "group": "Product analytics",
+      "about": "Show different versions to different visitors and compare which one leads to more of what you want."
+    },
+    {
+      "key": "stats_api",
+      "label": "Stats API",
+      "group": "Data access",
+      "about": "Pull your numbers into your own app, script or report over an API instead of reading a dashboard."
+    },
+    {
+      "key": "raw_export",
+      "label": "Raw data export",
+      "group": "Data access",
+      "about": "Get every individual event out as files or into your own data warehouse, not just the totals."
+    },
+    {
+      "key": "cookieless",
+      "label": "Cookie-free by default",
+      "group": "Privacy and hosting",
+      "about": "Visits are counted without cookies or similar browser storage, which in many places means no consent banner for analytics."
+    },
+    {
+      "key": "self_hosting",
+      "label": "Self-hosting",
+      "group": "Privacy and hosting",
+      "about": "You can run the analytics on your own servers, so visitor data never leaves them."
+    },
+    {
+      "key": "eu_data_residency",
+      "label": "EU data residency",
+      "group": "Privacy and hosting",
+      "about": "Your visitors' data can be kept on servers in the European Union."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "marketing-site-cookieless-analytics",
+      "title": "Analytics for a marketing site with no cookie banner",
+      "question": "Which analytics tools count visits and sign-ups without cookies, keep data in the EU, and bring over your Google Analytics history?",
+      "why": "A cookie banner costs you attention on the page that matters most, and in the EU a tool that sets cookies usually needs one. Tracking sign-up clicks as events tells you which pages convert, and importing old numbers keeps last year to compare against.",
+      "needs": [
+        "cookieless",
+        "eu_data_residency",
+        "custom_events",
+        "ga_import"
+      ]
+    },
+    {
+      "id": "saas-product-analytics",
+      "title": "Product analytics for a SaaS app",
+      "question": "Which analytics tools show who signs up, who sticks around, and which change made the difference?",
+      "why": "Inside a product, page views say little. You need to follow signed-in people through onboarding, see whether they come back week after week, and test changes against each other before rolling them out.",
+      "needs": [
+        "funnels",
+        "retention",
+        "user_profiles",
+        "experiments"
+      ]
+    },
+    {
+      "id": "web-app-ux-debugging",
+      "title": "Finding where people get stuck in a web app",
+      "question": "Which analytics tools let you watch sessions and see heatmaps at the step where people drop off?",
+      "why": "A funnel tells you which step loses people; a recording or a heatmap of that step tells you why. Having all three in one place saves you jumping between tools to match a number to a visit.",
+      "needs": [
+        "session_replay",
+        "heatmaps",
+        "funnels"
+      ]
+    },
+    {
+      "id": "self-hosted-web-analytics",
+      "title": "Web analytics on your own servers",
+      "question": "Which analytics tools can you host yourself, without cookies, and still query over an API?",
+      "why": "Hosting analytics yourself keeps visitor data on infrastructure you control and avoids paying per page view, in exchange for running a database. An API lets you put the numbers in your own admin pages.",
+      "needs": [
+        "self_hosting",
+        "cookieless",
+        "stats_api"
+      ]
+    },
+    {
+      "id": "online-store-revenue-analytics",
+      "title": "Revenue analytics for an online store",
+      "question": "Which analytics tools show which traffic sources bring in sales, and where shoppers leave checkout?",
+      "why": "For a shop, visits matter less than orders. Tying order value to the source of the visit shows which campaigns pay for themselves, and a checkout funnel shows which step is losing money.",
+      "needs": [
+        "revenue_tracking",
+        "funnels",
+        "custom_events"
+      ]
+    },
+    {
+      "id": "analytics-warehouse-export",
+      "title": "Analytics data in your own warehouse",
+      "question": "Which analytics tools let you take every raw event into your own warehouse or code?",
+      "why": "Once you want to join analytics with billing or support data, dashboards stop being enough. Raw event export puts the data where your other tables live, and an API covers the smaller jobs.",
+      "needs": [
+        "raw_export",
+        "stats_api"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "posthog",
+      "name": "PostHog",
+      "website": "https://posthog.com",
+      "domain": "posthog.com",
+      "pricing_url": "https://posthog.com/pricing",
+      "status": "active",
+      "tagline": "Product analytics, session replay and feature flags in one platform",
+      "best_for": "You want product analytics, experiments and session replay in one tool.",
+      "pricing_model": "usage-based, per event, $0 base",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/PostHog/posthog",
+        "license": "MIT (ee directory has its own licence)"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "1M events",
+          "value": 1000000,
+          "source": "https://posthog.com/pricing"
+        },
+        "paid_from": {
+          "text": "$0 base, then $0.00005/event past 1M",
+          "value": 0,
+          "source": "https://posthog.com/pricing"
+        },
+        "cookie_free": {
+          "text": "No (cookieless_mode is optional)",
+          "value": null,
+          "source": "https://posthog.com/docs/privacy/data-collection"
+        },
+        "self_host": {
+          "text": "Yes, MIT (ee dir excepted)",
+          "value": null,
+          "source": "https://github.com/PostHog/posthog"
+        },
+        "eu_hosting": {
+          "text": "Option: pick EU Cloud at signup",
+          "value": null,
+          "source": "https://posthog.com/pricing"
+        }
+      },
+      "features": {
+        "custom_events": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 1M events a month free",
+          "source": "https://posthog.com/pricing"
+        },
+        "revenue_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Free while in beta",
+          "source": "https://posthog.com/docs/revenue-analytics/start-here"
+        },
+        "public_dashboard": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; password needs Boost",
+          "source": "https://posthog.com/docs/product-analytics/sharing"
+        },
+        "ga_import": {
+          "has": true,
+          "from": "Pay-as-you-go",
+          "text": "GA4 via BigQuery, paid plan",
+          "source": "https://posthog.com/docs/migrate/google-analytics"
+        },
+        "funnels": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://posthog.com/docs/product-analytics/funnels"
+        },
+        "retention": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://posthog.com/docs/product-analytics/retention"
+        },
+        "user_profiles": {
+          "has": true,
+          "from": "Free",
+          "text": "1M identified events a month free",
+          "source": "https://posthog.com/pricing"
+        },
+        "session_replay": {
+          "has": true,
+          "from": "Free",
+          "text": "5,000 recordings a month free",
+          "source": "https://posthog.com/pricing"
+        },
+        "heatmaps": {
+          "has": true,
+          "from": "Free",
+          "text": "Free for 3 pages; all pages paid",
+          "source": "https://posthog.com/docs/toolbar/heatmaps"
+        },
+        "experiments": {
+          "has": true,
+          "from": "Free",
+          "text": "1M flag requests a month free",
+          "source": "https://posthog.com/pricing"
+        },
+        "stats_api": {
+          "has": true,
+          "from": "Free",
+          "text": "Query API (SQL), every plan",
+          "source": "https://posthog.com/docs/api/queries"
+        },
+        "raw_export": {
+          "has": true,
+          "from": "Free",
+          "text": "Batch exports, 1M rows a month free",
+          "source": "https://posthog.com/docs/data-pipelines/batch-exports"
+        },
+        "cookieless": {
+          "has": false,
+          "from": null,
+          "text": "Cookies by default; cookieless optional",
+          "source": "https://posthog.com/docs/libraries/js/persistence"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Docker Compose, free features only",
+          "source": "https://posthog.com/docs/self-host"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "EU Cloud, chosen at sign-up",
+          "source": "https://posthog.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "analytics/posthog-retention.webp",
+          "width": 1600,
+          "height": 1418,
+          "alt": "PostHog retention insight titled New user retention: a line chart of returning users falling from week 0 to week 6, above a cohort table of weekly percentages. Letters A to D mark the table's columns.",
+          "caption": "Weekly retention for new users, as a chart and a cohort table",
+          "feature": "retention",
+          "source": "https://posthog.com/docs/product-analytics/retention",
+          "image": "https://res.cloudinary.com/dmukukwp6/image/upload/retention_light_805120c74c.png",
+          "credit": "PostHog docs"
+        },
+        {
+          "file": "analytics/posthog-session-replay.webp",
+          "width": 1000,
+          "height": 751,
+          "alt": "PostHog session replay player showing a recorded visit to a website, with numbered red markers pointing at the speed, share, heatmap, activity and playback controls.",
+          "caption": "The session replay player, with its controls numbered",
+          "feature": "session_replay",
+          "source": "https://posthog.com/docs/session-replay/how-to-watch-recordings",
+          "image": "https://res.cloudinary.com/dmukukwp6/image/upload/w_1000,c_limit,q_auto,f_auto/light_player_annotated_b298e2b90e.png",
+          "credit": "PostHog docs"
+        },
+        {
+          "file": "analytics/posthog-person-profile.webp",
+          "width": 1504,
+          "height": 491,
+          "alt": "PostHog person page with tabs for properties, events, recordings, cohorts and feature flags, listing properties such as browser, city, country code, OS and referral link.",
+          "caption": "One person's profile, with tabs for their events and recordings",
+          "feature": "user_profiles",
+          "source": "https://posthog.com/docs/data/persons",
+          "image": "https://res.cloudinary.com/dmukukwp6/image/upload/posthog.com/contents/images/docs/data/people/person-profile-light-mode.png",
+          "credit": "PostHog docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "ElevenLabs",
+          "source": "https://posthog.com/customers/elevenlabs"
+        },
+        {
+          "name": "Supabase",
+          "source": "https://posthog.com/customers/supabase"
+        },
+        {
+          "name": "Y Combinator",
+          "source": "https://posthog.com/customers/ycombinator"
+        },
+        {
+          "name": "Hasura",
+          "source": "https://posthog.com/customers/hasura"
+        },
+        {
+          "name": "ResearchGate",
+          "source": "https://posthog.com/customers/researchgate"
+        }
+      ],
+      "notes": [
+        "Pay-as-you-go has a $0 base price; the free 1M events are shared across the organisation's projects.",
+        "Paid organisations that joined before 5 November 2026 keep 7-year retention on their current plan; the page states 2 years otherwise.",
+        "PostHog says open-source self-hosting suits about 100k events a month and offers no support for it."
+      ],
+      "sources": [
+        "https://posthog.com/pricing",
+        "https://posthog.com/docs/privacy/data-collection",
+        "https://github.com/PostHog/posthog"
+      ]
+    },
+    {
+      "id": "plausible",
+      "name": "Plausible Analytics",
+      "website": "https://plausible.io",
+      "domain": "plausible.io",
+      "pricing_url": "https://plausible.io/#pricing",
+      "status": "active",
+      "tagline": "Simple, cookie-free website analytics hosted in the EU",
+      "best_for": "You want a light dashboard of traffic and goals, and no consent banner.",
+      "pricing_model": "per monthly pageviews tier",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/plausible/analytics",
+        "license": "AGPL-3.0 or later (tracker script MIT)"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "None; 30-day free trial",
+          "value": 0,
+          "source": "https://plausible.io/#pricing"
+        },
+        "paid_from": {
+          "text": "$9/mo for 10k pageviews",
+          "value": 9,
+          "source": "https://plausible.io/#pricing"
+        },
+        "cookie_free": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://plausible.io/#pricing"
+        },
+        "self_host": {
+          "text": "Yes, AGPL-3.0 Community Edition",
+          "value": null,
+          "source": "https://plausible.io/docs/self-hosting"
+        },
+        "eu_hosting": {
+          "text": "Yes: Hetzner (DE), UpCloud DB (FI)",
+          "value": null,
+          "source": "https://plausible.io/privacy"
+        }
+      },
+      "features": {
+        "custom_events": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan, from $9 a month",
+          "source": "https://plausible.io/#pricing"
+        },
+        "revenue_tracking": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $19 a month",
+          "source": "https://plausible.io/docs/ecommerce-revenue-tracking"
+        },
+        "public_dashboard": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, $14 a month",
+          "source": "https://plausible.io/#pricing"
+        },
+        "ga_import": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan, GA4 only",
+          "source": "https://plausible.io/docs/google-analytics-import"
+        },
+        "funnels": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $19 a month",
+          "source": "https://plausible.io/docs/funnel-analysis"
+        },
+        "retention": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://plausible.io/when-not-to-use-plausible"
+        },
+        "user_profiles": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://plausible.io/when-not-to-use-plausible"
+        },
+        "session_replay": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://plausible.io/when-not-to-use-plausible"
+        },
+        "heatmaps": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://plausible.io/when-not-to-use-plausible"
+        },
+        "experiments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://plausible.io/when-not-to-use-plausible"
+        },
+        "stats_api": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $19 a month",
+          "source": "https://plausible.io/#pricing"
+        },
+        "raw_export": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise, daily to S3 storage",
+          "source": "https://plausible.io/docs/data-access"
+        },
+        "cookieless": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan",
+          "source": "https://plausible.io/docs"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Community Edition, fewer features",
+          "source": "https://plausible.io/self-hosted-web-analytics"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; EU only",
+          "source": "https://plausible.io/self-hosted-web-analytics"
+        }
+      },
+      "shots": [
+        {
+          "file": "analytics/plausible-dashboard.webp",
+          "width": 1600,
+          "height": 1200,
+          "alt": "Plausible dashboard for plausible.io: unique visitors, visits, pageviews, views per visit, bounce rate and visit duration above a 91-day chart, with top sources and entry pages below.",
+          "caption": "The one-page dashboard: totals, a traffic chart, sources and pages",
+          "feature": null,
+          "source": "https://plausible.io/",
+          "image": "https://plausible.io/assets/images/privacy-focused-web-analytics.webp",
+          "credit": "Plausible website"
+        },
+        {
+          "file": "analytics/plausible-funnel.webp",
+          "width": 1599,
+          "height": 781,
+          "alt": "Plausible funnel named Keyboard purchase with five steps, each showing the share of visitors converted, revenue, and the change against the previous period.",
+          "caption": "A five-step purchase funnel with revenue and drop-off per step",
+          "feature": "funnels",
+          "source": "https://plausible.io/docs/funnel-analysis",
+          "image": "https://plausible.io/docs/img/funnel-analysis-revenue-comparison.png",
+          "credit": "Plausible docs"
+        },
+        {
+          "file": "analytics/plausible-revenue.webp",
+          "width": 1600,
+          "height": 800,
+          "alt": "Plausible dashboard filtered to the goal North America Purchases, showing unique conversions, total revenue of $16.8K, average revenue and conversion rate over 30 days.",
+          "caption": "Dashboard filtered to a purchase goal, with total and average revenue",
+          "feature": "revenue_tracking",
+          "source": "https://plausible.io/docs/ecommerce-revenue-tracking",
+          "image": "https://plausible.io/docs/img/plausible-ecommerce-revenue-metrics.webp",
+          "credit": "Plausible docs"
+        },
+        {
+          "file": "analytics/plausible-embedded-dashboard.webp",
+          "width": 1600,
+          "height": 1105,
+          "alt": "Plausible site settings on the Visibility tab: a shared link with a copy button, and an Embed dashboard form that turns the link into iframe code.",
+          "caption": "Turning a shared link into an embed code for another page",
+          "feature": "public_dashboard",
+          "source": "https://plausible.io/docs/embed-dashboard",
+          "image": "https://plausible.io/docs/img/embed-dashboard.webp",
+          "credit": "Plausible docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Stripe",
+          "source": "https://plausible.io/"
+        },
+        {
+          "name": "Mozilla",
+          "source": "https://plausible.io/"
+        },
+        {
+          "name": "MongoDB",
+          "source": "https://plausible.io/"
+        },
+        {
+          "name": "Harvard University",
+          "source": "https://plausible.io/"
+        },
+        {
+          "name": "UK government",
+          "source": "https://plausible.io/"
+        }
+      ],
+      "notes": [
+        "No permanent free plan; the 30-day trial needs no card.",
+        "Community Edition ships about twice a year and omits funnels, ecommerce revenue goals, SSO and the sites API.",
+        "The $9 price is the monthly-billing figure on the pricing page; no yearly figure was shown for it.",
+        "Visitor data runs on Hetzner servers in Falkenstein, Germany, with UpCloud in Finland for the database and data exports; Bunny in Slovenia is the CDN."
+      ],
+      "sources": [
+        "https://plausible.io/#pricing",
+        "https://plausible.io/docs/self-hosting",
+        "https://github.com/plausible/analytics",
+        "https://plausible.io/privacy",
+        "https://plausible.io/self-hosted-web-analytics"
+      ]
+    },
+    {
+      "id": "fathom",
+      "name": "Fathom Analytics",
+      "website": "https://usefathom.com",
+      "domain": "usefathom.com",
+      "pricing_url": "https://usefathom.com/pricing",
+      "status": "active",
+      "tagline": "Cookie-free website analytics with EU data isolation",
+      "best_for": "You want a hosted traffic dashboard you rarely have to touch, and no consent banner.",
+      "pricing_model": "per monthly pageviews tier",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/usefathom/fathom",
+        "license": "MIT (Fathom Lite only)"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "None; 7-day free trial (card needed)",
+          "value": 0,
+          "source": "https://usefathom.com/pricing"
+        },
+        "paid_from": {
+          "text": "$15/mo for 100k pageviews",
+          "value": 15,
+          "source": "https://usefathom.com/pricing"
+        },
+        "cookie_free": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://usefathom.com/pricing"
+        },
+        "self_host": {
+          "text": "Fathom Lite only (MIT, older build)",
+          "value": null,
+          "source": "https://usefathom.com/lite"
+        },
+        "eu_hosting": {
+          "text": "Option: EU isolation on all plans",
+          "value": null,
+          "source": "https://usefathom.com/pricing"
+        }
+      },
+      "features": {
+        "custom_events": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://usefathom.com/pricing"
+        },
+        "revenue_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, as event values",
+          "source": "https://usefathom.com/docs/events/ecommerce-conversions"
+        },
+        "public_dashboard": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; public or password link",
+          "source": "https://usefathom.com/docs/features/shared-dashboards"
+        },
+        "ga_import": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, GA4 only",
+          "source": "https://usefathom.com/docs/features/ga-importer"
+        },
+        "funnels": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://usefathom.com/docs/troubleshooting/features"
+        },
+        "retention": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://usefathom.com/docs/troubleshooting/features"
+        },
+        "user_profiles": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://usefathom.com/docs/troubleshooting/features"
+        },
+        "session_replay": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://usefathom.com/docs/troubleshooting/features"
+        },
+        "heatmaps": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://usefathom.com/docs/troubleshooting/features"
+        },
+        "experiments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://usefathom.com/docs/troubleshooting/features"
+        },
+        "stats_api": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; calls count to the cap",
+          "source": "https://usefathom.com/api"
+        },
+        "raw_export": {
+          "has": false,
+          "from": null,
+          "text": "Totals as CSV only",
+          "source": "https://usefathom.com/docs/features/exporting"
+        },
+        "cookieless": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://usefathom.com/docs/troubleshooting/cookies"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Fathom Lite only, an older build",
+          "source": "https://usefathom.com/lite"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; EU visitors stay in EU",
+          "source": "https://usefathom.com/docs/script/eu-isolation"
+        }
+      },
+      "shots": [
+        {
+          "file": "analytics/fathom-dashboard.webp",
+          "width": 1600,
+          "height": 1756,
+          "alt": "Fathom dashboard with realtime visitors, site visitors, pageviews, time on site, bounce rate and event completions above a 30-day chart, then tables of pages, referrers, devices, browsers and countries.",
+          "caption": "The single-page dashboard, from totals down to countries",
+          "feature": null,
+          "source": "https://usefathom.com/",
+          "image": "https://usefathom.com/_astro/dash-full-light@2x.DYEAFIfv_gdfUu.webp",
+          "credit": "Fathom website"
+        },
+        {
+          "file": "analytics/fathom-events.webp",
+          "width": 1280,
+          "height": 385,
+          "alt": "Fathom events table listing PDF Download, Mailing list signup and Merch purchase, with uniques, completions, conversion rate and a value column showing €631.7k for purchases.",
+          "caption": "Events with completions, conversion rate and the value they earned",
+          "feature": "revenue_tracking",
+          "source": "https://usefathom.com/",
+          "image": "https://usefathom.com/assets/responsive/1ce69622ffdd6d19-1280.webp",
+          "credit": "Fathom website"
+        },
+        {
+          "file": "analytics/fathom-sharing.webp",
+          "width": 1280,
+          "height": 1456,
+          "alt": "Fathom site settings on the Sharing tab: a list of share links with labels, expiry dates, password and revoke actions, and a legacy setting for private, passworded or public sharing.",
+          "caption": "Separate share links per client, each with its own expiry and password",
+          "feature": "public_dashboard",
+          "source": "https://usefathom.com/docs/features/shared-dashboards",
+          "image": "https://usefathom.com/assets/responsive/734c0a97f1b35149-1280.webp",
+          "credit": "Fathom docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "GitHub",
+          "source": "https://usefathom.com/"
+        },
+        {
+          "name": "IBM",
+          "source": "https://usefathom.com/"
+        },
+        {
+          "name": "The New York Times",
+          "source": "https://usefathom.com/"
+        },
+        {
+          "name": "HashiCorp",
+          "source": "https://usefathom.com/"
+        },
+        {
+          "name": "Bosch",
+          "source": "https://usefathom.com/"
+        },
+        {
+          "name": "Vue.js",
+          "source": "https://usefathom.com/"
+        }
+      ],
+      "notes": [
+        "Fathom was acquired by its cofounder Jack Ellis on 1 December 2024, who is now sole owner; the announcement mentions no price change.",
+        "EU isolation hashes EU visitors' data on EU servers first; Fathom's docs say anonymised data is stored on US infrastructure unless you use the separate Extreme EU Isolation script.",
+        "Fathom Lite is a separate, older self-hosted build under the MIT licence; Fathom gives no support for it."
+      ],
+      "sources": [
+        "https://usefathom.com/pricing",
+        "https://usefathom.com/blog/acquired",
+        "https://usefathom.com/legal/compliance/schrems-ii-compliant-website-analytics",
+        "https://usefathom.com/lite",
+        "https://github.com/usefathom/fathom"
+      ]
+    },
+    {
+      "id": "umami",
+      "name": "Umami",
+      "website": "https://umami.is",
+      "domain": "umami.is",
+      "pricing_url": "https://umami.is/pricing",
+      "status": "active",
+      "tagline": "Open-source, cookie-free web analytics, self-hosted or cloud",
+      "best_for": "You want to self-host your analytics, or pay a flat price for the cloud version.",
+      "pricing_model": "flat monthly plan by events",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/umami-software/umami",
+        "license": "MIT"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "100K events (Hobby, 1 site)",
+          "value": 100000,
+          "source": "https://umami.is/pricing"
+        },
+        "paid_from": {
+          "text": "$20/mo for 1M events",
+          "value": 20,
+          "source": "https://umami.is/pricing"
+        },
+        "cookie_free": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://docs.umami.is/docs/faq"
+        },
+        "self_host": {
+          "text": "Yes, MIT",
+          "value": null,
+          "source": "https://github.com/umami-software/umami"
+        },
+        "eu_hosting": {
+          "text": "Yes, cloud servers in US and EU",
+          "value": null,
+          "source": "https://umami.is/pricing"
+        }
+      },
+      "features": {
+        "custom_events": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.umami.is/docs/track-events"
+        },
+        "revenue_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.umami.is/docs/revenue"
+        },
+        "public_dashboard": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, public share link",
+          "source": "https://docs.umami.is/docs/enable-share-url"
+        },
+        "ga_import": {
+          "has": false,
+          "from": null,
+          "text": "Imports Umami data or CSV only",
+          "source": "https://docs.umami.is/docs/cloud/import-data"
+        },
+        "funnels": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://umami.is/pricing"
+        },
+        "retention": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.umami.is/docs/retention"
+        },
+        "user_profiles": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, by your own user IDs",
+          "source": "https://docs.umami.is/docs/guides/identify-logged-in-users"
+        },
+        "session_replay": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $200 a month; free self-hosted",
+          "source": "https://umami.is/pricing"
+        },
+        "heatmaps": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $200 a month; free self-hosted",
+          "source": "https://umami.is/pricing"
+        },
+        "experiments": {
+          "has": false,
+          "from": null,
+          "text": "Workaround with tags only",
+          "source": "https://docs.umami.is/docs/guides/setup-ab-testing"
+        },
+        "stats_api": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $20 a month; free self-hosted",
+          "source": "https://umami.is/pricing"
+        },
+        "raw_export": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, as CSV files",
+          "source": "https://docs.umami.is/docs/cloud/export-data"
+        },
+        "cookieless": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.umami.is/docs/faq"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free, MIT licence, every feature",
+          "source": "https://umami.is/pricing"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "Cloud servers in US and EU",
+          "source": "https://umami.is/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "analytics/umami-funnel.webp",
+          "width": 1344,
+          "height": 1013,
+          "alt": "Umami funnels page with two funnels, Feature to purchase and Signup funnel, each listing its steps with the share of visitors reaching them, the drop-off and the time taken.",
+          "caption": "Two funnels with drop-off and time between each step",
+          "feature": "funnels",
+          "source": "https://docs.umami.is/docs/funnel",
+          "image": "https://docs.umami.is/images/docs/funnel-details.png",
+          "credit": "Umami docs"
+        },
+        {
+          "file": "analytics/umami-retention.webp",
+          "width": 1344,
+          "height": 1169,
+          "alt": "Umami retention grid: one row per daily cohort in October 2026 with its size, and the percentage of visitors returning on days 1 to 28.",
+          "caption": "Daily cohorts and how many return over the next four weeks",
+          "feature": "retention",
+          "source": "https://docs.umami.is/docs/retention",
+          "image": "https://docs.umami.is/images/docs/retention-details.png",
+          "credit": "Umami docs"
+        },
+        {
+          "file": "analytics/umami-heatmap.webp",
+          "width": 1311,
+          "height": 940,
+          "alt": "Umami click heatmap over the umami.is home page, with red and orange spots where visitors clicked and a switch between clicks and scroll.",
+          "caption": "Click heatmap over a home page, with a switch to scroll depth",
+          "feature": "heatmaps",
+          "source": "https://docs.umami.is/docs/heatmaps",
+          "image": "https://docs.umami.is/images/docs/heatmap-clicks.png",
+          "credit": "Umami docs"
+        },
+        {
+          "file": "analytics/umami-session-replay.webp",
+          "width": 1305,
+          "height": 822,
+          "alt": "Umami replay of a mobile visit to a pricing page, beside the session's details: first and last seen, referrer, location, operating system, device and language.",
+          "caption": "A recorded mobile visit beside the visitor's session details",
+          "feature": "session_replay",
+          "source": "https://docs.umami.is/docs/replays",
+          "image": "https://docs.umami.is/images/docs/replay-player.png",
+          "credit": "Umami docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "AMD",
+          "source": "https://umami.is/"
+        },
+        {
+          "name": "Accenture",
+          "source": "https://umami.is/"
+        },
+        {
+          "name": "Hulu",
+          "source": "https://umami.is/"
+        },
+        {
+          "name": "Intel",
+          "source": "https://umami.is/"
+        },
+        {
+          "name": "Siemens",
+          "source": "https://umami.is/"
+        }
+      ],
+      "notes": [
+        "Hobby keeps 6 months of data and one website.",
+        "Extra Pro events cost $0.00003 each."
+      ],
+      "sources": [
+        "https://umami.is/pricing",
+        "https://docs.umami.is/docs/faq",
+        "https://github.com/umami-software/umami",
+        "https://docs.umami.is/docs/cloud/"
+      ]
+    },
+    {
+      "id": "simple-analytics",
+      "name": "Simple Analytics",
+      "website": "https://www.simpleanalytics.com",
+      "domain": "simpleanalytics.com",
+      "pricing_url": "https://www.simpleanalytics.com/pricing",
+      "status": "active",
+      "tagline": "Privacy-first website analytics hosted in the Netherlands",
+      "best_for": "You run a small site and want a hosted dashboard with a free plan.",
+      "pricing_model": "per monthly pageviews tier, quoted in GBP",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Free for hobby sites; fair-use pageviews",
+          "value": null,
+          "source": "https://www.simpleanalytics.com/pricing"
+        },
+        "paid_from": {
+          "text": "£20/mo from 100k pageviews",
+          "value": null,
+          "source": "https://www.simpleanalytics.com/pricing"
+        },
+        "cookie_free": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://www.simpleanalytics.com/pricing"
+        },
+        "self_host": {
+          "text": "No, hosted only",
+          "value": null,
+          "source": "https://www.simpleanalytics.com/plausible-alternative"
+        },
+        "eu_hosting": {
+          "text": "Yes, EU (Netherlands)",
+          "value": null,
+          "source": "https://www.simpleanalytics.com/pricing"
+        }
+      },
+      "features": {
+        "custom_events": {
+          "has": true,
+          "from": "Simple",
+          "text": "Simple plan, from £20 a month",
+          "source": "https://www.simpleanalytics.com/pricing"
+        },
+        "revenue_tracking": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.simpleanalytics.com/features"
+        },
+        "public_dashboard": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; chart can be embedded",
+          "source": "https://docs.simpleanalytics.com/explained/team-roles"
+        },
+        "ga_import": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, GA4 page views only",
+          "source": "https://docs.simpleanalytics.com/import-google-analytics-data"
+        },
+        "funnels": {
+          "has": true,
+          "from": "Simple",
+          "text": "Multi-step goals, Simple plan",
+          "source": "https://www.simpleanalytics.com/features"
+        },
+        "retention": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.simpleanalytics.com/data-collection"
+        },
+        "user_profiles": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; visitors not tracked",
+          "source": "https://docs.simpleanalytics.com/data-collection"
+        },
+        "session_replay": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.simpleanalytics.com/features"
+        },
+        "heatmaps": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.simpleanalytics.com/features"
+        },
+        "experiments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.simpleanalytics.com/features"
+        },
+        "stats_api": {
+          "has": true,
+          "from": "Simple",
+          "text": "Simple plan, from £20 a month",
+          "source": "https://docs.simpleanalytics.com/api/stats"
+        },
+        "raw_export": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Export API on Enterprise",
+          "source": "https://docs.simpleanalytics.com/export-data"
+        },
+        "cookieless": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.simpleanalytics.com/data-collection"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Hosted only",
+          "source": "https://www.simpleanalytics.com/plausible-alternative"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "EU only, mainly the Netherlands",
+          "source": "https://www.simpleanalytics.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "analytics/simple-analytics-dashboard.webp",
+          "width": 1600,
+          "height": 1238,
+          "alt": "Simple Analytics dashboard for simpleanalytics.com: visitors, pageviews, time on page and live pageviews over 30 days, with referrals, pages, devices and countries below.",
+          "caption": "The one-page dashboard: visitors, a 30-day chart, referrers and countries",
+          "feature": null,
+          "source": "https://www.simpleanalytics.com/",
+          "image": "https://files.simpleanalytics.com/2026-03-26-dashboard-simple-analytics-homepage.png",
+          "credit": "Simple Analytics website"
+        },
+        {
+          "file": "analytics/simple-analytics-goals.webp",
+          "width": 1440,
+          "height": 893,
+          "alt": "Simple Analytics goal named Pricing to signup flow, from the visit_pricing event to visit_welcome at 25%, charted day by day, with a choice between histogram and funnel views.",
+          "caption": "A two-step goal from pricing page to sign-up, charted over a month",
+          "feature": "funnels",
+          "source": "https://docs.simpleanalytics.com/events",
+          "image": "https://assets.simpleanalytics.com/docs/goals/goals-histogram.png",
+          "credit": "Simple Analytics docs"
+        },
+        {
+          "file": "analytics/simple-analytics-events-explorer.webp",
+          "width": 1440,
+          "height": 551,
+          "alt": "Simple Analytics Events tab listing 64 custom events with their counts, such as visit_landing and visit_pricing, with a filter box and an Excel download button.",
+          "caption": "Custom events listed with their counts, ready to download",
+          "feature": "custom_events",
+          "source": "https://docs.simpleanalytics.com/events-explorer",
+          "image": "https://assets.simpleanalytics.com/docs/events/events-explorer.png",
+          "credit": "Simple Analytics docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Bloomberg",
+          "source": "https://www.simpleanalytics.com/pricing"
+        },
+        {
+          "name": "Michelin",
+          "source": "https://www.simpleanalytics.com/pricing"
+        },
+        {
+          "name": "Hyundai",
+          "source": "https://www.simpleanalytics.com/pricing"
+        },
+        {
+          "name": "GOV.UK",
+          "source": "https://www.simpleanalytics.com/pricing"
+        },
+        {
+          "name": "Bank of England",
+          "source": "https://www.simpleanalytics.com/pricing"
+        },
+        {
+          "name": "Excalidraw",
+          "source": "https://www.simpleanalytics.com/pricing"
+        }
+      ],
+      "notes": [
+        "Prices show in your local currency, and you can pay in EUR, USD or GBP.",
+        "The free plan allows 5 sites, 1 user, 1 month of history and shows a badge.",
+        "Simple Analytics says it is a hosted product, not open source, and points to Plausible for self-hosting."
+      ],
+      "sources": [
+        "https://www.simpleanalytics.com/pricing",
+        "https://www.simpleanalytics.com/plausible-alternative"
+      ]
+    },
+    {
+      "id": "pirsch",
+      "name": "Pirsch",
+      "website": "https://pirsch.io",
+      "domain": "pirsch.io",
+      "pricing_url": "https://pirsch.io/pricing",
+      "status": "active",
+      "tagline": "Cookie-free web analytics hosted in Germany",
+      "best_for": "You want your analytics hosted in Germany on a small monthly plan.",
+      "pricing_model": "per monthly pageviews tier",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "None; 30-day free trial, no card",
+          "value": 0,
+          "source": "https://pirsch.io/pricing"
+        },
+        "paid_from": {
+          "text": "$6/mo for 10k pageviews",
+          "value": 6,
+          "source": "https://pirsch.io/pricing"
+        },
+        "cookie_free": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://pirsch.io/cookieless-tracking"
+        },
+        "self_host": {
+          "text": "Enterprise plan only (on-premise)",
+          "value": null,
+          "source": "https://pirsch.io/pricing"
+        },
+        "eu_hosting": {
+          "text": "Yes, Germany",
+          "value": null,
+          "source": "https://pirsch.io/pricing"
+        }
+      },
+      "features": {
+        "custom_events": {
+          "has": true,
+          "from": "Standard",
+          "text": "Every plan, from $6 a month",
+          "source": "https://pirsch.io/pricing"
+        },
+        "revenue_tracking": {
+          "has": true,
+          "from": "Plus",
+          "text": "Plus, from $12 a month",
+          "source": "https://docs.pirsch.io/advanced/conversion-goals"
+        },
+        "public_dashboard": {
+          "has": true,
+          "from": "Standard",
+          "text": "Every plan; public, link or embed",
+          "source": "https://docs.pirsch.io/advanced/access"
+        },
+        "ga_import": {
+          "has": true,
+          "from": "Standard",
+          "text": "Every plan, Universal and GA4",
+          "source": "https://docs.pirsch.io/changelog"
+        },
+        "funnels": {
+          "has": true,
+          "from": "Plus",
+          "text": "Plus, from $12 a month",
+          "source": "https://docs.pirsch.io/advanced/funnels"
+        },
+        "retention": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://pirsch.io/pricing"
+        },
+        "user_profiles": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; visitors anonymised",
+          "source": "https://docs.pirsch.io/privacy"
+        },
+        "session_replay": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://pirsch.io/pricing"
+        },
+        "heatmaps": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://pirsch.io/pricing"
+        },
+        "experiments": {
+          "has": true,
+          "from": "Plus",
+          "text": "Plus, A/B tests through tags",
+          "source": "https://docs.pirsch.io/advanced/segmentation-tags"
+        },
+        "stats_api": {
+          "has": true,
+          "from": "Standard",
+          "text": "Every plan",
+          "source": "https://docs.pirsch.io/api-sdks/api"
+        },
+        "raw_export": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise; totals as CSV on all plans",
+          "source": "https://docs.pirsch.io/get-started/export"
+        },
+        "cookieless": {
+          "has": true,
+          "from": "Standard",
+          "text": "Every plan",
+          "source": "https://docs.pirsch.io/privacy"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise, on-premise install",
+          "source": "https://pirsch.io/pricing"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Standard",
+          "text": "Every plan, hosted in Germany",
+          "source": "https://pirsch.io/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "analytics/pirsch-funnel.webp",
+          "width": 1600,
+          "height": 568,
+          "alt": "Pirsch funnel in dark mode for Home, Pricing and Registration, with visitors, conversion rate and drop-off for each step, labelled in German.",
+          "caption": "A three-step funnel from home page to registration",
+          "feature": "funnels",
+          "source": "https://docs.pirsch.io/advanced/funnels",
+          "image": "https://docs.pirsch.io/assets/funnel.DWkb2hyp.png",
+          "credit": "Pirsch docs"
+        },
+        {
+          "file": "analytics/pirsch-goal-revenue.webp",
+          "width": 1600,
+          "height": 623,
+          "alt": "Pirsch dashboard filtered to Sale events in USD, showing visitors, conversion rate, average amount and total amount, with a daily bar chart.",
+          "caption": "Sales filtered by currency, with average and total amount",
+          "feature": "revenue_tracking",
+          "source": "https://docs.pirsch.io/advanced/conversion-goals",
+          "image": "https://docs.pirsch.io/assets/custom-metric-graphs.uH7Y60om.png",
+          "credit": "Pirsch docs"
+        },
+        {
+          "file": "analytics/pirsch-dashboard-access.webp",
+          "width": 1138,
+          "height": 802,
+          "alt": "Pirsch Access settings: a Publish Dashboard switch for public read-only access, a members list with roles, and access links that let anyone with the link see the statistics.",
+          "caption": "Publishing a dashboard, inviting members and creating access links",
+          "feature": "public_dashboard",
+          "source": "https://docs.pirsch.io/advanced/embedding",
+          "image": "https://docs.pirsch.io/assets/embed-access.yFQ2PU4j.png",
+          "credit": "Pirsch docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "The $6 figure is shown for monthly billing; prices exclude VAT.",
+        "On-premise installation needs the Enterprise plan with a custom quote.",
+        "The pricing page does not use the phrase cookie-free; the claim comes from Pirsch's cookieless-tracking page."
+      ],
+      "sources": [
+        "https://pirsch.io/pricing",
+        "https://pirsch.io/cookieless-tracking"
+      ]
+    },
+    {
+      "id": "mixpanel",
+      "name": "Mixpanel",
+      "website": "https://mixpanel.com",
+      "domain": "mixpanel.com",
+      "pricing_url": "https://mixpanel.com/pricing/",
+      "status": "active",
+      "tagline": "Event-based product analytics for funnels and retention",
+      "best_for": "You have an app and need funnels and retention, more than page traffic.",
+      "pricing_model": "usage-based, per event",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": null,
+      "facts": {
+        "free_tier": {
+          "text": "1M events",
+          "value": 1000000,
+          "source": "https://mixpanel.com/pricing/"
+        },
+        "paid_from": {
+          "text": "$50/mo for 2.5M events (monthly billing)",
+          "value": 50,
+          "source": "https://mixpanel.com/pricing/"
+        },
+        "cookie_free": {
+          "text": "No (JS SDK sets a cookie)",
+          "value": null,
+          "source": "https://docs.mixpanel.com/docs/tracking-methods/sdks/javascript"
+        },
+        "self_host": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "eu_hosting": {
+          "text": "Option: EU residency, set at project creation",
+          "value": null,
+          "source": "https://mixpanel.com/pricing/"
+        }
+      },
+      "features": {
+        "custom_events": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.mixpanel.com/docs/data-structure/events-and-properties"
+        },
+        "revenue_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, by summing a price",
+          "source": "https://docs.mixpanel.com/guides/launch/revenue-analytics"
+        },
+        "public_dashboard": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; link or embed",
+          "source": "https://docs.mixpanel.com/docs/boards/public-boards"
+        },
+        "ga_import": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, GA4 through BigQuery",
+          "source": "https://docs.mixpanel.com/docs/migration/google-analytics"
+        },
+        "funnels": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.mixpanel.com/docs/reports/funnels/funnels-overview"
+        },
+        "retention": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.mixpanel.com/docs/reports/retention"
+        },
+        "user_profiles": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.mixpanel.com/docs/users"
+        },
+        "session_replay": {
+          "has": true,
+          "from": "Free",
+          "text": "Free, 10,000 replays a month",
+          "source": "https://docs.mixpanel.com/docs/session-replay"
+        },
+        "heatmaps": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, with session replay",
+          "source": "https://mixpanel.com/pricing/"
+        },
+        "experiments": {
+          "has": true,
+          "from": "Free",
+          "text": "Free, 1,000 exposed users a month",
+          "source": "https://docs.mixpanel.com/docs/experiments"
+        },
+        "stats_api": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, Query API",
+          "source": "https://docs.mixpanel.com/docs/export-methods"
+        },
+        "raw_export": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; warehouse sync costs extra",
+          "source": "https://docs.mixpanel.com/docs/export-methods/export-all-data"
+        },
+        "cookieless": {
+          "has": false,
+          "from": null,
+          "text": "Cookie or local storage by default",
+          "source": "https://docs.mixpanel.com/docs/tracking-methods/sdks/javascript"
+        },
+        "self_hosting": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, set per project",
+          "source": "https://docs.mixpanel.com/docs/privacy/eu-residency"
+        }
+      },
+      "shots": [
+        {
+          "file": "analytics/mixpanel-session-replay.webp",
+          "width": 1600,
+          "height": 856,
+          "alt": "Mixpanel session replay: a recorded sign-in page in the player, a playlist of recordings, and an activity panel listing the tracked events at each second of the visit.",
+          "caption": "A replay beside the events the visitor triggered, second by second",
+          "feature": "session_replay",
+          "source": "https://docs.mixpanel.com/docs/session-replay",
+          "image": "https://mintcdn.com/mixpanel-edb78807/DIkgC-SC6Iuq2x0l/images/sr-player-apr-26-2.png?fit=max&auto=format&n=DIkgC-SC6Iuq2x0l&q=85&s=57ade57911ecd6da954006b53b6a91a0",
+          "credit": "Mixpanel docs"
+        },
+        {
+          "file": "analytics/mixpanel-experiment.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "Mixpanel experiment report with a decision banner, hypothesis, a health chart of four variants, and a results table showing each variant's lift on engagement and sessions.",
+          "caption": "An experiment's variants, their lift on each metric, and the decision",
+          "feature": "experiments",
+          "source": "https://docs.mixpanel.com/docs/experiments",
+          "image": "https://mintcdn.com/mixpanel-edb78807/MLHukxsJcUmeXk0p/images/exp_overview.png?fit=max&auto=format&n=MLHukxsJcUmeXk0p&q=85&s=680f02d4a5e449ab664308fbeb7b0cb8",
+          "credit": "Mixpanel docs"
+        },
+        {
+          "file": "analytics/mixpanel-funnel.webp",
+          "width": 1346,
+          "height": 855,
+          "alt": "Mixpanel funnel from landing page to sign-up with 74.88% overall conversion, broken down by referrer into coloured bars, above a table of conversion and time per step.",
+          "caption": "A five-step funnel broken down by where people came from",
+          "feature": "funnels",
+          "source": "https://docs.mixpanel.com/docs/reports/funnels/funnels-overview",
+          "image": "https://mintcdn.com/mixpanel-edb78807/MLHukxsJcUmeXk0p/images/funnels_result_header.png?fit=max&auto=format&n=MLHukxsJcUmeXk0p&q=85&s=110731efbd86333450c34e500b56994c",
+          "credit": "Mixpanel docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Snapchat",
+          "source": "https://mixpanel.com/pricing/"
+        },
+        {
+          "name": "Docusign",
+          "source": "https://mixpanel.com/customers/docusign-accelerates-growth"
+        },
+        {
+          "name": "Yelp",
+          "source": "https://mixpanel.com/pricing/"
+        },
+        {
+          "name": "LG",
+          "source": "https://mixpanel.com/pricing/"
+        },
+        {
+          "name": "Wise",
+          "source": "https://mixpanel.com/customers/"
+        },
+        {
+          "name": "eToro",
+          "source": "https://mixpanel.com/customers/"
+        }
+      ],
+      "notes": [
+        "Growth is shown as $0 base with usage billing; the lowest dollar figure listed is $50/month at 2.5M events on monthly billing.",
+        "EU residency is not on by default and is chosen when the project is created.",
+        "The SDK docs don't state outright whether cookies are the default."
+      ],
+      "sources": [
+        "https://mixpanel.com/pricing/",
+        "https://docs.mixpanel.com/docs/tracking-methods/sdks/javascript"
+      ]
+    },
+    {
+      "id": "amplitude",
+      "name": "Amplitude",
+      "website": "https://amplitude.com",
+      "domain": "amplitude.com",
+      "pricing_url": "https://amplitude.com/pricing",
+      "status": "active",
+      "tagline": "Product analytics with experiments and session replay",
+      "best_for": "You expect to track a lot of product events and want a large free allowance.",
+      "pricing_model": "usage-based, per event",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": null,
+      "facts": {
+        "free_tier": {
+          "text": "2M events",
+          "value": 2000000,
+          "source": "https://amplitude.com/pricing"
+        },
+        "paid_from": {
+          "text": "Plus: starts at $0, usage-based",
+          "value": 0,
+          "source": "https://amplitude.com/pricing"
+        },
+        "cookie_free": {
+          "text": "No (browser SDK uses cookies by default)",
+          "value": null,
+          "source": "https://amplitude.com/docs/sdks/analytics/browser/browser-sdk-2"
+        },
+        "self_host": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "eu_hosting": {
+          "text": "Option: EU data center on all plans",
+          "value": null,
+          "source": "https://amplitude.com/pricing"
+        }
+      },
+      "features": {
+        "custom_events": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://amplitude.com/docs/sdks/analytics/browser/browser-sdk-2"
+        },
+        "revenue_tracking": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, revenue charts",
+          "source": "https://amplitude.com/docs/analytics/charts/revenue-ltv/revenue-ltv-track-new-user-monetization"
+        },
+        "public_dashboard": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; limited below Enterprise",
+          "source": "https://amplitude.com/docs/analytics/share-external"
+        },
+        "ga_import": {
+          "has": true,
+          "from": "Free",
+          "text": "GA4 through BigQuery",
+          "source": "https://amplitude.com/docs/data/source-catalog/ga4"
+        },
+        "funnels": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://amplitude.com/docs/analytics/charts/funnel-analysis/funnel-analysis-build"
+        },
+        "retention": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://amplitude.com/docs/analytics/charts/retention-analysis/retention-analysis-build"
+        },
+        "user_profiles": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://amplitude.com/docs/analytics/user-data-lookup"
+        },
+        "session_replay": {
+          "has": true,
+          "from": "Free",
+          "text": "Free, 10,000 sessions a month",
+          "source": "https://amplitude.com/docs/session-replay"
+        },
+        "heatmaps": {
+          "has": true,
+          "from": "Plus",
+          "text": "Plus and up",
+          "source": "https://amplitude.com/pricing"
+        },
+        "experiments": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth; results need Growth",
+          "source": "https://amplitude.com/pricing"
+        },
+        "stats_api": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, Dashboard REST API",
+          "source": "https://amplitude.com/docs/apis/analytics/dashboard-rest"
+        },
+        "raw_export": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, Export API",
+          "source": "https://amplitude.com/docs/apis/analytics/export"
+        },
+        "cookieless": {
+          "has": false,
+          "from": null,
+          "text": "Cookie by default",
+          "source": "https://amplitude.com/docs/sdks/analytics/browser/cookies-and-consent-management"
+        },
+        "self_hosting": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://amplitude.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "analytics/amplitude-session-replay.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "Amplitude Session Replay on a coloured background: an event stream with a Promo Code Failure step beside playback of a checkout page showing an invalid promo code.",
+          "caption": "A replay of a failed checkout, beside the visitor's event stream",
+          "feature": "session_replay",
+          "source": "https://amplitude.com/blog/introducing-session-replay",
+          "image": "https://cdn.sanity.io/images/l5rq9j6r/production/235ded8d6c36f33cd839a69cdcfdccc0670c9d0f-1920x1080.png",
+          "credit": "Amplitude blog"
+        },
+        {
+          "file": "analytics/amplitude-heatmap.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "Amplitude Heatmap on a coloured background: a click map over a product page, with controls for URL, segment, map type and desktop or mobile.",
+          "caption": "Click heatmap over a product page, filtered by segment and device",
+          "feature": "heatmaps",
+          "source": "https://amplitude.com/blog/introducing-heatmaps",
+          "image": "https://cdn.sanity.io/images/l5rq9j6r/production/cef877a6a71cd237fd07912b744c259e429d729b-1920x1080.png",
+          "credit": "Amplitude blog"
+        },
+        {
+          "file": "analytics/amplitude-journeys.webp",
+          "width": 1500,
+          "height": 938,
+          "alt": "Amplitude Journeys chart of converted paths from User Sign Up to Purchase Subscription, with branching steps such as View Item Details, Add Item to Cart and View Cart.",
+          "caption": "Journeys: the paths people take from sign-up to purchase",
+          "feature": "funnels",
+          "source": "https://amplitude.com/blog/web-analytics",
+          "image": "https://cdn.sanity.io/images/l5rq9j6r/production/54d3f09b6426f02b4e7a12d6e4745df5cc7155d6-1500x938.png",
+          "credit": "Amplitude blog"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Cisco",
+          "source": "https://amplitude.com/blog/cisco-systems-accelerated-adoption-through-data-innovation"
+        },
+        {
+          "name": "The Economist",
+          "source": "https://amplitude.com/blog/the-economist-saves-analysts-hours"
+        },
+        {
+          "name": "Ford",
+          "source": "https://amplitude.com/customers"
+        },
+        {
+          "name": "Jersey Mike's",
+          "source": "https://amplitude.com/case-studies/jersey-mikes-segment"
+        },
+        {
+          "name": "Coca-Cola FEMSA",
+          "source": "https://amplitude.com/case-studies/coca-cola-femsa"
+        },
+        {
+          "name": "Gong",
+          "source": "https://amplitude.com/pricing"
+        }
+      ],
+      "notes": [
+        "No paid plan shows a fixed dollar price; Plus is listed as starting at $0 with the first 2M events free.",
+        "Plus covers up to 700K MTUs and 70M events a month; Growth and Enterprise are custom."
+      ],
+      "sources": [
+        "https://amplitude.com/pricing",
+        "https://amplitude.com/docs/sdks/analytics/browser/browser-sdk-2",
+        "https://amplitude.com/press/amplitude-acquires-infinigrow"
+      ]
+    },
+    {
+      "id": "google-analytics-4",
+      "name": "Google Analytics 4",
+      "website": "https://marketingplatform.google.com/about/analytics/",
+      "domain": "marketingplatform.google.com",
+      "pricing_url": "https://marketingplatform.google.com/about/analytics/",
+      "status": "active",
+      "tagline": "Google's free web and app analytics",
+      "best_for": "You run Google Ads and accept cookies and a consent banner.",
+      "pricing_model": "free (paid Analytics 360 by contract)",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": null,
+      "facts": {
+        "free_tier": {
+          "text": "Free of charge; no cap stated",
+          "value": null,
+          "source": "https://marketingplatform.google.com/about/analytics/"
+        },
+        "paid_from": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "cookie_free": {
+          "text": "No (sets _ga cookie, 2-year expiry)",
+          "value": null,
+          "source": "https://support.google.com/analytics/answer/11397207"
+        },
+        "self_host": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "eu_hosting": {
+          "text": "No choice; EU data collected in the EU",
+          "value": null,
+          "source": "https://support.google.com/analytics/answer/12017362"
+        }
+      },
+      "features": {
+        "custom_events": {
+          "has": true,
+          "from": "Free",
+          "text": "Free",
+          "source": "https://support.google.com/analytics/answer/12229021"
+        },
+        "revenue_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Free, with ecommerce events",
+          "source": "https://developers.google.com/analytics/devguides/collection/ga4/ecommerce"
+        },
+        "public_dashboard": {
+          "has": null,
+          "from": null,
+          "text": "Share links; public view not stated",
+          "source": "https://support.google.com/analytics/answer/9317657"
+        },
+        "ga_import": {
+          "has": false,
+          "from": null,
+          "text": "Universal Analytics history not importable",
+          "source": "https://support.google.com/analytics/answer/14196937"
+        },
+        "funnels": {
+          "has": true,
+          "from": "Free",
+          "text": "Free, funnel exploration",
+          "source": "https://support.google.com/analytics/answer/9327974"
+        },
+        "retention": {
+          "has": true,
+          "from": "Free",
+          "text": "Free, cohort exploration",
+          "source": "https://support.google.com/analytics/answer/9670133"
+        },
+        "user_profiles": {
+          "has": true,
+          "from": "Free",
+          "text": "Free, user explorer and User-ID",
+          "source": "https://support.google.com/analytics/answer/9283607"
+        },
+        "session_replay": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "heatmaps": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "experiments": {
+          "has": false,
+          "from": null,
+          "text": "Optimize ended; partner tools only",
+          "source": "https://support.google.com/analytics/answer/12979939"
+        },
+        "stats_api": {
+          "has": true,
+          "from": "Free",
+          "text": "Free, Data API; more quota on 360",
+          "source": "https://developers.google.com/analytics/devguides/reporting/data/v1/quotas"
+        },
+        "raw_export": {
+          "has": true,
+          "from": "Free",
+          "text": "BigQuery, 1M events a day free",
+          "source": "https://support.google.com/analytics/answer/9358801"
+        },
+        "cookieless": {
+          "has": false,
+          "from": null,
+          "text": "Sets _ga cookies by default",
+          "source": "https://support.google.com/analytics/answer/11397207"
+        },
+        "self_hosting": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "eu_data_residency": {
+          "has": null,
+          "from": null,
+          "text": "EU collection; storage not stated",
+          "source": "https://support.google.com/analytics/answer/12017362"
+        }
+      },
+      "shots": [
+        {
+          "file": "analytics/google-analytics-4-events-report.webp",
+          "width": 1600,
+          "height": 1024,
+          "alt": "Google Analytics Events report with a card explaining a jump in purchase events, charts of conversions by event name, and a table of events with event count, users and total revenue.",
+          "caption": "The Events report, with conversions by event and revenue per event",
+          "feature": "custom_events",
+          "source": "https://blog.google/products/marketingplatform/analytics/four-ways-google-analytics-delivers-actionable-insights-for-your-business/",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Final_In-Line_Image.width-1600.format-webp.webp",
+          "credit": "Google blog"
+        },
+        {
+          "file": "analytics/google-analytics-4-cohort.webp",
+          "width": 700,
+          "height": 321,
+          "alt": "Google Analytics cohort exploration: weekly cohorts from October to November 2019 down the side, and transactions in each of weeks 0 to 7 across, shaded by size.",
+          "caption": "Cohort exploration: transactions by weekly cohort over eight weeks",
+          "feature": "retention",
+          "source": "https://support.google.com/analytics/answer/9670133",
+          "image": "https://lh3.googleusercontent.com/18l3K_nW39zpj2VkkwqI1szd4ShqzuBAuMxfS3Ut04mv_d7BHlYQAkwXSdodRgzwEA=w700",
+          "credit": "Google Analytics Help"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "McDonald's Hong Kong",
+          "source": "https://marketingplatform.google.com/about/resources/mcdonald-hong-kong-uses-google-analytics-4-to-increase-in-app-orders-by-550-percent/"
+        }
+      ],
+      "notes": [
+        "Google's page says Analytics is free of charge; it gives no price for Analytics 360, which sits under a 360 contract.",
+        "Standard properties keep data up to 14 months and export up to 1M events a day to BigQuery; 360 raises both.",
+        "For EU users Google collects through EU servers and discards IPs, but offers no setting to choose where data is stored."
+      ],
+      "sources": [
+        "https://marketingplatform.google.com/about/analytics/",
+        "https://support.google.com/analytics/answer/11202874",
+        "https://support.google.com/analytics/answer/11397207",
+        "https://support.google.com/analytics/answer/12017362"
+      ]
+    },
+    {
+      "id": "vercel-web-analytics",
+      "name": "Vercel Web Analytics",
+      "website": "https://vercel.com/products/web-analytics",
+      "domain": "vercel.com",
+      "pricing_url": "https://vercel.com/docs/analytics/limits-and-pricing",
+      "status": "active",
+      "tagline": "Page-view analytics built into Vercel-hosted projects",
+      "best_for": "You already deploy on Vercel and want traffic numbers with no extra tool.",
+      "pricing_model": "per 1K events on Pro; free allowance on Hobby",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": null,
+      "facts": {
+        "free_tier": {
+          "text": "50,000 events (Hobby)",
+          "value": 50000,
+          "source": "https://vercel.com/docs/analytics/limits-and-pricing"
+        },
+        "paid_from": {
+          "text": "Pro: $0.03 per 1K events; Plus add-on $10/mo",
+          "value": null,
+          "source": "https://vercel.com/docs/analytics/limits-and-pricing"
+        },
+        "cookie_free": {
+          "text": "No third-party cookies; hash-based IDs",
+          "value": null,
+          "source": "https://vercel.com/docs/analytics/privacy-policy"
+        },
+        "self_host": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "eu_hosting": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "custom_events": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, 2 properties per event",
+          "source": "https://vercel.com/docs/analytics/custom-events"
+        },
+        "revenue_tracking": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "public_dashboard": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "ga_import": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "funnels": {
+          "has": null,
+          "from": null,
+          "text": "No funnel report documented",
+          "source": "https://vercel.com/docs/analytics/web-analytics-api"
+        },
+        "retention": {
+          "has": false,
+          "from": null,
+          "text": "Visitor ID resets daily",
+          "source": "https://vercel.com/docs/analytics"
+        },
+        "user_profiles": {
+          "has": false,
+          "from": null,
+          "text": "Anonymous, no per-person data",
+          "source": "https://vercel.com/docs/analytics/privacy-policy"
+        },
+        "session_replay": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "heatmaps": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "experiments": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Feature flag breakdowns, beta",
+          "source": "https://vercel.com/docs/flags/observability/web-analytics"
+        },
+        "stats_api": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan, REST API",
+          "source": "https://vercel.com/docs/analytics/web-analytics-api"
+        },
+        "raw_export": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, drains at $0.50 per GB",
+          "source": "https://vercel.com/docs/drains"
+        },
+        "cookieless": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan",
+          "source": "https://vercel.com/docs/analytics"
+        },
+        "self_hosting": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "eu_data_residency": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        }
+      },
+      "shots": [
+        {
+          "file": "analytics/vercel-web-analytics-visitors.webp",
+          "width": 1600,
+          "height": 800,
+          "alt": "Vercel Web Analytics for nextjs.org: 628,082 visitors, 2,767,710 page views and a 44% bounce rate over the last seven days, above a line chart of visitors.",
+          "caption": "Visitors, page views and bounce rate for one project over a week",
+          "feature": null,
+          "source": "https://vercel.com/docs/analytics",
+          "image": "https://7nyt0uhk7sse4zvn.public.blob.vercel-storage.com/front/docs/analytics/visitor-chart-light.png",
+          "credit": "Vercel docs"
+        },
+        {
+          "file": "analytics/vercel-web-analytics-panels.webp",
+          "width": 1600,
+          "height": 905,
+          "alt": "Vercel Web Analytics panels listing top pages, referrers with a UTM Parameters tab, countries, devices and operating systems, each with visitor counts.",
+          "caption": "Breakdowns by page, referrer, country, device and operating system",
+          "feature": null,
+          "source": "https://vercel.com/docs/analytics",
+          "image": "https://7nyt0uhk7sse4zvn.public.blob.vercel-storage.com/front/docs/observability/panels-light-mode.png",
+          "credit": "Vercel docs"
+        },
+        {
+          "file": "analytics/vercel-web-analytics-flags.webp",
+          "width": 1600,
+          "height": 916,
+          "alt": "Vercel Web Analytics Flags panel for a summer-sale flag, comparing visitors and totals for true and false.",
+          "caption": "Visitors split by a feature flag's value",
+          "feature": "experiments",
+          "source": "https://vercel.com/docs/flags/observability/web-analytics",
+          "image": "https://7nyt0uhk7sse4zvn.public.blob.vercel-storage.com/docs-assets/static/docs/workflow-collaboration/feature-flags/flags-in-web-analytics-light.png",
+          "credit": "Vercel docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Hobby collection pauses after the limit and a 3-day grace period; Hobby keeps 1 month of data.",
+        "Pro has no included events; the Web Analytics Plus add-on costs $10 a month per team and extends reporting to 24 months.",
+        "Vercel states no third-party cookies and a hash that is discarded after 24 hours, but not an explicit no-cookies claim; data region is not stated."
+      ],
+      "sources": [
+        "https://vercel.com/docs/analytics/limits-and-pricing",
+        "https://vercel.com/docs/analytics/privacy-policy"
+      ]
+    },
+    {
+      "id": "cloudflare-web-analytics",
+      "name": "Cloudflare Web Analytics",
+      "website": "https://www.cloudflare.com/web-analytics/",
+      "domain": "cloudflare.com",
+      "pricing_url": "https://www.cloudflare.com/web-analytics/",
+      "status": "active",
+      "tagline": "Free privacy-focused web analytics from Cloudflare",
+      "best_for": "You want basic traffic numbers for free, with or without Cloudflare's proxy.",
+      "pricing_model": "free",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": null,
+      "facts": {
+        "free_tier": {
+          "text": "Free; no event cap stated",
+          "value": null,
+          "source": "https://www.cloudflare.com/web-analytics/"
+        },
+        "paid_from": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "cookie_free": {
+          "text": "Yes (no cookies or localStorage)",
+          "value": null,
+          "source": "https://www.cloudflare.com/web-analytics/"
+        },
+        "self_host": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "eu_hosting": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "custom_events": {
+          "has": false,
+          "from": null,
+          "text": "Not supported yet",
+          "source": "https://developers.cloudflare.com/web-analytics/faq/"
+        },
+        "revenue_tracking": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://developers.cloudflare.com/web-analytics/data-metrics/high-level-metrics/"
+        },
+        "public_dashboard": {
+          "has": null,
+          "from": null,
+          "text": "Not documented",
+          "source": null
+        },
+        "ga_import": {
+          "has": null,
+          "from": null,
+          "text": "Not documented",
+          "source": null
+        },
+        "funnels": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://developers.cloudflare.com/web-analytics/data-metrics/high-level-metrics/"
+        },
+        "retention": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://developers.cloudflare.com/web-analytics/data-metrics/high-level-metrics/"
+        },
+        "user_profiles": {
+          "has": false,
+          "from": null,
+          "text": "No personal data collected",
+          "source": "https://developers.cloudflare.com/web-analytics/about/"
+        },
+        "session_replay": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://developers.cloudflare.com/web-analytics/data-metrics/high-level-metrics/"
+        },
+        "heatmaps": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://developers.cloudflare.com/web-analytics/data-metrics/high-level-metrics/"
+        },
+        "experiments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://developers.cloudflare.com/web-analytics/data-metrics/high-level-metrics/"
+        },
+        "stats_api": {
+          "has": true,
+          "from": "Free",
+          "text": "Free, GraphQL Analytics API",
+          "source": "https://developers.cloudflare.com/web-analytics/limits/"
+        },
+        "raw_export": {
+          "has": false,
+          "from": null,
+          "text": "No log export for it",
+          "source": "https://developers.cloudflare.com/logs/logpush/logpush-job/datasets/"
+        },
+        "cookieless": {
+          "has": true,
+          "from": "Free",
+          "text": "Free; no cookies or local storage",
+          "source": "https://www.cloudflare.com/web-analytics/"
+        },
+        "self_hosting": {
+          "has": null,
+          "from": null,
+          "text": "Not documented",
+          "source": null
+        },
+        "eu_data_residency": {
+          "has": false,
+          "from": null,
+          "text": "Not covered by the EU data boundary",
+          "source": "https://developers.cloudflare.com/data-localization/compatibility/"
+        }
+      },
+      "shots": [
+        {
+          "file": "analytics/cloudflare-web-analytics-overview.webp",
+          "width": 1600,
+          "height": 914,
+          "alt": "Cloudflare Web Analytics overview: cards for visits, page views, page load time and Core Web Vitals on the left, and a visits summary chart over the previous 24 hours with filter tabs.",
+          "caption": "Visits, page views and load time for a site over the last day",
+          "feature": null,
+          "source": "https://developers.cloudflare.com/web-analytics/data-metrics/high-level-metrics/",
+          "image": "https://developers.cloudflare.com/_astro/dash-web_analytics-overview.Z0JtJyOL.png",
+          "credit": "Cloudflare docs"
+        },
+        {
+          "file": "analytics/cloudflare-web-analytics-web-vitals.webp",
+          "width": 1600,
+          "height": 710,
+          "alt": "Cloudflare Web Analytics Core Web Vitals debug view: a table of page elements with their Largest Contentful Paint time in milliseconds and how often each occurred.",
+          "caption": "The page elements slowing down Largest Contentful Paint",
+          "feature": null,
+          "source": "https://developers.cloudflare.com/web-analytics/data-metrics/core-web-vitals/",
+          "image": "https://developers.cloudflare.com/_astro/core-web-vitals-debug-view.BXtLIgXn.png",
+          "credit": "Cloudflare docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Cloudflare describes it as free and says it works without changing DNS or using the Cloudflare proxy.",
+        "Soft limit of ten sites per account; unsampled data is kept 7 days, then aggregated to about 10% of its volume, with six months viewable.",
+        "The Web Analytics pages don't say where the data is stored."
+      ],
+      "sources": [
+        "https://www.cloudflare.com/web-analytics/",
+        "https://developers.cloudflare.com/web-analytics/",
+        "https://developers.cloudflare.com/web-analytics/faq/"
+      ]
+    },
+    {
+      "id": "matomo",
+      "name": "Matomo",
+      "website": "https://matomo.org",
+      "domain": "matomo.org",
+      "pricing_url": "https://matomo.org/pricing/",
+      "status": "active",
+      "tagline": "Full-featured open-source web analytics, cloud or on-premise",
+      "best_for": "You need to own the data, by self-hosting under the GPL or in a Frankfurt-hosted cloud.",
+      "pricing_model": "per monthly hits tier",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/matomo-org/matomo",
+        "license": "GPL-3.0 or later"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "Self-host free; Cloud 21-day trial",
+          "value": null,
+          "source": "https://matomo.org/start-free-analytics-trial/"
+        },
+        "paid_from": {
+          "text": "Cloud $26/mo (€22), 50k hits",
+          "value": 26,
+          "source": "https://matomo.org/pricing/"
+        },
+        "cookie_free": {
+          "text": "No by default; cookieless mode optional",
+          "value": null,
+          "source": "https://matomo.org/faq/general/faq_157/"
+        },
+        "self_host": {
+          "text": "Yes, GPL-3.0",
+          "value": null,
+          "source": "https://github.com/matomo-org/matomo"
+        },
+        "eu_hosting": {
+          "text": "Yes, Frankfurt (cloud)",
+          "value": null,
+          "source": "https://matomo.org/pricing/"
+        }
+      },
+      "features": {
+        "custom_events": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free in the core product",
+          "source": "https://matomo.org/guide/reports/event-tracking/"
+        },
+        "revenue_tracking": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free ecommerce tracking",
+          "source": "https://matomo.org/guide/reports/ecommerce/"
+        },
+        "public_dashboard": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Anonymous view and embed widgets",
+          "source": "https://matomo.org/faq/how-to/faq_20130/"
+        },
+        "ga_import": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free plugin; also on Cloud",
+          "source": "https://plugins.matomo.org/GoogleAnalyticsImporter"
+        },
+        "funnels": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on, €199 a year",
+          "source": "https://plugins.matomo.org/Funnels"
+        },
+        "retention": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Cohorts add-on, €89 a year",
+          "source": "https://plugins.matomo.org/Cohorts"
+        },
+        "user_profiles": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free visitor profile and User ID",
+          "source": "https://matomo.org/faq/reports/the-visitor-profile/"
+        },
+        "session_replay": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on, €219 a year with heatmaps",
+          "source": "https://plugins.matomo.org/HeatmapSessionRecording"
+        },
+        "heatmaps": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on, €219 a year with replay",
+          "source": "https://plugins.matomo.org/HeatmapSessionRecording"
+        },
+        "experiments": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on, €219 a year",
+          "source": "https://plugins.matomo.org/AbTesting"
+        },
+        "stats_api": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free HTTP Reporting API",
+          "source": "https://developer.matomo.org/api-reference/reporting-api"
+        },
+        "raw_export": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Raw visits through the API",
+          "source": "https://matomo.org/faq/reports/using-the-reporting-http-apis-to-request-any-report-data-or-raw-data/"
+        },
+        "cookieless": {
+          "has": false,
+          "from": null,
+          "text": "Cookies by default; can be turned off",
+          "source": "https://matomo.org/faq/general/faq_157/"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free, GPL-3.0",
+          "source": "https://matomo.org/pricing/"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Cloud in Frankfurt, or self-host",
+          "source": "https://matomo.org/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "analytics/matomo-funnel.webp",
+          "width": 1600,
+          "height": 965,
+          "alt": "Matomo funnel report with six steps from homepage to payment received, a bar per step split into proceeded and dropped off, and a 13.6% funnel conversion.",
+          "caption": "A six-step shop funnel from home page to payment",
+          "feature": "funnels",
+          "source": "https://plugins.matomo.org/Funnels",
+          "image": "https://plugins.matomo.org/Funnels/images/5.5.4/2_Funnel_Steps.png",
+          "credit": "Matomo plugin marketplace"
+        },
+        {
+          "file": "analytics/matomo-heatmap.webp",
+          "width": 1488,
+          "height": 1082,
+          "alt": "Matomo click heatmap over the matomo.org home page, with device switches, the number of recordings, the most clicked elements and scroll reach on the right.",
+          "caption": "Click heatmap with the most clicked elements and how far people scroll",
+          "feature": "heatmaps",
+          "source": "https://plugins.matomo.org/HeatmapSessionRecording",
+          "image": "https://plugins.matomo.org/HeatmapSessionRecording/images/5.7.8/0_Click_Heatmap.png",
+          "credit": "Matomo plugin marketplace"
+        },
+        {
+          "file": "analytics/matomo-ab-test.webp",
+          "width": 1000,
+          "height": 439,
+          "alt": "Matomo A/B test conversions for a goal across three variations, with visits, conversion rate, detected effect and statistical significance, and a note that one variation won.",
+          "caption": "Three variations compared, with conversion rate and significance",
+          "feature": "experiments",
+          "source": "https://plugins.matomo.org/AbTesting",
+          "image": "https://plugins.matomo.org/AbTesting/images/5.6.4/0_Report.png",
+          "credit": "Matomo plugin marketplace"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Cloud starts at $26 (€22) a month before tax for 50,000 hits; yearly billing gives two months free. The Cloud trial is 21 days and needs no card.",
+        "Hits count page views, events, downloads, outlinks and site searches.",
+        "Matomo uses cookies by default; disableCookies or a forced-cookieless setting turns them off."
+      ],
+      "sources": [
+        "https://matomo.org/pricing/",
+        "https://matomo.org/faq/general/faq_157/",
+        "https://github.com/matomo-org/matomo",
+        "https://matomo.org/faq/how-do-i-enforce-tracking-without-cookies/",
+        "https://matomo.org/start-free-analytics-trial/",
+        "https://matomo.org/matomo-cloud/"
+      ]
+    }
+  ]
+}

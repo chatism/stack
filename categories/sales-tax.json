@@ -1,0 +1,2314 @@
+{
+  "id": "sales-tax",
+  "name": "Sales tax and VAT",
+  "checked_on": "2026-12-19",
+  "summary": "Work out sales tax and VAT on each sale and, on some plans, register and file for you. Start from where you sell: some cover only US states, others handle VAT and GST too.",
+  "columns": [
+    {
+      "key": "does",
+      "label": "What it does"
+    },
+    {
+      "key": "pricing",
+      "label": "Pricing"
+    },
+    {
+      "key": "files_returns",
+      "label": "Files returns for you"
+    },
+    {
+      "key": "coverage",
+      "label": "Coverage"
+    },
+    {
+      "key": "stripe",
+      "label": "Works with Stripe"
+    }
+  ],
+  "features": [
+    {
+      "key": "eu_vat",
+      "label": "EU VAT",
+      "group": "Where you sell",
+      "about": "VAT is worked out for sales to customers in the EU, including the sales you report through the One Stop Shop return."
+    },
+    {
+      "key": "uk_vat",
+      "label": "UK VAT",
+      "group": "Where you sell",
+      "about": "VAT is worked out for sales to customers in the United Kingdom, which has had its own VAT rules since leaving the EU."
+    },
+    {
+      "key": "canada_gst",
+      "label": "Canadian GST/HST and PST",
+      "group": "Where you sell",
+      "about": "Federal and provincial sales taxes are worked out for sales to customers in Canada."
+    },
+    {
+      "key": "nexus_monitoring",
+      "label": "Nexus and threshold alerts",
+      "group": "Done for you",
+      "about": "You're told when your sales in a state or country pass the level that obliges you to register and collect tax there."
+    },
+    {
+      "key": "registration",
+      "label": "Registers you",
+      "group": "Done for you",
+      "about": "The service applies for your sales tax or VAT number with each tax authority, so you don't fill in each one's forms."
+    },
+    {
+      "key": "filing",
+      "label": "Files and pays returns",
+      "group": "Done for you",
+      "about": "Returns are prepared, submitted and paid to each tax authority on its schedule, so you aren't logging in to dozens of government portals."
+    },
+    {
+      "key": "notice_handling",
+      "label": "Handles tax notices",
+      "group": "Done for you",
+      "about": "Letters from tax authorities about late, missing or wrong payments are read and answered for you."
+    },
+    {
+      "key": "exemption_certificates",
+      "label": "Exemption certificates",
+      "group": "Selling to businesses",
+      "about": "Certificates from buyers who don't pay sales tax, such as resellers or schools, are collected, checked and kept, so you can show why you charged no tax."
+    },
+    {
+      "key": "vat_id_validation",
+      "label": "VAT ID validation",
+      "group": "Selling to businesses",
+      "about": "A business customer's VAT number is checked against the government register, which you need before leaving VAT off their invoice."
+    },
+    {
+      "key": "e_invoicing",
+      "label": "E-invoicing",
+      "group": "Selling to businesses",
+      "about": "Invoices go out in the electronic format a country's tax authority requires; more countries make this mandatory every year."
+    },
+    {
+      "key": "tax_api",
+      "label": "Tax calculation API",
+      "group": "Connecting it",
+      "about": "Your own checkout or billing code asks for the right tax on each sale in real time."
+    },
+    {
+      "key": "shopify",
+      "label": "Shopify",
+      "group": "Connecting it",
+      "about": "Orders from your online store on this platform flow in for reporting and filing, or tax is worked out at its checkout."
+    },
+    {
+      "key": "netsuite",
+      "label": "NetSuite",
+      "group": "Connecting it",
+      "about": "Connects to this accounting system, which many companies move to as they grow, so tax lands on the invoices it raises."
+    },
+    {
+      "key": "billing_platforms",
+      "label": "Chargebee, Recurly or Zuora",
+      "group": "Connecting it",
+      "about": "Connects to at least one of these subscription billing systems, so tax is worked out on each invoice they send."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "saas-us-sales-tax-filing",
+      "title": "Sales tax for a SaaS selling across US states",
+      "question": "Which sales tax products watch your US nexus, register you, file every return and answer state letters?",
+      "why": "Software is taxable in many states, and each state you cross a threshold in needs a registration, regular returns and replies to its letters. Paying someone to do all four is usually cheaper than a part-time hire.",
+      "needs": [
+        "nexus_monitoring",
+        "registration",
+        "filing",
+        "notice_handling"
+      ]
+    },
+    {
+      "id": "digital-products-eu-uk-vat",
+      "title": "VAT on digital products sold to Europe",
+      "question": "Which tax products handle EU and UK VAT, check business VAT numbers and file the returns?",
+      "why": "Selling software or downloads to consumers in Europe makes you liable for VAT from the first sale. Business buyers with a valid VAT number pay none, so the number has to be checked at checkout.",
+      "needs": [
+        "eu_vat",
+        "uk_vat",
+        "vat_id_validation",
+        "filing"
+      ]
+    },
+    {
+      "id": "shopify-store-sales-tax",
+      "title": "Sales tax for a Shopify store",
+      "question": "Which sales tax products connect to Shopify, track nexus and file the returns?",
+      "why": "A store's checkout can collect tax, but registering in new states and filing every return is still your job. The products here pick up the orders and do the rest.",
+      "needs": [
+        "shopify",
+        "nexus_monitoring",
+        "registration",
+        "filing"
+      ]
+    },
+    {
+      "id": "b2b-wholesale-exempt-buyers",
+      "title": "Sales tax for wholesale and B2B sales",
+      "question": "Which sales tax products manage exemption certificates and connect to NetSuite?",
+      "why": "Resellers, schools and charities often don't pay sales tax, but an auditor expects a valid certificate for every untaxed sale. Wholesale businesses also tend to invoice from an accounting system rather than a checkout.",
+      "needs": [
+        "exemption_certificates",
+        "netsuite",
+        "filing"
+      ]
+    },
+    {
+      "id": "subscription-billing-sales-tax",
+      "title": "Tax for subscriptions billed outside Stripe",
+      "question": "Which tax products connect to Chargebee, Recurly or Zuora and offer a calculation API?",
+      "why": "If your invoices come from a dedicated billing system, the tax product has to plug into it, or you will be exporting invoices by hand. An API covers whatever the connector doesn't.",
+      "needs": [
+        "billing_platforms",
+        "tax_api",
+        "filing"
+      ]
+    },
+    {
+      "id": "cross-border-e-invoicing",
+      "title": "E-invoicing for a company selling across countries",
+      "question": "Which tax products issue e-invoices, check VAT numbers and handle EU VAT?",
+      "why": "Countries such as Italy, Spain and France require invoices in a set electronic format, often cleared through the tax authority. A product that also checks VAT numbers and files VAT keeps one record per invoice.",
+      "needs": [
+        "e_invoicing",
+        "vat_id_validation",
+        "eu_vat"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "stripe-tax",
+      "name": "Stripe Tax",
+      "website": "https://stripe.com/tax",
+      "domain": "stripe.com",
+      "pricing_url": "https://stripe.com/tax/pricing",
+      "status": "active",
+      "tagline": "Tax calculation and collection built into Stripe, with filing add-ons",
+      "best_for": "You already bill through Stripe and want tax added with the least setup.",
+      "pricing_model": "0.5% of volume or per API call; Tax Complete subscription",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "does": {
+          "text": "Calculate, register, file",
+          "value": null,
+          "source": "https://stripe.com/tax"
+        },
+        "pricing": {
+          "text": "0.5% per txn; Complete from $90/mo",
+          "value": 90,
+          "source": "https://support.stripe.com/questions/understanding-stripe-tax-pricing"
+        },
+        "files_returns": {
+          "text": "Add-on (Tax Complete)",
+          "value": null,
+          "source": "https://stripe.com/tax"
+        },
+        "coverage": {
+          "text": "100+ countries, all US states",
+          "value": null,
+          "source": "https://stripe.com/tax"
+        },
+        "stripe": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://stripe.com/tax"
+        }
+      },
+      "features": {
+        "eu_vat": {
+          "has": true,
+          "from": "Tax Basic",
+          "text": "Every plan; OSS filing on Complete",
+          "source": "https://docs.stripe.com/tax/supported-countries"
+        },
+        "uk_vat": {
+          "has": true,
+          "from": "Tax Basic",
+          "text": "Every plan",
+          "source": "https://docs.stripe.com/tax/supported-countries"
+        },
+        "canada_gst": {
+          "has": true,
+          "from": "Tax Basic",
+          "text": "GST and provincial taxes",
+          "source": "https://docs.stripe.com/tax/supported-countries"
+        },
+        "nexus_monitoring": {
+          "has": true,
+          "from": "Tax Basic",
+          "text": "Every plan; Dashboard and email alerts",
+          "source": "https://stripe.com/tax/pricing"
+        },
+        "registration": {
+          "has": true,
+          "from": "Tax Complete",
+          "text": "Tax Complete; 2 a year on the base tier",
+          "source": "https://stripe.com/tax/pricing"
+        },
+        "filing": {
+          "has": true,
+          "from": "Tax Complete",
+          "text": "Tax Complete; 4 a year on the base tier",
+          "source": "https://stripe.com/tax/pricing"
+        },
+        "notice_handling": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://stripe.com/tax/pricing"
+        },
+        "exemption_certificates": {
+          "has": true,
+          "from": "Tax Basic",
+          "text": "In the Dashboard; you check they're valid",
+          "source": "https://docs.stripe.com/tax/exemptions"
+        },
+        "vat_id_validation": {
+          "has": true,
+          "from": "Tax Basic",
+          "text": "EU VAT IDs and Australian ABNs",
+          "source": "https://stripe.com/tax"
+        },
+        "e_invoicing": {
+          "has": false,
+          "from": null,
+          "text": "Needs a partner app",
+          "source": "https://docs.stripe.com/invoicing/e-invoicing"
+        },
+        "tax_api": {
+          "has": true,
+          "from": "Tax Basic",
+          "text": "Every plan; also for non-Stripe payments",
+          "source": "https://stripe.com/tax"
+        },
+        "shopify": {
+          "has": false,
+          "from": null,
+          "text": "Not among listed integrations",
+          "source": "https://stripe.com/tax"
+        },
+        "netsuite": {
+          "has": true,
+          "from": null,
+          "text": "Listed integration",
+          "source": "https://stripe.com/tax"
+        },
+        "billing_platforms": {
+          "has": false,
+          "from": null,
+          "text": "Not listed; built for Stripe Billing",
+          "source": "https://stripe.com/tax"
+        }
+      },
+      "shots": [
+        {
+          "file": "sales-tax/stripe-tax-thresholds.webp",
+          "width": 1600,
+          "height": 1067,
+          "alt": "Stripe Tax Thresholds tab listing five locations: Ireland and Indiana marked Exceeded, Florida at 50%, India at 19%, and an unknown location, each with estimated transactions and its limit.",
+          "caption": "Thresholds tab showing where your sales have passed the level that requires registering",
+          "feature": "nexus_monitoring",
+          "source": "https://stripe.com/tax",
+          "image": "https://images.stripeassets.com/fzn2n1nzq965/29pTYXwbOxlIsbsRtpggK7/4f3f7ee7dd1ec83df83cc72ef4a91ce2/tax-thresholds.latin-en-GB_2x.png?q=80&w=1620",
+          "credit": "Stripe website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "OpenAI",
+          "source": "https://stripe.com/tax"
+        },
+        {
+          "name": "Duolingo",
+          "source": "https://stripe.com/tax"
+        },
+        {
+          "name": "Figma",
+          "source": "https://stripe.com/tax"
+        },
+        {
+          "name": "Substack",
+          "source": "https://stripe.com/tax"
+        },
+        {
+          "name": "Midjourney",
+          "source": "https://stripe.com/tax"
+        },
+        {
+          "name": "Shipt",
+          "source": "https://stripe.com/tax"
+        }
+      ],
+      "notes": [
+        "Tax Basic charges 0.5% of volume in jurisdictions where you are registered, or $0.50 per API transaction call.",
+        "Tax Complete runs $90, $430, $1,000 or $1,500 a month on a one-year contract, with set numbers of registrations and filings.",
+        "Stripe shows local prices, so yours may differ from these US dollar ones.",
+        "Calculation also works on payments processed outside Stripe; US filing runs through TaxJar."
+      ],
+      "sources": [
+        "https://stripe.com/tax",
+        "https://stripe.com/tax/pricing",
+        "https://support.stripe.com/questions/understanding-stripe-tax-pricing"
+      ]
+    },
+    {
+      "id": "anrok",
+      "name": "Anrok",
+      "website": "https://www.anrok.com",
+      "domain": "anrok.com",
+      "pricing_url": "https://www.anrok.com/pricing",
+      "status": "active",
+      "tagline": "Sales tax and VAT compliance for software companies, filing included",
+      "best_for": "You sell SaaS in many US states and countries and want the filing done for you.",
+      "pricing_model": "per market per month (Starter); custom (Custom)",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "does": {
+          "text": "Monitor, calculate, register, file",
+          "value": null,
+          "source": "https://www.anrok.com"
+        },
+        "pricing": {
+          "text": "$100 per market per month",
+          "value": 100,
+          "source": "https://www.anrok.com/pricing"
+        },
+        "files_returns": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://www.anrok.com/pricing"
+        },
+        "coverage": {
+          "text": "US + 150+ countries",
+          "value": null,
+          "source": "https://www.anrok.com"
+        },
+        "stripe": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://www.anrok.com"
+        }
+      },
+      "features": {
+        "eu_vat": {
+          "has": true,
+          "from": "Starter",
+          "text": "OSS counts as one market",
+          "source": "https://www.anrok.com/pricing"
+        },
+        "uk_vat": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter; one market",
+          "source": "https://www.anrok.com/pricing"
+        },
+        "canada_gst": {
+          "has": true,
+          "from": "Starter",
+          "text": "GST/HST, plus PST provinces as markets",
+          "source": "https://www.anrok.com/pricing"
+        },
+        "nexus_monitoring": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter, $100 per market a month",
+          "source": "https://www.anrok.com/pricing"
+        },
+        "registration": {
+          "has": true,
+          "from": null,
+          "text": "In-app, US and abroad; plan not stated",
+          "source": "https://www.anrok.com"
+        },
+        "filing": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter",
+          "source": "https://www.anrok.com/pricing"
+        },
+        "notice_handling": {
+          "has": true,
+          "from": null,
+          "text": "US sales tax notices you forward",
+          "source": "https://help-center.anrok.com/hc/en-us/articles/34894057334547-Manage-your-tax-notices-with-Anrok"
+        },
+        "exemption_certificates": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter; enhanced on Custom",
+          "source": "https://www.anrok.com/pricing"
+        },
+        "vat_id_validation": {
+          "has": true,
+          "from": null,
+          "text": "Real time, turned on per jurisdiction",
+          "source": "https://help-center.anrok.com/hc/en-us/articles/28346550719507"
+        },
+        "e_invoicing": {
+          "has": true,
+          "from": "Custom",
+          "text": "Custom plan only",
+          "source": "https://www.anrok.com/pricing"
+        },
+        "tax_api": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter; data API on Custom",
+          "source": "https://www.anrok.com/pricing"
+        },
+        "shopify": {
+          "has": true,
+          "from": null,
+          "text": "Needs Shopify Tax; Anrok rechecks it",
+          "source": "https://www.anrok.com/pricing"
+        },
+        "netsuite": {
+          "has": true,
+          "from": null,
+          "text": "Listed integration",
+          "source": "https://www.anrok.com/integrations"
+        },
+        "billing_platforms": {
+          "has": true,
+          "from": null,
+          "text": "Chargebee, Recurly and Zuora",
+          "source": "https://www.anrok.com/integrations"
+        }
+      },
+      "shots": [
+        {
+          "file": "sales-tax/anrok-tax-exposure.webp",
+          "width": 1600,
+          "height": 1407,
+          "alt": "Anrok Tax exposure table with filters for reporting period, jurisdiction and threshold status, listing California, New York, Canada and Texas with sales, threshold, status, remaining amount, tax and invoiced tax.",
+          "caption": "Exposure table comparing your sales in each jurisdiction with its threshold",
+          "feature": "nexus_monitoring",
+          "source": "https://www.anrok.com",
+          "image": "https://cdn.prod.website-files.com/6a21f79213f446e3c87533b9/6b0efe283cea1e1c575bf649_01_Tax_Exposure-Anrok.png",
+          "credit": "Anrok website"
+        },
+        {
+          "file": "sales-tax/anrok-canada-registration.webp",
+          "width": 837,
+          "height": 622,
+          "alt": "Anrok registration record REG-2026-0341 for Canada GST/HST, with steps Registration initiated, Documents submitted and Application under review ticked, and Registration complete pending.",
+          "caption": "A Canadian GST/HST registration tracked step by step",
+          "feature": "registration",
+          "source": "https://www.anrok.com",
+          "image": "https://cdn.prod.website-files.com/6a21f79213f446e3c87533b9/6b0df378cdf1421c58f69223_Frame%202147263328.png",
+          "credit": "Anrok website"
+        },
+        {
+          "file": "sales-tax/anrok-vat-id-validation.webp",
+          "width": 1600,
+          "height": 1316,
+          "alt": "Anrok tax calculation card with a banner reading VAT ID successfully validated, above a subtotal of 1,000, VAT at 20% of 200 and a total of 1,200.",
+          "caption": "A validated VAT ID shown on the tax calculation",
+          "feature": "vat_id_validation",
+          "source": "https://www.anrok.com",
+          "image": "https://cdn.prod.website-files.com/6a21f79213f446e3c87533b9/6b0de82d920b0ce4c0d1fab6_VAT%20Validation.png",
+          "credit": "Anrok website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Notion",
+          "source": "https://www.anrok.com/resources/customer-case-study-notion"
+        },
+        {
+          "name": "Webflow",
+          "source": "https://www.anrok.com/resources/how-webflow-went-from-paying-out-of-pocket-to-proving-pass-through"
+        },
+        {
+          "name": "Vanta",
+          "source": "https://www.anrok.com/resources/vanta-tax-team-of-one"
+        },
+        {
+          "name": "Houzz",
+          "source": "https://www.anrok.com/resources/houzz-halved-time-on-compliance"
+        },
+        {
+          "name": "Jellyfish",
+          "source": "https://www.anrok.com/resources/how-jellyfish-replaced-avalara-and-stayed-audit-ready-with-a-lean-finance-team"
+        }
+      ],
+      "notes": [
+        "A market is a state, a Canadian province or federal GST, or the EU One Stop Shop; each counts once.",
+        "Starter may add fees for high transaction volumes; Custom pricing is not published.",
+        "The $100 figure is per market, so total cost grows with the number of states and countries."
+      ],
+      "sources": [
+        "https://www.anrok.com",
+        "https://www.anrok.com/pricing"
+      ]
+    },
+    {
+      "id": "avalara",
+      "name": "Avalara",
+      "website": "https://www.avalara.com",
+      "domain": "avalara.com",
+      "pricing_url": "https://www.avalara.com/us/en/products/calculations.html",
+      "status": "active",
+      "tagline": "Large tax engine for calculation, returns filing and exemption certificates",
+      "best_for": "You have many jurisdictions or an ERP system, and need an established vendor.",
+      "pricing_model": "by annual transactions; per-state plans for filing",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "does": {
+          "text": "Calculate, file, certificates",
+          "value": null,
+          "source": "https://www.avalara.com/us/en/products/calculations.html"
+        },
+        "pricing": {
+          "text": "$69 per state/mo, billed yearly",
+          "value": 69,
+          "source": "https://www.avalara.com/us/en/products/sales-and-use-tax/pricing.html"
+        },
+        "files_returns": {
+          "text": "Add-on (Avalara Returns)",
+          "value": null,
+          "source": "https://www.avalara.com/us/en/products/calculations.html"
+        },
+        "coverage": {
+          "text": "US + 190+ countries",
+          "value": null,
+          "source": "https://www.avalara.com/us/en/products/calculations.html"
+        },
+        "stripe": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://www.avalara.com/us/en/products/calculations.html"
+        }
+      },
+      "features": {
+        "eu_vat": {
+          "has": true,
+          "from": null,
+          "text": "Separate VAT products, quoted",
+          "source": "https://www.avalara.com/us/en/products/calculations.html"
+        },
+        "uk_vat": {
+          "has": true,
+          "from": null,
+          "text": "Making Tax Digital filing support",
+          "source": "https://www.avalara.com/us/en/vatlive/country-guides/europe/uk/making-tax-digital/vat-reporting-for-making-tax-digital.html"
+        },
+        "canada_gst": {
+          "has": true,
+          "from": "Core Compliance",
+          "text": "GST/HST, PST and QST",
+          "source": "https://www.avalara.com/us/en/products/sales-and-use-tax/pricing.html"
+        },
+        "nexus_monitoring": {
+          "has": true,
+          "from": "Core Compliance",
+          "text": "Core Compliance, $79 per state a month",
+          "source": "https://www.avalara.com/us/en/products/sales-and-use-tax/pricing.html"
+        },
+        "registration": {
+          "has": true,
+          "from": "Add-on",
+          "text": "SST states on Core + SST; others extra",
+          "source": "https://www.avalara.com/us/en/products/sales-and-use-tax/pricing.html"
+        },
+        "filing": {
+          "has": true,
+          "from": "Core Compliance",
+          "text": "Unlimited returns, no per-return fee",
+          "source": "https://www.avalara.com/us/en/products/sales-and-use-tax/pricing.html"
+        },
+        "notice_handling": {
+          "has": true,
+          "from": "Core Compliance",
+          "text": "Core Compliance",
+          "source": "https://www.avalara.com/us/en/products/sales-and-use-tax/pricing.html"
+        },
+        "exemption_certificates": {
+          "has": true,
+          "from": "Core Compliance",
+          "text": "Core Compliance",
+          "source": "https://www.avalara.com/us/en/products/sales-and-use-tax/pricing.html"
+        },
+        "vat_id_validation": {
+          "has": true,
+          "from": null,
+          "text": "EU numbers via VIES since May 2026",
+          "source": "https://knowledge.avalara.com/bundle/gyh1664187015974_gyh1664187015974/page/ebq0246886326932.html"
+        },
+        "e_invoicing": {
+          "has": true,
+          "from": null,
+          "text": "International e-invoicing, quoted",
+          "source": "https://www.avalara.com/us/en/products/calculations.html"
+        },
+        "tax_api": {
+          "has": true,
+          "from": null,
+          "text": "AvaTax REST API",
+          "source": "https://www.avalara.com/us/en/products/calculations.html"
+        },
+        "shopify": {
+          "has": true,
+          "from": null,
+          "text": "Listed integration",
+          "source": "https://www.avalara.com/us/en/products/calculations.html"
+        },
+        "netsuite": {
+          "has": true,
+          "from": null,
+          "text": "Listed integration",
+          "source": "https://www.avalara.com/us/en/products/calculations.html"
+        },
+        "billing_platforms": {
+          "has": true,
+          "from": null,
+          "text": "Chargebee, Recurly and Zuora",
+          "source": "https://www.avalara.com/us/en/products/integrations/chargebee.html"
+        }
+      },
+      "shots": [],
+      "used_by": [
+        {
+          "name": "Netflix",
+          "source": "https://www.avalara.com/us/en/products/calculations.html"
+        },
+        {
+          "name": "Pinterest",
+          "source": "https://www.avalara.com/us/en/products/calculations.html"
+        },
+        {
+          "name": "Snowflake",
+          "source": "https://www.avalara.com/us/en/about/customer-stories/snowflake.html"
+        },
+        {
+          "name": "Zillow",
+          "source": "https://www.avalara.com/us/en/about/customer-stories/zillow.html"
+        }
+      ],
+      "notes": [
+        "AvaTax pricing depends on annual transaction volume and is not published in full.",
+        "Core Compliance + SST Services is $69 per state a month ($699 a year) with no state minimum and $0 in participating Streamlined Sales Tax states; Core Compliance is $79 per state a month with a 3-state minimum.",
+        "Avalara bought the integration platform Versori in March 2026. It lists a Stripe integration without giving details."
+      ],
+      "sources": [
+        "https://www.avalara.com/us/en/products/calculations.html",
+        "https://tools.prnewswire.com/en-us/live/20813/release/20260302EN98795",
+        "https://www.avalara.com/us/en/products/sales-and-use-tax/pricing.html"
+      ]
+    },
+    {
+      "id": "taxjar",
+      "name": "TaxJar",
+      "website": "https://www.taxjar.com",
+      "domain": "taxjar.com",
+      "pricing_url": "https://www.taxjar.com/pricing",
+      "status": "acquired: Stripe, 2021",
+      "tagline": "US sales tax reporting and filing, owned by Stripe",
+      "best_for": "You sell only in the US and want reports and automatic state filing.",
+      "pricing_model": "monthly plan by order volume; filing credits",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "does": {
+          "text": "Calculate, report, file",
+          "value": null,
+          "source": "https://www.taxjar.com/pricing"
+        },
+        "pricing": {
+          "text": "From $39/mo (200 orders)",
+          "value": 39,
+          "source": "https://www.taxjar.com/pricing"
+        },
+        "files_returns": {
+          "text": "Yes (AutoFile credits)",
+          "value": null,
+          "source": "https://www.taxjar.com/pricing"
+        },
+        "coverage": {
+          "text": "US only",
+          "value": null,
+          "source": "https://support.taxjar.com/article/157-what-countries-does-api-support"
+        },
+        "stripe": {
+          "text": "Yes, via Stripe Tax",
+          "value": null,
+          "source": "https://www.taxjar.com/taxjar-and-stripe-tax"
+        }
+      },
+      "features": {
+        "eu_vat": {
+          "has": false,
+          "from": null,
+          "text": "US sales tax only",
+          "source": "https://www.taxjar.com/pricing"
+        },
+        "uk_vat": {
+          "has": false,
+          "from": null,
+          "text": "US sales tax only",
+          "source": "https://www.taxjar.com/pricing"
+        },
+        "canada_gst": {
+          "has": false,
+          "from": null,
+          "text": "US sales tax only",
+          "source": "https://www.taxjar.com/pricing"
+        },
+        "nexus_monitoring": {
+          "has": true,
+          "from": "Starter",
+          "text": "Checker on Starter; alerts on Professional",
+          "source": "https://www.taxjar.com/pricing"
+        },
+        "registration": {
+          "has": true,
+          "from": "Add-on",
+          "text": "$299 per state",
+          "source": "https://www.taxjar.com/product/registrations"
+        },
+        "filing": {
+          "has": true,
+          "from": "Starter",
+          "text": "AutoFile; 2 credits a year on Starter",
+          "source": "https://www.taxjar.com/pricing"
+        },
+        "notice_handling": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $99 a month",
+          "source": "https://www.taxjar.com/pricing"
+        },
+        "exemption_certificates": {
+          "has": true,
+          "from": "Professional",
+          "text": "Certificate storage on Professional",
+          "source": "https://www.taxjar.com/pricing"
+        },
+        "vat_id_validation": {
+          "has": false,
+          "from": null,
+          "text": "US sales tax only",
+          "source": "https://www.taxjar.com/pricing"
+        },
+        "e_invoicing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.taxjar.com/pricing"
+        },
+        "tax_api": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional; none on Starter",
+          "source": "https://www.taxjar.com/pricing"
+        },
+        "shopify": {
+          "has": true,
+          "from": "Starter",
+          "text": "Built by TaxJar",
+          "source": "https://www.taxjar.com/product/integration"
+        },
+        "netsuite": {
+          "has": true,
+          "from": null,
+          "text": "Built by TaxJar",
+          "source": "https://www.taxjar.com/product/integration"
+        },
+        "billing_platforms": {
+          "has": true,
+          "from": null,
+          "text": "Chargebee, built by a partner",
+          "source": "https://www.taxjar.com/product/integration"
+        }
+      },
+      "shots": [
+        {
+          "file": "sales-tax/taxjar-nexus-and-filing.webp",
+          "width": 1392,
+          "height": 1218,
+          "alt": "TaxJar screens side by side: economic nexus insights for Alabama and North Carolina with sales and transaction bars, a filing history table by state with tax paid and filed dates, and linked accounts for Shopify, Walmart, WooCommerce, Square and eBay.",
+          "caption": "Nexus progress by state beside filing history and linked sales channels",
+          "feature": "filing",
+          "source": "https://www.taxjar.com",
+          "image": "https://www.taxjar.com/wp-content/uploads/Hero-Image_final_final.png",
+          "credit": "TaxJar website"
+        },
+        {
+          "file": "sales-tax/taxjar-nexus-insights.webp",
+          "width": 671,
+          "height": 526,
+          "alt": "TaxJar Economic Nexus Insights tab with cards for Illinois and Massachusetts, each saying 75% of the economic nexus requirements for transactions have been met, with sales and transaction progress bars.",
+          "caption": "Economic nexus insights warning as two states near their transaction thresholds",
+          "feature": "nexus_monitoring",
+          "source": "https://www.taxjar.com/product/nexus-insights",
+          "image": "https://www.taxjar.com/wp-content/uploads/approaching_nexus.svg",
+          "credit": "TaxJar website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Uncommon Goods",
+          "source": "https://www.taxjar.com/customers/uncommon-goods"
+        }
+      ],
+      "notes": [
+        "Starter is $39 a month and Professional $99 a month at the 200 orders tier, with 2 or 4 free AutoFile credits a year; extra credits cost $50 or $55.",
+        "Stripe announced the acquisition in 2021; the site still sells its own plans with no shutdown notice.",
+        "TaxJar's developer guide says its direct Stripe integrations are for existing users and points new Stripe users to Stripe Tax, which uses TaxJar for US filing.",
+        "TaxJar covers US sales tax only."
+      ],
+      "sources": [
+        "https://www.taxjar.com/pricing",
+        "https://www.taxjar.com/taxjar-and-stripe-tax",
+        "https://developers.taxjar.com/integrations/guides/stripe/",
+        "https://stripe.com/newsroom/news/taxjar"
+      ]
+    },
+    {
+      "id": "quaderno",
+      "name": "Quaderno",
+      "website": "https://www.quaderno.io",
+      "domain": "quaderno.io",
+      "pricing_url": "https://www.quaderno.io/pricing",
+      "status": "active",
+      "tagline": "Tax-compliant invoicing and tax calculation for digital sellers worldwide",
+      "best_for": "You sell digital products and want invoices and EU, UK and US tax in one tool.",
+      "pricing_model": "monthly plan by transaction count",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "does": {
+          "text": "Calculate, invoice, register, file",
+          "value": null,
+          "source": "https://www.quaderno.io/pricing"
+        },
+        "pricing": {
+          "text": "From $29/mo (25 txns)",
+          "value": 29,
+          "source": "https://support.quaderno.io/article/492-plans-pricing"
+        },
+        "files_returns": {
+          "text": "Add-on (price on request)",
+          "value": null,
+          "source": "https://www.quaderno.io/pricing"
+        },
+        "coverage": {
+          "text": "Global tax rules",
+          "value": null,
+          "source": "https://www.quaderno.io/pricing"
+        },
+        "stripe": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://www.quaderno.io/pricing"
+        }
+      },
+      "features": {
+        "eu_vat": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan",
+          "source": "https://www.quaderno.io"
+        },
+        "uk_vat": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan",
+          "source": "https://www.quaderno.io"
+        },
+        "canada_gst": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan",
+          "source": "https://www.quaderno.io"
+        },
+        "nexus_monitoring": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan",
+          "source": "https://www.quaderno.io/pricing"
+        },
+        "registration": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Service; price on request",
+          "source": "https://www.quaderno.io/pricing"
+        },
+        "filing": {
+          "has": true,
+          "from": "Add-on",
+          "text": "40+ jurisdictions; price on request",
+          "source": "https://www.quaderno.io"
+        },
+        "notice_handling": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.quaderno.io/pricing"
+        },
+        "exemption_certificates": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.quaderno.io/pricing"
+        },
+        "vat_id_validation": {
+          "has": true,
+          "from": null,
+          "text": "Checks against VIES",
+          "source": "https://www.quaderno.io"
+        },
+        "e_invoicing": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan; Spain, France, Belgium",
+          "source": "https://www.quaderno.io"
+        },
+        "tax_api": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Every plan; 10 calls per transaction",
+          "source": "https://www.quaderno.io/pricing"
+        },
+        "shopify": {
+          "has": true,
+          "from": "Hobby",
+          "text": "Native integration",
+          "source": "https://www.quaderno.io/integrations"
+        },
+        "netsuite": {
+          "has": false,
+          "from": null,
+          "text": "Not in the integrations list",
+          "source": "https://www.quaderno.io/integrations"
+        },
+        "billing_platforms": {
+          "has": false,
+          "from": null,
+          "text": "Not in the integrations list",
+          "source": "https://www.quaderno.io/integrations"
+        }
+      },
+      "shots": [
+        {
+          "file": "sales-tax/quaderno-tax-monitoring.webp",
+          "width": 1000,
+          "height": 1000,
+          "alt": "Quaderno home dashboard with a Tax monitoring table for Canada, the United States and the United Kingdom showing transactions and amounts, above outstanding sales and last-30-days sales, with PayPal and Stripe shown as connected.",
+          "caption": "Home dashboard tracking sales against tax thresholds in Canada, the US and the UK",
+          "feature": "nexus_monitoring",
+          "source": "https://www.quaderno.io",
+          "image": "https://www.quaderno.io/_astro/quaderno-home-dashboard-featuring-real-time-tax-monitoring-for-canada-us-and-uk.DVdWnKeR_Z1zMvV5.webp",
+          "credit": "Quaderno website"
+        },
+        {
+          "file": "sales-tax/quaderno-tax-reports.webp",
+          "width": 1000,
+          "height": 1000,
+          "alt": "Quaderno Sales tax report listing the rate applied in each jurisdiction: Argentina 21% VAT, Canada 5% GST, EU VAT OSS/IOSS, Germany 19%, Ireland 23%, Spain 21% and New York 4% sales tax.",
+          "caption": "Sales report with the VAT, GST and sales tax rate applied in each country",
+          "feature": "eu_vat",
+          "source": "https://www.quaderno.io",
+          "image": "https://www.quaderno.io/_astro/quaderno-tax-reports-interface-displaying-sales-tax-rates-for-multiple-countries.C-knryW4_ZRwVm1.webp",
+          "credit": "Quaderno website"
+        },
+        {
+          "file": "sales-tax/quaderno-invoices.webp",
+          "width": 1000,
+          "height": 1000,
+          "alt": "Quaderno Invoices list with invoice numbers, dates and customers, and a preview of a branded invoice carrying a QR code.",
+          "caption": "Invoice list with a preview of a tax-compliant invoice",
+          "feature": "e_invoicing",
+          "source": "https://www.quaderno.io",
+          "image": "https://www.quaderno.io/_astro/quaderno-invoice-interface.CU2rbwmu_1CKnDK.webp",
+          "credit": "Quaderno website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Marvel",
+          "source": "https://www.quaderno.io/pricing"
+        }
+      ],
+      "notes": [
+        "Support article lists $29, $49, $99 and $149 a month for 25, 250, 1,000 and 2,500 transactions, with the same numbers in euros.",
+        "The pricing page also shows lower figures (24, 41, 83 and 124) without a currency or billing period.",
+        "Filing and registration are offered but the price is not published; book a call."
+      ],
+      "sources": [
+        "https://www.quaderno.io/pricing",
+        "https://support.quaderno.io/article/492-plans-pricing"
+      ]
+    },
+    {
+      "id": "fonoa",
+      "name": "Fonoa",
+      "website": "https://www.fonoa.com",
+      "domain": "fonoa.com",
+      "pricing_url": null,
+      "status": "active",
+      "tagline": "Indirect tax platform for tax engine, e-invoicing and returns",
+      "best_for": "You run a larger company selling across many countries.",
+      "pricing_model": "custom by volume and geography",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "does": {
+          "text": "Calculate, validate, e-invoice, file",
+          "value": null,
+          "source": "https://www.fonoa.com"
+        },
+        "pricing": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "files_returns": {
+          "text": "Yes (Returns)",
+          "value": null,
+          "source": "https://www.fonoa.com"
+        },
+        "coverage": {
+          "text": "Global, 200 countries claimed",
+          "value": null,
+          "source": "https://www.fonoa.com"
+        },
+        "stripe": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "eu_vat": {
+          "has": true,
+          "from": null,
+          "text": "VAT in 190+ jurisdictions; quote-based",
+          "source": "https://www.fonoa.com/solutions/tax-engine"
+        },
+        "uk_vat": {
+          "has": true,
+          "from": null,
+          "text": "Quote-based",
+          "source": "https://www.fonoa.com/resources/customer-stories/how-remote-automated-their-tax-processes"
+        },
+        "canada_gst": {
+          "has": null,
+          "from": null,
+          "text": "Not stated for calculation",
+          "source": "https://www.fonoa.com"
+        },
+        "nexus_monitoring": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.fonoa.com"
+        },
+        "registration": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.fonoa.com"
+        },
+        "filing": {
+          "has": true,
+          "from": null,
+          "text": "Returns product; quote-based",
+          "source": "https://www.fonoa.com/products/returns"
+        },
+        "notice_handling": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.fonoa.com"
+        },
+        "exemption_certificates": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.fonoa.com"
+        },
+        "vat_id_validation": {
+          "has": true,
+          "from": null,
+          "text": "120+ countries, live registries",
+          "source": "https://www.fonoa.com/products/validate"
+        },
+        "e_invoicing": {
+          "has": true,
+          "from": null,
+          "text": "Quote-based",
+          "source": "https://www.fonoa.com"
+        },
+        "tax_api": {
+          "has": true,
+          "from": null,
+          "text": "One API across markets",
+          "source": "https://www.fonoa.com/products/tax"
+        },
+        "shopify": {
+          "has": null,
+          "from": null,
+          "text": "Not listed",
+          "source": "https://www.fonoa.com"
+        },
+        "netsuite": {
+          "has": null,
+          "from": null,
+          "text": "ERP connectors, none named",
+          "source": "https://www.fonoa.com"
+        },
+        "billing_platforms": {
+          "has": null,
+          "from": null,
+          "text": "Not listed",
+          "source": "https://www.fonoa.com"
+        }
+      },
+      "shots": [
+        {
+          "file": "sales-tax/fonoa-validate.webp",
+          "width": 1600,
+          "height": 1064,
+          "alt": "Fonoa Validate list of company tax IDs with customer name, customer country (United Kingdom, Germany, France, Australia, Canada) and a Valid status for each.",
+          "caption": "Tax ID checks with each customer's country and validation status",
+          "feature": "vat_id_validation",
+          "source": "https://www.fonoa.com",
+          "image": "https://cdn.prod.website-files.com/6acfa07a3e5a585df171fe94/6b0576ff694e49f2d5c7a377_fonoa-core-validate-20261124-2x.avif",
+          "credit": "Fonoa website"
+        },
+        {
+          "file": "sales-tax/fonoa-tax-engine.webp",
+          "width": 1600,
+          "height": 1064,
+          "alt": "Fonoa Tax logic screen for Italy's VAT/GST logic, showing a flow with an If/Else step that checks whether the ship-to country and supplier are both Italy.",
+          "caption": "Tax engine rules built as a flow, here for Italian VAT",
+          "feature": "tax_api",
+          "source": "https://www.fonoa.com",
+          "image": "https://cdn.prod.website-files.com/6acfa07a3e5a585df171fe94/6b05770d10b2e0da997b32b4_fonoa-core-tax-engine-20261124-2x.avif",
+          "credit": "Fonoa website"
+        },
+        {
+          "file": "sales-tax/fonoa-e-invoicing.webp",
+          "width": 1600,
+          "height": 1064,
+          "alt": "Fonoa E-invoicing list of invoice documents with customer, customer country and supplier, covering Germany, the United Kingdom, France, Sweden, the Netherlands and Poland.",
+          "caption": "E-invoices listed with each customer's country and the supplier",
+          "feature": "e_invoicing",
+          "source": "https://www.fonoa.com",
+          "image": "https://cdn.prod.website-files.com/6acfa07a3e5a585df171fe94/6b0576fc7418455864a4c702_fonoa-core-e-invoicing-20261124-2x.avif",
+          "credit": "Fonoa website"
+        },
+        {
+          "file": "sales-tax/fonoa-returns.webp",
+          "width": 1600,
+          "height": 1064,
+          "alt": "Fonoa Returns screen on Active filings, listing returns for the United Kingdom, Germany, France, Australia and Canada with entity and tax type.",
+          "caption": "Active returns by jurisdiction, entity and tax type",
+          "feature": "filing",
+          "source": "https://www.fonoa.com",
+          "image": "https://cdn.prod.website-files.com/6acfa07a3e5a585df171fe94/6b0577015d65347ab6e332cb_fonoa-core-returns-20261124-2x.avif",
+          "credit": "Fonoa website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Canva",
+          "source": "https://www.fonoa.com/customers"
+        },
+        {
+          "name": "Netflix",
+          "source": "https://www.fonoa.com/customers"
+        },
+        {
+          "name": "Spotify",
+          "source": "https://www.fonoa.com/customers"
+        },
+        {
+          "name": "Uber",
+          "source": "https://www.fonoa.com/customers"
+        },
+        {
+          "name": "Zoom",
+          "source": "https://www.fonoa.com/customers"
+        },
+        {
+          "name": "Booking.com",
+          "source": "https://www.fonoa.com/customers"
+        }
+      ],
+      "notes": [
+        "No pricing is published; the site says to contact the team.",
+        "Fonoa's homepage doesn't mention Stripe.",
+        "Aimed at large companies more than small ones."
+      ],
+      "sources": [
+        "https://www.fonoa.com"
+      ]
+    },
+    {
+      "id": "numeral",
+      "name": "Numeral",
+      "website": "https://www.numeral.com",
+      "domain": "numeral.com",
+      "pricing_url": "https://www.numeral.com/pricing",
+      "status": "active",
+      "tagline": "Sales tax registration and filing done for you, priced per filing",
+      "best_for": "You sell in the US and want filing done, with penalties covered by the vendor.",
+      "pricing_model": "per filing and per registration",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "does": {
+          "text": "Monitor, register, file",
+          "value": null,
+          "source": "https://www.numeral.com/pricing"
+        },
+        "pricing": {
+          "text": "$75 per filing, $150 per registration",
+          "value": null,
+          "source": "https://www.numeral.com/pricing"
+        },
+        "files_returns": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://www.numeral.com/pricing"
+        },
+        "coverage": {
+          "text": "US; 90+ countries on Enterprise",
+          "value": null,
+          "source": "https://www.numeral.com/pricing"
+        },
+        "stripe": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://www.numeral.com/pricing"
+        }
+      },
+      "features": {
+        "eu_vat": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise; 90+ countries",
+          "source": "https://www.numeral.com/pricing"
+        },
+        "uk_vat": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise",
+          "source": "https://www.numeral.com/pricing"
+        },
+        "canada_gst": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise",
+          "source": "https://www.numeral.com/pricing"
+        },
+        "nexus_monitoring": {
+          "has": true,
+          "from": "Free",
+          "text": "Free Monitoring plan",
+          "source": "https://www.numeral.com/pricing"
+        },
+        "registration": {
+          "has": true,
+          "from": "Professional",
+          "text": "$150 per state, one time",
+          "source": "https://www.numeral.com/pricing"
+        },
+        "filing": {
+          "has": true,
+          "from": "Professional",
+          "text": "$75 a return; penalties paid if late",
+          "source": "https://www.numeral.com/pricing"
+        },
+        "notice_handling": {
+          "has": true,
+          "from": "Professional",
+          "text": "Tax mail read and answered",
+          "source": "https://www.numeral.com"
+        },
+        "exemption_certificates": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional; first 50 free",
+          "source": "https://www.numeral.com/pricing"
+        },
+        "vat_id_validation": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise; live checks",
+          "source": "https://www.numeral.com/pricing"
+        },
+        "e_invoicing": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.numeral.com/pricing"
+        },
+        "tax_api": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise",
+          "source": "https://www.numeral.com/pricing"
+        },
+        "shopify": {
+          "has": true,
+          "from": "Professional",
+          "text": "Native integration",
+          "source": "https://www.numeral.com/pricing"
+        },
+        "netsuite": {
+          "has": true,
+          "from": null,
+          "text": "Listed integration",
+          "source": "https://www.numeral.com/pricing"
+        },
+        "billing_platforms": {
+          "has": true,
+          "from": null,
+          "text": "Chargebee",
+          "source": "https://www.numeral.com"
+        }
+      },
+      "shots": [
+        {
+          "file": "sales-tax/numeral-exposure.webp",
+          "width": 1136,
+          "height": 1090,
+          "alt": "Numeral panel saying your business has exposure in 12 jurisdictions, 12 exposed and 4 approaching, with Texas expanded to show sales at 50% of the $100,000 economic threshold and transactions at 110%.",
+          "caption": "Exposure by jurisdiction, with sales and transactions against each threshold",
+          "feature": "nexus_monitoring",
+          "source": "https://www.numeral.com/product/nexus-tracking",
+          "image": "https://cdn.prod.website-files.com/6a2a87373ba1b34afc4c6423/6a723a58f7ccfb233de9d8b6_6a626a2e852a78fee5474d2a_jurisdictions.avif",
+          "credit": "Numeral website"
+        },
+        {
+          "file": "sales-tax/numeral-filings.webp",
+          "width": 1136,
+          "height": 1090,
+          "alt": "Numeral Filing list on the All tab with jurisdictions California, Belgium, Finland, Georgia, Mexico and France, each with a status from Open to Filed and the tax due.",
+          "caption": "Returns across countries and states, from open to filed",
+          "feature": "filing",
+          "source": "https://www.numeral.com/product/filing-and-remittance",
+          "image": "https://cdn.prod.website-files.com/6a2a87373ba1b34afc4c6423/6ace6983f3457e28407b0fb7_6a6268779cef5cee32d3ebff_filing-global.avif",
+          "credit": "Numeral website"
+        },
+        {
+          "file": "sales-tax/numeral-exemption-certificates.webp",
+          "width": 1136,
+          "height": 1090,
+          "alt": "Numeral Exemptions screen on the Certificates tab showing 441 certificates, 4 expired, with Texas, Florida, Montana and Illinois certificates marked Active, Expiring soon or Expired.",
+          "caption": "Exemption certificates by state, with expiring ones flagged",
+          "feature": "exemption_certificates",
+          "source": "https://www.numeral.com/product/exemption-certificate-management",
+          "image": "https://cdn.prod.website-files.com/6a2a87373ba1b34afc4c6423/6a626be5d0e0d94066852541_examptions-list.avif",
+          "credit": "Numeral website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Brex",
+          "source": "https://www.numeral.com/pricing"
+        },
+        {
+          "name": "Supabase",
+          "source": "https://www.numeral.com/pricing"
+        },
+        {
+          "name": "Whatnot",
+          "source": "https://www.numeral.com/pricing"
+        },
+        {
+          "name": "Eight Sleep",
+          "source": "https://www.numeral.com/pricing"
+        },
+        {
+          "name": "RevenueCat",
+          "source": "https://www.numeral.com/pricing"
+        },
+        {
+          "name": "Fireflies.ai",
+          "source": "https://www.numeral.com/pricing"
+        }
+      ],
+      "notes": [
+        "Professional is $75 per return filed plus a one-time $150 registration per state, month to month.",
+        "Free Monitoring plan covers nexus study only.",
+        "numeralhq.com now redirects to numeral.com.",
+        "Enterprise pricing is custom."
+      ],
+      "sources": [
+        "https://www.numeral.com/pricing"
+      ]
+    },
+    {
+      "id": "kintsugi",
+      "name": "Kintsugi",
+      "website": "https://www.trykintsugi.com",
+      "domain": "trykintsugi.com",
+      "pricing_url": "https://www.trykintsugi.com/pricing",
+      "status": "active",
+      "tagline": "AI sales tax monitoring, registration and filing for US and Canada",
+      "best_for": "You want to see where you owe tax first, then pay for filing as you grow.",
+      "pricing_model": "per action (Starter); flat monthly (Scale, Premium)",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "does": {
+          "text": "Monitor, register, file",
+          "value": null,
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "pricing": {
+          "text": "$75 per action; free monitoring",
+          "value": null,
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "files_returns": {
+          "text": "Yes (paid plans)",
+          "value": null,
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "coverage": {
+          "text": "US + Canada; VAT on Scale+",
+          "value": null,
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "stripe": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://www.trykintsugi.com/pricing"
+        }
+      },
+      "features": {
+        "eu_vat": {
+          "has": true,
+          "from": "Scale",
+          "text": "Scale; price on request",
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "uk_vat": {
+          "has": true,
+          "from": "Scale",
+          "text": "Scale; price on request",
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "canada_gst": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter, $75 per action",
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "nexus_monitoring": {
+          "has": true,
+          "from": "Free",
+          "text": "Free; US and 100+ countries",
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "registration": {
+          "has": true,
+          "from": "Starter",
+          "text": "$75 per registration",
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "filing": {
+          "has": true,
+          "from": "Starter",
+          "text": "$75 per filing",
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "notice_handling": {
+          "has": true,
+          "from": "Scale",
+          "text": "Scale; Starter gets a mailbox only",
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "exemption_certificates": {
+          "has": true,
+          "from": "Starter",
+          "text": "Import on Starter; full tools on Premium",
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "vat_id_validation": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "e_invoicing": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "tax_api": {
+          "has": true,
+          "from": "Premium",
+          "text": "API and SDK on Premium",
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "shopify": {
+          "has": true,
+          "from": "Free",
+          "text": "No-code, every plan",
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "netsuite": {
+          "has": true,
+          "from": "Scale",
+          "text": "Real-time tax on invoices, Scale",
+          "source": "https://www.trykintsugi.com/pricing"
+        },
+        "billing_platforms": {
+          "has": true,
+          "from": "Free",
+          "text": "Chargebee on Free; Recurly, Zuora too",
+          "source": "https://www.trykintsugi.com/integrations"
+        }
+      },
+      "shots": [
+        {
+          "file": "sales-tax/kintsugi-exemption-certificates.webp",
+          "width": 856,
+          "height": 652,
+          "alt": "Kintsugi Exemption certificates panel with Upload, Request and Close the gap options, and a coverage gap row showing customer Meridian Robotics in US - Texas marked Needs certificate.",
+          "caption": "Certificate panel flagging a customer who still needs a certificate",
+          "feature": "exemption_certificates",
+          "source": "https://www.trykintsugi.com/product/exemptions",
+          "image": "https://www.trykintsugi.com/images/product-exemptions/collect.webp",
+          "credit": "Kintsugi website"
+        },
+        {
+          "file": "sales-tax/kintsugi-certificate-validation.webp",
+          "width": 856,
+          "height": 652,
+          "alt": "Kintsugi resale certificate ST-EX-0417 for Meridian Robotics in Texas marked Validated, with checks on seller name, signature, tax ID and effective dates, a high-confidence customer match, and Not Expired.",
+          "caption": "A resale certificate checked field by field",
+          "feature": "exemption_certificates",
+          "source": "https://www.trykintsugi.com/product/exemptions",
+          "image": "https://www.trykintsugi.com/images/product-exemptions/validate.webp",
+          "credit": "Kintsugi website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Chargebee",
+          "source": "https://www.trykintsugi.com/pricing"
+        }
+      ],
+      "notes": [
+        "An action is a registration, filing, amended return or similar; no transaction or onboarding fees.",
+        "Free plan monitors exposure in the US and 100+ countries but does not register or file.",
+        "Scale and Premium add EU, UK and 100+ country VAT and GST filing at custom monthly prices."
+      ],
+      "sources": [
+        "https://www.trykintsugi.com/pricing"
+      ]
+    },
+    {
+      "id": "sphere",
+      "name": "Sphere",
+      "website": "https://www.getsphere.com",
+      "domain": "getsphere.com",
+      "pricing_url": "https://www.getsphere.com/pricing",
+      "status": "active",
+      "tagline": "AI-assisted VAT, GST and sales tax compliance across 130+ jurisdictions",
+      "best_for": "You sell software across borders and want VAT, GST and US sales tax from one vendor.",
+      "pricing_model": "per region per month",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "does": {
+          "text": "Monitor, register, calculate, file",
+          "value": null,
+          "source": "https://www.getsphere.com/pricing"
+        },
+        "pricing": {
+          "text": "$100 per region per month",
+          "value": 100,
+          "source": "https://www.getsphere.com/pricing"
+        },
+        "files_returns": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://www.getsphere.com/pricing"
+        },
+        "coverage": {
+          "text": "Global, 130+ jurisdictions",
+          "value": null,
+          "source": "https://www.getsphere.com"
+        },
+        "stripe": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://www.getsphere.com"
+        }
+      },
+      "features": {
+        "eu_vat": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter, $100 per region a month",
+          "source": "https://www.getsphere.com"
+        },
+        "uk_vat": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter",
+          "source": "https://www.getsphere.com"
+        },
+        "canada_gst": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter",
+          "source": "https://www.getsphere.com"
+        },
+        "nexus_monitoring": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter",
+          "source": "https://www.getsphere.com/pricing"
+        },
+        "registration": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter",
+          "source": "https://www.getsphere.com/pricing"
+        },
+        "filing": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter, with remittance",
+          "source": "https://www.getsphere.com/pricing"
+        },
+        "notice_handling": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.getsphere.com/pricing"
+        },
+        "exemption_certificates": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.getsphere.com/pricing"
+        },
+        "vat_id_validation": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.getsphere.com/pricing"
+        },
+        "e_invoicing": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on; price on request",
+          "source": "https://www.getsphere.com/pricing"
+        },
+        "tax_api": {
+          "has": true,
+          "from": null,
+          "text": "REST API",
+          "source": "https://www.getsphere.com/integrations"
+        },
+        "shopify": {
+          "has": false,
+          "from": null,
+          "text": "Not in the integrations list",
+          "source": "https://www.getsphere.com/integrations"
+        },
+        "netsuite": {
+          "has": true,
+          "from": null,
+          "text": "Listed integration",
+          "source": "https://www.getsphere.com/integrations"
+        },
+        "billing_platforms": {
+          "has": true,
+          "from": null,
+          "text": "Chargebee and Zuora",
+          "source": "https://www.getsphere.com/integrations"
+        }
+      },
+      "shots": [],
+      "used_by": [
+        {
+          "name": "Lovable",
+          "source": "https://www.getsphere.com"
+        },
+        {
+          "name": "Replit",
+          "source": "https://www.getsphere.com"
+        },
+        {
+          "name": "Linear",
+          "source": "https://www.getsphere.com"
+        },
+        {
+          "name": "ElevenLabs",
+          "source": "https://www.getsphere.com"
+        },
+        {
+          "name": "Ramp",
+          "source": "https://www.getsphere.com"
+        },
+        {
+          "name": "Deel",
+          "source": "https://www.getsphere.com"
+        }
+      ],
+      "notes": [
+        "Starter applies to fewer than 10 regions; Growth for 10+ is custom.",
+        "Input tax and e-invoicing add-ons are quoted on request.",
+        "Its site gives two coverage figures: 130+ jurisdictions and 190 tax systems."
+      ],
+      "sources": [
+        "https://www.getsphere.com",
+        "https://www.getsphere.com/pricing"
+      ]
+    },
+    {
+      "id": "commenda",
+      "name": "Commenda",
+      "website": "https://www.commenda.io",
+      "domain": "commenda.io",
+      "pricing_url": null,
+      "status": "active",
+      "tagline": "Company compliance platform with indirect tax registration and filing",
+      "best_for": "You also need company setup, transfer pricing and tax work from the same vendor.",
+      "pricing_model": "not published",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "does": {
+          "text": "Register, file, track exposure",
+          "value": null,
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "pricing": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "files_returns": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "coverage": {
+          "text": "80+ countries, all US states",
+          "value": null,
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "stripe": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://www.commenda.io/indirect-tax"
+        }
+      },
+      "features": {
+        "eu_vat": {
+          "has": true,
+          "from": null,
+          "text": "Including OSS; price not published",
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "uk_vat": {
+          "has": true,
+          "from": null,
+          "text": "Price not published",
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "canada_gst": {
+          "has": true,
+          "from": null,
+          "text": "Price not published",
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "nexus_monitoring": {
+          "has": true,
+          "from": null,
+          "text": "Price not published",
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "registration": {
+          "has": true,
+          "from": null,
+          "text": "Price not published",
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "filing": {
+          "has": true,
+          "from": null,
+          "text": "Filed once you approve",
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "notice_handling": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "exemption_certificates": {
+          "has": true,
+          "from": null,
+          "text": "Collected from each exempt customer",
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "vat_id_validation": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "e_invoicing": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "tax_api": {
+          "has": true,
+          "from": null,
+          "text": "Commenda API",
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "shopify": {
+          "has": true,
+          "from": null,
+          "text": "Listed integration",
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "netsuite": {
+          "has": true,
+          "from": null,
+          "text": "Listed integration",
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        "billing_platforms": {
+          "has": null,
+          "from": null,
+          "text": "Not named",
+          "source": "https://www.commenda.io/indirect-tax"
+        }
+      },
+      "shots": [
+        {
+          "file": "sales-tax/commenda-exposure.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "Commenda Exposure overview with tabs for all regions, the United States, the European Union and the United Kingdom, listing jurisdictions such as Texas, Germany and the United Kingdom with status (Exposed, Approaching, Registration started, Remitting), sales after exposure and registration dates.",
+          "caption": "Exposure across US states, EU countries and the UK, with registration progress",
+          "feature": "nexus_monitoring",
+          "source": "https://www.commenda.io/indirect-tax",
+          "image": "https://www.commenda.io/assets/indirect-tax/hero-dashboard-exposure-tracking-v11.webp",
+          "credit": "Commenda website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Remote",
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        {
+          "name": "Razorpay",
+          "source": "https://www.commenda.io/indirect-tax"
+        },
+        {
+          "name": "Exa",
+          "source": "https://www.commenda.io/indirect-tax"
+        }
+      ],
+      "notes": [
+        "No pricing is published; /pricing did not give figures and the indirect tax page points to sales.",
+        "Broader than sales tax: incorporation, entity management, transfer pricing and accounting.",
+        "The indirect tax page lists Stripe among 100+ integrations."
+      ],
+      "sources": [
+        "https://www.commenda.io/pricing",
+        "https://www.commenda.io/indirect-tax"
+      ]
+    },
+    {
+      "id": "taxcloud",
+      "name": "TaxCloud",
+      "website": "https://taxcloud.com",
+      "domain": "taxcloud.com",
+      "pricing_url": "https://taxcloud.com/pricing/",
+      "status": "active",
+      "tagline": "US sales tax reports, filing and calculation, free in Streamlined states",
+      "best_for": "You sell in the US through Shopify or Stripe.",
+      "pricing_model": "monthly plan or pay per filing",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "does": {
+          "text": "Report, calculate, file",
+          "value": null,
+          "source": "https://taxcloud.com/pricing/"
+        },
+        "pricing": {
+          "text": "Filing from $39/mo",
+          "value": 39,
+          "source": "https://taxcloud.com/pricing/"
+        },
+        "files_returns": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://taxcloud.com/pricing/"
+        },
+        "coverage": {
+          "text": "US and Canada",
+          "value": null,
+          "source": "https://taxcloud.com/sales-tax-software-for-canada/"
+        },
+        "stripe": {
+          "text": "Yes (data import)",
+          "value": null,
+          "source": "https://taxcloud.com/pricing/"
+        }
+      },
+      "features": {
+        "eu_vat": {
+          "has": false,
+          "from": null,
+          "text": "US and Canada only",
+          "source": "https://taxcloud.com/sales-tax-software-for-canada/"
+        },
+        "uk_vat": {
+          "has": false,
+          "from": null,
+          "text": "US and Canada only",
+          "source": "https://taxcloud.com/sales-tax-software-for-canada/"
+        },
+        "canada_gst": {
+          "has": true,
+          "from": null,
+          "text": "Calculation via Shopify or the API",
+          "source": "https://taxcloud.com/sales-tax-software-for-canada/"
+        },
+        "nexus_monitoring": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter; all 50 states",
+          "source": "https://taxcloud.com/pricing/"
+        },
+        "registration": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Extra service; free in 24 SST states",
+          "source": "https://taxcloud.com/pricing/"
+        },
+        "filing": {
+          "has": true,
+          "from": "Starter",
+          "text": "Filing plan on top, from $20 a return",
+          "source": "https://taxcloud.com/pricing/"
+        },
+        "notice_handling": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Virtual mailbox service",
+          "source": "https://taxcloud.com/pricing/"
+        },
+        "exemption_certificates": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter",
+          "source": "https://taxcloud.com/pricing/"
+        },
+        "vat_id_validation": {
+          "has": false,
+          "from": null,
+          "text": "US and Canada only",
+          "source": "https://taxcloud.com/sales-tax-software-for-canada/"
+        },
+        "e_invoicing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://taxcloud.com/pricing/"
+        },
+        "tax_api": {
+          "has": true,
+          "from": "Premium",
+          "text": "Premium",
+          "source": "https://taxcloud.com/pricing/"
+        },
+        "shopify": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter",
+          "source": "https://taxcloud.com/pricing/"
+        },
+        "netsuite": {
+          "has": true,
+          "from": "Premium",
+          "text": "NetSuite Legacy Tax, Premium",
+          "source": "https://taxcloud.com/pricing/"
+        },
+        "billing_platforms": {
+          "has": true,
+          "from": "Premium",
+          "text": "Chargebee, Premium",
+          "source": "https://taxcloud.com/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "sales-tax/taxcloud-auto-file.webp",
+          "width": 800,
+          "height": 520,
+          "alt": "TaxCloud Auto File toggle switched on above total sales of $108,998.56 and total tax collected of $5,448.56, with returns for Alaska, Georgia and Hawaii marked Filed.",
+          "caption": "Automatic filing turned on, with returns by state marked filed",
+          "feature": "filing",
+          "source": "https://taxcloud.com",
+          "image": "https://taxcloud.com/wp-content/uploads/2025/12/Sales-tax-filing.png",
+          "credit": "TaxCloud website"
+        },
+        {
+          "file": "sales-tax/taxcloud-nexus-tracking.webp",
+          "width": 800,
+          "height": 520,
+          "alt": "TaxCloud US map with state cards: Texas collecting, Washington processing registration, California approaching tax exposure, and Wyoming tax exposed at 112% of its $100,000 sales threshold.",
+          "caption": "State cards showing where you collect, are registering or are near a threshold",
+          "feature": "nexus_monitoring",
+          "source": "https://taxcloud.com",
+          "image": "https://taxcloud.com/wp-content/uploads/2025/12/Nexus-tracking.png",
+          "credit": "TaxCloud website"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Plans start as low as $20 per filing, and a switching offer of $30 per filing ends on 31 December.",
+        "Audit support starts at $99 a month; paying by card adds a 7% fee.",
+        "Stripe is a data-import integration on Starter, not real-time calculation.",
+        "Canadian sales tax is supported in every province through the Shopify and API integrations, with filing for simple returns; billing needs a US bank account."
+      ],
+      "sources": [
+        "https://taxcloud.com/pricing/",
+        "https://taxcloud.com/sales-tax-software-for-canada/"
+      ]
+    },
+    {
+      "id": "zamp",
+      "name": "Zamp",
+      "website": "https://zamp.com",
+      "domain": "zamp.com",
+      "pricing_url": "https://zamp.com/pricing",
+      "status": "active",
+      "tagline": "Sales tax registration, calculation and filing for US and Canada",
+      "best_for": "You sell in the US and want a managed service, with penalties covered by the vendor.",
+      "pricing_model": "custom quote",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "does": {
+          "text": "Calculate, register, file",
+          "value": null,
+          "source": "https://zamp.com/pricing"
+        },
+        "pricing": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "files_returns": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://zamp.com/pricing"
+        },
+        "coverage": {
+          "text": "US + Canada",
+          "value": null,
+          "source": "https://zamp.com/pricing"
+        },
+        "stripe": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://zamp.com/pricing"
+        }
+      },
+      "features": {
+        "eu_vat": {
+          "has": false,
+          "from": null,
+          "text": "US and Canada only",
+          "source": "https://zamp.com/pricing"
+        },
+        "uk_vat": {
+          "has": false,
+          "from": null,
+          "text": "US and Canada only",
+          "source": "https://zamp.com/pricing"
+        },
+        "canada_gst": {
+          "has": true,
+          "from": "U.S. + Canada",
+          "text": "U.S. + Canada plan",
+          "source": "https://zamp.com/pricing"
+        },
+        "nexus_monitoring": {
+          "has": true,
+          "from": "U.S.",
+          "text": "U.S. plan; one-off study on Free",
+          "source": "https://zamp.com/pricing"
+        },
+        "registration": {
+          "has": true,
+          "from": "U.S.",
+          "text": "U.S. plan",
+          "source": "https://zamp.com/pricing"
+        },
+        "filing": {
+          "has": true,
+          "from": "U.S.",
+          "text": "U.S. plan, with remittance",
+          "source": "https://zamp.com/pricing"
+        },
+        "notice_handling": {
+          "has": true,
+          "from": "U.S.",
+          "text": "Daily portal checks and replies",
+          "source": "https://zamp.com/pricing"
+        },
+        "exemption_certificates": {
+          "has": true,
+          "from": "U.S.",
+          "text": "Collected, validated and renewed",
+          "source": "https://zamp.com"
+        },
+        "vat_id_validation": {
+          "has": false,
+          "from": null,
+          "text": "US and Canada only",
+          "source": "https://zamp.com/pricing"
+        },
+        "e_invoicing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://zamp.com/pricing"
+        },
+        "tax_api": {
+          "has": true,
+          "from": "U.S.",
+          "text": "U.S. plan; free sandbox",
+          "source": "https://zamp.com/pricing"
+        },
+        "shopify": {
+          "has": true,
+          "from": null,
+          "text": "Files after Shopify Tax collects",
+          "source": "https://zamp.com"
+        },
+        "netsuite": {
+          "has": true,
+          "from": null,
+          "text": "SuiteApp",
+          "source": "https://zamp.com"
+        },
+        "billing_platforms": {
+          "has": true,
+          "from": null,
+          "text": "Chargebee; Recurly coming",
+          "source": "https://zamp.com/integrations"
+        }
+      },
+      "shots": [],
+      "used_by": [
+        {
+          "name": "Crumbl",
+          "source": "https://zamp.com/pricing"
+        },
+        {
+          "name": "Pentair",
+          "source": "https://zamp.com/pricing"
+        },
+        {
+          "name": "Vapi",
+          "source": "https://zamp.com/pricing"
+        },
+        {
+          "name": "Underdog",
+          "source": "https://zamp.com/pricing"
+        },
+        {
+          "name": "Cult Gaia",
+          "source": "https://zamp.com/pricing"
+        },
+        {
+          "name": "Tushy",
+          "source": "https://zamp.com/pricing"
+        }
+      ],
+      "notes": [
+        "Free tier is a sandbox plus one-time nexus analysis; paid tiers (US, US + Canada) say contact sales.",
+        "Zamp says no per-transaction fees and no extra charge for adding a state.",
+        "The Zamp Commitment covers penalties and interest from its calculations or filings."
+      ],
+      "sources": [
+        "https://zamp.com/pricing"
+      ]
+    }
+  ]
+}

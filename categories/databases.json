@@ -1,0 +1,1999 @@
+{
+  "id": "databases",
+  "name": "Databases",
+  "checked_on": "2026-12-19",
+  "summary": "Managed databases for your app's data. They differ in branching for development, what happens when a database sits idle, and whether auth, storage or live updates come with it.",
+  "columns": [
+    {
+      "key": "engine",
+      "label": "Engine"
+    },
+    {
+      "key": "free_tier",
+      "label": "Free tier"
+    },
+    {
+      "key": "paid_from",
+      "label": "Paid plans from"
+    },
+    {
+      "key": "scale_to_zero",
+      "label": "Scales to zero"
+    },
+    {
+      "key": "branching",
+      "label": "Database branching"
+    }
+  ],
+  "features": [
+    {
+      "key": "branching",
+      "label": "Database branching",
+      "group": "Building",
+      "about": "You get a separate copy of your database for a feature branch or preview deploy in seconds, so changes are tested away from production."
+    },
+    {
+      "key": "realtime",
+      "label": "Realtime updates",
+      "group": "Building",
+      "about": "Your app is sent changes the moment data changes, so screens stay current without polling."
+    },
+    {
+      "key": "client_access",
+      "label": "Direct access from the front end",
+      "group": "Building",
+      "about": "Your web or mobile app can read and write data directly, with access rules on the database deciding what each user may touch, instead of going through your own API."
+    },
+    {
+      "key": "vector_search",
+      "label": "Vector search",
+      "group": "Building",
+      "about": "You can store AI embeddings beside your data and find the closest matches, which is what search by meaning and chat over your documents need."
+    },
+    {
+      "key": "scale_to_zero",
+      "label": "Scales to zero",
+      "group": "Scaling",
+      "about": "An idle database stops using compute and stops costing it, then wakes on the next query."
+    },
+    {
+      "key": "read_replicas",
+      "label": "Read replicas",
+      "group": "Scaling",
+      "about": "Read-only copies of your database take reading load off the main one and can sit closer to your users."
+    },
+    {
+      "key": "database_per_tenant",
+      "label": "Database per customer",
+      "group": "Scaling",
+      "about": "You can give every customer or user their own small database at low cost, which keeps their data apart and makes deleting or moving one simple."
+    },
+    {
+      "key": "pitr",
+      "label": "Point-in-time restore",
+      "group": "Reliability",
+      "about": "You can roll your data back to any moment within a window, such as just before a bad migration or an accidental delete."
+    },
+    {
+      "key": "high_availability",
+      "label": "Automatic failover",
+      "group": "Reliability",
+      "about": "A standby copy in another data centre takes over by itself if the main server fails, so an outage lasts seconds rather than until someone acts."
+    },
+    {
+      "key": "self_hosting",
+      "label": "Self-hosting",
+      "group": "Running it",
+      "about": "You can run the same database on your own servers instead of the vendor's."
+    },
+    {
+      "key": "eu_region",
+      "label": "EU region",
+      "group": "Running it",
+      "about": "Your data can be stored in a data centre in the European Union."
+    },
+    {
+      "key": "private_networking",
+      "label": "Private networking",
+      "group": "Running it",
+      "about": "Your servers reach the database over a private cloud connection, such as AWS PrivateLink, instead of the public internet."
+    },
+    {
+      "key": "hipaa",
+      "label": "HIPAA (BAA)",
+      "group": "Running it",
+      "about": "The vendor signs a business associate agreement, which US health apps need before storing patient data."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "preview-deploys-database-branches",
+      "title": "A database for every preview deploy",
+      "question": "Which databases give each pull request its own copy of the database, and cost nothing while it sits idle?",
+      "why": "Preview deploys are only useful if they run against real-looking data, and migrations are safest tested on a copy. Dozens of branches stay cheap only if idle ones stop billing compute.",
+      "needs": [
+        "branching",
+        "scale_to_zero"
+      ]
+    },
+    {
+      "id": "multi-tenant-saas-database-per-customer",
+      "title": "A database per customer for a SaaS",
+      "question": "Which databases let you give every customer their own database cheaply, with restore and an EU region?",
+      "why": "Separate databases make it hard for one customer to see another's data, and simple to restore or delete one customer. That only works if thousands of small databases cost little, and European customers will ask where theirs live.",
+      "needs": [
+        "database_per_tenant",
+        "pitr",
+        "eu_region"
+      ]
+    },
+    {
+      "id": "realtime-collaborative-app-database",
+      "title": "A realtime or collaborative app",
+      "question": "Which databases push changes straight to the browser and let the front end query safely on its own?",
+      "why": "Chat, dashboards and shared documents need every screen to update the moment something changes. Letting the app read data directly, guarded by rules on the database, saves writing and running an API for each screen.",
+      "needs": [
+        "realtime",
+        "client_access"
+      ]
+    },
+    {
+      "id": "ai-app-vector-search-database",
+      "title": "An AI app with embeddings",
+      "question": "Which databases can hold embeddings beside your app data, with read replicas and point-in-time restore?",
+      "why": "Keeping embeddings in the same database as the records they describe avoids syncing a second store. Similarity search is read-heavy, so replicas help, and restores matter once users' data is in it.",
+      "needs": [
+        "vector_search",
+        "read_replicas",
+        "pitr"
+      ]
+    },
+    {
+      "id": "health-app-hipaa-database",
+      "title": "A US health app",
+      "question": "Which databases will sign a HIPAA BAA and offer failover, private networking and point-in-time restore?",
+      "why": "A business associate agreement is required before storing patient data in the US. Health customers' security reviews then ask about failover, keeping traffic off the public internet, and recovering from mistakes.",
+      "needs": [
+        "hipaa",
+        "high_availability",
+        "private_networking",
+        "pitr"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "website": "https://supabase.com",
+      "domain": "supabase.com",
+      "pricing_url": "https://supabase.com/pricing",
+      "status": "active",
+      "tagline": "Hosted Postgres with auth, storage and APIs built in",
+      "best_for": "You want Postgres, auth and file storage in one product.",
+      "pricing_model": "per project plan plus compute",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/supabase/supabase",
+        "license": "Apache-2.0"
+      },
+      "self_host": true,
+      "facts": {
+        "engine": {
+          "text": "Postgres",
+          "value": null,
+          "source": "https://supabase.com/pricing"
+        },
+        "free_tier": {
+          "text": "500 MB DB, 2 active projects",
+          "value": null,
+          "source": "https://supabase.com/pricing"
+        },
+        "paid_from": {
+          "text": "$25/month (Pro)",
+          "value": 25,
+          "shared": "Supabase Pro",
+          "repeat": 10,
+          "source": "https://supabase.com/pricing"
+        },
+        "scale_to_zero": {
+          "text": "No (free pauses after 1 week idle)",
+          "value": null,
+          "source": "https://supabase.com/pricing"
+        },
+        "branching": {
+          "text": "Yes, Pro and above",
+          "value": null,
+          "source": "https://supabase.com/pricing"
+        }
+      },
+      "features": {
+        "branching": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro; $0.01344 per branch-hour, data optional",
+          "source": "https://supabase.com/docs/guides/deployment/branching"
+        },
+        "realtime": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 2M messages free",
+          "source": "https://supabase.com/pricing"
+        },
+        "client_access": {
+          "has": true,
+          "from": "Free",
+          "text": "Data API with row-level security",
+          "source": "https://supabase.com/docs/guides/api"
+        },
+        "vector_search": {
+          "has": true,
+          "from": "Free",
+          "text": "pgvector extension",
+          "source": "https://supabase.com/docs/guides/database/extensions/pgvector"
+        },
+        "scale_to_zero": {
+          "has": false,
+          "from": null,
+          "text": "No; free projects pause after a week",
+          "source": "https://supabase.com/pricing"
+        },
+        "read_replicas": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro; billed as extra compute",
+          "source": "https://supabase.com/docs/guides/platform/manage-your-usage/read-replicas"
+        },
+        "database_per_tenant": {
+          "has": false,
+          "from": null,
+          "text": "No; each project is billed compute",
+          "source": "https://supabase.com/pricing"
+        },
+        "pitr": {
+          "has": true,
+          "from": "Pro",
+          "text": "Add-on, $100 a month per 7 days",
+          "source": "https://supabase.com/pricing"
+        },
+        "high_availability": {
+          "has": false,
+          "from": null,
+          "text": "Not yet; failover is in private alpha",
+          "source": "https://supabase.com/docs/guides/database/multigres"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Open source, with a self-host guide",
+          "source": "https://supabase.com/docs/guides/self-hosting"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Ireland, Paris, Frankfurt, Stockholm",
+          "source": "https://supabase.com/docs/guides/platform/regions"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Team",
+          "text": "Team ($599 a month); AWS PrivateLink",
+          "source": "https://supabase.com/pricing"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Team",
+          "text": "Team plan, paid add-on",
+          "source": "https://supabase.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "databases/supabase-read-replicas-map.webp",
+          "width": 1600,
+          "height": 664,
+          "alt": "Supabase dashboard map of database locations, with a panel for Southeast Asia (Singapore) listing a healthy primary database and a healthy read replica, and buttons to deploy a new replica.",
+          "caption": "A map of where your primary and read replicas run, with a button to add another",
+          "feature": "read_replicas",
+          "source": "https://supabase.com/docs/guides/platform/read-replicas",
+          "image": "https://supabase.com/docs/img/guides/platform/read-replicas/map-view.png?v=1",
+          "credit": "Supabase docs"
+        },
+        {
+          "file": "databases/supabase-point-in-time-restore.webp",
+          "width": 1600,
+          "height": 898,
+          "alt": "Supabase Backups page on the Point in Time tab, showing a 7-day recovery retention period, the earliest and latest restore times, and a Start a restore button.",
+          "caption": "The point-in-time tab, showing the restore window and the button that starts a restore",
+          "feature": "pitr",
+          "source": "https://supabase.com/docs/guides/platform/backups",
+          "image": "https://supabase.com/docs/img/backups-pitr-dashboard.png",
+          "credit": "Supabase docs"
+        },
+        {
+          "file": "databases/supabase-table-editor.webp",
+          "width": 1600,
+          "height": 769,
+          "alt": "Supabase table editor showing rows with id, created_at and sentiment columns, with a timestamp cell open for editing and a Set to NOW button.",
+          "caption": "The table editor, editing a timestamp cell like a spreadsheet",
+          "feature": null,
+          "source": "https://supabase.com/database",
+          "image": "https://supabase.com/images/product/database/table-view/spreadsheet.png",
+          "credit": "Supabase website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Lovable",
+          "source": "https://supabase.com/customers/lovable"
+        },
+        {
+          "name": "Resend",
+          "source": "https://supabase.com/customers/resend"
+        },
+        {
+          "name": "Mobbin",
+          "source": "https://supabase.com/customers/mobbin"
+        },
+        {
+          "name": "Udio",
+          "source": "https://supabase.com/customers/udio"
+        },
+        {
+          "name": "Firecrawl",
+          "source": "https://supabase.com/customers/firecrawl"
+        },
+        {
+          "name": "Chatbase",
+          "source": "https://supabase.com/customers/chatbase"
+        }
+      ],
+      "notes": [
+        "Free projects pause after 1 week of inactivity; paid projects do not pause.",
+        "Pro includes $10 a month of compute credit covering one Micro instance.",
+        "Branches cost $0.01344 per branch per hour and are not on Free.",
+        "If you host Supabase yourself, you go without branching, managed backups and point-in-time recovery."
+      ],
+      "sources": [
+        "https://supabase.com/pricing",
+        "https://supabase.com/docs/guides/self-hosting",
+        "https://github.com/supabase/supabase"
+      ]
+    },
+    {
+      "id": "neon",
+      "name": "Neon",
+      "website": "https://neon.com",
+      "domain": "neon.com",
+      "pricing_url": "https://neon.com/pricing",
+      "status": "acquired: by Databricks, announced May 2025",
+      "tagline": "Serverless Postgres that suspends when idle and branches instantly",
+      "best_for": "You want Postgres with a separate branch for every preview and test.",
+      "pricing_model": "usage: compute hours plus storage",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/neondatabase/neon",
+        "license": "Apache-2.0"
+      },
+      "self_host": false,
+      "facts": {
+        "engine": {
+          "text": "Postgres",
+          "value": null,
+          "source": "https://neon.com/pricing"
+        },
+        "free_tier": {
+          "text": "1 GB/project, 100 CU-hours/month",
+          "value": null,
+          "source": "https://neon.com/pricing"
+        },
+        "paid_from": {
+          "text": "$0 minimum, usage-based (Launch)",
+          "value": 0,
+          "source": "https://neon.com/pricing"
+        },
+        "scale_to_zero": {
+          "text": "Yes (free: after 5 min idle)",
+          "value": null,
+          "source": "https://neon.com/pricing"
+        },
+        "branching": {
+          "text": "Yes, 10 on Free and Launch",
+          "value": null,
+          "source": "https://neon.com/pricing"
+        }
+      },
+      "features": {
+        "branching": {
+          "has": true,
+          "from": "Free",
+          "text": "Copies data; 10 per project free",
+          "source": "https://neon.com/pricing"
+        },
+        "realtime": {
+          "has": true,
+          "from": "Free",
+          "text": "Beta, four regions; free during beta",
+          "source": "https://neon.com/docs/realtime/overview"
+        },
+        "client_access": {
+          "has": true,
+          "from": "Free",
+          "text": "Data API with row-level security",
+          "source": "https://neon.com/docs/data-api/get-started"
+        },
+        "vector_search": {
+          "has": true,
+          "from": "Free",
+          "text": "pgvector on every plan",
+          "source": "https://neon.com/docs/extensions/pgvector"
+        },
+        "scale_to_zero": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; after 5 minutes idle",
+          "source": "https://neon.com/pricing"
+        },
+        "read_replicas": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; billed as compute",
+          "source": "https://neon.com/docs/introduction/plans"
+        },
+        "database_per_tenant": {
+          "has": true,
+          "from": "Free",
+          "text": "Project per customer; 100 free",
+          "source": "https://neon.com/docs/introduction/plans"
+        },
+        "pitr": {
+          "has": true,
+          "from": "Free",
+          "text": "6 hours free, 7 days Launch, 30 Scale",
+          "source": "https://neon.com/pricing"
+        },
+        "high_availability": {
+          "has": false,
+          "from": null,
+          "text": "No; multi-AZ storage, no standby",
+          "source": "https://neon.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Open source; docs cover local dev only",
+          "source": "https://github.com/neondatabase/neon"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Frankfurt and London",
+          "source": "https://neon.com/docs/introduction/regions"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Scale",
+          "text": "Scale; AWS PrivateLink, $0.01 per GB",
+          "source": "https://neon.com/docs/introduction/plans"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Scale",
+          "text": "Scale; self-serve BAA",
+          "source": "https://neon.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "databases/neon-branches.webp",
+          "width": 1600,
+          "height": 537,
+          "alt": "Neon console list of three branches in a project: production as the default, and dev/alex and dev/jordan created from it, each with compute status, storage and when it was last active.",
+          "caption": "Development branches made from production, with idle computes that cost nothing",
+          "feature": "branching",
+          "source": "https://neon.com/docs/manage/branches",
+          "image": "https://neon.com/docs/manage/branches_all_list.png",
+          "credit": "Neon docs"
+        },
+        {
+          "file": "databases/neon-restore-timestamp.webp",
+          "width": 1600,
+          "height": 668,
+          "alt": "Neon console Restore page with the branch dev/alex selected, a From history tab, a timestamp picker set to a date and time, and a note that history retention is 7 days.",
+          "caption": "Restoring a branch to a chosen timestamp within the history window",
+          "feature": "pitr",
+          "source": "https://neon.com/docs/introduction/branch-restore",
+          "image": "https://neon.com/docs/guides/branch_restore_timestamp.png",
+          "credit": "Neon docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Replit",
+          "source": "https://neon.com/case-studies"
+        },
+        {
+          "name": "Retool",
+          "source": "https://neon.com/case-studies"
+        },
+        {
+          "name": "Vapi",
+          "source": "https://neon.com/case-studies"
+        }
+      ],
+      "notes": [
+        "Launch has no monthly minimum: $0.106 per CU-hour, $0.35 per GB-month and $1.50 per extra branch each month.",
+        "Free suspends compute after 5 minutes idle and this cannot be turned off; Launch can disable it.",
+        "Databricks announced it was buying Neon in May 2025, and the pricing page now carries Databricks branding.",
+        "The code is Apache-2.0, but its repository documents only a local setup for experiments, not self-hosting."
+      ],
+      "sources": [
+        "https://neon.com/pricing",
+        "https://neon.com/docs/introduction/plans",
+        "https://neon.tech/databricks-faq",
+        "https://databricks.com/company/newsroom/press-releases/databricks-agrees-acquire-neon-help-developers-deliver-ai-systems",
+        "https://github.com/neondatabase/neon"
+      ]
+    },
+    {
+      "id": "planetscale",
+      "name": "PlanetScale",
+      "website": "https://planetscale.com",
+      "domain": "planetscale.com",
+      "pricing_url": "https://planetscale.com/pricing",
+      "status": "active",
+      "tagline": "Managed Postgres and Vitess (MySQL) on dedicated clusters",
+      "best_for": "You want a fast, dedicated database and will pay from the first day.",
+      "pricing_model": "per cluster size, prorated",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "engine": {
+          "text": "Postgres, Vitess (MySQL)",
+          "value": null,
+          "source": "https://planetscale.com/docs/planetscale-plans"
+        },
+        "free_tier": {
+          "text": "None",
+          "value": 0,
+          "source": "https://planetscale.com/docs/planetscale-plans"
+        },
+        "paid_from": {
+          "text": "$5/month (single-node Postgres PS-5)",
+          "value": 5,
+          "source": "https://planetscale.com/pricing"
+        },
+        "scale_to_zero": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "branching": {
+          "text": "Yes (data branching on Vitess only)",
+          "value": null,
+          "source": "https://planetscale.com/docs/planetscale-plans"
+        }
+      },
+      "features": {
+        "branching": {
+          "has": true,
+          "from": "Base",
+          "text": "Postgres dev branch $5 a month; data: Vitess",
+          "source": "https://planetscale.com/docs/planetscale-plans"
+        },
+        "realtime": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "client_access": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "vector_search": {
+          "has": true,
+          "from": "Base",
+          "text": "pgvector on Postgres",
+          "source": "https://planetscale.com/docs/postgres/extensions"
+        },
+        "scale_to_zero": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "read_replicas": {
+          "has": true,
+          "from": "Base",
+          "text": "HA clusters from $15 a month",
+          "source": "https://planetscale.com/docs/postgres/scaling/dedicated-read-replicas"
+        },
+        "database_per_tenant": {
+          "has": false,
+          "from": null,
+          "text": "No; each database is a cluster from $5",
+          "source": "https://planetscale.com/pricing"
+        },
+        "pitr": {
+          "has": true,
+          "from": "Base",
+          "text": "Every plan, to any time since oldest backup",
+          "source": "https://planetscale.com/docs/postgres/backups"
+        },
+        "high_availability": {
+          "has": true,
+          "from": "Base",
+          "text": "3-node HA from $15 a month",
+          "source": "https://planetscale.com/docs/postgres/postgres-architecture"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; managed only",
+          "source": "https://planetscale.com/docs/planetscale-plans"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Base",
+          "text": "Frankfurt, Ireland, London and more",
+          "source": "https://planetscale.com/pricing"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Base",
+          "text": "Every plan; AWS and GCP",
+          "source": "https://planetscale.com/docs/planetscale-plans"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Base",
+          "text": "BAA on every plan",
+          "source": "https://planetscale.com/docs/planetscale-plans"
+        }
+      },
+      "shots": [
+        {
+          "file": "databases/planetscale-point-in-time-recovery.webp",
+          "width": 1600,
+          "height": 1089,
+          "alt": "PlanetScale Point-in-time recovery panel with a branch picker set to main, a date and time field, and a Restore backup button.",
+          "caption": "Restoring a backup to a new branch at any time back to the oldest backup",
+          "feature": "pitr",
+          "source": "https://planetscale.com/docs/postgres/postgres-architecture",
+          "image": "https://mintcdn.com/planetscale-2/NAfHErQ6-kE8SaMw/postgres/postgres-pitr.png?fit=max&auto=format&n=NAfHErQ6-kE8SaMw&q=85&s=ab0d860a3f430875b0544458371dc534",
+          "credit": "PlanetScale docs"
+        },
+        {
+          "file": "databases/planetscale-create-database.webp",
+          "width": 1600,
+          "height": 945,
+          "alt": "PlanetScale new database form with Postgres selected over Vitess, a choice between Amazon Elastic Block Storage and PlanetScale Metal storage, and a cluster size picker for aarch64 or x86-64.",
+          "caption": "Creating a database: pick Postgres or Vitess, then network storage or local NVMe",
+          "feature": null,
+          "source": "https://planetscale.com/docs/postgres/postgres-architecture",
+          "image": "https://mintcdn.com/planetscale-2/NAfHErQ6-kE8SaMw/postgres/postgres-create-config.png?fit=max&auto=format&n=NAfHErQ6-kE8SaMw&q=85&s=94073bce12d09880d08626279e653d03",
+          "credit": "PlanetScale docs"
+        },
+        {
+          "file": "databases/planetscale-insights.webp",
+          "width": 1600,
+          "height": 1008,
+          "alt": "PlanetScale Insights chart of query latency over 24 hours with p50, p95, p99 and p99.9 lines, and tabs for anomalies, queries, rows read, rows written and errors.",
+          "caption": "Insights: query latency percentiles over time, with tabs for reads, writes and errors",
+          "feature": null,
+          "source": "https://planetscale.com/docs/postgres/postgres-architecture",
+          "image": "https://mintcdn.com/planetscale-2/NAfHErQ6-kE8SaMw/postgres/postgres-insights.png?fit=max&auto=format&n=NAfHErQ6-kE8SaMw&q=85&s=9ecdae873efd3bca8329b8f3494c54d8",
+          "credit": "PlanetScale docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Cash App",
+          "source": "https://planetscale.com/case-studies/cash-app"
+        },
+        {
+          "name": "Intercom",
+          "source": "https://www.intercom.com/blog/evolving-intercoms-database-infrastructure-lessons-and-progress/"
+        },
+        {
+          "name": "MyFitnessPal",
+          "source": "https://planetscale.com/case-studies/myfitnesspal"
+        },
+        {
+          "name": "Barstool Sports",
+          "source": "https://planetscale.com/case-studies/barstool-sports"
+        },
+        {
+          "name": "Dub",
+          "source": "https://planetscale.com/case-studies/dub"
+        },
+        {
+          "name": "Convex",
+          "source": "https://news.convex.dev/powered-by-planetscale-for-postgres/"
+        }
+      ],
+      "notes": [
+        "No free plan; the Hobby plan was retired in 2024.",
+        "Single-node Postgres starts at $5 a month; 3-node HA PS-5 is $15; cheapest Vitess is $39 a month.",
+        "Data branching is not available on Postgres or Neki; development branches cost $5 a month each on Postgres.",
+        "Its pages do not say whether databases scale to zero."
+      ],
+      "sources": [
+        "https://planetscale.com/pricing",
+        "https://planetscale.com/docs/planetscale-plans"
+      ]
+    },
+    {
+      "id": "turso",
+      "name": "Turso",
+      "website": "https://turso.tech",
+      "domain": "turso.tech",
+      "pricing_url": "https://turso.tech/pricing",
+      "status": "acquired: by Supabase, 2026-10-02",
+      "tagline": "SQLite-compatible databases, built to run thousands per app",
+      "best_for": "You want a separate database for each user or tenant.",
+      "pricing_model": "plan fee plus rows read/written",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/tursodatabase/libsql",
+        "license": "MIT"
+      },
+      "self_host": true,
+      "facts": {
+        "engine": {
+          "text": "SQLite-compatible",
+          "value": null,
+          "source": "https://turso.tech/what-is-turso"
+        },
+        "free_tier": {
+          "text": "5 GB, 100 DBs, 500M reads/month",
+          "value": null,
+          "source": "https://turso.tech/pricing"
+        },
+        "paid_from": {
+          "text": "$5.99/month (Developer)",
+          "value": 5.99,
+          "source": "https://turso.tech/pricing"
+        },
+        "scale_to_zero": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "branching": {
+          "text": "Yes",
+          "value": null,
+          "source": "https://docs.turso.tech/features/branching"
+        }
+      },
+      "features": {
+        "branching": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; uses a database from quota",
+          "source": "https://docs.turso.tech/features/branching"
+        },
+        "realtime": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "client_access": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "vector_search": {
+          "has": true,
+          "from": "Free",
+          "text": "Built-in vector search",
+          "source": "https://docs.turso.tech/features/ai-and-embeddings"
+        },
+        "scale_to_zero": {
+          "has": null,
+          "from": null,
+          "text": "Idle databases bill only storage",
+          "source": "https://turso.tech/pricing"
+        },
+        "read_replicas": {
+          "has": true,
+          "from": "Free",
+          "text": "Embedded replicas inside your app",
+          "source": "https://docs.turso.tech/features/embedded-replicas/introduction"
+        },
+        "database_per_tenant": {
+          "has": true,
+          "from": "Free",
+          "text": "100 free, unlimited from $5.99",
+          "source": "https://turso.tech/pricing"
+        },
+        "pitr": {
+          "has": true,
+          "from": "Free",
+          "text": "1 day free, 10 days on Developer",
+          "source": "https://turso.tech/pricing"
+        },
+        "high_availability": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Open-source libSQL server, MIT",
+          "source": "https://github.com/tursodatabase/libsql"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Ireland, Frankfurt and Sweden",
+          "source": "https://turso.tech/blog/turso-cloud-new-regions"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Developer",
+          "text": "AWS PrivateLink endpoints",
+          "source": "https://docs.turso.tech/cloud/private-endpoints"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $499 a month",
+          "source": "https://turso.tech/pricing"
+        }
+      },
+      "shots": [],
+      "used_by": [
+        {
+          "name": "Superhuman",
+          "source": "https://turso.tech/"
+        },
+        {
+          "name": "Val Town",
+          "source": "https://turso.tech/"
+        },
+        {
+          "name": "Mastra",
+          "source": "https://turso.tech/"
+        },
+        {
+          "name": "Drizzle",
+          "source": "https://turso.tech/"
+        }
+      ],
+      "notes": [
+        "Free allows 100 databases, 5 GB, 500 million rows read and 10 million rows written a month.",
+        "Developer is $5.99 billed monthly, or $4.99 a month billed yearly.",
+        "Pricing says idle databases cost only storage, but Turso's pages disagree on whether they scale to zero.",
+        "libSQL, the SQLite fork Turso maintains, is MIT-licensed and comes with a server you can run yourself."
+      ],
+      "sources": [
+        "https://turso.tech/pricing",
+        "https://turso.tech/what-is-turso",
+        "https://docs.turso.tech/features/branching",
+        "https://github.com/tursodatabase/libsql"
+      ]
+    },
+    {
+      "id": "cloudflare-d1",
+      "name": "Cloudflare D1",
+      "website": "https://developers.cloudflare.com/d1/",
+      "domain": "developers.cloudflare.com",
+      "pricing_url": "https://developers.cloudflare.com/d1/platform/pricing/",
+      "status": "active",
+      "tagline": "Serverless SQLite database for Cloudflare Workers",
+      "best_for": "You already build on Cloudflare Workers.",
+      "pricing_model": "rows read/written plus storage",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "engine": {
+          "text": "SQLite",
+          "value": null,
+          "source": "https://developers.cloudflare.com/d1/platform/pricing/"
+        },
+        "free_tier": {
+          "text": "5 GB, 5M reads and 100K writes/day",
+          "value": null,
+          "source": "https://developers.cloudflare.com/d1/platform/pricing/"
+        },
+        "paid_from": {
+          "text": "$5/month (Workers Paid minimum)",
+          "value": 5,
+          "shared": "Workers Paid",
+          "source": "https://developers.cloudflare.com/workers/platform/pricing/"
+        },
+        "scale_to_zero": {
+          "text": "Yes (no compute billed when idle)",
+          "value": null,
+          "source": "https://developers.cloudflare.com/d1/platform/pricing/"
+        },
+        "branching": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "branching": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "realtime": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "client_access": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "vector_search": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "scale_to_zero": {
+          "has": true,
+          "from": "Free",
+          "text": "No compute billed when idle",
+          "source": "https://developers.cloudflare.com/d1/platform/pricing/"
+        },
+        "read_replicas": {
+          "has": true,
+          "from": "Free",
+          "text": "Built in, no extra cost",
+          "source": "https://developers.cloudflare.com/d1/best-practices/read-replication/"
+        },
+        "database_per_tenant": {
+          "has": true,
+          "from": "Free",
+          "text": "10 free, 1 million on Workers Paid",
+          "source": "https://developers.cloudflare.com/d1/platform/limits/"
+        },
+        "pitr": {
+          "has": true,
+          "from": "Free",
+          "text": "Time Travel: 7 days free, 30 paid",
+          "source": "https://developers.cloudflare.com/d1/platform/limits/"
+        },
+        "high_availability": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "No; local copy for development only",
+          "source": "https://developers.cloudflare.com/d1/best-practices/local-development/"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "EU jurisdiction on every plan",
+          "source": "https://developers.cloudflare.com/d1/configuration/data-location/"
+        },
+        "private_networking": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "hipaa": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        }
+      },
+      "shots": [],
+      "used_by": [],
+      "notes": [
+        "Free allows 10 databases; hitting the daily row limits makes queries fail until 00:00 UTC.",
+        "Paid includes 25 billion rows read and 50 million written a month, then usage rates.",
+        "No egress charges.",
+        "The $5 is the Workers Paid minimum, which also covers Workers and Pages Functions."
+      ],
+      "sources": [
+        "https://developers.cloudflare.com/d1/platform/pricing/",
+        "https://developers.cloudflare.com/workers/platform/pricing/"
+      ]
+    },
+    {
+      "id": "prisma-postgres",
+      "name": "Prisma Postgres",
+      "website": "https://www.prisma.io/postgres",
+      "domain": "prisma.io",
+      "pricing_url": "https://www.prisma.io/pricing",
+      "status": "active",
+      "tagline": "Managed Postgres from the makers of Prisma ORM",
+      "best_for": "You use the Prisma ORM and want a managed database with nothing to set up.",
+      "pricing_model": "operations plus storage",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "engine": {
+          "text": "Postgres",
+          "value": null,
+          "source": "https://www.prisma.io/pricing"
+        },
+        "free_tier": {
+          "text": "2 GB, 200K ops/month, 50 DBs",
+          "value": null,
+          "source": "https://www.prisma.io/pricing"
+        },
+        "paid_from": {
+          "text": "$10/month (Starter)",
+          "value": 10,
+          "source": "https://www.prisma.io/pricing"
+        },
+        "scale_to_zero": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "branching": {
+          "text": "New, empty database per preview",
+          "value": null,
+          "source": "https://www.prisma.io/postgres"
+        }
+      },
+      "features": {
+        "branching": {
+          "has": true,
+          "from": "Free",
+          "text": "New, empty database per preview",
+          "source": "https://www.prisma.io/postgres"
+        },
+        "realtime": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "client_access": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "vector_search": {
+          "has": true,
+          "from": "Free",
+          "text": "pgvector on every plan",
+          "source": "https://www.prisma.io/postgres"
+        },
+        "scale_to_zero": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "read_replicas": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "database_per_tenant": {
+          "has": true,
+          "from": "Free",
+          "text": "50 free, 1,000 from $10 a month",
+          "source": "https://www.prisma.io/pricing"
+        },
+        "pitr": {
+          "has": true,
+          "from": "Free",
+          "text": "12 hours free, 30 days on Business",
+          "source": "https://www.prisma.io/pricing"
+        },
+        "high_availability": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "self_hosting": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Paris and Frankfurt",
+          "source": "https://www.prisma.io/docs/postgres/faq"
+        },
+        "private_networking": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $129 a month",
+          "source": "https://www.prisma.io/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "databases/prisma-postgres-usage-dashboard.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "Prisma Console dashboard showing operations used this month against the plan's allowance as a stacked chart by project, the current invoice broken down by plan, operations and storage, and total storage.",
+          "caption": "Usage dashboard: operations and storage by project against the plan's allowance",
+          "feature": null,
+          "source": "https://www.prisma.io/docs/postgres",
+          "image": "https://www.prisma.io/docs/img/postgres/billing-metrics.png",
+          "credit": "Prisma docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Cal.com",
+          "source": "https://www.prisma.io/postgres"
+        }
+      ],
+      "notes": [
+        "Free stops accepting queries when the 200K monthly operations are used.",
+        "Prisma's pages disagree on scale to zero: older docs say yes, newer ones say databases do not suspend.",
+        "Each preview branch gets a new, empty database; production data is not copied."
+      ],
+      "sources": [
+        "https://www.prisma.io/pricing",
+        "https://www.prisma.io/postgres/serverless-postgres-scale-to-zero",
+        "https://www.prisma.io/postgres"
+      ]
+    },
+    {
+      "id": "convex",
+      "name": "Convex",
+      "website": "https://www.convex.dev",
+      "domain": "convex.dev",
+      "pricing_url": "https://www.convex.dev/pricing",
+      "status": "active",
+      "tagline": "Reactive backend and document database with TypeScript functions",
+      "best_for": "You want a database and backend functions that push live updates to the client.",
+      "pricing_model": "per developer plus usage",
+      "open_source": {
+        "value": false,
+        "repo": "https://github.com/get-convex/convex-backend",
+        "license": "FSL-1.1-Apache-2.0"
+      },
+      "self_host": true,
+      "facts": {
+        "engine": {
+          "text": "Document-relational",
+          "value": null,
+          "source": "https://docs.convex.dev/understanding/"
+        },
+        "free_tier": {
+          "text": "0.5 GB DB, 1M function calls",
+          "value": null,
+          "source": "https://www.convex.dev/pricing"
+        },
+        "paid_from": {
+          "text": "$25/developer/month (Professional)",
+          "value": 25,
+          "unit": "developer",
+          "source": "https://www.convex.dev/pricing"
+        },
+        "scale_to_zero": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "branching": {
+          "text": "Preview deployments, start empty (beta)",
+          "value": null,
+          "source": "https://docs.convex.dev/production/hosting/preview-deployments"
+        }
+      },
+      "features": {
+        "branching": {
+          "has": true,
+          "from": "Free",
+          "text": "Preview deployments start empty",
+          "source": "https://docs.convex.dev/production/hosting/preview-deployments"
+        },
+        "realtime": {
+          "has": true,
+          "from": "Free",
+          "text": "Every query is live by default",
+          "source": "https://docs.convex.dev/realtime"
+        },
+        "client_access": {
+          "has": true,
+          "from": "Free",
+          "text": "App calls your functions directly",
+          "source": "https://docs.convex.dev/client/react"
+        },
+        "vector_search": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.convex.dev/pricing"
+        },
+        "scale_to_zero": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "read_replicas": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "database_per_tenant": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "pitr": {
+          "has": false,
+          "from": null,
+          "text": "No; daily backups from Professional",
+          "source": "https://www.convex.dev/pricing"
+        },
+        "high_availability": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "With Docker; no competing products",
+          "source": "https://github.com/get-convex/convex-backend"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Ireland, at 1.3 times US prices",
+          "source": "https://www.convex.dev/pricing"
+        },
+        "private_networking": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $25 per developer",
+          "source": "https://www.convex.dev/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "databases/convex-data-browser.webp",
+          "width": 1600,
+          "height": 1094,
+          "alt": "Convex dashboard Data page for a development deployment, listing tables channels, messages and users, with the channels table open showing three documents with id, description and name.",
+          "caption": "The data browser: tables on the left, documents with their fields on the right",
+          "feature": null,
+          "source": "https://docs.convex.dev/dashboard/deployments/data",
+          "image": "https://docs.convex.dev/screenshots/storybook/pages_project_deployment_data_light.webp",
+          "credit": "Convex docs"
+        },
+        {
+          "file": "databases/convex-deployments.webp",
+          "width": 1344,
+          "height": 944,
+          "alt": "Convex deployment switcher listing a production deployment and two development deployments, dev/nicolas and dev/ari/auth-flow, with a search box.",
+          "caption": "Switching between production and per-developer deployments",
+          "feature": "branching",
+          "source": "https://docs.convex.dev/production/hosting/preview-deployments",
+          "image": "https://docs.convex.dev/screenshots/storybook/pages_project_deployment_data_multiple_dev_deployments_selector_light.webp",
+          "credit": "Convex docs"
+        },
+        {
+          "file": "databases/convex-backups.webp",
+          "width": 1600,
+          "height": 1094,
+          "alt": "Convex Deployment Settings on Backup and Restore, with a daily backup schedule, a Backup Now button, a Restore from menu, and a list of daily backups with their expiry.",
+          "caption": "Daily backups with a restore menu; restores go to a backup, not any moment",
+          "feature": null,
+          "source": "https://docs.convex.dev/database/backup-restore",
+          "image": "https://docs.convex.dev/screenshots/storybook/pages_project_deployment_settings_backups_light.webp",
+          "credit": "Convex docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "OpenAI",
+          "source": "https://www.convex.dev/"
+        },
+        {
+          "name": "Stripe",
+          "source": "https://www.convex.dev/"
+        },
+        {
+          "name": "Twilio",
+          "source": "https://www.convex.dev/"
+        },
+        {
+          "name": "Tripadvisor",
+          "source": "https://www.convex.dev/"
+        },
+        {
+          "name": "Zapier",
+          "source": "https://www.convex.dev/"
+        },
+        {
+          "name": "PostHog",
+          "source": "https://www.convex.dev/"
+        }
+      ],
+      "notes": [
+        "Free has hard caps; Starter pays overage rates.",
+        "Each preview deployment is its own backend that starts empty rather than a copy of production; the feature is in beta.",
+        "Convex does not say whether idle deployments scale to zero.",
+        "You can host the Convex backend yourself. Its licence bars competing products, and each version becomes Apache 2.0 after two years."
+      ],
+      "sources": [
+        "https://www.convex.dev/pricing",
+        "https://docs.convex.dev/understanding/",
+        "https://docs.convex.dev/production/hosting/preview-deployments",
+        "https://docs.convex.dev/self-hosting",
+        "https://github.com/get-convex/convex-backend"
+      ]
+    },
+    {
+      "id": "firebase-firestore",
+      "name": "Firebase Firestore",
+      "website": "https://firebase.google.com/products/firestore",
+      "domain": "firebase.google.com",
+      "pricing_url": "https://firebase.google.com/pricing",
+      "status": "active",
+      "tagline": "Google's serverless document database for apps",
+      "best_for": "You build for mobile or web and want a managed document store that syncs in real time.",
+      "pricing_model": "per read, write, delete plus storage",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "engine": {
+          "text": "Document (NoSQL)",
+          "value": null,
+          "source": "https://firebase.google.com/pricing"
+        },
+        "free_tier": {
+          "text": "1 GiB, 50K reads/day",
+          "value": null,
+          "source": "https://firebase.google.com/pricing"
+        },
+        "paid_from": {
+          "text": "Pay as you go (Blaze), no stated minimum",
+          "value": null,
+          "source": "https://firebase.google.com/pricing"
+        },
+        "scale_to_zero": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "branching": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "branching": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "realtime": {
+          "has": true,
+          "from": "Spark",
+          "text": "Live listeners on every plan",
+          "source": "https://firebase.google.com/docs/firestore/query-data/listen"
+        },
+        "client_access": {
+          "has": true,
+          "from": "Spark",
+          "text": "Security rules guard direct access",
+          "source": "https://firebase.google.com/docs/firestore/security/get-started"
+        },
+        "vector_search": {
+          "has": true,
+          "from": "Spark",
+          "text": "Nearest-neighbour vector queries",
+          "source": "https://firebase.google.com/docs/firestore/vector-search"
+        },
+        "scale_to_zero": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "read_replicas": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "database_per_tenant": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "pitr": {
+          "has": true,
+          "from": "Blaze",
+          "text": "7 days; billed storage, off by default",
+          "source": "https://firebase.google.com/docs/firestore/pitr"
+        },
+        "high_availability": {
+          "has": true,
+          "from": "Spark",
+          "text": "Replicated across zones or regions",
+          "source": "https://firebase.google.com/docs/firestore/locations"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "No; local emulator for testing only",
+          "source": "https://firebase.google.com/docs/emulator-suite"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Spark",
+          "text": "eur3 multi-region and EU regions",
+          "source": "https://firebase.google.com/docs/firestore/locations"
+        },
+        "private_networking": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Google Cloud BAA, via your account team",
+          "source": "https://docs.cloud.google.com/docs/security/compliance/hipaa"
+        }
+      },
+      "shots": [
+        {
+          "file": "databases/firebase-firestore-rules-monitor.webp",
+          "width": 1600,
+          "height": 764,
+          "alt": "Firebase console Cloud Firestore Rules tab on Monitor rules, charting total allows, denies and errors per day over a week.",
+          "caption": "How many reads and writes your security rules allowed or denied each day",
+          "feature": "client_access",
+          "source": "https://firebase.google.com/docs/firestore/monitor-usage",
+          "image": "https://firebase.google.com/docs/firestore/images/firestore_rules_monitor.png",
+          "credit": "Firebase docs"
+        },
+        {
+          "file": "databases/firebase-firestore-usage.webp",
+          "width": 1600,
+          "height": 1078,
+          "alt": "Firebase console Cloud Firestore Usage tab showing reads, writes and deletes against the daily free quota, and a chart of document reads over the day.",
+          "caption": "Daily reads, writes and deletes against the free quota",
+          "feature": null,
+          "source": "https://firebase.google.com/docs/firestore/monitor-usage",
+          "image": "https://firebase.google.com/docs/firestore/images/firestore-usage-dashboard.png",
+          "credit": "Firebase docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Free per day: 50K reads, 20K writes, 20K deletes; 10 GiB egress a month.",
+        "The pricing pages don't state a minimum monthly charge for Blaze.",
+        "One free database per project."
+      ],
+      "sources": [
+        "https://firebase.google.com/pricing",
+        "https://firebase.google.com/docs/firestore/quotas"
+      ]
+    },
+    {
+      "id": "mongodb-atlas",
+      "name": "MongoDB Atlas",
+      "website": "https://www.mongodb.com/atlas",
+      "domain": "mongodb.com",
+      "pricing_url": "https://www.mongodb.com/pricing",
+      "status": "active",
+      "tagline": "Managed MongoDB document database",
+      "best_for": "You want MongoDB without running it yourself.",
+      "pricing_model": "per cluster; Flex by ops/sec",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": true,
+      "facts": {
+        "engine": {
+          "text": "Document (MongoDB)",
+          "value": null,
+          "source": "https://www.mongodb.com/pricing"
+        },
+        "free_tier": {
+          "text": "M0: 512 MB, shared",
+          "value": null,
+          "source": "https://www.mongodb.com/pricing"
+        },
+        "paid_from": {
+          "text": "$8/month (Flex base)",
+          "value": 8,
+          "source": "https://www.mongodb.com/docs/atlas/billing/atlas-flex-costs/"
+        },
+        "scale_to_zero": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "branching": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "branching": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "realtime": {
+          "has": true,
+          "from": "Free",
+          "text": "Change streams, to your server",
+          "source": "https://www.mongodb.com/docs/manual/changeStreams/"
+        },
+        "client_access": {
+          "has": false,
+          "from": null,
+          "text": "No; the Data API ended in 2025",
+          "source": "https://www.mongodb.com/docs/api/"
+        },
+        "vector_search": {
+          "has": true,
+          "from": "Free",
+          "text": "Every tier; 3 indexes on Free",
+          "source": "https://www.mongodb.com/docs/atlas/atlas-vector-search/deployment-options/"
+        },
+        "scale_to_zero": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "read_replicas": {
+          "has": true,
+          "from": "Dedicated",
+          "text": "Read-only and analytics nodes, M10+",
+          "source": "https://www.mongodb.com/docs/atlas/reference/free-shared-limitations/"
+        },
+        "database_per_tenant": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "pitr": {
+          "has": true,
+          "from": "Dedicated",
+          "text": "Dedicated; continuous backup, extra cost",
+          "source": "https://www.mongodb.com/docs/atlas/backup-restore-cluster/"
+        },
+        "high_availability": {
+          "has": true,
+          "from": "Free",
+          "text": "3-node replica set on every tier",
+          "source": "https://www.mongodb.com/docs/atlas/reference/free-shared-limitations/"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "MongoDB Community Server, free",
+          "source": "https://www.mongodb.com/try/download/community"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "AWS, Azure and Google EU regions",
+          "source": "https://www.mongodb.com/docs/atlas/reference/amazon-aws/"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Dedicated",
+          "text": "Private endpoints, not on Free",
+          "source": "https://www.mongodb.com/docs/atlas/reference/free-shared-limitations/"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Flex",
+          "text": "BAA in self-serve paid terms",
+          "source": "https://www.mongodb.com/products/platform/trust/hipaa"
+        }
+      },
+      "shots": [
+        {
+          "file": "databases/mongodb-atlas-pipeline-output.webp",
+          "width": 1450,
+          "height": 970,
+          "alt": "MongoDB Atlas aggregation builder in text view with preview on, showing a sample movie document in the pipeline output and an output options menu.",
+          "caption": "The aggregation builder previewing the documents a pipeline returns",
+          "feature": null,
+          "source": "https://www.mongodb.com/docs/atlas/atlas-ui/agg-pipeline/",
+          "image": "https://www.mongodb.com/docs/atlas/_next/static/images/atlas/images/atlas-ui/compass/agg-builder-textview-expand-pipeline-preview.png",
+          "credit": "MongoDB docs"
+        },
+        {
+          "file": "databases/mongodb-atlas-table-view.webp",
+          "width": 1600,
+          "height": 389,
+          "alt": "MongoDB Atlas Data Explorer table view of a restaurants collection, drilled into the nested address field, with building, coord and street columns.",
+          "caption": "Browsing documents as a table, drilled into a nested field",
+          "feature": null,
+          "source": "https://www.mongodb.com/docs/atlas/atlas-ui/documents/",
+          "image": "https://www.mongodb.com/docs/atlas/_next/static/images/atlas/images/atlas-ui/compass/doc-table-view-nested.png",
+          "credit": "MongoDB docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Coinbase",
+          "source": "https://www.mongodb.com/solutions/customer-case-studies/coinbase"
+        },
+        {
+          "name": "Adobe",
+          "source": "https://www.mongodb.com/solutions/customer-case-studies/adobe"
+        },
+        {
+          "name": "Expedia",
+          "source": "https://www.mongodb.com/solutions/customer-case-studies/expedia"
+        },
+        {
+          "name": "Cisco",
+          "source": "https://www.mongodb.com/solutions/customer-case-studies/cisco"
+        },
+        {
+          "name": "Condé Nast",
+          "source": "https://www.mongodb.com/solutions/customer-case-studies/conde-nast"
+        },
+        {
+          "name": "ElevenLabs",
+          "source": "https://www.mongodb.com/solutions/customer-case-studies/elevenlabs"
+        }
+      ],
+      "notes": [
+        "Flex costs $8 to $30 a month by ops/sec with 5 GB; Dedicated starts at $56.94 (the docs say $60).",
+        "Atlas is hosted only, but MongoDB Community Server is free to run yourself.",
+        "M2, M5 and Serverless instances ended on 2026-01-22 and moved to Flex, Free or Dedicated.",
+        "No serverless, scale-to-zero or branching feature appears on the pricing page; dedicated clusters can be paused."
+      ],
+      "sources": [
+        "https://www.mongodb.com/pricing",
+        "https://www.mongodb.com/docs/atlas/billing/atlas-flex-costs/",
+        "https://www.mongodb.com/try/download/community"
+      ]
+    },
+    {
+      "id": "xata",
+      "name": "Xata",
+      "website": "https://xata.io",
+      "domain": "xata.io",
+      "pricing_url": "https://xata.io/pricing",
+      "status": "acquired: by ClickHouse, announced 2026-11-09; moving into ClickHouse Managed Postgres",
+      "tagline": "Open-source Postgres platform with branching, now part of ClickHouse",
+      "best_for": "You want branching Postgres you can run yourself on Kubernetes.",
+      "pricing_model": "not published",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/xataio/xata",
+        "license": "Apache-2.0"
+      },
+      "self_host": true,
+      "facts": {
+        "engine": {
+          "text": "Postgres",
+          "value": null,
+          "source": "https://clickhouse.com/blog/managed-postgres-ga-xata-acquisition"
+        },
+        "free_tier": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "paid_from": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "scale_to_zero": {
+          "text": "Yes, idle branches hibernate",
+          "value": null,
+          "source": "https://xata.io/"
+        },
+        "branching": {
+          "text": "Yes, copy-on-write branches",
+          "value": null,
+          "source": "https://xata.io/"
+        }
+      },
+      "features": {
+        "branching": {
+          "has": true,
+          "from": null,
+          "text": "Copy-on-write branches; no plans yet",
+          "source": "https://xata.io/"
+        },
+        "realtime": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "client_access": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "vector_search": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "scale_to_zero": {
+          "has": true,
+          "from": null,
+          "text": "Idle branches hibernate; no plans yet",
+          "source": "https://xata.io/"
+        },
+        "read_replicas": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "database_per_tenant": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "pitr": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "high_availability": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Open source on Kubernetes, Apache 2.0",
+          "source": "https://github.com/xataio/xata"
+        },
+        "eu_region": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "private_networking": {
+          "has": true,
+          "from": null,
+          "text": "With bring-your-own-cloud",
+          "source": "https://xata.io/"
+        },
+        "hipaa": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        }
+      },
+      "shots": [],
+      "used_by": [
+        {
+          "name": "MotherDuck",
+          "source": "https://xata.io/"
+        }
+      ],
+      "notes": [
+        "ClickHouse bought Xata on 2026-11-09 and says Xata features will be built into its Managed Postgres.",
+        "The pricing page lists no tiers and says a joint offering is being worked on.",
+        "The open-source platform (Apache 2.0) self-hosts on Kubernetes with branching and scale to zero.",
+        "The hosted service publishes no plans; treat it as a risky pick until prices appear."
+      ],
+      "sources": [
+        "https://xata.io/pricing",
+        "https://clickhouse.com/blog/managed-postgres-ga-xata-acquisition",
+        "https://xata.io/",
+        "https://github.com/xataio/xata"
+      ]
+    },
+    {
+      "id": "nile",
+      "name": "Nile",
+      "website": "https://www.thenile.dev",
+      "domain": "thenile.dev",
+      "pricing_url": "https://thenile.dev/pricing",
+      "status": "active",
+      "tagline": "Postgres built for multi-tenant B2B apps",
+      "best_for": "You sell B2B SaaS and want a separate database for each customer.",
+      "pricing_model": "plan fee plus query tokens and storage",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "engine": {
+          "text": "Postgres",
+          "value": null,
+          "source": "https://thenile.dev/pricing"
+        },
+        "free_tier": {
+          "text": "1 GB, 50M query tokens",
+          "value": null,
+          "source": "https://thenile.dev/pricing"
+        },
+        "paid_from": {
+          "text": "$15/month (Pro)",
+          "value": 15,
+          "source": "https://thenile.dev/pricing"
+        },
+        "scale_to_zero": {
+          "text": "No (never pauses)",
+          "value": null,
+          "source": "https://thenile.dev/pricing"
+        },
+        "branching": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "branching": {
+          "has": null,
+          "from": null,
+          "text": "Marked coming soon",
+          "source": "https://thenile.dev/pricing"
+        },
+        "realtime": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "client_access": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "vector_search": {
+          "has": true,
+          "from": "Free",
+          "text": "Unlimited embeddings, every plan",
+          "source": "https://thenile.dev/pricing"
+        },
+        "scale_to_zero": {
+          "has": false,
+          "from": null,
+          "text": "No; never pauses",
+          "source": "https://thenile.dev/pricing"
+        },
+        "read_replicas": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "database_per_tenant": {
+          "has": true,
+          "from": "Free",
+          "text": "Unlimited tenant databases",
+          "source": "https://thenile.dev/pricing"
+        },
+        "pitr": {
+          "has": null,
+          "from": null,
+          "text": "Not published; tenant backups on Pro",
+          "source": "https://thenile.dev/pricing"
+        },
+        "high_availability": {
+          "has": null,
+          "from": null,
+          "text": "Not published; 99.95% SLA on Pro",
+          "source": "https://thenile.dev/pricing"
+        },
+        "self_hosting": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Frankfurt",
+          "source": "https://www.thenile.dev/docs/api-reference/databases/create-a-database"
+        },
+        "private_networking": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "hipaa": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        }
+      },
+      "shots": [],
+      "used_by": [],
+      "notes": [
+        "Free has 1 GB, 500 connections, one branch and one region.",
+        "Scale is $350 a month.",
+        "The pricing page marks branching 'Coming soon' on all plans while also listing branch counts.",
+        "The page says the database never pauses; it does not say how compute is billed."
+      ],
+      "sources": [
+        "https://thenile.dev/pricing"
+      ]
+    }
+  ]
+}

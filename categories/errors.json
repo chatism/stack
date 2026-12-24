@@ -1,0 +1,2377 @@
+{
+  "id": "errors",
+  "name": "Error monitoring",
+  "checked_on": "2026-12-21",
+  "summary": "Catch exceptions from your app and group them into issues you can fix. Look at the languages covered, whether replays and uptime checks come along, and whether your Sentry SDKs keep working.",
+  "columns": [
+    {
+      "key": "free_tier",
+      "label": "Free tier"
+    },
+    {
+      "key": "paid_from",
+      "label": "Paid plans from"
+    },
+    {
+      "key": "session_replay",
+      "label": "Session replay"
+    },
+    {
+      "key": "uptime",
+      "label": "Uptime and cron checks"
+    },
+    {
+      "key": "sentry_sdk",
+      "label": "Works with Sentry SDKs"
+    }
+  ],
+  "features": [
+    {
+      "key": "mobile_crashes",
+      "label": "Native mobile crashes",
+      "group": "What it covers",
+      "about": "Crashes in native iOS and Android apps are captured and turned back into readable stack traces, not only errors in web code."
+    },
+    {
+      "key": "performance_tracing",
+      "label": "Performance tracing",
+      "group": "What it covers",
+      "about": "Slow requests and page loads are timed step by step, so you can see where the time went, not only what failed."
+    },
+    {
+      "key": "logs",
+      "label": "Logs",
+      "group": "What it covers",
+      "about": "Your app's log lines are stored and searchable in the same tool as its errors, so you can read what happened around a failure."
+    },
+    {
+      "key": "uptime_cron",
+      "label": "Uptime and cron checks",
+      "group": "What it covers",
+      "about": "You are alerted when your site stops responding or a scheduled job fails to run on time."
+    },
+    {
+      "key": "session_replay",
+      "label": "Session replay",
+      "group": "Debugging",
+      "about": "You can watch a video-like playback of what the user clicked and saw in the moments before an error."
+    },
+    {
+      "key": "user_feedback",
+      "label": "User feedback",
+      "group": "Debugging",
+      "about": "People who hit an error can describe what they were doing, and their words are attached to that error."
+    },
+    {
+      "key": "release_tracking",
+      "label": "Release tracking",
+      "group": "Debugging",
+      "about": "Each error is tied to the release or deploy it appeared in, so you can tell whether a deploy made things better or worse."
+    },
+    {
+      "key": "ai_debugging",
+      "label": "AI root-cause analysis",
+      "group": "Debugging",
+      "about": "An AI model built into the tool reads the error, stack trace and code and suggests a cause or a fix."
+    },
+    {
+      "key": "issue_tracker",
+      "label": "Issue tracker integration",
+      "group": "Workflow and volume",
+      "about": "You can open a ticket in Jira, GitHub or Linear from an error, so the fix is tracked where your team already plans work."
+    },
+    {
+      "key": "spike_protection",
+      "label": "Spike protection",
+      "group": "Workflow and volume",
+      "about": "A sudden flood of errors is capped or sampled, so one bad deploy doesn't use up your monthly allowance or run up your bill."
+    },
+    {
+      "key": "self_hosting",
+      "label": "Self-hosting",
+      "group": "Running it",
+      "about": "You can run the whole service on your own servers, so error data, which often holds user details, never leaves them."
+    },
+    {
+      "key": "eu_data_residency",
+      "label": "EU data residency",
+      "group": "Running it",
+      "about": "Your error data, which can include users' IP addresses and emails, can be stored on servers in the European Union."
+    },
+    {
+      "key": "saml_sso",
+      "label": "SAML SSO for your team",
+      "group": "Running it",
+      "about": "Your own staff sign in to the tool through your company's identity provider, which many security reviews ask for."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "web-app-error-replay-debugging",
+      "title": "Debugging a web app's errors with replays",
+      "question": "Which error monitoring tools show a replay of what the user did, the release it broke in, and open a ticket for the fix?",
+      "why": "A stack trace says where the code failed; a replay shows what the user did to get there. Tying each error to a release tells you which deploy to roll back, and a ticket keeps the fix from being forgotten.",
+      "needs": [
+        "session_replay",
+        "release_tracking",
+        "issue_tracker"
+      ]
+    },
+    {
+      "id": "mobile-app-crash-reporting",
+      "title": "Crash reporting for a mobile app",
+      "question": "Which error monitoring tools capture native iOS and Android crashes, per release, with performance data?",
+      "why": "Mobile users can't be patched instantly, since each fix waits on an app store release. You need crashes from native code, broken down by app version, and slow screens and requests caught before reviews mention them.",
+      "needs": [
+        "mobile_crashes",
+        "release_tracking",
+        "performance_tracing"
+      ]
+    },
+    {
+      "id": "side-project-errors-logs-uptime",
+      "title": "One tool for errors, logs and uptime",
+      "question": "Which error monitoring tools also store logs, time slow requests and check that your site is up?",
+      "why": "A small team rarely wants four monitoring bills. Some error trackers now cover logs, tracing and uptime checks too, which is often enough for a side project or a young product.",
+      "needs": [
+        "logs",
+        "uptime_cron",
+        "performance_tracing"
+      ]
+    },
+    {
+      "id": "self-hosted-error-tracking",
+      "title": "Error tracking you run yourself",
+      "question": "Which error monitoring tools can you host on your own servers, with tracing and uptime checks?",
+      "why": "Errors carry request data, user IDs and sometimes secrets, so some teams keep them in-house. Self-hosting also removes per-event pricing, in exchange for running a database and keeping it upgraded.",
+      "needs": [
+        "self_hosting",
+        "performance_tracing",
+        "uptime_cron"
+      ]
+    },
+    {
+      "id": "eu-saas-error-data",
+      "title": "Error data kept in the EU",
+      "question": "Which error monitoring tools store data in the EU and let your team sign in with SAML SSO?",
+      "why": "Error events often include IP addresses, emails and request bodies, which are personal data under GDPR. European customers' security reviews ask where that data lives and whether staff access goes through company SSO.",
+      "needs": [
+        "eu_data_residency",
+        "saml_sso"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "website": "https://sentry.io",
+      "domain": "sentry.io",
+      "pricing_url": "https://sentry.io/pricing/",
+      "status": "active",
+      "tagline": "Error tracking with tracing, session replay, uptime and cron monitors",
+      "best_for": "You want the most widely used error tracker and its SDKs, hosted or on your own server.",
+      "pricing_model": "monthly plan by errors, with replays and monitors metered on top",
+      "open_source": {
+        "value": false,
+        "repo": "https://github.com/getsentry/sentry",
+        "license": "FSL-1.1-Apache-2.0"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "5,000 errors (Developer)",
+          "value": 5000,
+          "source": "https://sentry.io/pricing/"
+        },
+        "paid_from": {
+          "text": "$29 (Team, 50,000 errors)",
+          "value": 29,
+          "source": "https://sentry.io/pricing/"
+        },
+        "session_replay": {
+          "text": "Yes, 50 replays included",
+          "value": true,
+          "source": "https://sentry.io/pricing/"
+        },
+        "uptime": {
+          "text": "Yes, 1 uptime and 1 cron monitor",
+          "value": true,
+          "source": "https://sentry.io/pricing/"
+        },
+        "sentry_sdk": {
+          "text": "Yes (its own SDKs)",
+          "value": true,
+          "source": "https://sentry.io/pricing/"
+        }
+      },
+      "features": {
+        "mobile_crashes": {
+          "has": true,
+          "from": "Free",
+          "text": "Android and iOS SDKs, every plan",
+          "source": "https://docs.sentry.io/platforms/android/"
+        },
+        "performance_tracing": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 5M spans included",
+          "source": "https://sentry.io/pricing/"
+        },
+        "logs": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 5 GB included",
+          "source": "https://sentry.io/pricing/"
+        },
+        "uptime_cron": {
+          "has": true,
+          "from": "Free",
+          "text": "1 uptime and 1 cron monitor included",
+          "source": "https://sentry.io/pricing/"
+        },
+        "session_replay": {
+          "has": true,
+          "from": "Free",
+          "text": "50 replays included, then per replay",
+          "source": "https://sentry.io/pricing/"
+        },
+        "user_feedback": {
+          "has": true,
+          "from": "Free",
+          "text": "Feedback widget and crash-report form",
+          "source": "https://docs.sentry.io/product/user-feedback/"
+        },
+        "release_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, with suspect commits",
+          "source": "https://sentry.io/pricing/"
+        },
+        "ai_debugging": {
+          "has": true,
+          "from": "Team",
+          "text": "Team; $5 a month of Seer credit",
+          "source": "https://sentry.io/pricing/"
+        },
+        "issue_tracker": {
+          "has": true,
+          "from": "Team",
+          "text": "Team, $29 a month",
+          "source": "https://sentry.io/pricing/"
+        },
+        "spike_protection": {
+          "has": true,
+          "from": "Free",
+          "text": "Per-project spike protection",
+          "source": "https://docs.sentry.io/pricing/quotas/spike-protection/"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free self-hosted version",
+          "source": "https://develop.sentry.dev/self-hosted/"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "US or EU, chosen at sign-up",
+          "source": "https://docs.sentry.io/organization/data-storage-location/"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $89 a month",
+          "source": "https://sentry.io/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "errors/sentry-session-replays.webp",
+          "width": 1600,
+          "height": 832,
+          "alt": "Sentry Session Replay list filtered to Chrome sessions with more than 2 errors, with panels for the most dead and rage clicks and a table of replays showing OS, browser, duration, dead clicks, rage clicks and error count.",
+          "caption": "Replays you can filter by browser and error count, with dead and rage clicks counted",
+          "feature": "session_replay",
+          "source": "https://docs.sentry.io/product/explore/session-replay/replay-page-and-filters/",
+          "image": "https://docs.sentry.io/mdx-images/replay-index-filtering-7A2YRDAU.png",
+          "credit": "Sentry docs"
+        },
+        {
+          "file": "errors/sentry-user-feedback.webp",
+          "width": 1600,
+          "height": 788,
+          "alt": "Sentry User Feedback inbox listing messages from users, with one open showing the user's comment, a screenshot, the page URL, a linked replay and a button to track it in Jira or GitHub. Labels mark the list, details and filter areas.",
+          "caption": "Feedback from users, with their screenshot, page and linked replay",
+          "feature": "user_feedback",
+          "source": "https://docs.sentry.io/product/user-feedback/",
+          "image": "https://docs.sentry.io/mdx-images/user-feedback-list-PIPEIAV2.png",
+          "credit": "Sentry docs"
+        },
+        {
+          "file": "errors/sentry-seer-agent.webp",
+          "width": 1359,
+          "height": 725,
+          "alt": "Sentry issue feed with the Seer Agent panel open beside it, answering with a table of the top 5 issues by event volume, each with its event count, project and a one-line summary of the likely cause.",
+          "caption": "Seer, the AI agent, summarising the top issues and their likely causes",
+          "feature": "ai_debugging",
+          "source": "https://docs.sentry.io/product/ai-in-sentry/seer/",
+          "image": "https://docs.sentry.io/mdx-images/seer-agent-beta-ZR5XJF4I.png",
+          "credit": "Sentry docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Anthropic",
+          "source": "https://sentry.io/customers/anthropic/"
+        },
+        {
+          "name": "Cursor",
+          "source": "https://sentry.io/customers/cursor/"
+        },
+        {
+          "name": "Airtable",
+          "source": "https://sentry.io/customers/airtable/"
+        },
+        {
+          "name": "Duolingo",
+          "source": "https://sentry.io/customers/duolingo/"
+        },
+        {
+          "name": "Cloudflare",
+          "source": "https://sentry.io/customers/cloudflare/"
+        },
+        {
+          "name": "Reddit",
+          "source": "https://sentry.io/customers/reddit/"
+        }
+      ],
+      "notes": [
+        "Team is $26/month and Business $80/month billed annually; Business is $89/month monthly with the same 50,000 errors.",
+        "Extra replays from $0.00375 each, extra uptime monitors from $1, extra cron monitors from $0.78.",
+        "Self-hosted Sentry is free and described as the Business plan with no limits; the code is under the Functional Source License, which turns into Apache 2.0 after two years, so it is source-available rather than open source."
+      ],
+      "sources": [
+        "https://sentry.io/pricing/",
+        "https://develop.sentry.dev/self-hosted/"
+      ]
+    },
+    {
+      "id": "glitchtip",
+      "name": "GlitchTip",
+      "website": "https://glitchtip.com",
+      "domain": "glitchtip.com",
+      "pricing_url": "https://glitchtip.com/pricing",
+      "status": "active",
+      "tagline": "Open-source, Sentry-compatible error tracking with uptime checks",
+      "best_for": "You use Sentry SDKs and want a smaller tool behind them, hosted or on your own server.",
+      "pricing_model": "monthly plan by events",
+      "open_source": {
+        "value": true,
+        "repo": "https://gitlab.com/glitchtip/glitchtip-backend",
+        "license": "MIT"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "1,000 events (Hobby)",
+          "value": 1000,
+          "source": "https://glitchtip.com/pricing"
+        },
+        "paid_from": {
+          "text": "$15 (Small, 100,000 events)",
+          "value": 15,
+          "source": "https://glitchtip.com/pricing"
+        },
+        "session_replay": {
+          "text": "No",
+          "value": false,
+          "source": "https://glitchtip.com/pricing"
+        },
+        "uptime": {
+          "text": "Uptime yes; cron not stated",
+          "value": true,
+          "source": "https://glitchtip.com/"
+        },
+        "sentry_sdk": {
+          "text": "Yes",
+          "value": true,
+          "source": "https://glitchtip.com/"
+        }
+      },
+      "features": {
+        "mobile_crashes": {
+          "has": true,
+          "from": "Free",
+          "text": "Via Sentry's Android and Swift SDKs",
+          "source": "https://glitchtip.com/sdkdocs"
+        },
+        "performance_tracing": {
+          "has": true,
+          "from": "Free",
+          "text": "Transactions count as events",
+          "source": "https://glitchtip.com/documentation/performance"
+        },
+        "logs": {
+          "has": true,
+          "from": "Free",
+          "text": "Ten log lines count as one event",
+          "source": "https://glitchtip.com/pricing"
+        },
+        "uptime_cron": {
+          "has": true,
+          "from": "Free",
+          "text": "Uptime and heartbeat monitors",
+          "source": "https://glitchtip.com/documentation/uptime-monitoring"
+        },
+        "session_replay": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://glitchtip.com/"
+        },
+        "user_feedback": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "release_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Releases sent by Sentry SDKs",
+          "source": "https://glitchtip.com/pricing"
+        },
+        "ai_debugging": {
+          "has": false,
+          "from": null,
+          "text": "None built in; MCP for your AI tools",
+          "source": "https://glitchtip.com/documentation/mcp"
+        },
+        "issue_tracker": {
+          "has": false,
+          "from": null,
+          "text": "No; email and webhook alerts",
+          "source": "https://glitchtip.com/documentation/integrations"
+        },
+        "spike_protection": {
+          "has": true,
+          "from": "Free",
+          "text": "Throttles past the limit; spend cap",
+          "source": "https://glitchtip.com/pricing"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free, MIT-licensed",
+          "source": "https://glitchtip.com/documentation/install"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan on the EU (Germany) instance",
+          "source": "https://glitchtip.com/pricing"
+        },
+        "saml_sso": {
+          "has": false,
+          "from": null,
+          "text": "No; OpenID Connect when self-hosted",
+          "source": "https://glitchtip.com/documentation/install"
+        }
+      },
+      "shots": [
+        {
+          "file": "errors/glitchtip-issues.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "GlitchTip Issues page listing 14 unresolved issues from web, API, worker and mobile projects, each with its age, last seen time, a trend sparkline and an event count, with buttons to resolve, ignore or merge.",
+          "caption": "The issue list across web, API, worker and mobile projects, with trends and counts",
+          "feature": null,
+          "source": "https://glitchtip.com/",
+          "image": "https://glitchtip.com/assets/home/dashboard-hero@1x.png",
+          "credit": "GlitchTip website"
+        },
+        {
+          "file": "errors/glitchtip-uptime-monitor.webp",
+          "width": 800,
+          "height": 468,
+          "alt": "GlitchTip Create a New Uptime Monitor form with fields for name, site URL, associated project, monitor type set to Ping, expected status 200 and a 60-second interval.",
+          "caption": "Creating an uptime monitor: ping, GET, POST or heartbeat, at your chosen interval",
+          "feature": "uptime_cron",
+          "source": "https://glitchtip.com/documentation/uptime-monitoring",
+          "image": "https://glitchtip.com/assets/screenshots/new-monitor@1x.png",
+          "credit": "GlitchTip docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Uptime checks and log entries count at ten to one event.",
+        "Annual plans are discounted but the price is not shown.",
+        "Session replay and cron checks are not mentioned on the pricing page or homepage.",
+        "Licence (MIT) is from the GitLab repository, not the pricing page."
+      ],
+      "sources": [
+        "https://glitchtip.com/pricing",
+        "https://glitchtip.com/",
+        "https://gitlab.com/glitchtip/glitchtip-backend"
+      ]
+    },
+    {
+      "id": "bugsink",
+      "name": "Bugsink",
+      "website": "https://www.bugsink.com",
+      "domain": "bugsink.com",
+      "pricing_url": "https://www.bugsink.com/#pricing",
+      "status": "active",
+      "tagline": "Self-hostable error tracker that accepts Sentry SDKs",
+      "best_for": "You want error tracking and nothing else, self-hosted or hosted for you.",
+      "pricing_model": "monthly plan by events; self-hosting free",
+      "open_source": {
+        "value": false,
+        "repo": "https://github.com/bugsink/bugsink",
+        "license": "PolyForm Shield 1.0.0"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "15,000 events, 1 user (Evaluation)",
+          "value": 15000,
+          "source": "https://www.bugsink.com/"
+        },
+        "paid_from": {
+          "text": "$16 (75,000 events)",
+          "value": 16,
+          "source": "https://www.bugsink.com/"
+        },
+        "session_replay": {
+          "text": "No",
+          "value": false,
+          "source": "https://www.bugsink.com/"
+        },
+        "uptime": {
+          "text": "No",
+          "value": false,
+          "source": "https://www.bugsink.com/"
+        },
+        "sentry_sdk": {
+          "text": "Yes, change the DSN",
+          "value": true,
+          "source": "https://www.bugsink.com/"
+        }
+      },
+      "features": {
+        "mobile_crashes": {
+          "has": false,
+          "from": null,
+          "text": "No iOS or Android guide",
+          "source": "https://www.bugsink.com/docs/platforms/"
+        },
+        "performance_tracing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; errors only",
+          "source": "https://www.bugsink.com/sentry-sdk-compatible/"
+        },
+        "logs": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.bugsink.com/"
+        },
+        "uptime_cron": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.bugsink.com/"
+        },
+        "session_replay": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.bugsink.com/"
+        },
+        "user_feedback": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "release_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Releases per project; resolve in next",
+          "source": "https://www.bugsink.com/docs/releases/"
+        },
+        "ai_debugging": {
+          "has": false,
+          "from": null,
+          "text": "None built in; API for your own agent",
+          "source": "https://www.bugsink.com/"
+        },
+        "issue_tracker": {
+          "has": false,
+          "from": null,
+          "text": "No; chat, email and webhook alerts",
+          "source": "https://www.bugsink.com/"
+        },
+        "spike_protection": {
+          "has": true,
+          "from": "Free",
+          "text": "Per-project ingest rate limits",
+          "source": "https://www.bugsink.com/docs/ingestion-rate-limits-and-retention/"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free, unlimited users",
+          "source": "https://www.bugsink.com/"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "Managed plans hosted in the EU",
+          "source": "https://www.bugsink.com/managed/"
+        },
+        "saml_sso": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        }
+      },
+      "shots": [
+        {
+          "file": "errors/bugsink-issue-releases.webp",
+          "width": 1184,
+          "height": 678,
+          "alt": "Bugsink issue page for a MissingSchema error, with a Resolved in next release button, the expanded stack trace showing source lines and local variables, and a side panel listing the release it was seen in and its tags.",
+          "caption": "An issue with its stack trace, local variables and the releases it was seen in",
+          "feature": "release_tracking",
+          "source": "https://www.bugsink.com/",
+          "image": "https://www.bugsink.com/static/images/missing-schema-1184.7c39c4a013f6.webp",
+          "credit": "Bugsink website"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "The free managed plan keeps only 5,000 events and allows one user.",
+        "Self-hosting is free with unlimited users and no per-event billing.",
+        "The code is under the PolyForm Shield licence, which is source-available, not an OSI open-source licence.",
+        "No session replay, uptime or cron features appear on the site; it covers errors only."
+      ],
+      "sources": [
+        "https://www.bugsink.com/",
+        "https://github.com/bugsink/bugsink"
+      ]
+    },
+    {
+      "id": "honeybadger",
+      "name": "Honeybadger",
+      "website": "https://www.honeybadger.io",
+      "domain": "honeybadger.io",
+      "pricing_url": "https://www.honeybadger.io/plans/",
+      "status": "active",
+      "tagline": "Error tracking with uptime, cron check-ins and logs in one account",
+      "best_for": "You have a small team, often on Ruby or Elixir, and want errors and uptime together.",
+      "pricing_model": "monthly plan by errors, with Insights logging tiers",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "5,000 errors (Developer)",
+          "value": 5000,
+          "source": "https://www.honeybadger.io/plans/"
+        },
+        "paid_from": {
+          "text": "$26 (Team, 50,000 errors)",
+          "value": 26,
+          "source": "https://www.honeybadger.io/plans/"
+        },
+        "session_replay": {
+          "text": "No",
+          "value": false,
+          "source": "https://www.honeybadger.io/plans/"
+        },
+        "uptime": {
+          "text": "Yes, uptime and check-ins",
+          "value": true,
+          "source": "https://www.honeybadger.io/plans/"
+        },
+        "sentry_sdk": {
+          "text": "No, own client libraries",
+          "value": false,
+          "source": "https://www.honeybadger.io/plans/"
+        }
+      },
+      "features": {
+        "mobile_crashes": {
+          "has": true,
+          "from": "Free",
+          "text": "iOS, Android via React Native and Cocoa",
+          "source": "https://docs.honeybadger.io/lib/javascript/integration/react-native/"
+        },
+        "performance_tracing": {
+          "has": true,
+          "from": "Free",
+          "text": "Insights; 50 MB a day free",
+          "source": "https://www.honeybadger.io/plans/"
+        },
+        "logs": {
+          "has": true,
+          "from": "Free",
+          "text": "50 MB a day free, 7-day retention",
+          "source": "https://www.honeybadger.io/plans/"
+        },
+        "uptime_cron": {
+          "has": true,
+          "from": "Free",
+          "text": "1 monitor free, with cron check-ins",
+          "source": "https://www.honeybadger.io/plans/"
+        },
+        "session_replay": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.honeybadger.io/plans/"
+        },
+        "user_feedback": {
+          "has": true,
+          "from": "Free",
+          "text": "Feedback form on every plan",
+          "source": "https://www.honeybadger.io/plans/"
+        },
+        "release_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Deployment tracking on every plan",
+          "source": "https://www.honeybadger.io/plans/"
+        },
+        "ai_debugging": {
+          "has": false,
+          "from": null,
+          "text": "None built in; MCP for your AI tools",
+          "source": "https://www.honeybadger.io/"
+        },
+        "issue_tracker": {
+          "has": true,
+          "from": "Free",
+          "text": "GitHub free; Jira on Team ($26)",
+          "source": "https://www.honeybadger.io/plans/"
+        },
+        "spike_protection": {
+          "has": true,
+          "from": "Team",
+          "text": "Team; per-project rate limits",
+          "source": "https://www.honeybadger.io/plans/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.honeybadger.io/plans/"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "EU data center on every plan",
+          "source": "https://www.honeybadger.io/plans/"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $80 a month",
+          "source": "https://www.honeybadger.io/plans/"
+        }
+      },
+      "shots": [
+        {
+          "file": "errors/honeybadger-error-detail.webp",
+          "width": 1600,
+          "height": 885,
+          "alt": "Honeybadger error page for ActionView::MissingTemplate, on the Summary tab, showing status Unresolved, the message, the top backtrace line, the request URL, and that it happened in production after deploy aed2319d.",
+          "caption": "An error's summary, including the deploy it first appeared after",
+          "feature": "release_tracking",
+          "source": "https://docs.honeybadger.io/guides/errors/",
+          "image": "https://docs.honeybadger.io/_astro/error_details_overview.CSFRsqS2_cgrK0.webp",
+          "credit": "Honeybadger docs"
+        },
+        {
+          "file": "errors/honeybadger-insights-logs.webp",
+          "width": 1600,
+          "height": 527,
+          "alt": "Honeybadger Insights query editor filtering events of type uptime_check, sorted by time, with 183 results showing timestamps and JSON previews with duration and location.",
+          "caption": "Insights: querying stored log events beside your errors",
+          "feature": "logs",
+          "source": "https://docs.honeybadger.io/guides/insights/",
+          "image": "https://docs.honeybadger.io/_astro/insights-overview.QfCgwxZs_1vgqdM.webp",
+          "credit": "Honeybadger docs"
+        },
+        {
+          "file": "errors/honeybadger-user-feedback.webp",
+          "width": 471,
+          "height": 544,
+          "alt": "Honeybadger feedback form titled Care to help us fix this?, with name, email and a required comment field and a Send button.",
+          "caption": "The form users fill in after an error; their comment is attached to it",
+          "feature": "user_feedback",
+          "source": "https://docs.honeybadger.io/lib/javascript/errors/collecting-user-feedback/",
+          "image": "https://docs.honeybadger.io/_astro/collecting-user-feedback-img.Ux2eAsic_ZfqogK.webp",
+          "credit": "Honeybadger docs"
+        },
+        {
+          "file": "errors/honeybadger-uptime.webp",
+          "width": 1200,
+          "height": 620,
+          "alt": "Honeybadger uptime list with four checks: Homepage, Dashboard and API up with green arrows, and one site down with a red arrow.",
+          "caption": "Uptime checks, up or down, beside your errors",
+          "feature": "uptime_cron",
+          "source": "https://www.honeybadger.io/",
+          "image": "https://www.honeybadger.io/_astro/uptime-1200x620.Dy3TmEWB_Z1X6O0o.webp",
+          "credit": "Honeybadger website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "DigitalOcean",
+          "source": "https://www.honeybadger.io/"
+        },
+        {
+          "name": "thoughtbot",
+          "source": "https://www.honeybadger.io/"
+        },
+        {
+          "name": "Workable",
+          "source": "https://www.honeybadger.io/"
+        },
+        {
+          "name": "Wistia",
+          "source": "https://www.honeybadger.io/"
+        },
+        {
+          "name": "Zappos",
+          "source": "https://www.honeybadger.io/"
+        }
+      ],
+      "notes": [
+        "Team is $26/month or $286/year; Business is $80/month or $880/year with the same 50,000 errors.",
+        "Free plan has 1 uptime monitor; Team and Business have 5.",
+        "Insights log data is 50 MB a day on the free plan and 100 MB a day on Team and Business.",
+        "The plans page does not mention session replay or Sentry SDK support."
+      ],
+      "sources": [
+        "https://www.honeybadger.io/plans/"
+      ]
+    },
+    {
+      "id": "rollbar",
+      "name": "Rollbar",
+      "website": "https://rollbar.com",
+      "domain": "rollbar.com",
+      "pricing_url": "https://rollbar.com/pricing/",
+      "status": "active",
+      "tagline": "Real-time error monitoring with session replay add-on",
+      "best_for": "You want each error tied to a replay of what the user did.",
+      "pricing_model": "monthly plan by occurrences, with replays and AI credits metered",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "5,000 occurrences, 1,000 replays",
+          "value": 5000,
+          "source": "https://rollbar.com/pricing/"
+        },
+        "paid_from": {
+          "text": "$9 (Essentials, 10,000 occurrences)",
+          "value": 9,
+          "source": "https://rollbar.com/pricing-for-agents"
+        },
+        "session_replay": {
+          "text": "Yes, 1,000 a month free",
+          "value": true,
+          "source": "https://rollbar.com/pricing/"
+        },
+        "uptime": {
+          "text": "No",
+          "value": false,
+          "source": "https://rollbar.com/pricing/"
+        },
+        "sentry_sdk": {
+          "text": "No, own SDKs",
+          "value": false,
+          "source": "https://rollbar.com/pricing/"
+        }
+      },
+      "features": {
+        "mobile_crashes": {
+          "has": true,
+          "from": "Free",
+          "text": "iOS and Android SDKs on every plan",
+          "source": "https://rollbar.com/pricing/"
+        },
+        "performance_tracing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://rollbar.com/blog/sentry-alternatives/"
+        },
+        "logs": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://rollbar.com/blog/sentry-alternatives/"
+        },
+        "uptime_cron": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://rollbar.com/blog/sentry-alternatives/"
+        },
+        "session_replay": {
+          "has": true,
+          "from": "Free",
+          "text": "1,000 replays a month free",
+          "source": "https://rollbar.com/pricing/"
+        },
+        "user_feedback": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "release_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Deploys and versions on every plan",
+          "source": "https://rollbar.com/pricing/"
+        },
+        "ai_debugging": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Paid AI credits; fix PRs in beta",
+          "source": "https://docs.rollbar.com/docs/root-cause-analysis"
+        },
+        "issue_tracker": {
+          "has": true,
+          "from": "Free",
+          "text": "Jira, GitHub and more on every plan",
+          "source": "https://rollbar.com/pricing/"
+        },
+        "spike_protection": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Rate limits and budgets from Essentials",
+          "source": "https://rollbar.com/pricing/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Cloud only",
+          "source": "https://rollbar.com/blog/sentry-alternatives/"
+        },
+        "eu_data_residency": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; US data center",
+          "source": "https://docs.rollbar.com/docs/security"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Advanced",
+          "text": "Advanced, from $13 a month",
+          "source": "https://rollbar.com/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "errors/rollbar-session-replay.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": "Rollbar session replay player showing a user's clicks on a product grid, a timeline with error markers, and a list of telemetry events below including a click, an unauthorized error and a fetch request.",
+          "caption": "A session replay with the error and telemetry events synced to the playback",
+          "feature": "session_replay",
+          "source": "https://rollbar.com/",
+          "image": "https://framerusercontent.com/images/xQ0WGEInzGwtxICpPdyUhp49VvE.png",
+          "credit": "Rollbar website"
+        },
+        {
+          "file": "errors/rollbar-versions.webp",
+          "width": 1600,
+          "height": 539,
+          "alt": "Rollbar Versions page listing three code versions of the mox-web project in production, each with counts of new, reactivated and resolved errors and when it was last deployed.",
+          "caption": "Each deployed version with the errors it introduced, reactivated or resolved",
+          "feature": "release_tracking",
+          "source": "https://docs.rollbar.com/docs/versions",
+          "image": "https://files.readme.io/34fb7c9-image_6.png",
+          "credit": "Rollbar docs"
+        },
+        {
+          "file": "errors/rollbar-jira-rule.webp",
+          "width": 1104,
+          "height": 882,
+          "alt": "Rollbar Edit Rule dialog: when a new item occurs, create an issue in Jira, filtered to level Error or above and the production environment.",
+          "caption": "A rule that opens a Jira issue for new production errors",
+          "feature": "issue_tracker",
+          "source": "https://docs.rollbar.com/docs/issue-tracking",
+          "image": "https://files.readme.io/d41b5c11e639ddf98e0d4caefc4bef158a3c0d073984de179da54850d164c6d0-Screenshot_2024-09-03_at_11.20.01_AM.png",
+          "credit": "Rollbar docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Shortcut",
+          "source": "https://rollbar.com/blog/how-shortcut-uses-rollbar-to-monitor-javascript-errors/"
+        },
+        {
+          "name": "CircleCI",
+          "source": "https://rollbar.com/blog/how-circleci-uses-rollbar-to-level-up-their-continuous-delivery/"
+        }
+      ],
+      "notes": [
+        "Essentials runs from $9 to $6,499 a month, depending on volume.",
+        "The pricing page FAQ gives Essentials at 50,000 events as $29/month for events alone.",
+        "Session replay beyond the free 1,000 is an add-on priced by the base plan.",
+        "Uptime and cron monitoring are not mentioned."
+      ],
+      "sources": [
+        "https://rollbar.com/pricing/",
+        "https://rollbar.com/pricing-for-agents"
+      ]
+    },
+    {
+      "id": "bugsnag",
+      "name": "BugSnag",
+      "website": "https://www.bugsnag.com",
+      "domain": "bugsnag.com",
+      "pricing_url": "https://www.bugsnag.com/pricing/",
+      "status": "acquired: by SmartBear",
+      "tagline": "Error and stability monitoring for mobile, web and server apps",
+      "best_for": "You ship mobile apps and track stability from one release to the next.",
+      "pricing_model": "monthly plan by error events and performance spans",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "7,500 events, 1 user",
+          "value": 7500,
+          "source": "https://www.bugsnag.com/pricing/"
+        },
+        "paid_from": {
+          "text": "$20 (Select, 50,000 events)",
+          "value": 20,
+          "source": "https://www.bugsnag.com/pricing/"
+        },
+        "session_replay": {
+          "text": "No",
+          "value": false,
+          "source": "https://www.bugsnag.com/pricing/"
+        },
+        "uptime": {
+          "text": "No",
+          "value": false,
+          "source": "https://www.bugsnag.com/pricing/"
+        },
+        "sentry_sdk": {
+          "text": "No, own SDKs",
+          "value": false,
+          "source": "https://www.bugsnag.com/pricing/"
+        }
+      },
+      "features": {
+        "mobile_crashes": {
+          "has": true,
+          "from": "Free",
+          "text": "iOS, Android and more on every plan",
+          "source": "https://www.bugsnag.com/pricing/"
+        },
+        "performance_tracing": {
+          "has": true,
+          "from": "Free",
+          "text": "1M spans a month free",
+          "source": "https://www.bugsnag.com/pricing/"
+        },
+        "logs": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.bugsnag.com/pricing/"
+        },
+        "uptime_cron": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.bugsnag.com/pricing/"
+        },
+        "session_replay": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.bugsnag.com/pricing/"
+        },
+        "user_feedback": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "release_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; release health on Preferred",
+          "source": "https://www.bugsnag.com/pricing/"
+        },
+        "ai_debugging": {
+          "has": false,
+          "from": null,
+          "text": "None built in; MCP for your AI tools",
+          "source": "https://smartbear.com/blog/make-your-debugging-workflow-smarter-faster-with-bugsnag-and-smartbear-mcp/"
+        },
+        "issue_tracker": {
+          "has": true,
+          "from": "Free",
+          "text": "Two-way sync with Jira and more",
+          "source": "https://www.bugsnag.com/pricing/"
+        },
+        "spike_protection": {
+          "has": true,
+          "from": "Free",
+          "text": "Daily rate limit; burst cover Enterprise",
+          "source": "https://docs.bugsnag.com/product/event-usage/"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "On-premises, Enterprise only",
+          "source": "https://www.bugsnag.com/pricing/"
+        },
+        "eu_data_residency": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; US data centers",
+          "source": "https://docs.bugsnag.com/security/overview/"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Preferred",
+          "text": "Preferred plan",
+          "source": "https://www.bugsnag.com/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "errors/bugsnag-stability-center.webp",
+          "width": 1181,
+          "height": 768,
+          "alt": "BugSnag Stability center with six project cards (Frontend, Ruby, iOS, Android, Unity, Penguins), each showing session and user stability percentages, a target badge, a trend chart, the latest production release and errors for review.",
+          "caption": "Stability scores per app, with the latest release and errors to review",
+          "feature": "release_tracking",
+          "source": "https://www.bugsnag.com/error-monitoring/",
+          "image": "https://imagedelivery.net/PVooPtpJE-25QaNkbEuXvw/fcd338cf-6188-41af-b379-5d8c7f931d00/public",
+          "credit": "BugSnag website"
+        },
+        {
+          "file": "errors/bugsnag-error-inbox.webp",
+          "width": 1233,
+          "height": 768,
+          "alt": "BugSnag error inbox for the Photosnap Go project listing 34 open errors with event and user counts, a two-week sparkline, release stage and handled or unhandled severity, with filters and bookmarks on the left.",
+          "caption": "The error inbox, sorted by events and users affected",
+          "feature": null,
+          "source": "https://www.bugsnag.com/",
+          "image": "https://imagedelivery.net/PVooPtpJE-25QaNkbEuXvw/9f604706-641a-489d-e70a-a161ecd07000/public",
+          "credit": "BugSnag website"
+        },
+        {
+          "file": "errors/bugsnag-error-trace.webp",
+          "width": 1344,
+          "height": 402,
+          "alt": "BugSnag error detail for Exceptions::PaginationLimitedError open on the Trace tab, with links to view the distributed trace, span overview and span details.",
+          "caption": "An error linked to the distributed trace it happened in",
+          "feature": "performance_tracing",
+          "source": "https://www.bugsnag.com/distributed-tracing/",
+          "image": "https://imagedelivery.net/PVooPtpJE-25QaNkbEuXvw/2c4cbe36-a564-4bae-7667-b286efa92200/public",
+          "credit": "BugSnag website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Nintendo",
+          "source": "https://www.bugsnag.com/"
+        },
+        {
+          "name": "Square",
+          "source": "https://www.bugsnag.com/"
+        },
+        {
+          "name": "Mercado Libre",
+          "source": "https://www.bugsnag.com/"
+        },
+        {
+          "name": "AllTrails",
+          "source": "https://www.bugsnag.com/"
+        },
+        {
+          "name": "Netflix",
+          "source": "https://www.bugsnag.com/error-monitoring/"
+        },
+        {
+          "name": "Shopify",
+          "source": "https://www.bugsnag.com/error-monitoring/"
+        }
+      ],
+      "notes": [
+        "The pricing page doesn't make clear whether $20 is the monthly or the yearly rate, so check before you buy.",
+        "Session replay and uptime are not mentioned on the pricing page.",
+        "SmartBear sold it for a time as part of Insight Hub; smartbear.com/insight-hub now redirects to bugsnag.com, which uses only the BugSnag name."
+      ],
+      "sources": [
+        "https://www.bugsnag.com/pricing/",
+        "https://www.bugsnag.com/"
+      ]
+    },
+    {
+      "id": "raygun",
+      "name": "Raygun",
+      "website": "https://raygun.com",
+      "domain": "raygun.com",
+      "pricing_url": "https://raygun.com/pricing",
+      "status": "active",
+      "tagline": "Crash reporting, real user monitoring and APM sold separately",
+      "best_for": "You want crash reporting on a plan with a fixed number of errors.",
+      "pricing_model": "monthly plan by reserved errors, overage per error",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No free plan; 14-day trial",
+          "value": null,
+          "source": "https://raygun.com/pricing"
+        },
+        "paid_from": {
+          "text": "$60 (Basic, 100,000 errors)",
+          "value": 60,
+          "source": "https://raygun.com/pricing"
+        },
+        "session_replay": {
+          "text": "No, RUM session timeline only",
+          "value": false,
+          "source": "https://raygun.com/pricing"
+        },
+        "uptime": {
+          "text": "No",
+          "value": false,
+          "source": "https://raygun.com/pricing"
+        },
+        "sentry_sdk": {
+          "text": "No, own SDKs",
+          "value": false,
+          "source": "https://raygun.com/pricing"
+        }
+      },
+      "features": {
+        "mobile_crashes": {
+          "has": true,
+          "from": "Basic",
+          "text": "Mobile apps on every plan",
+          "source": "https://raygun.com/pricing"
+        },
+        "performance_tracing": {
+          "has": true,
+          "from": "Basic",
+          "text": "5,000 APM traces on Basic; APM extra",
+          "source": "https://raygun.com/pricing"
+        },
+        "logs": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://raygun.com/pricing"
+        },
+        "uptime_cron": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://raygun.com/pricing"
+        },
+        "session_replay": {
+          "has": false,
+          "from": null,
+          "text": "No; RUM session timeline only",
+          "source": "https://raygun.com/pricing"
+        },
+        "user_feedback": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "release_tracking": {
+          "has": true,
+          "from": "Basic",
+          "text": "Deployment tracking on every plan",
+          "source": "https://raygun.com/pricing"
+        },
+        "ai_debugging": {
+          "has": true,
+          "from": "Basic",
+          "text": "Every plan; uses your OpenAI key",
+          "source": "https://raygun.com/ai-error-resolution"
+        },
+        "issue_tracker": {
+          "has": true,
+          "from": "Team",
+          "text": "Team, $120 a month; two-way sync",
+          "source": "https://raygun.com/pricing"
+        },
+        "spike_protection": {
+          "has": true,
+          "from": "Basic",
+          "text": "Every plan; hard cap add-on $40 a month",
+          "source": "https://raygun.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted on AWS",
+          "source": "https://raygun.com/pricing"
+        },
+        "eu_data_residency": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; AWS US-East-1",
+          "source": "https://raygun.com/pricing"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Business, or $50 a month add-on",
+          "source": "https://raygun.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "errors/raygun-ai-error-resolution.webp",
+          "width": 1422,
+          "height": 902,
+          "alt": "Raygun error group 'Cannot read property addItemToCart of null' on the Summary tab with error instance data and a stack trace, an AI Error Resolution button at the top, and total instances, affected users and instance history on the right.",
+          "caption": "An error group with its stack trace and the AI Error Resolution button",
+          "feature": "ai_debugging",
+          "source": "https://raygun.com/platform/crash-reporting",
+          "image": "https://cdn.prod.website-files.com/5e2701b416b6d176f5007781/664c72d4509cf3239d4e7a11_Image.avif",
+          "credit": "Raygun website"
+        },
+        {
+          "file": "errors/raygun-deployments.webp",
+          "width": 1370,
+          "height": 896,
+          "alt": "Raygun Deployments page with a bar chart of recent deployments per week from April to November and a list of versions with commit messages, who deployed them and when.",
+          "caption": "Deployments over time, each version with its commit message and author",
+          "feature": "release_tracking",
+          "source": "https://raygun.com/platform/deployment-tracking",
+          "image": "https://cdn.prod.website-files.com/5e2701b416b6d176f5007781/5f7f7bdd2bd6ec179e7c046a_Screen%20container.avif",
+          "credit": "Raygun website"
+        },
+        {
+          "file": "errors/raygun-error-list.webp",
+          "width": 1422,
+          "height": 902,
+          "alt": "Raygun Crash Reporting error list filtered to the Checkout tag, with an errors-by-hour chart above deployment markers, a filter menu offering version, browser and OS, and active error groups with counts and users.",
+          "caption": "Errors per hour with deployment markers, filtered by tag",
+          "feature": "release_tracking",
+          "source": "https://raygun.com/platform/crash-reporting",
+          "image": "https://cdn.prod.website-files.com/5e2701b416b6d176f5007781/664c72d47a237cee706614f8_Image-1.avif",
+          "credit": "Raygun website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Schneider Electric",
+          "source": "https://raygun.com/customer-stories/schneider-electric"
+        },
+        {
+          "name": "Olo",
+          "source": "https://raygun.com/customer-stories/olo"
+        },
+        {
+          "name": "Wire",
+          "source": "https://raygun.com/customer-stories/wire"
+        }
+      ],
+      "notes": [
+        "Basic is $40/month billed annually; overage is $0.001 per error.",
+        "Real User Monitoring plans (Basic, Team, Business) include 5,000 Crash Reporting errors; Crash Reporting plans have no free allowance.",
+        "Session data comes from the separately priced Real User Monitoring product and is not shown as a replay on the pricing page."
+      ],
+      "sources": [
+        "https://raygun.com/pricing"
+      ]
+    },
+    {
+      "id": "appsignal",
+      "name": "AppSignal",
+      "website": "https://www.appsignal.com",
+      "domain": "appsignal.com",
+      "pricing_url": "https://www.appsignal.com/plans",
+      "status": "active",
+      "tagline": "APM with error tracking, uptime, cron check-ins and logs",
+      "best_for": "You use Ruby, Elixir, Node or Python and want errors and performance in one tool.",
+      "pricing_model": "monthly plan by requests, logging as an add-on",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "30,000 requests; no error count",
+          "value": null,
+          "source": "https://www.appsignal.com/plans"
+        },
+        "paid_from": {
+          "text": "$25 (250,000 requests)",
+          "value": 25,
+          "source": "https://www.appsignal.com/plans"
+        },
+        "session_replay": {
+          "text": "No",
+          "value": false,
+          "source": "https://www.appsignal.com/"
+        },
+        "uptime": {
+          "text": "Yes, uptime and cron heartbeats",
+          "value": true,
+          "source": "https://www.appsignal.com/"
+        },
+        "sentry_sdk": {
+          "text": "No, own and OpenTelemetry",
+          "value": false,
+          "source": "https://www.appsignal.com/"
+        }
+      },
+      "features": {
+        "mobile_crashes": {
+          "has": false,
+          "from": null,
+          "text": "No; React Native JS errors only",
+          "source": "https://docs.appsignal.com/front-end/react-native"
+        },
+        "performance_tracing": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.appsignal.com/plans"
+        },
+        "logs": {
+          "has": true,
+          "from": "Free",
+          "text": "1 GB a month free, then from $10",
+          "source": "https://www.appsignal.com/plans"
+        },
+        "uptime_cron": {
+          "has": true,
+          "from": "Free",
+          "text": "Uptime and cron check-ins, every plan",
+          "source": "https://www.appsignal.com/plans"
+        },
+        "session_replay": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.appsignal.com/"
+        },
+        "user_feedback": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "release_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Deploy markers on every plan",
+          "source": "https://docs.appsignal.com/application/markers/deploy-markers"
+        },
+        "ai_debugging": {
+          "has": false,
+          "from": null,
+          "text": "None built in; MCP for your AI tools",
+          "source": "https://www.appsignal.com/"
+        },
+        "issue_tracker": {
+          "has": true,
+          "from": "Free",
+          "text": "Jira, GitHub, Linear on every plan",
+          "source": "https://docs.appsignal.com/application/integrations/linear"
+        },
+        "spike_protection": {
+          "has": true,
+          "from": "Free",
+          "text": "No overage charges on any plan",
+          "source": "https://www.appsignal.com/plans"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.appsignal.com/plans"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "EU-hosted by default",
+          "source": "https://www.appsignal.com/security"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Paid add-on; price not published",
+          "source": "https://www.appsignal.com/add-ons/saml-sso"
+        }
+      },
+      "shots": [
+        {
+          "file": "errors/appsignal-errors-by-deploy.webp",
+          "width": 1359,
+          "height": 746,
+          "alt": "AppSignal Errors issue list with the revision filter open, set to New errors By Revision (deploy), listing recent revisions per service and their age.",
+          "caption": "The error list scoped to errors that a chosen deploy introduced",
+          "feature": "release_tracking",
+          "source": "https://docs.appsignal.com/errors",
+          "image": "https://mintcdn.com/appsignal-715f5a51/GfwJHrG20MDdZfue/assets/images/screenshots/error-filters.png",
+          "credit": "AppSignal docs"
+        },
+        {
+          "file": "errors/appsignal-logging.webp",
+          "width": 1600,
+          "height": 901,
+          "alt": "AppSignal Logging view for an application, with source, severity and search filters, a live tail toggle, and log lines showing time, severity, hostname, group and message.",
+          "caption": "Live application logs, searchable beside errors and performance",
+          "feature": "logs",
+          "source": "https://www.appsignal.com/tour/log-management",
+          "image": "https://www.appsignal.com/assets/pages/tour/log-management/log-management.jpg",
+          "credit": "AppSignal website"
+        },
+        {
+          "file": "errors/appsignal-uptime-monitoring.webp",
+          "width": 1600,
+          "height": 1387,
+          "alt": "AppSignal Uptime Monitoring page listing five monitored URLs with uptime bars, a closed outage for the blog with a 404 error, its Slack notifier, and response times per region.",
+          "caption": "Uptime monitors with outages and response times per region",
+          "feature": "uptime_cron",
+          "source": "https://docs.appsignal.com/uptime-monitoring/setup",
+          "image": "https://mintcdn.com/appsignal-715f5a51/MS9b5WO71lSfD5jG/assets/images/screenshots/uptime_monitoring.png",
+          "credit": "AppSignal docs"
+        },
+        {
+          "file": "errors/appsignal-linked-issues.webp",
+          "width": 624,
+          "height": 396,
+          "alt": "AppSignal incident Actions panel with Time detective, a linked GitHub issue marked Closed and a linked Linear issue marked Done.",
+          "caption": "An incident linked to GitHub and Linear issues, with their status",
+          "feature": "issue_tracker",
+          "source": "https://docs.appsignal.com/application/integrations/linear",
+          "image": "https://mintcdn.com/appsignal-715f5a51/-mNAU9TEh1IRKo1_/assets/images/screenshots/application/integrations/linear/linked-issue-status.png",
+          "credit": "AppSignal docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Plans count requests, not errors.",
+        "Paid is $279/year at 250,000 requests; the free plan keeps data 5 days.",
+        "The plans page says all features are on all plans; extra logging, HIPAA and SAML SSO cost more."
+      ],
+      "sources": [
+        "https://www.appsignal.com/plans",
+        "https://www.appsignal.com/",
+        "https://docs.appsignal.com/support/billing.html"
+      ]
+    },
+    {
+      "id": "better-stack",
+      "name": "Better Stack",
+      "website": "https://betterstack.com",
+      "domain": "betterstack.com",
+      "pricing_url": "https://betterstack.com/pricing",
+      "status": "active",
+      "tagline": "Observability platform with Sentry-compatible error tracking, uptime and logs",
+      "best_for": "You use Sentry SDKs and want uptime monitoring in the same place.",
+      "pricing_model": "usage-based per exception, with bundles",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "100,000 exceptions",
+          "value": 100000,
+          "source": "https://betterstack.com/pricing"
+        },
+        "paid_from": {
+          "text": "$0.000075/exception after 100K (US)",
+          "value": null,
+          "source": "https://betterstack.com/pricing"
+        },
+        "session_replay": {
+          "text": "Yes, 5,000 included",
+          "value": true,
+          "source": "https://betterstack.com/pricing"
+        },
+        "uptime": {
+          "text": "Yes, 10 monitors, 10 heartbeats",
+          "value": true,
+          "source": "https://betterstack.com/pricing"
+        },
+        "sentry_sdk": {
+          "text": "Yes",
+          "value": true,
+          "source": "https://betterstack.com/error-tracking"
+        }
+      },
+      "features": {
+        "mobile_crashes": {
+          "has": true,
+          "from": "Free",
+          "text": "Via Sentry SDKs; symbol upload in beta",
+          "source": "https://betterstack.com/docs/errors/collecting-errors/sentry-sdk/"
+        },
+        "performance_tracing": {
+          "has": true,
+          "from": "Free",
+          "text": "3 GB of traces free, then usage",
+          "source": "https://betterstack.com/pricing"
+        },
+        "logs": {
+          "has": true,
+          "from": "Free",
+          "text": "3 GB of logs free, 3-day retention",
+          "source": "https://betterstack.com/pricing"
+        },
+        "uptime_cron": {
+          "has": true,
+          "from": "Free",
+          "text": "10 monitors and 10 heartbeats free",
+          "source": "https://betterstack.com/pricing"
+        },
+        "session_replay": {
+          "has": true,
+          "from": "Free",
+          "text": "5,000 replays free",
+          "source": "https://betterstack.com/pricing"
+        },
+        "user_feedback": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "release_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Releases tab per application",
+          "source": "https://betterstack.com/docs/errors/using-the-product/releases/"
+        },
+        "ai_debugging": {
+          "has": true,
+          "from": "Free",
+          "text": "AI prompt and explanation per error",
+          "source": "https://betterstack.com/docs/errors/using-the-product/fix-with-ai/"
+        },
+        "issue_tracker": {
+          "has": true,
+          "from": "Free",
+          "text": "Linear and Jira, two-way sync",
+          "source": "https://betterstack.com/docs/errors/integrations/linear/"
+        },
+        "spike_protection": {
+          "has": true,
+          "from": "Free",
+          "text": "Samples bursts; dropped ones unbilled",
+          "source": "https://betterstack.com/docs/errors/using-the-product/spike-protection/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://betterstack.com/pricing"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "Europe region priced separately",
+          "source": "https://betterstack.com/pricing"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Generic SAML on Enterprise; Okta $5/user",
+          "source": "https://betterstack.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "errors/better-stack-error-detail.webp",
+          "width": 1600,
+          "height": 541,
+          "alt": "Better Stack Error tracking view of a TypeError in a store frontend: tabs for Stack trace, Request, Context, Breadcrumbs, Git blame and AI prompt, a 24-hour trend chart, and Create Linear, Create Jira and Report incident actions.",
+          "caption": "An error with its stack trace, trend chart and buttons to file it in Linear or Jira",
+          "feature": "issue_tracker",
+          "source": "https://betterstack.com/docs/errors/start/",
+          "image": "https://imagedelivery.net/xZXo0QFi-1_4Zimer-T0XQ/0d8f2e1b-bdfe-44bb-f296-398f6c439e00/orig",
+          "credit": "Better Stack docs"
+        },
+        {
+          "file": "errors/better-stack-ai-prompt.webp",
+          "width": 1600,
+          "height": 880,
+          "alt": "Better Stack error detail for a DatabaseError on the AI prompt tab: a generated Markdown prompt with error summary and stack trace on the left, an AI explanation of the likely cause on the right.",
+          "caption": "The AI prompt tab: a ready prompt for a coding agent beside an AI explanation",
+          "feature": "ai_debugging",
+          "source": "https://betterstack.com/docs/errors/using-the-product/fix-with-ai/",
+          "image": "https://imagedelivery.net/xZXo0QFi-1_4Zimer-T0XQ/025c3114-4949-4518-cc9e-8982cd1fc400/orig",
+          "credit": "Better Stack docs"
+        },
+        {
+          "file": "errors/better-stack-releases.webp",
+          "width": 1600,
+          "height": 832,
+          "alt": "Better Stack Releases list for the last 14 days: each release hash with its application and environment, adoption percentage, an error sparkline, and counts of errors and new errors.",
+          "caption": "Releases with adoption, total errors and new errors for each deploy",
+          "feature": "release_tracking",
+          "source": "https://betterstack.com/docs/errors/using-the-product/releases/",
+          "image": "https://imagedelivery.net/xZXo0QFi-1_4Zimer-T0XQ/cd660602-558c-4656-3edc-2bce6bc0d900/orig",
+          "credit": "Better Stack docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "General Motors",
+          "source": "https://betterstack.com/error-tracking"
+        },
+        {
+          "name": "Hugging Face",
+          "source": "https://betterstack.com/error-tracking"
+        },
+        {
+          "name": "NordVPN",
+          "source": "https://betterstack.com/error-tracking"
+        },
+        {
+          "name": "Raycast",
+          "source": "https://betterstack.com/error-tracking"
+        },
+        {
+          "name": "Framer",
+          "source": "https://betterstack.com/error-tracking"
+        },
+        {
+          "name": "UNICEF",
+          "source": "https://betterstack.com/error-tracking"
+        }
+      ],
+      "notes": [
+        "No base fee for error tracking is shown; the cheapest bundle (Nano, $30/month) is not stated to include error tracking.",
+        "Per-exception rates differ by region: $0.000050 Europe, $0.000175 Singapore.",
+        "The error tracking page advertises 'Sentry-compatible at 1/6th the price', a vendor claim."
+      ],
+      "sources": [
+        "https://betterstack.com/pricing",
+        "https://betterstack.com/error-tracking"
+      ]
+    },
+    {
+      "id": "posthog-error-tracking",
+      "name": "PostHog Error Tracking",
+      "website": "https://posthog.com/error-tracking",
+      "domain": "posthog.com",
+      "pricing_url": "https://posthog.com/pricing",
+      "status": "active",
+      "tagline": "Error tracking inside PostHog's product analytics and replay platform",
+      "best_for": "You already use PostHog and want errors linked to replays and analytics.",
+      "pricing_model": "pay as you go per exception, no base fee",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/PostHog/posthog",
+        "license": "MIT (except ee/)"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "100,000 exceptions",
+          "value": 100000,
+          "source": "https://posthog.com/pricing"
+        },
+        "paid_from": {
+          "text": "$0 base; $0.00037/exception after",
+          "value": 0,
+          "source": "https://posthog.com/pricing"
+        },
+        "session_replay": {
+          "text": "Yes, 5,000 recordings free",
+          "value": true,
+          "source": "https://posthog.com/pricing"
+        },
+        "uptime": {
+          "text": "No",
+          "value": false,
+          "source": "https://posthog.com/pricing"
+        },
+        "sentry_sdk": {
+          "text": "No, PostHog SDKs",
+          "value": false,
+          "source": "https://posthog.com/docs/error-tracking"
+        }
+      },
+      "features": {
+        "mobile_crashes": {
+          "has": true,
+          "from": "Free",
+          "text": "iOS, Android, React Native, Flutter",
+          "source": "https://posthog.com/docs/error-tracking/installation/ios"
+        },
+        "performance_tracing": {
+          "has": true,
+          "from": "Free",
+          "text": "Distributed tracing, billed with logs",
+          "source": "https://posthog.com/docs/distributed-tracing/start-here"
+        },
+        "logs": {
+          "has": true,
+          "from": "Free",
+          "text": "10 GB a month free",
+          "source": "https://posthog.com/pricing"
+        },
+        "uptime_cron": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://posthog.com/pricing"
+        },
+        "session_replay": {
+          "has": true,
+          "from": "Free",
+          "text": "5,000 web recordings free",
+          "source": "https://posthog.com/pricing"
+        },
+        "user_feedback": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "release_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Releases with commit and repo",
+          "source": "https://posthog.com/docs/error-tracking/releases"
+        },
+        "ai_debugging": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Self-driving fixes, billed in AI credits",
+          "source": "https://posthog.com/docs/self-driving"
+        },
+        "issue_tracker": {
+          "has": true,
+          "from": "Free",
+          "text": "GitHub, GitLab, Linear and Jira",
+          "source": "https://posthog.com/docs/error-tracking/integrations"
+        },
+        "spike_protection": {
+          "has": true,
+          "from": "Free",
+          "text": "Project and per-issue rate limits",
+          "source": "https://posthog.com/docs/error-tracking/rate-limiting"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Docker Compose, free and unsupported",
+          "source": "https://posthog.com/pricing"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "EU Cloud chosen at sign-up",
+          "source": "https://posthog.com/pricing"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Scale",
+          "text": "Scale package, $750 a month",
+          "source": "https://posthog.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "errors/posthog-error-tracking-stack-trace.webp",
+          "width": 1067,
+          "height": 731,
+          "alt": "PostHog stack trace for a SourceWebhookError, with one frame expanded to show source lines 63 to 77 and line 70 highlighted, and a Show 1 vendor frame toggle.",
+          "caption": "A stack trace with the failing line of source code highlighted",
+          "feature": null,
+          "source": "https://posthog.com/docs/error-tracking/stack-traces",
+          "image": "https://res.cloudinary.com/dmukukwp6/image/upload/pasted_image_2026_06_24_T13_47_28_844_Z_8a75213053.png",
+          "credit": "PostHog docs"
+        },
+        {
+          "file": "errors/posthog-error-tracking-linear-issue.webp",
+          "width": 1600,
+          "height": 998,
+          "alt": "PostHog Create Linear issue dialog over an error, with a team picker, the title ServerException, and a description pre-filled with the stack trace.",
+          "caption": "Filing a Linear issue from an error, with the stack trace filled in",
+          "feature": "issue_tracker",
+          "source": "https://posthog.com/docs/error-tracking/assigning-issues",
+          "image": "https://res.cloudinary.com/dmukukwp6/image/upload/create_issue_error_light_b89cd91da1.png",
+          "credit": "PostHog docs"
+        },
+        {
+          "file": "errors/posthog-error-tracking-release.webp",
+          "width": 1600,
+          "height": 584,
+          "alt": "PostHog error header with a Related release popover showing commit cd6a05e, branch main and repository posthog-js, and a View commit button.",
+          "caption": "The release, branch and commit an error came from, linked to the code",
+          "feature": "release_tracking",
+          "source": "https://posthog.com/docs/error-tracking/releases",
+          "image": "https://res.cloudinary.com/dmukukwp6/image/upload/release_light_d5955d3b5e.png",
+          "credit": "PostHog docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "ElevenLabs",
+          "source": "https://posthog.com/customers/elevenlabs"
+        },
+        {
+          "name": "Supabase",
+          "source": "https://posthog.com/customers/supabase"
+        },
+        {
+          "name": "Y Combinator",
+          "source": "https://posthog.com/customers/ycombinator"
+        },
+        {
+          "name": "Hasura",
+          "source": "https://posthog.com/customers/hasura"
+        },
+        {
+          "name": "ResearchGate",
+          "source": "https://posthog.com/customers/researchgate"
+        }
+      ],
+      "notes": [
+        "Each issue links to the user's session replay.",
+        "Self-hosting is a free Docker Compose deployment, officially unsupported and limited to free-plan features.",
+        "The error tracking docs do not mention accepting Sentry SDKs."
+      ],
+      "sources": [
+        "https://posthog.com/pricing",
+        "https://posthog.com/docs/error-tracking",
+        "https://posthog.com/docs/self-host"
+      ]
+    },
+    {
+      "id": "trackjs",
+      "name": "TrackJS",
+      "website": "https://trackjs.com",
+      "domain": "trackjs.com",
+      "pricing_url": "https://trackjs.com/pricing/",
+      "status": "active",
+      "tagline": "JavaScript-only error monitoring with no user tracking",
+      "best_for": "You want browser error monitoring for the front end, without cookies.",
+      "pricing_model": "monthly plan by page views",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No free plan; free trial",
+          "value": null,
+          "source": "https://trackjs.com/pricing/"
+        },
+        "paid_from": {
+          "text": "$49 (Starter, 100K page views)",
+          "value": 49,
+          "source": "https://trackjs.com/pricing/"
+        },
+        "session_replay": {
+          "text": "No session recordings",
+          "value": false,
+          "source": "https://trackjs.com/"
+        },
+        "uptime": {
+          "text": "No",
+          "value": false,
+          "source": "https://trackjs.com/pricing/"
+        },
+        "sentry_sdk": {
+          "text": "No, own agent",
+          "value": false,
+          "source": "https://trackjs.com/pricing/"
+        }
+      },
+      "features": {
+        "mobile_crashes": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; browser and Node only",
+          "source": "https://docs.trackjs.com/"
+        },
+        "performance_tracing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://trackjs.com/pricing/"
+        },
+        "logs": {
+          "has": false,
+          "from": null,
+          "text": "Console lines in telemetry only",
+          "source": "https://trackjs.com/"
+        },
+        "uptime_cron": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://trackjs.com/pricing/"
+        },
+        "session_replay": {
+          "has": false,
+          "from": null,
+          "text": "No session recordings",
+          "source": "https://trackjs.com/"
+        },
+        "user_feedback": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "release_tracking": {
+          "has": true,
+          "from": "Starter",
+          "text": "Version tag on each error",
+          "source": "https://docs.trackjs.com/browser-agent/tips-and-tricks/page-version/"
+        },
+        "ai_debugging": {
+          "has": true,
+          "from": "Starter",
+          "text": "AI Code Debugger, every plan",
+          "source": "https://trackjs.com/pricing/"
+        },
+        "issue_tracker": {
+          "has": false,
+          "from": null,
+          "text": "Alerts to Slack, Teams, email only",
+          "source": "https://docs.trackjs.com/notifications/"
+        },
+        "spike_protection": {
+          "has": true,
+          "from": "Starter",
+          "text": "Per-minute cap; no overage charges",
+          "source": "https://docs.trackjs.com/data-management/limits/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://trackjs.com/pricing/"
+        },
+        "eu_data_residency": {
+          "has": false,
+          "from": null,
+          "text": "Servers in Canada and the US",
+          "source": "https://trackjs.com/privacy/"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $199 a month",
+          "source": "https://trackjs.com/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "errors/trackjs-ai-debugger.webp",
+          "width": 960,
+          "height": 840,
+          "alt": "TrackJS AI Debugger panel explaining an error under the headings What broke, Root cause and Quickest fix, naming a Node URL parser bundled into frontend code.",
+          "caption": "The AI Debugger's write-up of what broke, the root cause and a quick fix",
+          "feature": "ai_debugging",
+          "source": "https://trackjs.com/",
+          "image": "https://trackjs.com/assets/images/product/hl-ai-debugger.png",
+          "credit": "TrackJS website"
+        },
+        {
+          "file": "errors/trackjs-error-rate.webp",
+          "width": 960,
+          "height": 840,
+          "alt": "TrackJS Error Rate Metrics chart for the last 3 days, with a tooltip counting errors processed, ignored, dropped and faulted for one hour.",
+          "caption": "Error rate over three days, split into processed, ignored and dropped errors",
+          "feature": "spike_protection",
+          "source": "https://trackjs.com/",
+          "image": "https://trackjs.com/assets/images/product/hl-ignore.png",
+          "credit": "TrackJS website"
+        },
+        {
+          "file": "errors/trackjs-telemetry-timeline.webp",
+          "width": 960,
+          "height": 840,
+          "alt": "TrackJS Telemetry Timeline for one error: the error itself, then a network request, a user input on a search box, and a console log, each with its time offset.",
+          "caption": "The clicks, requests and console lines that led up to an error",
+          "feature": null,
+          "source": "https://trackjs.com/",
+          "image": "https://trackjs.com/assets/images/product/hl-telemetry-timeline.png",
+          "credit": "TrackJS website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Microsoft",
+          "source": "https://trackjs.com/"
+        },
+        {
+          "name": "IKEA",
+          "source": "https://trackjs.com/"
+        },
+        {
+          "name": "Atlassian",
+          "source": "https://trackjs.com/"
+        },
+        {
+          "name": "Venmo",
+          "source": "https://trackjs.com/"
+        },
+        {
+          "name": "eBay",
+          "source": "https://trackjs.com/"
+        },
+        {
+          "name": "Bloomberg",
+          "source": "https://trackjs.com/"
+        }
+      ],
+      "notes": [
+        "Starter is $45/month billed yearly; the trial length is not stated.",
+        "The homepage says it sets no end-user cookies and makes no session recordings.",
+        "Discounted Bootstrapped and Charity plans have no listed price.",
+        "Plans are priced by page views; errors sent are never charged."
+      ],
+      "sources": [
+        "https://trackjs.com/pricing/",
+        "https://trackjs.com/"
+      ]
+    },
+    {
+      "id": "datadog",
+      "name": "Datadog Error Tracking",
+      "website": "https://www.datadoghq.com/product/error-tracking/",
+      "domain": "datadoghq.com",
+      "pricing_url": "https://www.datadoghq.com/pricing/list/",
+      "status": "active",
+      "tagline": "Error tracking within the Datadog monitoring platform",
+      "best_for": "You already use Datadog, or want errors beside logs, APM and synthetic tests.",
+      "pricing_model": "flat fee to 50,000 errors, then per 1,000 errors",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No free tier; trial only",
+          "value": null,
+          "source": "https://www.datadoghq.com/pricing/list/"
+        },
+        "paid_from": {
+          "text": "$30 (first 50,000 errors)",
+          "value": 30,
+          "source": "https://www.datadoghq.com/pricing/list/"
+        },
+        "session_replay": {
+          "text": "Yes, RUM add-on",
+          "value": true,
+          "source": "https://www.datadoghq.com/pricing/list/"
+        },
+        "uptime": {
+          "text": "Yes, Synthetics (separate)",
+          "value": true,
+          "source": "https://www.datadoghq.com/pricing/list/"
+        },
+        "sentry_sdk": {
+          "text": "Yes, events arrive as logs",
+          "value": true,
+          "source": "https://docs.datadoghq.com/error_tracking/guides/sentry_sdk/"
+        }
+      },
+      "features": {
+        "mobile_crashes": {
+          "has": true,
+          "from": "Error Tracking",
+          "text": "iOS, Android, Flutter, React Native",
+          "source": "https://docs.datadoghq.com/error_tracking/frontend/mobile/"
+        },
+        "performance_tracing": {
+          "has": true,
+          "from": "Add-on",
+          "text": "APM, $36 per host a month",
+          "source": "https://www.datadoghq.com/pricing/list/"
+        },
+        "logs": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Log Management, $0.10 per GB ingested",
+          "source": "https://www.datadoghq.com/pricing/list/"
+        },
+        "uptime_cron": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Synthetics, $6 per 10,000 API runs",
+          "source": "https://www.datadoghq.com/pricing/list/"
+        },
+        "session_replay": {
+          "has": true,
+          "from": "Add-on",
+          "text": "RUM add-on, $3 per 1,000 sessions",
+          "source": "https://www.datadoghq.com/pricing/list/"
+        },
+        "user_feedback": {
+          "has": null,
+          "from": null,
+          "text": null,
+          "source": null
+        },
+        "release_tracking": {
+          "has": true,
+          "from": "Error Tracking",
+          "text": "Version tags, regressions, suspect commits",
+          "source": "https://docs.datadoghq.com/error_tracking/regression_detection/"
+        },
+        "ai_debugging": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Bits AI, billed in AI credits",
+          "source": "https://docs.datadoghq.com/error_tracking/bits_investigation/"
+        },
+        "issue_tracker": {
+          "has": true,
+          "from": "Error Tracking",
+          "text": "Jira and Linear, two-way sync",
+          "source": "https://docs.datadoghq.com/error_tracking/ticketing_systems/jira/"
+        },
+        "spike_protection": {
+          "has": true,
+          "from": "Error Tracking",
+          "text": "Daily cap on billable errors",
+          "source": "https://docs.datadoghq.com/error_tracking/manage_data_collection/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; Datadog-hosted sites only",
+          "source": "https://docs.datadoghq.com/getting_started/site/"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Error Tracking",
+          "text": "EU1 site in Germany",
+          "source": "https://docs.datadoghq.com/getting_started/site/"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Error Tracking",
+          "text": "Support enables it; no plan stated",
+          "source": "https://docs.datadoghq.com/account_management/saml/"
+        }
+      },
+      "shots": [
+        {
+          "file": "errors/datadog-issue-explorer.webp",
+          "width": 1600,
+          "height": 902,
+          "alt": "Datadog Error Tracking explorer: a facet list of services and applications on the left, and an open issue for a Cassandra query exception with a Bits AI Dev summary, an error count chart, impact of 191 users, tags and a stack trace.",
+          "caption": "An issue with its error chart, user impact, tags and stack trace",
+          "feature": null,
+          "source": "https://docs.datadoghq.com/error_tracking/explorer/",
+          "image": "https://docs.dd-static.net/images/error_tracking/error-tracking-overview-3.4013c1c8ca758117de78cbb65cbea016.png",
+          "credit": "Datadog docs"
+        },
+        {
+          "file": "errors/datadog-bits-investigation.webp",
+          "width": 1120,
+          "height": 964,
+          "alt": "Datadog issue for a SyntaxError with a Bits Investigation banner giving the root cause, invalid JSON passed to JSON.parse, and the impact on the account page, above a suspect commit and impact counts.",
+          "caption": "Bits AI's root cause and impact for an issue, beside the suspect commit",
+          "feature": "ai_debugging",
+          "source": "https://docs.datadoghq.com/error_tracking/bits_investigation/",
+          "image": "https://docs.dd-static.net/images/error_tracking/bits_investigation/investigation_summary.cfeb16f2e17991118bf65244a9f70eb3.png",
+          "credit": "Datadog docs"
+        },
+        {
+          "file": "errors/datadog-jira-ticket.webp",
+          "width": 1362,
+          "height": 816,
+          "alt": "Datadog Jira Ticket dialog over an Error Tracking issue, with Jira account, project and ticket type fields and a note that two-way sync and status mapping are enabled.",
+          "caption": "Creating a Jira ticket from an issue, with two-way sync turned on",
+          "feature": "issue_tracker",
+          "source": "https://docs.datadoghq.com/error_tracking/ticketing_systems/jira/",
+          "image": "https://docs.dd-static.net/images/error_tracking/create-ticket.b3d21beb9c6b95e427c86a2d63257221.png",
+          "credit": "Datadog docs"
+        },
+        {
+          "file": "errors/datadog-suspect-commit.webp",
+          "width": 1600,
+          "height": 996,
+          "alt": "Datadog issue panel for an AttributeError showing the first and last versions impacted, a chart of 191 errors over a day, and a Suspect Commit card with author, commit hash and a View Commit button.",
+          "caption": "First and last versions hit, and the commit most likely to blame",
+          "feature": "release_tracking",
+          "source": "https://docs.datadoghq.com/error_tracking/suspect_commits/",
+          "image": "https://docs.dd-static.net/images/logs/error_tracking/suspect_commit_in_context.8964956d72c3ea7c0da61a0da83fada3.png",
+          "credit": "Datadog docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "PayPal",
+          "source": "https://www.datadoghq.com/customers/"
+        },
+        {
+          "name": "Toyota Motor North America",
+          "source": "https://www.datadoghq.com/customers/"
+        },
+        {
+          "name": "Autodesk",
+          "source": "https://www.datadoghq.com/customers/"
+        }
+      ],
+      "notes": [
+        "$30 is month-to-month; $25 annual, $36 on demand. Above 50,000, $0.30 per 1,000 errors month-to-month.",
+        "Session replay is $3 per 1,000 sessions and Synthetic API tests $6 per 10,000 runs, month-to-month.",
+        "Sentry SDK events become logs and need Error Tracking for Logs enabled; traces, attachments and sessions are not accepted."
+      ],
+      "sources": [
+        "https://www.datadoghq.com/pricing/list/",
+        "https://docs.datadoghq.com/error_tracking/guides/sentry_sdk/"
+      ]
+    }
+  ]
+}

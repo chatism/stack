@@ -1,0 +1,2087 @@
+{
+  "checked_on": "2026-12-21",
+  "category": "newsletters",
+  "unit": "subscribers",
+  "products": {
+    "beehiiv": {
+      "plans": [
+        {
+          "name": "Free",
+          "free": true,
+          "monthly": 0,
+          "included": 2500,
+          "overage": null,
+          "max": 2500,
+          "notes": "No paid subscriptions on Free."
+        },
+        {
+          "name": "Lite",
+          "bands": [
+            {
+              "upTo": 1000,
+              "monthly": 59,
+              "yearly_monthly": 49
+            },
+            {
+              "upTo": 2500,
+              "monthly": 79,
+              "yearly_monthly": 69
+            },
+            {
+              "upTo": 5000,
+              "monthly": 109,
+              "yearly_monthly": 95
+            },
+            {
+              "upTo": 10000,
+              "monthly": 139,
+              "yearly_monthly": 119
+            },
+            {
+              "upTo": 25000,
+              "monthly": 199,
+              "yearly_monthly": 169
+            },
+            {
+              "upTo": 50000,
+              "monthly": 299,
+              "yearly_monthly": 249
+            },
+            {
+              "upTo": 75000,
+              "monthly": 389,
+              "yearly_monthly": 329
+            },
+            {
+              "upTo": 100000,
+              "monthly": 469,
+              "yearly_monthly": 399
+            }
+          ],
+          "max": 100000,
+          "notes": "Paid subscriptions start here; unlimited sends."
+        },
+        {
+          "name": "Pro",
+          "bands": [
+            {
+              "upTo": 1000,
+              "monthly": 109,
+              "yearly_monthly": 95
+            },
+            {
+              "upTo": 2500,
+              "monthly": 149,
+              "yearly_monthly": 129
+            },
+            {
+              "upTo": 5000,
+              "monthly": 199,
+              "yearly_monthly": 169
+            },
+            {
+              "upTo": 10000,
+              "monthly": 239,
+              "yearly_monthly": 199
+            },
+            {
+              "upTo": 25000,
+              "monthly": 349,
+              "yearly_monthly": 299
+            },
+            {
+              "upTo": 50000,
+              "monthly": 469,
+              "yearly_monthly": 399
+            },
+            {
+              "upTo": 75000,
+              "monthly": 589,
+              "yearly_monthly": 499
+            },
+            {
+              "upTo": 100000,
+              "monthly": 699,
+              "yearly_monthly": 599
+            },
+            {
+              "upTo": 150000,
+              "monthly": 799,
+              "yearly_monthly": 689
+            },
+            {
+              "upTo": 200000,
+              "monthly": 899,
+              "yearly_monthly": 779
+            },
+            {
+              "upTo": 250000,
+              "monthly": 999,
+              "yearly_monthly": 869
+            }
+          ],
+          "max": 250000,
+          "notes": "Adds branding removal, dynamic content, 10 publications. Sold up to 250,000 subscribers."
+        },
+        {
+          "name": "Enterprise",
+          "monthly": null,
+          "notes": "Custom pricing at any size."
+        }
+      ],
+      "contact_sales_above": 250000,
+      "source": "https://www.beehiiv.com/pricing",
+      "check": {
+        "1000": 0,
+        "5000": 109,
+        "10000": 139,
+        "25000": 199,
+        "50000": 299,
+        "100000": 469
+      }
+    },
+    "kit": {
+      "plans": [
+        {
+          "name": "Newsletter (Free)",
+          "free": true,
+          "monthly": 0,
+          "included": 10000,
+          "overage": null,
+          "max": 10000,
+          "notes": "Can run paid newsletters (3.5% + 30c per sale)."
+        },
+        {
+          "name": "Creator",
+          "bands": [
+            {
+              "upTo": 1000,
+              "monthly": 39,
+              "yearly_monthly": 33
+            },
+            {
+              "upTo": 3000,
+              "monthly": 59,
+              "yearly_monthly": 50
+            },
+            {
+              "upTo": 5000,
+              "monthly": 89,
+              "yearly_monthly": 75
+            },
+            {
+              "upTo": 8000,
+              "monthly": 119,
+              "yearly_monthly": 100
+            },
+            {
+              "upTo": 10000,
+              "monthly": 139,
+              "yearly_monthly": 116
+            },
+            {
+              "upTo": 15000,
+              "monthly": 169,
+              "yearly_monthly": 141
+            },
+            {
+              "upTo": 20000,
+              "monthly": 189,
+              "yearly_monthly": 158
+            },
+            {
+              "upTo": 25000,
+              "monthly": 199,
+              "yearly_monthly": 166
+            },
+            {
+              "upTo": 35000,
+              "monthly": 259,
+              "yearly_monthly": 216
+            },
+            {
+              "upTo": 45000,
+              "monthly": 319,
+              "yearly_monthly": 266
+            },
+            {
+              "upTo": 55000,
+              "monthly": 379,
+              "yearly_monthly": 316
+            },
+            {
+              "upTo": 65000,
+              "monthly": 439,
+              "yearly_monthly": 366
+            },
+            {
+              "upTo": 75000,
+              "monthly": 499,
+              "yearly_monthly": 416
+            },
+            {
+              "upTo": 85000,
+              "monthly": 559,
+              "yearly_monthly": 466
+            },
+            {
+              "upTo": 95000,
+              "monthly": 619,
+              "yearly_monthly": 516
+            },
+            {
+              "upTo": 105000,
+              "monthly": 679,
+              "yearly_monthly": 566
+            },
+            {
+              "upTo": 115000,
+              "monthly": 739,
+              "yearly_monthly": 616
+            },
+            {
+              "upTo": 125000,
+              "monthly": 799,
+              "yearly_monthly": 666
+            },
+            {
+              "upTo": 135000,
+              "monthly": 859,
+              "yearly_monthly": 716
+            },
+            {
+              "upTo": 145000,
+              "monthly": 919,
+              "yearly_monthly": 766
+            },
+            {
+              "upTo": 155000,
+              "monthly": 979,
+              "yearly_monthly": 816
+            },
+            {
+              "upTo": 165000,
+              "monthly": 1039,
+              "yearly_monthly": 866
+            },
+            {
+              "upTo": 175000,
+              "monthly": 1099,
+              "yearly_monthly": 916
+            },
+            {
+              "upTo": 185000,
+              "monthly": 1159,
+              "yearly_monthly": 966
+            },
+            {
+              "upTo": 195000,
+              "monthly": 1219,
+              "yearly_monthly": 1016
+            },
+            {
+              "upTo": 205000,
+              "monthly": 1279,
+              "yearly_monthly": 1066
+            },
+            {
+              "upTo": 215000,
+              "monthly": 1339,
+              "yearly_monthly": 1116
+            },
+            {
+              "upTo": 225000,
+              "monthly": 1399,
+              "yearly_monthly": 1166
+            },
+            {
+              "upTo": 235000,
+              "monthly": 1459,
+              "yearly_monthly": 1216
+            },
+            {
+              "upTo": 245000,
+              "monthly": 1519,
+              "yearly_monthly": 1266
+            },
+            {
+              "upTo": 255000,
+              "monthly": 1579,
+              "yearly_monthly": 1316
+            },
+            {
+              "upTo": 265000,
+              "monthly": 1639,
+              "yearly_monthly": 1366
+            },
+            {
+              "upTo": 275000,
+              "monthly": 1699,
+              "yearly_monthly": 1416
+            },
+            {
+              "upTo": 285000,
+              "monthly": 1759,
+              "yearly_monthly": 1466
+            },
+            {
+              "upTo": 295000,
+              "monthly": 1819,
+              "yearly_monthly": 1516
+            },
+            {
+              "upTo": 305000,
+              "monthly": 1879,
+              "yearly_monthly": 1566
+            },
+            {
+              "upTo": 315000,
+              "monthly": 1939,
+              "yearly_monthly": 1616
+            },
+            {
+              "upTo": 325000,
+              "monthly": 1999,
+              "yearly_monthly": 1666
+            },
+            {
+              "upTo": 335000,
+              "monthly": 2059,
+              "yearly_monthly": 1716
+            },
+            {
+              "upTo": 345000,
+              "monthly": 2119,
+              "yearly_monthly": 1766
+            },
+            {
+              "upTo": 355000,
+              "monthly": 2179,
+              "yearly_monthly": 1816
+            },
+            {
+              "upTo": 365000,
+              "monthly": 2239,
+              "yearly_monthly": 1866
+            },
+            {
+              "upTo": 400000,
+              "monthly": 2299,
+              "yearly_monthly": 1916
+            },
+            {
+              "upTo": 500000,
+              "monthly": 2499,
+              "yearly_monthly": 2083
+            }
+          ],
+          "max": 500000,
+          "notes": "Yearly billing costs 10 months (two months free)."
+        },
+        {
+          "name": "Pro",
+          "bands": [
+            {
+              "upTo": 1000,
+              "monthly": 79,
+              "yearly_monthly": 66
+            },
+            {
+              "upTo": 3000,
+              "monthly": 99,
+              "yearly_monthly": 83
+            },
+            {
+              "upTo": 5000,
+              "monthly": 139,
+              "yearly_monthly": 116
+            },
+            {
+              "upTo": 8000,
+              "monthly": 169,
+              "yearly_monthly": 141
+            },
+            {
+              "upTo": 10000,
+              "monthly": 189,
+              "yearly_monthly": 158
+            },
+            {
+              "upTo": 15000,
+              "monthly": 249,
+              "yearly_monthly": 208
+            },
+            {
+              "upTo": 20000,
+              "monthly": 269,
+              "yearly_monthly": 225
+            },
+            {
+              "upTo": 25000,
+              "monthly": 279,
+              "yearly_monthly": 233
+            },
+            {
+              "upTo": 35000,
+              "monthly": 363,
+              "yearly_monthly": 303
+            },
+            {
+              "upTo": 45000,
+              "monthly": 447,
+              "yearly_monthly": 373
+            },
+            {
+              "upTo": 55000,
+              "monthly": 519,
+              "yearly_monthly": 433
+            },
+            {
+              "upTo": 65000,
+              "monthly": 591,
+              "yearly_monthly": 493
+            },
+            {
+              "upTo": 75000,
+              "monthly": 663,
+              "yearly_monthly": 553
+            },
+            {
+              "upTo": 85000,
+              "monthly": 735,
+              "yearly_monthly": 613
+            },
+            {
+              "upTo": 95000,
+              "monthly": 807,
+              "yearly_monthly": 673
+            },
+            {
+              "upTo": 105000,
+              "monthly": 879,
+              "yearly_monthly": 733
+            },
+            {
+              "upTo": 115000,
+              "monthly": 939,
+              "yearly_monthly": 783
+            },
+            {
+              "upTo": 125000,
+              "monthly": 999,
+              "yearly_monthly": 833
+            },
+            {
+              "upTo": 135000,
+              "monthly": 1059,
+              "yearly_monthly": 883
+            },
+            {
+              "upTo": 145000,
+              "monthly": 1119,
+              "yearly_monthly": 933
+            },
+            {
+              "upTo": 155000,
+              "monthly": 1179,
+              "yearly_monthly": 983
+            },
+            {
+              "upTo": 165000,
+              "monthly": 1239,
+              "yearly_monthly": 1033
+            },
+            {
+              "upTo": 175000,
+              "monthly": 1299,
+              "yearly_monthly": 1083
+            },
+            {
+              "upTo": 185000,
+              "monthly": 1359,
+              "yearly_monthly": 1133
+            },
+            {
+              "upTo": 195000,
+              "monthly": 1419,
+              "yearly_monthly": 1183
+            },
+            {
+              "upTo": 205000,
+              "monthly": 1579,
+              "yearly_monthly": 1316
+            },
+            {
+              "upTo": 215000,
+              "monthly": 1639,
+              "yearly_monthly": 1366
+            },
+            {
+              "upTo": 225000,
+              "monthly": 1699,
+              "yearly_monthly": 1416
+            },
+            {
+              "upTo": 235000,
+              "monthly": 1759,
+              "yearly_monthly": 1466
+            },
+            {
+              "upTo": 245000,
+              "monthly": 1819,
+              "yearly_monthly": 1516
+            },
+            {
+              "upTo": 255000,
+              "monthly": 1879,
+              "yearly_monthly": 1566
+            },
+            {
+              "upTo": 265000,
+              "monthly": 1939,
+              "yearly_monthly": 1616
+            },
+            {
+              "upTo": 275000,
+              "monthly": 1999,
+              "yearly_monthly": 1666
+            },
+            {
+              "upTo": 285000,
+              "monthly": 2059,
+              "yearly_monthly": 1716
+            },
+            {
+              "upTo": 295000,
+              "monthly": 2119,
+              "yearly_monthly": 1766
+            },
+            {
+              "upTo": 305000,
+              "monthly": 2179,
+              "yearly_monthly": 1816
+            },
+            {
+              "upTo": 315000,
+              "monthly": 2239,
+              "yearly_monthly": 1866
+            },
+            {
+              "upTo": 325000,
+              "monthly": 2299,
+              "yearly_monthly": 1916
+            },
+            {
+              "upTo": 335000,
+              "monthly": 2359,
+              "yearly_monthly": 1966
+            },
+            {
+              "upTo": 345000,
+              "monthly": 2419,
+              "yearly_monthly": 2016
+            },
+            {
+              "upTo": 355000,
+              "monthly": 2479,
+              "yearly_monthly": 2066
+            },
+            {
+              "upTo": 365000,
+              "monthly": 2539,
+              "yearly_monthly": 2116
+            },
+            {
+              "upTo": 400000,
+              "monthly": 2599,
+              "yearly_monthly": 2166
+            },
+            {
+              "upTo": 500000,
+              "monthly": 2799,
+              "yearly_monthly": 2333
+            }
+          ],
+          "max": 500000
+        }
+      ],
+      "contact_sales_above": 500000,
+      "source": "https://kit.com/pricing",
+      "check": {
+        "1000": 0,
+        "5000": 0,
+        "10000": 0,
+        "25000": 199,
+        "50000": 379,
+        "100000": 679
+      }
+    },
+    "substack": {
+      "plans": [
+        {
+          "name": "Free",
+          "free": true,
+          "monthly": 0,
+          "included": null,
+          "overage": null,
+          "max": null,
+          "notes": "No subscriber or send limits; 10% of paid subscription revenue plus Stripe fees (2.9% + 30c, plus 0.7% Billing)."
+        }
+      ],
+      "source": "https://substack.com/pricing",
+      "check": {
+        "1000": 0,
+        "5000": 0,
+        "10000": 0,
+        "25000": 0,
+        "50000": 0,
+        "100000": 0
+      }
+    },
+    "ghost-pro": {
+      "plans": [
+        {
+          "name": "Starter",
+          "monthly": 18,
+          "yearly_monthly": 15.0,
+          "included": 1000,
+          "overage": null,
+          "max": 1000,
+          "notes": "No paid subscriptions; 1 staff user; official themes only."
+        },
+        {
+          "name": "Publisher",
+          "bands": [
+            {
+              "upTo": 1000,
+              "monthly": 35,
+              "yearly_monthly": 29.0
+            },
+            {
+              "upTo": 2500,
+              "monthly": 55,
+              "yearly_monthly": 46.0
+            },
+            {
+              "upTo": 5000,
+              "monthly": 75,
+              "yearly_monthly": 63.0
+            },
+            {
+              "upTo": 7500,
+              "monthly": 95,
+              "yearly_monthly": 79.0
+            },
+            {
+              "upTo": 10000,
+              "monthly": 105,
+              "yearly_monthly": 88.0
+            },
+            {
+              "upTo": 25000,
+              "monthly": 169,
+              "yearly_monthly": 141.0
+            },
+            {
+              "upTo": 50000,
+              "monthly": 249,
+              "yearly_monthly": 208.0
+            },
+            {
+              "upTo": 75000,
+              "monthly": 289,
+              "yearly_monthly": 241.0
+            },
+            {
+              "upTo": 100000,
+              "monthly": 329,
+              "yearly_monthly": 274.0
+            }
+          ],
+          "max": 100000,
+          "notes": "Paid subscriptions, 0% Ghost fee."
+        },
+        {
+          "name": "Business",
+          "bands": [
+            {
+              "upTo": 1000,
+              "monthly": 239,
+              "yearly_monthly": 199.0
+            },
+            {
+              "upTo": 2500,
+              "monthly": 239,
+              "yearly_monthly": 199.0
+            },
+            {
+              "upTo": 5000,
+              "monthly": 239,
+              "yearly_monthly": 199.0
+            },
+            {
+              "upTo": 7500,
+              "monthly": 239,
+              "yearly_monthly": 199.0
+            },
+            {
+              "upTo": 10000,
+              "monthly": 239,
+              "yearly_monthly": 199.0
+            },
+            {
+              "upTo": 25000,
+              "monthly": 319,
+              "yearly_monthly": 266.0
+            },
+            {
+              "upTo": 50000,
+              "monthly": 399,
+              "yearly_monthly": 333.0
+            },
+            {
+              "upTo": 75000,
+              "monthly": 439,
+              "yearly_monthly": 366.0
+            },
+            {
+              "upTo": 100000,
+              "monthly": 479,
+              "yearly_monthly": 399.0
+            }
+          ],
+          "max": 100000,
+          "notes": "15 staff users."
+        },
+        {
+          "name": "Custom",
+          "monthly": null,
+          "notes": "Over 100,000 members: contact Ghost."
+        }
+      ],
+      "contact_sales_above": 100000,
+      "source": "https://ghost.org/pricing/",
+      "self_host": true,
+      "check": {
+        "1000": 18,
+        "5000": 75,
+        "10000": 105,
+        "25000": 169,
+        "50000": 249,
+        "100000": 329
+      }
+    },
+    "buttondown": {
+      "plans": [
+        {
+          "name": "Free",
+          "free": true,
+          "monthly": 0,
+          "included": 100,
+          "overage": null,
+          "max": 100
+        },
+        {
+          "name": "Paid (by subscriber tier)",
+          "bands": [
+            {
+              "upTo": 1000,
+              "monthly": 9,
+              "yearly_monthly": 7.5
+            },
+            {
+              "upTo": 5000,
+              "monthly": 29,
+              "yearly_monthly": 24.17
+            },
+            {
+              "upTo": 10000,
+              "monthly": 79,
+              "yearly_monthly": 65.83
+            },
+            {
+              "upTo": 20000,
+              "monthly": 139,
+              "yearly_monthly": 115.83
+            },
+            {
+              "upTo": 40000,
+              "monthly": 239,
+              "yearly_monthly": 199.17
+            },
+            {
+              "upTo": 60000,
+              "monthly": 319,
+              "yearly_monthly": 265.83
+            },
+            {
+              "upTo": 80000,
+              "monthly": 379,
+              "yearly_monthly": 315.83
+            },
+            {
+              "upTo": 99999,
+              "monthly": 459,
+              "yearly_monthly": 382.5
+            }
+          ],
+          "max": 99999,
+          "notes": "Tier names: Basic $9 (1,000), Standard $29 (5,000), Professional $79 (10,000), Advanced $139 (20,000), then unnamed tiers. Add-ons cost the difference up to their level ($9 paid subscriptions/tags/analytics; $29 custom-domain archives, automations, sponsorships; $79 white-labelling, teams), so the bill is max(tier price, highest add-on)."
+        }
+      ],
+      "contact_sales_above": 99999,
+      "source": "https://buttondown.com/pricing",
+      "check": {
+        "1000": 9,
+        "5000": 29,
+        "10000": 79,
+        "25000": 239,
+        "50000": 319,
+        "100000": null
+      }
+    },
+    "mailchimp": {
+      "plans": [
+        {
+          "name": "Free",
+          "free": true,
+          "monthly": 0,
+          "included": 250,
+          "overage": null,
+          "max": 250,
+          "notes": "500 sends a month (250 a day); sending pauses at the limit."
+        },
+        {
+          "name": "Essentials",
+          "bands": [
+            {
+              "upTo": 500,
+              "monthly": 13
+            },
+            {
+              "upTo": 1500,
+              "monthly": 26.5
+            },
+            {
+              "upTo": 2500,
+              "monthly": 45
+            },
+            {
+              "upTo": 5000,
+              "monthly": 75
+            },
+            {
+              "upTo": 10000,
+              "monthly": 110
+            },
+            {
+              "upTo": 15000,
+              "monthly": 180
+            },
+            {
+              "upTo": 20000,
+              "monthly": 230
+            },
+            {
+              "upTo": 25000,
+              "monthly": 270
+            },
+            {
+              "upTo": 30000,
+              "monthly": 300
+            },
+            {
+              "upTo": 40000,
+              "monthly": 340
+            },
+            {
+              "upTo": 50000,
+              "monthly": 385
+            }
+          ],
+          "max": 50000,
+          "notes": "Sends 10x contacts a month."
+        },
+        {
+          "name": "Standard",
+          "bands": [
+            {
+              "upTo": 500,
+              "monthly": 20
+            },
+            {
+              "upTo": 1500,
+              "monthly": 45
+            },
+            {
+              "upTo": 2500,
+              "monthly": 60
+            },
+            {
+              "upTo": 5000,
+              "monthly": 100
+            },
+            {
+              "upTo": 10000,
+              "monthly": 135
+            },
+            {
+              "upTo": 15000,
+              "monthly": 230
+            },
+            {
+              "upTo": 20000,
+              "monthly": 285
+            },
+            {
+              "upTo": 25000,
+              "monthly": 310
+            },
+            {
+              "upTo": 30000,
+              "monthly": 340
+            },
+            {
+              "upTo": 40000,
+              "monthly": 410
+            },
+            {
+              "upTo": 50000,
+              "monthly": 450
+            },
+            {
+              "upTo": 75000,
+              "monthly": 630
+            },
+            {
+              "upTo": 100000,
+              "monthly": 800
+            }
+          ],
+          "max": 100000,
+          "notes": "Sends 12x contacts a month."
+        },
+        {
+          "name": "Premium",
+          "bands": [
+            {
+              "upTo": 10000,
+              "monthly": 350
+            },
+            {
+              "upTo": 15000,
+              "monthly": 465
+            },
+            {
+              "upTo": 20000,
+              "monthly": 535
+            },
+            {
+              "upTo": 25000,
+              "monthly": 620
+            },
+            {
+              "upTo": 30000,
+              "monthly": 685
+            },
+            {
+              "upTo": 40000,
+              "monthly": 750
+            },
+            {
+              "upTo": 50000,
+              "monthly": 815
+            },
+            {
+              "upTo": 75000,
+              "monthly": 900
+            },
+            {
+              "upTo": 100000,
+              "monthly": 1025
+            },
+            {
+              "upTo": 130000,
+              "monthly": 1150
+            },
+            {
+              "upTo": 150000,
+              "monthly": 1325
+            },
+            {
+              "upTo": 200000,
+              "monthly": 1600
+            }
+          ],
+          "max": 200000,
+          "notes": "Premium starts at 10,000 contacts; sends 15x contacts a month."
+        }
+      ],
+      "contact_sales_above": 200000,
+      "source": "https://mailchimp.com/pricing/marketing/?currency=USD",
+      "check": {
+        "1000": 26.5,
+        "5000": 75,
+        "10000": 110,
+        "25000": 270,
+        "50000": 385,
+        "100000": 800
+      }
+    },
+    "mailerlite": {
+      "plans": [
+        {
+          "name": "Free",
+          "free": true,
+          "monthly": 0,
+          "included": 250,
+          "overage": null,
+          "max": 250,
+          "notes": "2,500 emails a month."
+        },
+        {
+          "name": "Comfort",
+          "bands": [
+            {
+              "upTo": 500,
+              "monthly": 12,
+              "yearly_monthly": 10.8
+            },
+            {
+              "upTo": 1000,
+              "monthly": 19,
+              "yearly_monthly": 17.1
+            },
+            {
+              "upTo": 2500,
+              "monthly": 33,
+              "yearly_monthly": 29.7
+            },
+            {
+              "upTo": 5000,
+              "monthly": 49,
+              "yearly_monthly": 44.1
+            },
+            {
+              "upTo": 8000,
+              "monthly": 69,
+              "yearly_monthly": 62.1
+            },
+            {
+              "upTo": 10000,
+              "monthly": 89,
+              "yearly_monthly": 80.1
+            },
+            {
+              "upTo": 15000,
+              "monthly": 129,
+              "yearly_monthly": 116.1
+            },
+            {
+              "upTo": 20000,
+              "monthly": 159,
+              "yearly_monthly": 143.1
+            },
+            {
+              "upTo": 25000,
+              "monthly": 179,
+              "yearly_monthly": 161.1
+            },
+            {
+              "upTo": 30000,
+              "monthly": 229,
+              "yearly_monthly": 206.1
+            },
+            {
+              "upTo": 35000,
+              "monthly": 249,
+              "yearly_monthly": 224.1
+            },
+            {
+              "upTo": 40000,
+              "monthly": 269,
+              "yearly_monthly": 242.1
+            },
+            {
+              "upTo": 45000,
+              "monthly": 289,
+              "yearly_monthly": 260.1
+            },
+            {
+              "upTo": 50000,
+              "monthly": 319,
+              "yearly_monthly": 287.1
+            },
+            {
+              "upTo": 60000,
+              "monthly": 359,
+              "yearly_monthly": 323.1
+            },
+            {
+              "upTo": 70000,
+              "monthly": 379,
+              "yearly_monthly": 341.1
+            },
+            {
+              "upTo": 80000,
+              "monthly": 399,
+              "yearly_monthly": 359.1
+            },
+            {
+              "upTo": 90000,
+              "monthly": 419,
+              "yearly_monthly": 377.1
+            },
+            {
+              "upTo": 100000,
+              "monthly": 439,
+              "yearly_monthly": 395.1
+            },
+            {
+              "upTo": 110000,
+              "monthly": 489,
+              "yearly_monthly": 440.1
+            },
+            {
+              "upTo": 120000,
+              "monthly": 529,
+              "yearly_monthly": 476.1
+            },
+            {
+              "upTo": 130000,
+              "monthly": 559,
+              "yearly_monthly": 503.1
+            },
+            {
+              "upTo": 140000,
+              "monthly": 589,
+              "yearly_monthly": 530.1
+            },
+            {
+              "upTo": 150000,
+              "monthly": 619,
+              "yearly_monthly": 557.1
+            },
+            {
+              "upTo": 160000,
+              "monthly": 659,
+              "yearly_monthly": 593.1
+            },
+            {
+              "upTo": 170000,
+              "monthly": 699,
+              "yearly_monthly": 629.1
+            },
+            {
+              "upTo": 180000,
+              "monthly": 739,
+              "yearly_monthly": 665.1
+            },
+            {
+              "upTo": 190000,
+              "monthly": 779,
+              "yearly_monthly": 701.1
+            },
+            {
+              "upTo": 200000,
+              "monthly": 819,
+              "yearly_monthly": 737.1
+            }
+          ],
+          "max": 200000,
+          "notes": "Sends 10x the subscriber tier a month."
+        },
+        {
+          "name": "Power",
+          "bands": [
+            {
+              "upTo": 500,
+              "monthly": 25,
+              "yearly_monthly": 22.5
+            },
+            {
+              "upTo": 1000,
+              "monthly": 39,
+              "yearly_monthly": 35.1
+            },
+            {
+              "upTo": 2500,
+              "monthly": 49,
+              "yearly_monthly": 44.1
+            },
+            {
+              "upTo": 5000,
+              "monthly": 69,
+              "yearly_monthly": 62.1
+            },
+            {
+              "upTo": 8000,
+              "monthly": 99,
+              "yearly_monthly": 89.1
+            },
+            {
+              "upTo": 10000,
+              "monthly": 129,
+              "yearly_monthly": 116.1
+            },
+            {
+              "upTo": 15000,
+              "monthly": 179,
+              "yearly_monthly": 161.1
+            },
+            {
+              "upTo": 20000,
+              "monthly": 219,
+              "yearly_monthly": 197.1
+            },
+            {
+              "upTo": 25000,
+              "monthly": 239,
+              "yearly_monthly": 215.1
+            },
+            {
+              "upTo": 30000,
+              "monthly": 279,
+              "yearly_monthly": 251.1
+            },
+            {
+              "upTo": 35000,
+              "monthly": 309,
+              "yearly_monthly": 278.1
+            },
+            {
+              "upTo": 40000,
+              "monthly": 329,
+              "yearly_monthly": 296.1
+            },
+            {
+              "upTo": 45000,
+              "monthly": 359,
+              "yearly_monthly": 323.1
+            },
+            {
+              "upTo": 50000,
+              "monthly": 389,
+              "yearly_monthly": 350.1
+            },
+            {
+              "upTo": 60000,
+              "monthly": 419,
+              "yearly_monthly": 377.1
+            },
+            {
+              "upTo": 70000,
+              "monthly": 439,
+              "yearly_monthly": 395.1
+            },
+            {
+              "upTo": 80000,
+              "monthly": 459,
+              "yearly_monthly": 413.1
+            },
+            {
+              "upTo": 90000,
+              "monthly": 469,
+              "yearly_monthly": 422.1
+            },
+            {
+              "upTo": 100000,
+              "monthly": 489,
+              "yearly_monthly": 440.1
+            },
+            {
+              "upTo": 110000,
+              "monthly": 599,
+              "yearly_monthly": 539.1
+            },
+            {
+              "upTo": 120000,
+              "monthly": 649,
+              "yearly_monthly": 584.1
+            },
+            {
+              "upTo": 130000,
+              "monthly": 689,
+              "yearly_monthly": 620.1
+            },
+            {
+              "upTo": 140000,
+              "monthly": 719,
+              "yearly_monthly": 647.1
+            },
+            {
+              "upTo": 150000,
+              "monthly": 759,
+              "yearly_monthly": 683.1
+            },
+            {
+              "upTo": 160000,
+              "monthly": 829,
+              "yearly_monthly": 746.1
+            },
+            {
+              "upTo": 170000,
+              "monthly": 899,
+              "yearly_monthly": 809.1
+            },
+            {
+              "upTo": 180000,
+              "monthly": 959,
+              "yearly_monthly": 863.1
+            },
+            {
+              "upTo": 190000,
+              "monthly": 1029,
+              "yearly_monthly": 926.1
+            },
+            {
+              "upTo": 200000,
+              "monthly": 1119,
+              "yearly_monthly": 1007.1
+            }
+          ],
+          "max": 200000,
+          "notes": "Higher send allowance and more features."
+        },
+        {
+          "name": "Enterprise",
+          "monthly": null,
+          "notes": "200K+ subscribers, custom price."
+        }
+      ],
+      "contact_sales_above": 200000,
+      "source": "https://www.mailerlite.com/pricing",
+      "check": {
+        "1000": 19,
+        "5000": 49,
+        "10000": 89,
+        "25000": 179,
+        "50000": 319,
+        "100000": 439
+      }
+    },
+    "emailoctopus": {
+      "plans": [
+        {
+          "name": "Starter",
+          "free": true,
+          "monthly": 0,
+          "included": 2500,
+          "overage": null,
+          "max": 2500,
+          "notes": "10,000 emails a month."
+        },
+        {
+          "name": "Pro",
+          "bands": [
+            {
+              "upTo": 500,
+              "monthly": 10,
+              "yearly_monthly": 9
+            },
+            {
+              "upTo": 1000,
+              "monthly": 13.5,
+              "yearly_monthly": 12
+            },
+            {
+              "upTo": 2500,
+              "monthly": 20,
+              "yearly_monthly": 18
+            },
+            {
+              "upTo": 5000,
+              "monthly": 31.5,
+              "yearly_monthly": 28
+            },
+            {
+              "upTo": 7500,
+              "monthly": 38,
+              "yearly_monthly": 34
+            },
+            {
+              "upTo": 10000,
+              "monthly": 44.5,
+              "yearly_monthly": 40
+            },
+            {
+              "upTo": 15000,
+              "monthly": 60,
+              "yearly_monthly": 54
+            },
+            {
+              "upTo": 20000,
+              "monthly": 78,
+              "yearly_monthly": 70
+            },
+            {
+              "upTo": 25000,
+              "monthly": 94.5,
+              "yearly_monthly": 85
+            },
+            {
+              "upTo": 30000,
+              "monthly": 112,
+              "yearly_monthly": 100
+            },
+            {
+              "upTo": 35000,
+              "monthly": 128,
+              "yearly_monthly": 115
+            },
+            {
+              "upTo": 40000,
+              "monthly": 145,
+              "yearly_monthly": 130
+            },
+            {
+              "upTo": 45000,
+              "monthly": 162,
+              "yearly_monthly": 145
+            },
+            {
+              "upTo": 50000,
+              "monthly": 178,
+              "yearly_monthly": 160
+            },
+            {
+              "upTo": 55000,
+              "monthly": 195,
+              "yearly_monthly": 175
+            },
+            {
+              "upTo": 60000,
+              "monthly": 212,
+              "yearly_monthly": 190
+            },
+            {
+              "upTo": 65000,
+              "monthly": 228,
+              "yearly_monthly": 205
+            },
+            {
+              "upTo": 70000,
+              "monthly": 245,
+              "yearly_monthly": 220
+            },
+            {
+              "upTo": 75000,
+              "monthly": 262,
+              "yearly_monthly": 235
+            },
+            {
+              "upTo": 80000,
+              "monthly": 278,
+              "yearly_monthly": 250
+            },
+            {
+              "upTo": 85000,
+              "monthly": 295,
+              "yearly_monthly": 265
+            },
+            {
+              "upTo": 90000,
+              "monthly": 312,
+              "yearly_monthly": 280
+            },
+            {
+              "upTo": 95000,
+              "monthly": 328,
+              "yearly_monthly": 295
+            },
+            {
+              "upTo": 100000,
+              "monthly": 345,
+              "yearly_monthly": 310
+            },
+            {
+              "upTo": 120000,
+              "monthly": 400,
+              "yearly_monthly": 360
+            },
+            {
+              "upTo": 140000,
+              "monthly": 456,
+              "yearly_monthly": 410
+            },
+            {
+              "upTo": 160000,
+              "monthly": 512,
+              "yearly_monthly": 460
+            },
+            {
+              "upTo": 180000,
+              "monthly": 567,
+              "yearly_monthly": 510
+            },
+            {
+              "upTo": 200000,
+              "monthly": 623,
+              "yearly_monthly": 560
+            },
+            {
+              "upTo": 220000,
+              "monthly": 689,
+              "yearly_monthly": 620
+            },
+            {
+              "upTo": 240000,
+              "monthly": 745,
+              "yearly_monthly": 670
+            },
+            {
+              "upTo": 260000,
+              "monthly": 800,
+              "yearly_monthly": 720
+            },
+            {
+              "upTo": 280000,
+              "monthly": 856,
+              "yearly_monthly": 770
+            },
+            {
+              "upTo": 300000,
+              "monthly": 912,
+              "yearly_monthly": 820
+            },
+            {
+              "upTo": 320000,
+              "monthly": 967,
+              "yearly_monthly": 870
+            },
+            {
+              "upTo": 340000,
+              "monthly": 1023,
+              "yearly_monthly": 920
+            },
+            {
+              "upTo": 360000,
+              "monthly": 1078,
+              "yearly_monthly": 970
+            },
+            {
+              "upTo": 380000,
+              "monthly": 1134,
+              "yearly_monthly": 1020
+            },
+            {
+              "upTo": 400000,
+              "monthly": 1189,
+              "yearly_monthly": 1070
+            },
+            {
+              "upTo": 420000,
+              "monthly": 1256,
+              "yearly_monthly": 1130
+            },
+            {
+              "upTo": 440000,
+              "monthly": 1312,
+              "yearly_monthly": 1180
+            },
+            {
+              "upTo": 460000,
+              "monthly": 1367,
+              "yearly_monthly": 1230
+            },
+            {
+              "upTo": 480000,
+              "monthly": 1423,
+              "yearly_monthly": 1280
+            },
+            {
+              "upTo": 500000,
+              "monthly": 1478,
+              "yearly_monthly": 1330
+            }
+          ],
+          "max": 500000,
+          "notes": "Each tier includes 10x subscribers in monthly emails (min 10,000); sending more needs a bigger tier."
+        }
+      ],
+      "contact_sales_above": 500000,
+      "source": "https://emailoctopus.com/pricing",
+      "check": {
+        "1000": 0,
+        "5000": 31.5,
+        "10000": 44.5,
+        "25000": 94.5,
+        "50000": 178,
+        "100000": 345
+      }
+    },
+    "bento": {
+      "plans": [
+        {
+          "name": "Marketing Platform",
+          "monthly": 29,
+          "included": 5000,
+          "overage": [
+            {
+              "from": 5000,
+              "to": 50000,
+              "per": 1,
+              "price": 0.01
+            },
+            {
+              "from": 50000,
+              "to": 250000,
+              "per": 1,
+              "price": 0.009
+            },
+            {
+              "from": 250000,
+              "to": null,
+              "per": 1,
+              "price": 0.008
+            }
+          ],
+          "max": null,
+          "notes": "Unlimited marketing sends subject to fair use. Rate card: 25,000 = $229; 100,000 = $929; 1,000,000 = $8,279. Above 1,000,000, volume discounts at $0.008."
+        }
+      ],
+      "source": "https://bentonow.com/pricing",
+      "check": {
+        "1000": 29,
+        "5000": 29,
+        "10000": 79.0,
+        "25000": 229.0,
+        "50000": 479.0,
+        "100000": 929.0
+      }
+    },
+    "sender": {
+      "plans": [
+        {
+          "name": "Free Forever",
+          "free": true,
+          "monthly": 0,
+          "included": 2500,
+          "overage": null,
+          "max": 2500,
+          "notes": "15,000 emails a month."
+        },
+        {
+          "name": "Standard",
+          "bands": [
+            {
+              "upTo": 500,
+              "monthly": 9,
+              "yearly_monthly": 7.2
+            },
+            {
+              "upTo": 1000,
+              "monthly": 15,
+              "yearly_monthly": 12
+            },
+            {
+              "upTo": 2500,
+              "monthly": 27,
+              "yearly_monthly": 21.6
+            },
+            {
+              "upTo": 5000,
+              "monthly": 39,
+              "yearly_monthly": 31.2
+            },
+            {
+              "upTo": 7500,
+              "monthly": 55,
+              "yearly_monthly": 44
+            },
+            {
+              "upTo": 10000,
+              "monthly": 69,
+              "yearly_monthly": 55.2
+            },
+            {
+              "upTo": 15000,
+              "monthly": 109,
+              "yearly_monthly": 87.2
+            },
+            {
+              "upTo": 20000,
+              "monthly": 127,
+              "yearly_monthly": 101.6
+            },
+            {
+              "upTo": 25000,
+              "monthly": 149,
+              "yearly_monthly": 119.2
+            },
+            {
+              "upTo": 30000,
+              "monthly": 189,
+              "yearly_monthly": 151.2
+            },
+            {
+              "upTo": 35000,
+              "monthly": 209,
+              "yearly_monthly": 167.2
+            },
+            {
+              "upTo": 40000,
+              "monthly": 219,
+              "yearly_monthly": 175.2
+            },
+            {
+              "upTo": 45000,
+              "monthly": 239,
+              "yearly_monthly": 191.2
+            },
+            {
+              "upTo": 50000,
+              "monthly": 259,
+              "yearly_monthly": 207.2
+            },
+            {
+              "upTo": 60000,
+              "monthly": 299,
+              "yearly_monthly": 239.2
+            },
+            {
+              "upTo": 70000,
+              "monthly": 319,
+              "yearly_monthly": 255.2
+            },
+            {
+              "upTo": 80000,
+              "monthly": 349,
+              "yearly_monthly": 279.2
+            },
+            {
+              "upTo": 90000,
+              "monthly": 369,
+              "yearly_monthly": 295.2
+            },
+            {
+              "upTo": 100000,
+              "monthly": 389,
+              "yearly_monthly": 311.2
+            },
+            {
+              "upTo": 125000,
+              "monthly": 457,
+              "yearly_monthly": 365.6
+            },
+            {
+              "upTo": 150000,
+              "monthly": 497,
+              "yearly_monthly": 397.6
+            },
+            {
+              "upTo": 175000,
+              "monthly": 597,
+              "yearly_monthly": 477.6
+            },
+            {
+              "upTo": 200000,
+              "monthly": 697,
+              "yearly_monthly": 557.6
+            }
+          ],
+          "max": 200000,
+          "notes": "Sends 12x subscribers a month."
+        },
+        {
+          "name": "Professional",
+          "bands": [
+            {
+              "upTo": 500,
+              "monthly": 15,
+              "yearly_monthly": 12
+            },
+            {
+              "upTo": 1000,
+              "monthly": 20,
+              "yearly_monthly": 16
+            },
+            {
+              "upTo": 2500,
+              "monthly": 44,
+              "yearly_monthly": 35.2
+            },
+            {
+              "upTo": 5000,
+              "monthly": 79,
+              "yearly_monthly": 63.2
+            },
+            {
+              "upTo": 7500,
+              "monthly": 107,
+              "yearly_monthly": 85.6
+            },
+            {
+              "upTo": 10000,
+              "monthly": 127,
+              "yearly_monthly": 101.6
+            },
+            {
+              "upTo": 15000,
+              "monthly": 200,
+              "yearly_monthly": 160
+            },
+            {
+              "upTo": 20000,
+              "monthly": 250,
+              "yearly_monthly": 200
+            },
+            {
+              "upTo": 25000,
+              "monthly": 280,
+              "yearly_monthly": 224
+            },
+            {
+              "upTo": 30000,
+              "monthly": 320,
+              "yearly_monthly": 256
+            },
+            {
+              "upTo": 35000,
+              "monthly": 340,
+              "yearly_monthly": 272
+            },
+            {
+              "upTo": 40000,
+              "monthly": 380,
+              "yearly_monthly": 304
+            },
+            {
+              "upTo": 45000,
+              "monthly": 420,
+              "yearly_monthly": 336
+            },
+            {
+              "upTo": 50000,
+              "monthly": 460,
+              "yearly_monthly": 368
+            },
+            {
+              "upTo": 55000,
+              "monthly": 500,
+              "yearly_monthly": 400
+            },
+            {
+              "upTo": 60000,
+              "monthly": 540,
+              "yearly_monthly": 432
+            },
+            {
+              "upTo": 65000,
+              "monthly": 580,
+              "yearly_monthly": 464
+            },
+            {
+              "upTo": 70000,
+              "monthly": 620,
+              "yearly_monthly": 496
+            },
+            {
+              "upTo": 75000,
+              "monthly": 660,
+              "yearly_monthly": 528
+            },
+            {
+              "upTo": 80000,
+              "monthly": 700,
+              "yearly_monthly": 560
+            },
+            {
+              "upTo": 85000,
+              "monthly": 740,
+              "yearly_monthly": 592
+            },
+            {
+              "upTo": 90000,
+              "monthly": 780,
+              "yearly_monthly": 624
+            },
+            {
+              "upTo": 95000,
+              "monthly": 820,
+              "yearly_monthly": 656
+            },
+            {
+              "upTo": 100000,
+              "monthly": 860,
+              "yearly_monthly": 688
+            },
+            {
+              "upTo": 105000,
+              "monthly": 900,
+              "yearly_monthly": 720
+            },
+            {
+              "upTo": 110000,
+              "monthly": 940,
+              "yearly_monthly": 752
+            },
+            {
+              "upTo": 115000,
+              "monthly": 980,
+              "yearly_monthly": 784
+            },
+            {
+              "upTo": 120000,
+              "monthly": 1020,
+              "yearly_monthly": 816
+            },
+            {
+              "upTo": 125000,
+              "monthly": 1060,
+              "yearly_monthly": 848
+            },
+            {
+              "upTo": 130000,
+              "monthly": 1100,
+              "yearly_monthly": 880
+            },
+            {
+              "upTo": 135000,
+              "monthly": 1140,
+              "yearly_monthly": 912
+            },
+            {
+              "upTo": 140000,
+              "monthly": 1180,
+              "yearly_monthly": 944
+            },
+            {
+              "upTo": 145000,
+              "monthly": 1220,
+              "yearly_monthly": 976
+            },
+            {
+              "upTo": 150000,
+              "monthly": 1260,
+              "yearly_monthly": 1008
+            },
+            {
+              "upTo": 155000,
+              "monthly": 1300,
+              "yearly_monthly": 1040
+            },
+            {
+              "upTo": 160000,
+              "monthly": 1340,
+              "yearly_monthly": 1072
+            },
+            {
+              "upTo": 165000,
+              "monthly": 1380,
+              "yearly_monthly": 1104
+            },
+            {
+              "upTo": 170000,
+              "monthly": 1420,
+              "yearly_monthly": 1136
+            },
+            {
+              "upTo": 175000,
+              "monthly": 1460,
+              "yearly_monthly": 1168
+            },
+            {
+              "upTo": 180000,
+              "monthly": 1500,
+              "yearly_monthly": 1200
+            },
+            {
+              "upTo": 185000,
+              "monthly": 1540,
+              "yearly_monthly": 1232
+            },
+            {
+              "upTo": 200000,
+              "monthly": 1660,
+              "yearly_monthly": 1328
+            }
+          ],
+          "max": 200000,
+          "notes": "Sends 24x subscribers a month."
+        },
+        {
+          "name": "Enterprise",
+          "monthly": null,
+          "notes": "Custom price."
+        }
+      ],
+      "contact_sales_above": 200000,
+      "source": "https://www.sender.net/pricing/",
+      "check": {
+        "1000": 0,
+        "5000": 39,
+        "10000": 69,
+        "25000": 149,
+        "50000": 259,
+        "100000": 389
+      }
+    },
+    "listmonk": {
+      "plans": [],
+      "self_host_only": true,
+      "source": "https://listmonk.app",
+      "check": {
+        "1000": null,
+        "5000": null,
+        "10000": null,
+        "25000": null,
+        "50000": null,
+        "100000": null
+      }
+    },
+    "sendy": {
+      "plans": [
+        {
+          "name": "Licence",
+          "one_time": 69,
+          "monthly": null,
+          "notes": "One-time $69 licence; sending via your own Amazon SES account, which Sendy quotes at $1 per 10,000 emails."
+        }
+      ],
+      "self_host_only": true,
+      "source": "https://sendy.co",
+      "check": {
+        "1000": null,
+        "5000": null,
+        "10000": null,
+        "25000": null,
+        "50000": null,
+        "100000": null
+      }
+    },
+    "flodesk": {
+      "plans": [
+        {
+          "name": "Email",
+          "monthly": 46,
+          "yearly_monthly": 38,
+          "included": null,
+          "overage": null,
+          "max": null,
+          "unlimited": true,
+          "notes": "Unlimited subscribers and emails."
+        },
+        {
+          "name": "Everything",
+          "monthly": 99,
+          "yearly_monthly": 79,
+          "included": null,
+          "overage": null,
+          "max": null,
+          "unlimited": true,
+          "notes": "Needed for paid subscriptions and checkout."
+        }
+      ],
+      "source": "https://flodesk.com/pricing",
+      "check": {
+        "1000": 46,
+        "5000": 46,
+        "10000": 46,
+        "25000": 46,
+        "50000": 46,
+        "100000": 46
+      }
+    }
+  }
+}

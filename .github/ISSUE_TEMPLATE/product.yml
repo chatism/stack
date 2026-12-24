@@ -1,0 +1,45 @@
+name: Suggest a product
+description: An established product that belongs in a category
+title: "Product: "
+labels: [product]
+body:
+  - type: input
+    id: product
+    attributes:
+      label: Product
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      placeholder: Authentication
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Public documentation
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: record
+    attributes:
+      label: Track record
+      description: Links to named customers, a backer or parent company, or the open source project behind it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: vendor
+    attributes:
+      label: Your connection
+      options:
+        - label: I work for this vendor or a competitor

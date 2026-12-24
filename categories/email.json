@@ -1,0 +1,2404 @@
+{
+  "id": "email",
+  "name": "Transactional email",
+  "checked_on": "2026-12-21",
+  "summary": "Send receipts, password resets and alerts by API or SMTP. Compare how each one protects deliverability, whether it receives mail, and whether marketing email shares the account.",
+  "columns": [
+    {
+      "key": "free_tier",
+      "label": "Free tier"
+    },
+    {
+      "key": "paid_from",
+      "label": "Paid plans from"
+    },
+    {
+      "key": "per_100k",
+      "label": "100k emails a month"
+    },
+    {
+      "key": "marketing",
+      "label": "Marketing email too"
+    },
+    {
+      "key": "dedicated_ip",
+      "label": "Dedicated IP"
+    }
+  ],
+  "features": [
+    {
+      "key": "smtp_relay",
+      "label": "SMTP relay",
+      "group": "Sending",
+      "about": "You can send through SMTP as well as the HTTP API, so apps and tools that only speak SMTP work without code changes."
+    },
+    {
+      "key": "hosted_templates",
+      "label": "Stored templates",
+      "group": "Sending",
+      "about": "Email layouts with placeholders live in the service, so you send a template ID and the data, and can edit copy without a deploy."
+    },
+    {
+      "key": "scheduled_sending",
+      "label": "Scheduled sending",
+      "group": "Sending",
+      "about": "You pass a future time with the send request and the service holds the email until then, with no job queue of your own."
+    },
+    {
+      "key": "inbound_email",
+      "label": "Inbound email",
+      "group": "Sending",
+      "about": "Mail sent to your domain is received and handed to your code, which is how reply-by-email and support inboxes work."
+    },
+    {
+      "key": "sandbox_testing",
+      "label": "Test mode or sandbox",
+      "group": "Sending",
+      "about": "You can send test messages that never reach real people, so development and automated tests don't hurt your sender reputation."
+    },
+    {
+      "key": "dedicated_ip",
+      "label": "Dedicated IP",
+      "group": "Deliverability and tracking",
+      "about": "Your mail goes out from an IP address only you use, so your reputation is your own; it needs steady high volume to stay warm."
+    },
+    {
+      "key": "email_validation",
+      "label": "Address validation",
+      "group": "Deliverability and tracking",
+      "about": "An API checks whether an address exists before you send, which keeps bounces down and catches typos at sign-up."
+    },
+    {
+      "key": "open_click_tracking",
+      "label": "Open and click tracking",
+      "group": "Deliverability and tracking",
+      "about": "The service records when a message is opened and which links are clicked."
+    },
+    {
+      "key": "event_webhooks",
+      "label": "Event webhooks",
+      "group": "Deliverability and tracking",
+      "about": "Your server is told when a message is delivered, bounces or is marked as spam, so you can stop mailing bad addresses."
+    },
+    {
+      "key": "log_retention",
+      "label": "Message history",
+      "group": "Deliverability and tracking",
+      "about": "How long you can look up a sent message and its delivery events, which matters when a user says an email never arrived."
+    },
+    {
+      "key": "broadcasts",
+      "label": "Marketing broadcasts",
+      "group": "Marketing email",
+      "about": "You can send newsletters and announcements to a contact list from the same account as your app email."
+    },
+    {
+      "key": "automations",
+      "label": "Automated sequences",
+      "group": "Marketing email",
+      "about": "Multi-step emails, such as an onboarding series, are sent on a schedule or when someone does something in your app."
+    },
+    {
+      "key": "subaccounts",
+      "label": "Subaccounts",
+      "group": "Running it",
+      "about": "Separate spaces inside one account, each with its own keys, domains and stats, useful when you send for several customers or products."
+    },
+    {
+      "key": "eu_region",
+      "label": "EU data region",
+      "group": "Running it",
+      "about": "Email can be sent from, and its data kept in, a region in the European Union."
+    },
+    {
+      "key": "self_hosting",
+      "label": "Self-hosting",
+      "group": "Running it",
+      "about": "You can run the whole service on your own servers instead of the vendor's."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "saas-app-transactional-email",
+      "title": "Password resets and receipts for a SaaS",
+      "question": "Which email services make app email easy to build, test and debug?",
+      "why": "App email is code: you want templates you can change without a deploy, a way to test without emailing real people, and enough history to answer 'I never got the reset link'. Webhooks let you stop sending to addresses that bounce.",
+      "needs": [
+        "hosted_templates",
+        "sandbox_testing",
+        "event_webhooks",
+        "log_retention"
+      ]
+    },
+    {
+      "id": "product-and-marketing-email-one-tool",
+      "title": "App email and newsletters in one tool",
+      "question": "Which email services send app email, newsletters and onboarding sequences from one account?",
+      "why": "Early products often want one place for receipts, product announcements and an onboarding series. Some services do all three; others send only app email and leave marketing to a second tool with its own contact list.",
+      "needs": [
+        "hosted_templates",
+        "broadcasts",
+        "automations"
+      ]
+    },
+    {
+      "id": "multi-tenant-platform-email",
+      "title": "Email sent for your customers",
+      "question": "Which email services let a platform send for many customers, each kept separate?",
+      "why": "A platform that sends on its customers' behalf needs each customer's keys, domains and stats kept apart, so one customer's bad list can't spoil mail for the rest. At volume, a dedicated IP keeps your reputation in your own hands.",
+      "needs": [
+        "subaccounts",
+        "dedicated_ip",
+        "event_webhooks"
+      ]
+    },
+    {
+      "id": "reply-by-email-app",
+      "title": "Reply-by-email and support inboxes",
+      "question": "Which email services can receive mail to your domain and pass it to your app?",
+      "why": "Letting people reply to a notification, or turning emails into support tickets, needs inbound mail parsed and handed to your code. Plenty of sending services don't receive at all.",
+      "needs": [
+        "inbound_email",
+        "event_webhooks",
+        "smtp_relay"
+      ]
+    },
+    {
+      "id": "eu-app-email",
+      "title": "App email with data in the EU",
+      "question": "Which email services can send from and keep data in the EU?",
+      "why": "Email holds personal data: addresses, names, and whatever is in the message. European customers often ask where it is processed, and some services run only in the US.",
+      "needs": [
+        "eu_region",
+        "log_retention"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "resend",
+      "name": "Resend",
+      "website": "https://resend.com",
+      "domain": "resend.com",
+      "pricing_url": "https://resend.com/pricing",
+      "status": "active",
+      "tagline": "Developer-first email API with a separate broadcasts product",
+      "best_for": "You want a modern API and one tool for product and marketing email.",
+      "pricing_model": "monthly plan by emails sent; broadcasts priced by contacts",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "3,000/month (100/day cap)",
+          "value": 3000,
+          "source": "https://resend.com/pricing"
+        },
+        "paid_from": {
+          "text": "$20 (Pro, 50,000 emails)",
+          "value": 20,
+          "source": "https://resend.com/pricing"
+        },
+        "per_100k": {
+          "text": "$35 (Pro, 100,000 emails)",
+          "value": 35,
+          "source": "https://resend.com/pricing"
+        },
+        "marketing": {
+          "text": "Yes, broadcasts by contact count",
+          "value": true,
+          "source": "https://resend.com/pricing"
+        },
+        "dedicated_ip": {
+          "text": "$30/mo add-on, Scale plan",
+          "value": 30,
+          "source": "https://resend.com/pricing"
+        }
+      },
+      "features": {
+        "smtp_relay": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://resend.com/pricing"
+        },
+        "hosted_templates": {
+          "has": true,
+          "from": "Free",
+          "text": "Free; sent by template ID",
+          "source": "https://resend.com/docs/dashboard/templates/introduction"
+        },
+        "scheduled_sending": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://resend.com/pricing"
+        },
+        "inbound_email": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://resend.com/pricing"
+        },
+        "sandbox_testing": {
+          "has": true,
+          "from": "Free",
+          "text": "resend.dev test addresses, every plan",
+          "source": "https://resend.com/docs/dashboard/emails/send-test-emails"
+        },
+        "dedicated_ip": {
+          "has": true,
+          "from": "Scale",
+          "text": "Scale add-on, $30 a month",
+          "source": "https://resend.com/pricing"
+        },
+        "email_validation": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://resend.com/docs/llms.txt"
+        },
+        "open_click_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://resend.com/pricing"
+        },
+        "event_webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "1 endpoint Free; 5 Pro; 10 Scale",
+          "source": "https://resend.com/pricing"
+        },
+        "log_retention": {
+          "has": true,
+          "from": "Free",
+          "text": "30 days every plan; Enterprise custom",
+          "source": "https://resend.com/pricing"
+        },
+        "broadcasts": {
+          "has": true,
+          "from": "Free",
+          "text": "Free to 1,000 contacts; Pro $40",
+          "source": "https://resend.com/pricing"
+        },
+        "automations": {
+          "has": true,
+          "from": "Free",
+          "text": "10,000 runs a month on every plan",
+          "source": "https://resend.com/pricing"
+        },
+        "subaccounts": {
+          "has": true,
+          "from": "Pro",
+          "text": "Teams, own keys and billing; Pro",
+          "source": "https://resend.com/docs/dashboard/settings/team"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Sends from Ireland; data stored in US",
+          "source": "https://resend.com/docs/dashboard/domains/regions"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://resend.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "email/resend-template-editor.webp",
+          "width": 1600,
+          "height": 1005,
+          "alt": "Resend template editor for a Top Picks email in draft, with {{{contact.first_name}}} and {{{contact.favorite_category}}} variables in the body and a Publish Version panel reporting no warnings and a slide-to-publish control.",
+          "caption": "A stored template with variables, published from the editor and sent by its ID",
+          "feature": "hosted_templates",
+          "source": "https://resend.com/docs/dashboard/templates/create-template",
+          "image": "https://mintcdn.com/resend/8sUIFX1U2gAd2pqE/images/templates-introduction-publish.png?fit=max&auto=format&n=8sUIFX1U2gAd2pqE&q=85&s=c39c711baf5719d8199ecdc3b2221480",
+          "credit": "Resend docs"
+        },
+        {
+          "file": "email/resend-inbound.webp",
+          "width": 1600,
+          "height": 889,
+          "alt": "Resend dashboard showing a received email from an address at resend.com with subject Tell me about inbound, sent to a resend.app address, with Preview, Plain Text, HTML and Raw tabs and the HTML tab open.",
+          "caption": "A received email in the dashboard, with its parsed HTML, text and raw source",
+          "feature": "inbound_email",
+          "source": "https://resend.com/docs/dashboard/receiving/manage-emails",
+          "image": "https://mintcdn.com/resend/JY1SfzW0Yy_MxC1X/images/receiving-manage-emails.png?fit=max&auto=format&n=JY1SfzW0Yy_MxC1X&q=85&s=9c83e18da72c27630eaf2465800f8967",
+          "credit": "Resend docs"
+        },
+        {
+          "file": "email/resend-automations.webp",
+          "width": 1600,
+          "height": 885,
+          "alt": "Resend automation builder for a Welcome Series, with a step menu offering Send an email, Time delay, Wait until, True/false branch, Update contact, Delete contact and Add to segment.",
+          "caption": "Adding a step to a welcome series: emails, delays, waits and branches",
+          "feature": "automations",
+          "source": "https://resend.com/docs/dashboard/automations/create-automation",
+          "image": "https://mintcdn.com/resend/ePnINhGLisYSJsWT/images/automations-steps.png?fit=max&auto=format&n=ePnINhGLisYSJsWT&q=85&s=270948146f144b3a6108cd99c81d7a70",
+          "credit": "Resend docs"
+        },
+        {
+          "file": "email/resend-regions.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "Resend Domains page listing four verified domains, each in a different sending region: São Paulo (sa-east-1), Tokyo (ap-northeast-1), Ireland (eu-west-1) and North Virginia (us-east-1).",
+          "caption": "Domains sending from four regions, including Ireland for EU recipients",
+          "feature": "eu_region",
+          "source": "https://resend.com/docs/dashboard/domains/regions",
+          "image": "https://mintcdn.com/resend/OWNnQaVDyqcGyhhN/images/multi-region-1.png?fit=max&auto=format&n=OWNnQaVDyqcGyhhN&q=85&s=0572cd0780bdcfc50ad558666dd8d7a5",
+          "credit": "Resend docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Replit",
+          "source": "https://resend.com/customers/replit"
+        },
+        {
+          "name": "Raycast",
+          "source": "https://resend.com/customers/raycast"
+        },
+        {
+          "name": "Gumroad",
+          "source": "https://resend.com/customers/gumroad"
+        },
+        {
+          "name": "Supabase",
+          "source": "https://resend.com/customers"
+        },
+        {
+          "name": "Mistral AI",
+          "source": "https://resend.com/customers"
+        },
+        {
+          "name": "PlanetScale",
+          "source": "https://resend.com/customers"
+        }
+      ],
+      "notes": [
+        "Scale also has a 100,000-email tier at $90/month; Pro at $35 is the cheapest.",
+        "Dedicated IP is for senders above 3,000 emails a day.",
+        "Marketing plans start at $40/month for 5,000 contacts and do not use the transactional quota.",
+        "The pricing page lists dedicated IPs for Enterprise inconsistently ('with add-on' vs included)."
+      ],
+      "sources": [
+        "https://resend.com/pricing"
+      ]
+    },
+    {
+      "id": "postmark",
+      "name": "Postmark",
+      "website": "https://postmarkapp.com",
+      "domain": "postmarkapp.com",
+      "pricing_url": "https://postmarkapp.com/pricing",
+      "status": "active",
+      "tagline": "Transactional email focused on delivery speed and separate message streams",
+      "best_for": "You care most about receipts and resets arriving, and will pay for it.",
+      "pricing_model": "monthly plan by emails sent, overage per 1,000",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "100/month, no overage",
+          "value": 100,
+          "source": "https://postmarkapp.com/pricing"
+        },
+        "paid_from": {
+          "text": "$15 (Basic, 10,000 emails)",
+          "value": 15,
+          "source": "https://postmarkapp.com/pricing"
+        },
+        "per_100k": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "marketing": {
+          "text": "Yes, via broadcast message streams",
+          "value": true,
+          "source": "https://postmarkapp.com/pricing"
+        },
+        "dedicated_ip": {
+          "text": "$50/mo per IP, Pro plan or higher",
+          "value": 50,
+          "source": "https://postmarkapp.com/pricing"
+        }
+      },
+      "features": {
+        "smtp_relay": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://postmarkapp.com/pricing"
+        },
+        "hosted_templates": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; sent by ID or alias",
+          "source": "https://postmarkapp.com/developer/api/templates-api"
+        },
+        "scheduled_sending": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://postmarkapp.com/support/article/1118-can-you-schedule-emails-with-postmark"
+        },
+        "inbound_email": {
+          "has": true,
+          "from": "Free",
+          "text": "Free, Pro and Platform; not Basic",
+          "source": "https://postmarkapp.com/pricing"
+        },
+        "sandbox_testing": {
+          "has": true,
+          "from": "Free",
+          "text": "Sandbox mode on every plan",
+          "source": "https://postmarkapp.com/pricing"
+        },
+        "dedicated_ip": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro; $50 an IP, 300,000+ a month",
+          "source": "https://postmarkapp.com/pricing"
+        },
+        "email_validation": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://postmarkapp.com/developer/api/overview"
+        },
+        "open_click_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://postmarkapp.com/pricing"
+        },
+        "event_webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://postmarkapp.com/pricing"
+        },
+        "log_retention": {
+          "has": true,
+          "from": "Free",
+          "text": "45 days; up to 365 on Pro, from $5",
+          "source": "https://postmarkapp.com/pricing"
+        },
+        "broadcasts": {
+          "has": true,
+          "from": "Free",
+          "text": "Broadcast streams via API or SMTP",
+          "source": "https://postmarkapp.com/pricing"
+        },
+        "automations": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://postmarkapp.com/pricing"
+        },
+        "subaccounts": {
+          "has": true,
+          "from": "Free",
+          "text": "Servers: 10 Free, 5 Basic, 10 Pro",
+          "source": "https://postmarkapp.com/pricing"
+        },
+        "eu_region": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; US data centers",
+          "source": "https://postmarkapp.com/eu-privacy"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://postmarkapp.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "email/postmark-template-editor.webp",
+          "width": 1600,
+          "height": 980,
+          "alt": "Postmark template editor for a template named Welcome with the subject Welcome to [Product Name], {{name}}!, showing HTML code in the Edit tab beside a Preview tab, an API snippets button, a Send test button and the template ID.",
+          "caption": "A stored template with {{name}} variables, its ID and ready-made API snippets",
+          "feature": "hosted_templates",
+          "source": "https://postmarkapp.com/email-templates",
+          "image": "https://postmarkapp.com/images/reasons/TemplateEdit.png",
+          "credit": "Postmark website"
+        },
+        {
+          "file": "email/postmark-activity.webp",
+          "width": 1401,
+          "height": 1540,
+          "alt": "Postmark Activity tab for a Production server, listing outbound messages with Processed, Delivered, Opened, Clicked and Hard Bounce events, recipient, subject, tag and time, with search, filters and an export button.",
+          "caption": "The activity log for one server, searchable by sender, subject, recipient or tag",
+          "feature": "log_retention",
+          "source": "https://postmarkapp.com/email-analytics",
+          "image": "https://postmarkapp.com/images/reasons/insight-activity@2x.png",
+          "credit": "Postmark website"
+        },
+        {
+          "file": "email/postmark-message-events.webp",
+          "width": 1600,
+          "height": 1497,
+          "alt": "Postmark message detail for Your widget has shipped, with open tracking and link tracking enabled, the template used, and a timeline of Processed, Delivered and Opened events, the open showing Firefox and Switzerland.",
+          "caption": "One message's delivery and open events, with the browser and country of the open",
+          "feature": "open_click_tracking",
+          "source": "https://postmarkapp.com/email-analytics",
+          "image": "https://postmarkapp.com/images/reasons/FullContent.png",
+          "credit": "Postmark website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "1Password",
+          "source": "https://postmarkapp.com/customers/1password"
+        },
+        {
+          "name": "Asana",
+          "source": "https://postmarkapp.com/customers/asana"
+        },
+        {
+          "name": "Minecraft (Mojang)",
+          "source": "https://postmarkapp.com/customers/minecraft"
+        },
+        {
+          "name": "VSCO",
+          "source": "https://postmarkapp.com/customers/vsco"
+        },
+        {
+          "name": "Mastodon",
+          "source": "https://postmarkapp.com/customers/mastodon"
+        },
+        {
+          "name": "LiveChat",
+          "source": "https://postmarkapp.com/customers/livechat"
+        }
+      ],
+      "notes": [
+        "No 100,000-email tier is published; the page shows only the 10,000 base and per-1,000 overage ($1.80 Basic, $1.30 Pro, $1.20 Platform).",
+        "Dedicated IP needs 300,000+ emails a month.",
+        "Higher volumes are quoted through sales."
+      ],
+      "sources": [
+        "https://postmarkapp.com/pricing"
+      ]
+    },
+    {
+      "id": "sendgrid",
+      "name": "SendGrid",
+      "website": "https://sendgrid.com",
+      "domain": "sendgrid.com",
+      "pricing_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "status": "active",
+      "tagline": "Twilio's long-running email API with separate marketing campaigns",
+      "best_for": "You already use Twilio, or want a large, established sender.",
+      "pricing_model": "monthly plan by volume; marketing campaigns billed separately",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No free plan; 60-day trial, 100/day",
+          "value": null,
+          "source": "https://www.twilio.com/en-us/products/email-api/pricing"
+        },
+        "paid_from": {
+          "text": "$19.95 (Essentials; allowance not stated)",
+          "value": 19.95,
+          "source": "https://www.twilio.com/en-us/products/email-api/pricing"
+        },
+        "per_100k": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "marketing": {
+          "text": "No, separate Marketing Campaigns product",
+          "value": false,
+          "source": "https://www.twilio.com/en-us/products/email-api/pricing"
+        },
+        "dedicated_ip": {
+          "text": "Included on Pro (1 IP); extras extra",
+          "value": null,
+          "source": "https://www.twilio.com/en-us/products/email-api/pricing"
+        }
+      },
+      "features": {
+        "smtp_relay": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Every plan, incl. the 60-day trial",
+          "source": "https://www.twilio.com/en-us/products/email-api/pricing"
+        },
+        "hosted_templates": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Dynamic templates on every plan",
+          "source": "https://www.twilio.com/en-us/products/email-api/pricing"
+        },
+        "scheduled_sending": {
+          "has": true,
+          "from": "Essentials",
+          "text": "send_at, up to 72 hours ahead",
+          "source": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/scheduling-parameters"
+        },
+        "inbound_email": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Inbound Parse webhook, every plan",
+          "source": "https://www.twilio.com/en-us/products/email-api/pricing"
+        },
+        "sandbox_testing": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Sandbox mode checks requests, no send",
+          "source": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/sandbox-mode"
+        },
+        "dedicated_ip": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $89.95 a month; 1 IP included",
+          "source": "https://www.twilio.com/en-us/products/email-api/pricing"
+        },
+        "email_validation": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro; 2,500 validations included",
+          "source": "https://www.twilio.com/en-us/products/email-api/pricing"
+        },
+        "open_click_tracking": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Every plan",
+          "source": "https://www.twilio.com/en-us/products/email-api/pricing"
+        },
+        "event_webhooks": {
+          "has": true,
+          "from": "Essentials",
+          "text": "1 on trial, 2 Essentials, 5 Pro",
+          "source": "https://www.twilio.com/en-us/products/email-api/pricing"
+        },
+        "log_retention": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Email Logs 30 days; Activity 3, Pro 7",
+          "source": "https://www.twilio.com/docs/sendgrid/ui/analytics-and-reporting/email-logs"
+        },
+        "broadcasts": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Marketing Campaigns, from $15 a month",
+          "source": "https://www.twilio.com/en-us/products/marketing-campaigns/pricing"
+        },
+        "automations": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Advanced Marketing Campaigns, $60/mo",
+          "source": "https://www.twilio.com/en-us/products/marketing-campaigns/pricing"
+        },
+        "subaccounts": {
+          "has": true,
+          "from": "Pro",
+          "text": "Subusers on Pro; up to 15",
+          "source": "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/subusers"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Pro",
+          "text": "EU data residency on Pro",
+          "source": "https://www.twilio.com/en-us/products/email-api/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://www.twilio.com/en-us/products/email-api/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "email/sendgrid-email-logs.webp",
+          "width": 800,
+          "height": 458,
+          "alt": "SendGrid Email Logs page with a recipient search box, filters for account, subject, date, category, status, response and message ID, and a list of delivered messages showing processed time, message ID, recipient, subject, status and the 250 server response.",
+          "caption": "Email Logs: search 30 days of messages by recipient, status or server response",
+          "feature": "log_retention",
+          "source": "https://www.twilio.com/docs/sendgrid/ui/analytics-and-reporting/email-logs",
+          "image": "https://docs-resources.prod.twilio.com/65dc20b634cd3ac023e5eb4e5967f34d9e905b022eed457ea4d19b3df2db2564.gif",
+          "credit": "SendGrid docs"
+        },
+        {
+          "file": "email/sendgrid-event-webhook.webp",
+          "width": 1000,
+          "height": 508,
+          "alt": "SendGrid Event Webhook settings with a panel to add a new webhook: friendly name, post URL, engagement events (opened, clicked, unsubscribed, spam reports, group unsubscribes and resubscribes), deliverability events (processed, dropped, deferred, bounced, delivered) and signature verification.",
+          "caption": "Choosing which delivery and engagement events a webhook posts to your URL",
+          "feature": "event_webhooks",
+          "source": "https://www.twilio.com/docs/sendgrid/for-developers/tracking-events/getting-started-event-webhook",
+          "image": "https://docs-resources.prod.twilio.com/c082fc8857579333ab66c4eae0c2bdb5fa6d04abbee7156914f6b8ba247d021e.png",
+          "credit": "SendGrid docs"
+        },
+        {
+          "file": "email/sendgrid-address-validation.webp",
+          "width": 1600,
+          "height": 1386,
+          "alt": "SendGrid Email Address Validation dashboard for May 2019: 6,562 addresses checked, 1,371 valid, 1,199 risky and 3,992 invalid, with a chart, filters by result, source and score, and a list of addresses with result, source, IP and score.",
+          "caption": "Validation results split into valid, risky and invalid, with a score per address",
+          "feature": "email_validation",
+          "source": "https://www.twilio.com/docs/sendgrid/ui/managing-contacts/email-address-validation/real-time-email-address-validation-overview",
+          "image": "https://docs-resources.prod.twilio.com/deb38d0c051b1e789f697842737989f69bf52d0c6d947aec33d60226c008eed5.png",
+          "credit": "SendGrid docs"
+        },
+        {
+          "file": "email/sendgrid-single-send.webp",
+          "width": 1600,
+          "height": 835,
+          "alt": "SendGrid Marketing Campaigns Single Send editor in Design mode, with fields for name, sender, subject, preheader and categories, a highlighted Recipients section for lists to send to and exclude, and a preview of an Off Grid Adventures email.",
+          "caption": "A Marketing Campaigns single send to chosen contact lists, from the same account",
+          "feature": "broadcasts",
+          "source": "https://www.twilio.com/docs/sendgrid/ui/sending-email/single-sends",
+          "image": "https://docs-resources.prod.twilio.com/842b84d1e95bc193df720762cea9cc281dd188b69052191837d3c3163ff1bace.png",
+          "credit": "SendGrid docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Shopify",
+          "source": "https://customers.twilio.com/en-us/shopify-2"
+        },
+        {
+          "name": "Glassdoor",
+          "source": "https://customers.twilio.com/en-us/glassdoor"
+        },
+        {
+          "name": "Nextdoor",
+          "source": "https://customers.twilio.com/en-us/nextdoor"
+        }
+      ],
+      "notes": [
+        "The old forever-free plan is gone from the current pricing page; only a 60-day trial at 100 emails a day is listed.",
+        "Pro starts at $89.95/month; the page shows a 100,000 volume option but no price for it.",
+        "Price per extra IP is not stated.",
+        "sendgrid.com/pricing now redirects to twilio.com."
+      ],
+      "sources": [
+        "https://www.twilio.com/en-us/products/email-api/pricing",
+        "https://sendgrid.com/pricing/"
+      ]
+    },
+    {
+      "id": "mailgun",
+      "name": "Mailgun",
+      "website": "https://www.mailgun.com",
+      "domain": "mailgun.com",
+      "pricing_url": "https://www.mailgun.com/pricing/",
+      "status": "active",
+      "tagline": "Developer email API with inbound routing and validation",
+      "best_for": "You want an API-first sender that also receives mail through inbound routes.",
+      "pricing_model": "monthly plan by volume, overage per 1,000",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "3,000/month (100/day cap)",
+          "value": 3000,
+          "source": "https://www.mailgun.com/pricing/"
+        },
+        "paid_from": {
+          "text": "$15 (Basic, 10,000 emails)",
+          "value": 15,
+          "source": "https://www.mailgun.com/pricing/"
+        },
+        "per_100k": {
+          "text": "$75 (Foundation, 100,000 emails)",
+          "value": 75,
+          "source": "https://www.mailgun.com/pricing/"
+        },
+        "marketing": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "dedicated_ip": {
+          "text": "1 IP from Foundation 100k; extra $59/mo",
+          "value": null,
+          "source": "https://www.mailgun.com/pricing/"
+        }
+      },
+      "features": {
+        "smtp_relay": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.mailgun.com/pricing/"
+        },
+        "hosted_templates": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; builder listed on Foundation",
+          "source": "https://www.mailgun.com/pricing/"
+        },
+        "scheduled_sending": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 7 days ahead on Scale",
+          "source": "https://documentation.mailgun.com/docs/mailgun/user-manual/sending-messages/schedule-delivery"
+        },
+        "inbound_email": {
+          "has": true,
+          "from": "Free",
+          "text": "Free: 1 route; full routing Foundation",
+          "source": "https://www.mailgun.com/pricing/"
+        },
+        "sandbox_testing": {
+          "has": true,
+          "from": "Free",
+          "text": "Sandbox domain and test mode",
+          "source": "https://documentation.mailgun.com/docs/mailgun/user-manual/domains/domains-sandbox"
+        },
+        "dedicated_ip": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Foundation 100k: 1 IP; extra $59 a month",
+          "source": "https://www.mailgun.com/pricing/"
+        },
+        "email_validation": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on from Basic; 5,000 on Scale",
+          "source": "https://www.mailgun.com/pricing/"
+        },
+        "open_click_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Link Tracking on Foundation",
+          "source": "https://www.mailgun.com/pricing/"
+        },
+        "event_webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.mailgun.com/pricing/"
+        },
+        "log_retention": {
+          "has": true,
+          "from": "Free",
+          "text": "1 day Free/Basic; 5 Foundation; 30 Scale",
+          "source": "https://www.mailgun.com/pricing/"
+        },
+        "broadcasts": {
+          "has": true,
+          "from": "Free",
+          "text": "Mailing lists via API; no campaign tool",
+          "source": "https://documentation.mailgun.com/docs/mailgun/user-manual/sending-messages/mailing-lists"
+        },
+        "automations": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.mailgun.com/pricing/"
+        },
+        "subaccounts": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://help.mailgun.com/hc/en-us/articles/16380043681435-Subaccounts"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "US or EU region on every plan",
+          "source": "https://www.mailgun.com/pricing/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://www.mailgun.com/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "email/mailgun-templates.webp",
+          "width": 1600,
+          "height": 595,
+          "alt": "Mailgun Templates page on the Account-level tab, listing four templates with name, description, template ID, type (HTML editor or Visual builder) and created date, beside a Create template menu offering Account level or Domain level.",
+          "caption": "Stored templates with their IDs, built in the HTML editor or the visual builder",
+          "feature": "hosted_templates",
+          "source": "https://help.mailgun.com/hc/en-us/articles/360021380793-Email-Templates",
+          "image": "https://help.mailgun.com/hc/article_attachments/47679117402139",
+          "credit": "Mailgun docs"
+        },
+        {
+          "file": "email/mailgun-logs.webp",
+          "width": 1530,
+          "height": 770,
+          "alt": "Mailgun Logs tab filtered to Accepted, Delivered and Hard bounces over one month, totalling 5,482 accepted, 3,760 delivered and 1 hard bounce, above a table of events by timestamp, sender and recipient with a menu offering Details, History, Quick view and MIME.",
+          "caption": "Searchable message events, kept from 1 to 30 days depending on the plan",
+          "feature": "log_retention",
+          "source": "https://help.mailgun.com/hc/en-us/articles/32010244893211-Logs",
+          "image": "https://help.mailgun.com/hc/article_attachments/32027572405531",
+          "credit": "Mailgun docs"
+        },
+        {
+          "file": "email/mailgun-subaccounts.webp",
+          "width": 1600,
+          "height": 912,
+          "alt": "Mailgun Subaccounts page listing three subaccounts with status Enabled or Closed, last send, dedicated IPs, IP pools, domains, API keys, users, sending limit and email previews, with a Create Subaccount button.",
+          "caption": "Subaccounts, each with its own domains, IP pools, API keys and sending limit",
+          "feature": "subaccounts",
+          "source": "https://help.mailgun.com/hc/en-us/articles/16380043681435-Subaccounts",
+          "image": "https://help.mailgun.com/hc/article_attachments/46768759597339",
+          "credit": "Mailgun docs"
+        },
+        {
+          "file": "email/mailgun-webhook-events.webp",
+          "width": 596,
+          "height": 585,
+          "alt": "Add account-level webhook dialog with a description, an HTTP post URL with a Test button, and ticked events: Accepted, Clicked, Spam complaints, Delivered messages, Opens, Permanent failure, Temporary failure and Unsubscribes.",
+          "caption": "One webhook URL for chosen events across every domain and subaccount",
+          "feature": "event_webhooks",
+          "source": "https://help.mailgun.com/hc/en-us/articles/202236504-Webhooks",
+          "image": "https://help.mailgun.com/hc/article_attachments/46761523244827",
+          "credit": "Mailgun docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Microsoft",
+          "source": "https://www.mailgun.com/"
+        },
+        {
+          "name": "Lyft",
+          "source": "https://www.mailgun.com/"
+        },
+        {
+          "name": "Substack",
+          "source": "https://www.mailgun.com/"
+        },
+        {
+          "name": "Wikipedia",
+          "source": "https://www.mailgun.com/"
+        },
+        {
+          "name": "American Express",
+          "source": "https://www.mailgun.com/"
+        },
+        {
+          "name": "Dribbble",
+          "source": "https://www.mailgun.com/"
+        }
+      ],
+      "notes": [
+        "Foundation is $35 for 50,000 emails or $75 for 100,000; Scale is $90 for 100,000 and adds dedicated IP pools. Foundation and Scale include a free first month.",
+        "One dedicated IP is included with Foundation 100k, Growth and Scale; extra IPs are $59 a month.",
+        "The pricing page lists no marketing email product."
+      ],
+      "sources": [
+        "https://www.mailgun.com/pricing/"
+      ]
+    },
+    {
+      "id": "ses",
+      "name": "Amazon SES",
+      "website": "https://aws.amazon.com/ses/",
+      "domain": "aws.amazon.com",
+      "pricing_url": "https://aws.amazon.com/ses/pricing/",
+      "status": "active",
+      "tagline": "AWS's low-cost bulk email sending service",
+      "best_for": "You are on AWS and will handle deliverability and tooling yourself.",
+      "pricing_model": "per 1,000 emails sent; no base fee",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "$200 AWS credits for new accounts",
+          "value": null,
+          "source": "https://aws.amazon.com/ses/pricing/"
+        },
+        "paid_from": {
+          "text": "$0.10 per 1,000, no base fee",
+          "value": 0,
+          "source": "https://aws.amazon.com/ses/pricing/"
+        },
+        "per_100k": {
+          "text": "About $10 ($0.10 per 1,000)",
+          "value": 10,
+          "source": "https://aws.amazon.com/ses/pricing/"
+        },
+        "marketing": {
+          "text": "Yes",
+          "value": true,
+          "source": "https://aws.amazon.com/ses/pricing/"
+        },
+        "dedicated_ip": {
+          "text": "$24.95/mo per IP (standard)",
+          "value": 24.95,
+          "source": "https://aws.amazon.com/ses/pricing/"
+        }
+      },
+      "features": {
+        "smtp_relay": {
+          "has": true,
+          "from": "À la carte",
+          "text": "Every plan",
+          "source": "https://docs.aws.amazon.com/ses/latest/dg/send-email-smtp.html"
+        },
+        "hosted_templates": {
+          "has": true,
+          "from": "À la carte",
+          "text": "Every plan; tags filled at send",
+          "source": "https://docs.aws.amazon.com/ses/latest/dg/send-personalized-email-api.html"
+        },
+        "scheduled_sending": {
+          "has": false,
+          "from": null,
+          "text": "No send-time parameter",
+          "source": "https://docs.aws.amazon.com/ses/latest/APIReference-V2/API_SendEmail.html"
+        },
+        "inbound_email": {
+          "has": true,
+          "from": "À la carte",
+          "text": "$0.10 per 1,000 received",
+          "source": "https://aws.amazon.com/ses/pricing/"
+        },
+        "sandbox_testing": {
+          "has": true,
+          "from": "À la carte",
+          "text": "Mailbox simulator addresses",
+          "source": "https://docs.aws.amazon.com/ses/latest/dg/send-an-email-from-console.html"
+        },
+        "dedicated_ip": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on, $24.95 a month per IP",
+          "source": "https://aws.amazon.com/ses/pricing/"
+        },
+        "email_validation": {
+          "has": true,
+          "from": "Add-on",
+          "text": "$0.01 per address; 2,500 incl. on Pro",
+          "source": "https://aws.amazon.com/ses/pricing/"
+        },
+        "open_click_tracking": {
+          "has": true,
+          "from": "À la carte",
+          "text": "Every plan, per message or config set",
+          "source": "https://docs.aws.amazon.com/ses/latest/APIReference-V2/API_SendEmail.html"
+        },
+        "event_webhooks": {
+          "has": true,
+          "from": "À la carte",
+          "text": "Through SNS topics or EventBridge",
+          "source": "https://docs.aws.amazon.com/ses/latest/dg/event-publishing-add-event-destination-sns.html"
+        },
+        "log_retention": {
+          "has": true,
+          "from": "Essentials",
+          "text": "30 days in VDM; add-on à la carte",
+          "source": "https://docs.aws.amazon.com/ses/latest/dg/vdm-dashboard.html"
+        },
+        "broadcasts": {
+          "has": false,
+          "from": null,
+          "text": "Contact lists only; no campaign sender",
+          "source": "https://docs.aws.amazon.com/ses/latest/dg/sending-email-list-management.html"
+        },
+        "automations": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://aws.amazon.com/ses/pricing/"
+        },
+        "subaccounts": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Tenants; add-on below Enterprise",
+          "source": "https://aws.amazon.com/ses/pricing/"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "À la carte",
+          "text": "Ireland, Frankfurt, Paris and others",
+          "source": "https://docs.aws.amazon.com/general/latest/gr/ses.html"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "AWS-hosted only",
+          "source": "https://aws.amazon.com/ses/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "email/ses-deliverability-dashboard.webp",
+          "width": 1600,
+          "height": 832,
+          "alt": "Amazon SES Virtual Deliverability Manager dashboard for the last 14 days: total send volume of 28,563, open rate 35.37% and click rate 22.21% cards, above volume and rate line charts.",
+          "caption": "Virtual Deliverability Manager shows send volume, open rate and click rate",
+          "feature": "open_click_tracking",
+          "source": "https://docs.aws.amazon.com/ses/latest/dg/vdm-dashboard.html",
+          "image": "https://docs.aws.amazon.com/images/ses/latest/dg/images/vdm_db_overview_1.png",
+          "credit": "AWS docs"
+        },
+        {
+          "file": "email/ses-message-search.webp",
+          "width": 1600,
+          "height": 838,
+          "alt": "Messages tab of the SES Virtual Deliverability Manager, filtered by from address, subject and click events, listing ten sent emails with recipient, send date, ISP, engagement event and delivery event.",
+          "caption": "Search sent messages from the last 30 days by recipient, subject or event",
+          "feature": "log_retention",
+          "source": "https://docs.aws.amazon.com/ses/latest/dg/vdm-dashboard.html",
+          "image": "https://docs.aws.amazon.com/images/ses/latest/dg/images/vdm_db_overview_2.png",
+          "credit": "AWS docs"
+        },
+        {
+          "file": "email/ses-isp-breakdown.webp",
+          "width": 1600,
+          "height": 1047,
+          "alt": "SES sending identity overview for example.com over 7 days: delivery rate, complaints, transient and permanent bounces, open and click rate cards, then a table of ISPs with delivery, bounce, complaint, open and click rates.",
+          "caption": "Delivery, bounce and engagement rates for one sending domain, split by mailbox provider",
+          "feature": null,
+          "source": "https://docs.aws.amazon.com/ses/latest/dg/vdm-dashboard.html",
+          "image": "https://docs.aws.amazon.com/images/ses/latest/dg/images/vdm_db_ident_drill_sort_export.png",
+          "credit": "AWS docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Reddit",
+          "source": "https://aws.amazon.com/ses/customers/"
+        },
+        {
+          "name": "Duolingo",
+          "source": "https://aws.amazon.com/ses/customers/"
+        },
+        {
+          "name": "Grab",
+          "source": "https://aws.amazon.com/ses/customers/"
+        },
+        {
+          "name": "Mercado Libre",
+          "source": "https://aws.amazon.com/ses/customers/"
+        },
+        {
+          "name": "Iterable",
+          "source": "https://aws.amazon.com/ses/customers/"
+        },
+        {
+          "name": "Netflix",
+          "source": "https://aws.amazon.com/ses/netflix-ses-case-study/"
+        }
+      ],
+      "notes": [
+        "The 100,000-email price is the published à la carte rate times 100; attachments cost extra ($0.12/GB).",
+        "New SES accounts default to the Essentials plan from July 21, 2026 ($0.16 per 1,000 first tier, about $16 per 100k); à la carte stays available.",
+        "Managed dedicated IPs cost $15/month per account plus $0.08 per 1,000 emails.",
+        "Credits last 6 months for the free plan; there is no permanent monthly free allowance on the page."
+      ],
+      "sources": [
+        "https://aws.amazon.com/ses/pricing/"
+      ]
+    },
+    {
+      "id": "loops",
+      "name": "Loops",
+      "website": "https://loops.so",
+      "domain": "loops.so",
+      "pricing_url": "https://loops.so/pricing",
+      "status": "active",
+      "tagline": "Email platform for SaaS: transactional, campaigns and automations",
+      "best_for": "You run a SaaS and want product, lifecycle and marketing email in one tool.",
+      "pricing_model": "monthly plan by subscribed contacts, unlimited sends",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "4,000 sends/30 days, 1,000 contacts",
+          "value": 4000,
+          "source": "https://loops.so/pricing"
+        },
+        "paid_from": {
+          "text": "$49 (Growth, 5,000 contacts)",
+          "value": 49,
+          "source": "https://loops.so/pricing"
+        },
+        "per_100k": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "marketing": {
+          "text": "Yes",
+          "value": true,
+          "source": "https://loops.so/pricing"
+        },
+        "dedicated_ip": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "smtp_relay": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; uses stored templates",
+          "source": "https://loops.so/docs/smtp"
+        },
+        "hosted_templates": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; sent by transactionalId",
+          "source": "https://loops.so/docs/transactional"
+        },
+        "scheduled_sending": {
+          "has": false,
+          "from": null,
+          "text": "Not for transactional; campaigns only",
+          "source": "https://loops.so/docs/api-reference/send-transactional-email"
+        },
+        "inbound_email": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://loops.so/docs/llms.txt"
+        },
+        "sandbox_testing": {
+          "has": true,
+          "from": "Free",
+          "text": "@example.com and @test.com not sent",
+          "source": "https://loops.so/docs/transactional"
+        },
+        "dedicated_ip": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://loops.so/pricing"
+        },
+        "email_validation": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://loops.so/docs/deliverability/maintaining-a-clean-list"
+        },
+        "open_click_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Marketing only; off for transactional",
+          "source": "https://loops.so/docs/transactional"
+        },
+        "event_webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; sent, delivered, bounced",
+          "source": "https://loops.so/docs/webhooks"
+        },
+        "log_retention": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://loops.so/pricing"
+        },
+        "broadcasts": {
+          "has": true,
+          "from": "Free",
+          "text": "Campaigns on every plan",
+          "source": "https://loops.so/pricing"
+        },
+        "automations": {
+          "has": true,
+          "from": "Free",
+          "text": "Workflows on every plan",
+          "source": "https://loops.so/pricing"
+        },
+        "subaccounts": {
+          "has": true,
+          "from": "Free",
+          "text": "Up to 3 teams free; more need a paid one",
+          "source": "https://loops.so/docs/account/team-switcher"
+        },
+        "eu_region": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; data processed in the US",
+          "source": "https://loops.so/privacy"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://loops.so/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "email/loops-workflow-builder.webp",
+          "width": 1600,
+          "height": 1067,
+          "alt": "Loops workflow builder for an Onboarding workflow in draft: Event received, Audience filter, Timer (wait 5 days), Send email and Exit Workflow nodes in a column, with sends, opens and clicks counters on the right.",
+          "caption": "An onboarding workflow: an event starts it, then a filter, a 5-day wait and an email",
+          "feature": "automations",
+          "source": "https://loops.so/docs/workflows",
+          "image": "https://mintcdn.com/loops/BEpWcau6bgK97u8a/images/building-loop.png?fit=max&auto=format&n=BEpWcau6bgK97u8a&q=85&s=ed826e1dd71828b30d68a0ac043ceded",
+          "credit": "Loops docs"
+        },
+        {
+          "file": "email/loops-transactional-api.webp",
+          "width": 1600,
+          "height": 1180,
+          "alt": "Loops API Details panel for a Password reset transactional email, showing a POST to https://app.loops.so/api/v1/transactional, an editable payload with transactionalId and email, and the email's transactional ID.",
+          "caption": "A stored transactional email's ID and the API payload that sends it",
+          "feature": "hosted_templates",
+          "source": "https://loops.so/docs/transactional",
+          "image": "https://mintcdn.com/loops/W7EWSDUW0GR-XWrp/images/next.png?fit=max&auto=format&n=W7EWSDUW0GR-XWrp&q=85&s=553cf454d657a3049b9566e2851d1b0b",
+          "credit": "Loops docs"
+        },
+        {
+          "file": "email/loops-webhooks.webp",
+          "width": 1600,
+          "height": 1301,
+          "alt": "Loops webhooks settings with an Enable webhooks toggle, an endpoint URL field, a masked signing secret, and subscribed event groups Contacts (off), Email sending (on) and Email events (on).",
+          "caption": "Webhook settings: one signed endpoint, with email sending and email events switched on",
+          "feature": "event_webhooks",
+          "source": "https://loops.so/docs/webhooks",
+          "image": "https://mintcdn.com/loops/aOtgyczWtTw7x5Xz/images/webhooks-setup.png?fit=max&auto=format&n=aOtgyczWtTw7x5Xz&q=85&s=00d8ab5d846cb8287ceeacd6d29fa9a3",
+          "credit": "Loops docs"
+        },
+        {
+          "file": "email/loops-campaign-schedule.webp",
+          "width": 1600,
+          "height": 1265,
+          "alt": "Loops campaign send step with Now and Later options; Later is ticked, set to March 27, 2025 11:53 AM, with a date picker and a time list open.",
+          "caption": "A campaign set to send later; transactional sends have no send-time option",
+          "feature": "broadcasts",
+          "source": "https://loops.so/docs/sending-first-email",
+          "image": "https://mintcdn.com/loops/K9TRANbphBauR0pJ/images/campaign-schedule.png?fit=max&auto=format&n=K9TRANbphBauR0pJ&q=85&s=889f1c27cb43082d324a4b097e8f903e",
+          "credit": "Loops docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Framer",
+          "source": "https://loops.so/customers/framer"
+        },
+        {
+          "name": "Slite",
+          "source": "https://loops.so/customers/slite"
+        },
+        {
+          "name": "Clerk",
+          "source": "https://loops.so/customers"
+        },
+        {
+          "name": "CircleCI",
+          "source": "https://loops.so/customers"
+        },
+        {
+          "name": "Apollo GraphQL",
+          "source": "https://loops.so/customers"
+        },
+        {
+          "name": "Baseten",
+          "source": "https://loops.so/customers"
+        }
+      ],
+      "notes": [
+        "Priced by contacts, not sends; 100,000-contact pricing is not shown.",
+        "Free plan adds a 'Powered by Loops' footer.",
+        "Dedicated IPs are not mentioned on the pricing page."
+      ],
+      "sources": [
+        "https://loops.so/pricing"
+      ]
+    },
+    {
+      "id": "plunk",
+      "name": "Plunk",
+      "website": "https://www.useplunk.com",
+      "domain": "useplunk.com",
+      "pricing_url": "https://www.useplunk.com/pricing",
+      "status": "active",
+      "tagline": "Open-source email platform with pay-per-email pricing",
+      "best_for": "You want a simple sender you could move to your own server later.",
+      "pricing_model": "pay per email, no base fee (priced in EUR)",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/useplunk/plunk",
+        "license": "AGPL-3.0"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "1,000/month",
+          "value": 1000,
+          "source": "https://www.useplunk.com/pricing"
+        },
+        "paid_from": {
+          "text": "EUR 0.001 per email, no base fee",
+          "value": 0,
+          "source": "https://www.useplunk.com/pricing"
+        },
+        "per_100k": {
+          "text": "About EUR 100 (EUR 0.001 per email)",
+          "value": null,
+          "source": "https://www.useplunk.com/pricing"
+        },
+        "marketing": {
+          "text": "Yes, campaign broadcasts",
+          "value": true,
+          "source": "https://www.useplunk.com/pricing"
+        },
+        "dedicated_ip": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "smtp_relay": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; ports 587 and 465",
+          "source": "https://www.useplunk.com/features/smtp"
+        },
+        "hosted_templates": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; send by template ID",
+          "source": "https://docs.useplunk.com/transactional-emails"
+        },
+        "scheduled_sending": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; move or cancel before send",
+          "source": "https://docs.useplunk.com/scheduling"
+        },
+        "inbound_email": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; counts toward email quota",
+          "source": "https://docs.useplunk.com/receiving-emails"
+        },
+        "sandbox_testing": {
+          "has": true,
+          "from": "Free",
+          "text": "Amazon SES simulator addresses",
+          "source": "https://docs.useplunk.com/list-hygiene"
+        },
+        "dedicated_ip": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; full feature list omits it",
+          "source": "https://www.useplunk.com/pricing"
+        },
+        "email_validation": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; verify API",
+          "source": "https://www.useplunk.com/pricing"
+        },
+        "open_click_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; can be switched off",
+          "source": "https://docs.useplunk.com/tracking"
+        },
+        "event_webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; via a workflow webhook step",
+          "source": "https://docs.useplunk.com/webhooks"
+        },
+        "log_retention": {
+          "has": true,
+          "from": "Free",
+          "text": "Records forever; bodies 90 days",
+          "source": "https://docs.useplunk.com/data-retention"
+        },
+        "broadcasts": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; campaigns to segments",
+          "source": "https://www.useplunk.com/pricing"
+        },
+        "automations": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; delays and conditions",
+          "source": "https://docs.useplunk.com/workflows"
+        },
+        "subaccounts": {
+          "has": true,
+          "from": "Free",
+          "text": "Projects, each with keys and billing",
+          "source": "https://docs.useplunk.com/api-keys"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Always; stored in Germany",
+          "source": "https://www.useplunk.com/eu"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Free with Docker Compose, AGPL-3.0",
+          "source": "https://docs.useplunk.com/self-hosting/introduction"
+        }
+      },
+      "shots": [],
+      "used_by": [
+        {
+          "name": "Dodo Payments",
+          "source": "https://www.useplunk.com/"
+        }
+      ],
+      "notes": [
+        "Prices are in euros; the EUR 100 is the per-email rate times 100,000.",
+        "Free-tier projects get a Plunk footer in marketing emails.",
+        "Self-hosting is free with Docker Compose.",
+        "Dedicated IPs are not mentioned."
+      ],
+      "sources": [
+        "https://www.useplunk.com/pricing",
+        "https://docs.useplunk.com/billing",
+        "https://docs.useplunk.com/self-hosting/introduction",
+        "https://github.com/useplunk/plunk"
+      ]
+    },
+    {
+      "id": "brevo",
+      "name": "Brevo",
+      "website": "https://www.brevo.com",
+      "domain": "brevo.com",
+      "pricing_url": "https://www.brevo.com/pricing/",
+      "status": "active",
+      "tagline": "Marketing and transactional email platform with a free daily quota",
+      "best_for": "You want marketing campaigns and app email in one account.",
+      "pricing_model": "monthly plan by email volume",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "300 emails/day",
+          "value": null,
+          "source": "https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan"
+        },
+        "paid_from": {
+          "text": "$9 (Starter, 5,000 emails)",
+          "value": 9,
+          "source": "https://www.brevo.com/pricing.md"
+        },
+        "per_100k": {
+          "text": "$82 (Starter $9 + $73 tier)",
+          "value": 82,
+          "source": "https://www.brevo.com/pricing.md"
+        },
+        "marketing": {
+          "text": "Yes",
+          "value": true,
+          "source": "https://www.brevo.com/products/marketing-platform/"
+        },
+        "dedicated_ip": {
+          "text": "Professional add-on; 1 on Enterprise",
+          "value": null,
+          "source": "https://help.brevo.com/hc/en-us/articles/208835449-Introduction-to-dedicated-IPs"
+        }
+      },
+      "features": {
+        "smtp_relay": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.brevo.com/pricing/see-all-features/"
+        },
+        "hosted_templates": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; send by templateId",
+          "source": "https://developers.brevo.com/reference/send-transac-email"
+        },
+        "scheduled_sending": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; up to 72 hours ahead",
+          "source": "https://developers.brevo.com/docs/schedule-batch-sendings"
+        },
+        "inbound_email": {
+          "has": true,
+          "from": null,
+          "text": "Inbound parsing webhook; plan not stated",
+          "source": "https://developers.brevo.com/docs/inbound-parse-webhooks"
+        },
+        "sandbox_testing": {
+          "has": true,
+          "from": "Free",
+          "text": "Sandbox header drops the send",
+          "source": "https://developers.brevo.com/docs/using-sandbox-mode"
+        },
+        "dedicated_ip": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Professional add-on; price not published",
+          "source": "https://help.brevo.com/hc/en-us/articles/208835449-Introduction-to-dedicated-IPs"
+        },
+        "email_validation": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.brevo.com/pricing/see-all-features/"
+        },
+        "open_click_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; heatmaps from Standard",
+          "source": "https://www.brevo.com/pricing/see-all-features/"
+        },
+        "event_webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.brevo.com/pricing/see-all-features/"
+        },
+        "log_retention": {
+          "has": true,
+          "from": "Free",
+          "text": "Kept indefinitely by default",
+          "source": "https://help.brevo.com/hc/en-us/articles/360021533839-Manage-your-transactional-logs-and-email-previews"
+        },
+        "broadcasts": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 300 emails a day on Free",
+          "source": "https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan"
+        },
+        "automations": {
+          "has": true,
+          "from": "Free",
+          "text": "2,000 contacts until Standard, $18",
+          "source": "https://www.brevo.com/pricing/see-all-features/"
+        },
+        "subaccounts": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://www.brevo.com/pricing/see-all-features/"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Always; France, Germany, Belgium",
+          "source": "https://help.brevo.com/hc/en-us/articles/360001005510-Data-storage-location"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; Brevo hosts it",
+          "source": "https://help.brevo.com/hc/en-us/articles/360001005510-Data-storage-location"
+        }
+      },
+      "shots": [
+        {
+          "file": "email/brevo-webhooks.webp",
+          "width": 1600,
+          "height": 791,
+          "alt": "Brevo Transactional settings with an Add a new webhook dialog: a URL to call field set to https://my-webhook.com and checkboxes for events such as Sent, Delivered, First opening, Clicked, Soft Bounce, Hard Bounce, Complaint and Unsubscribed, with Delivered ticked.",
+          "caption": "Adding a transactional webhook and picking which delivery events it receives",
+          "feature": "event_webhooks",
+          "source": "https://developers.brevo.com/docs/send-a-transactional-email",
+          "image": "https://developers.brevo.com/_fern-files/_img/ea21ab98c091c29df55446bb82371199dd1c299d8488676137e2bb3e90774e52.webp",
+          "credit": "Brevo docs"
+        },
+        {
+          "file": "email/brevo-log-details.webp",
+          "width": 1600,
+          "height": 1150,
+          "alt": "Brevo transactional log entry for an email titled Please confirm your newsletter subscription: details with sender, recipient, message ID and template ID 201, a history of Sent, Delivered and First opening events, a preview of the email, the clicked link with its click count, and Delete log and Resend email buttons. Numbered callouts mark each area.",
+          "caption": "One sent email's log: template ID, delivery and open history, preview and clicked links",
+          "feature": "log_retention",
+          "source": "https://help.brevo.com/hc/en-us/articles/360021533839-Manage-your-transactional-logs-and-email-previews",
+          "image": "https://help.brevo.com/hc/article_attachments/35122583653138",
+          "credit": "Brevo docs"
+        },
+        {
+          "file": "email/brevo-logs.webp",
+          "width": 1600,
+          "height": 578,
+          "alt": "Brevo transactional Logs page with Refresh and Download CSV buttons, a recipient keyword search, a date range filter and More filters, above a table of 38 logs listing Opened and First opening events with date, subject and sender. Numbered callouts mark the controls.",
+          "caption": "Transactional logs filtered by recipient and date, with opens recorded per email",
+          "feature": "open_click_tracking",
+          "source": "https://help.brevo.com/hc/en-us/articles/360021533839-Manage-your-transactional-logs-and-email-previews",
+          "image": "https://help.brevo.com/hc/article_attachments/21013182026258",
+          "credit": "Brevo docs"
+        },
+        {
+          "file": "email/brevo-automation.webp",
+          "width": 1600,
+          "height": 816,
+          "alt": "Brevo automation editor on its Activity tab: counts of contacts that started (3,059), finished (3,059) and are suspended (0), beside a workflow where a Contact is in a segment trigger leads to a Send an email step showing total opens, clicks and unsubscribes.",
+          "caption": "An automation's workflow with contacts started and finished, and opens per email step",
+          "feature": "automations",
+          "source": "https://help.brevo.com/hc/en-us/articles/15445936637330-Overview-of-the-new-automation-editor",
+          "image": "https://help.brevo.com/hc/article_attachments/21013183616658",
+          "credit": "Brevo docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "eBay",
+          "source": "https://www.brevo.com/solutions/enterprise/"
+        },
+        {
+          "name": "Louis Vuitton",
+          "source": "https://www.brevo.com/solutions/enterprise/"
+        },
+        {
+          "name": "Michelin",
+          "source": "https://www.brevo.com/solutions/enterprise/"
+        },
+        {
+          "name": "H&M",
+          "source": "https://www.brevo.com/press-room/"
+        },
+        {
+          "name": "Carrefour",
+          "source": "https://www.brevo.com/press-room/"
+        },
+        {
+          "name": "Sodexo",
+          "source": "https://www.brevo.com/press-room/"
+        }
+      ],
+      "notes": [
+        "Starter is $9 a month and Standard $18, each with 5,000 emails; more emails are added in steps, $73 more for 100,000 on Starter. Professional is $499 with 150,000 emails.",
+        "The Free plan sends 300 emails a day; a campaign to more contacts reaches only 300 that day.",
+        "Dedicated IPs are add-ons on Professional and Enterprise, with one included on Enterprise; the IP price isn't published."
+      ],
+      "sources": [
+        "https://www.brevo.com/pricing/",
+        "https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan",
+        "https://www.brevo.com/products/marketing-platform/",
+        "https://www.brevo.com/pricing.md",
+        "https://help.brevo.com/hc/en-us/articles/208835449-Introduction-to-dedicated-IPs"
+      ]
+    },
+    {
+      "id": "mailersend",
+      "name": "MailerSend",
+      "website": "https://www.mailersend.com",
+      "domain": "mailersend.com",
+      "pricing_url": "https://www.mailersend.com/pricing",
+      "status": "active",
+      "tagline": "Transactional email API from the MailerLite team",
+      "best_for": "You have a small team and want a simple sender with a free plan to start on.",
+      "pricing_model": "monthly plan by emails sent, overage per 1,000",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "500/month",
+          "value": 500,
+          "source": "https://www.mailersend.com/help/plans-features-and-limits"
+        },
+        "paid_from": {
+          "text": "$7 (Hobby, 5,000 emails)",
+          "value": 7,
+          "source": "https://www.mailersend.com/pricing"
+        },
+        "per_100k": {
+          "text": "$68 (Starter)",
+          "value": 68,
+          "source": "https://www.mailersend.com/pricing"
+        },
+        "marketing": {
+          "text": "No; via MailerLite, linked by SSO",
+          "value": false,
+          "source": "https://www.mailersend.com/features/marketing-emails"
+        },
+        "dedicated_ip": {
+          "text": "$50/mo add-on, 500k+ emails/mo",
+          "value": 50,
+          "source": "https://www.mailersend.com/help/how-to-request-dedicated-ip"
+        }
+      },
+      "features": {
+        "smtp_relay": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.mailersend.com/pricing"
+        },
+        "hosted_templates": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 1 template on Free",
+          "source": "https://www.mailersend.com/pricing"
+        },
+        "scheduled_sending": {
+          "has": true,
+          "from": "Free",
+          "text": "send_at up to 72 hours; not in Sandbox",
+          "source": "https://developers.mailersend.com/api/v1/email.html"
+        },
+        "inbound_email": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 1 route on Free and Hobby",
+          "source": "https://www.mailersend.com/help/plans-features-and-limits"
+        },
+        "sandbox_testing": {
+          "has": true,
+          "from": "Free",
+          "text": "Blackhole test addresses",
+          "source": "https://www.mailersend.com/help/how-to-test-email-sending-in-mailersend"
+        },
+        "dedicated_ip": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on, $50 a month; 500K+ emails/mo",
+          "source": "https://www.mailersend.com/help/how-to-request-dedicated-ip"
+        },
+        "email_validation": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 10 credits Free, then paid",
+          "source": "https://www.mailersend.com/help/plans-features-and-limits"
+        },
+        "open_click_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://www.mailersend.com/pricing"
+        },
+        "event_webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "1 Free, 5 Hobby, 50 Starter",
+          "source": "https://www.mailersend.com/help/plans-features-and-limits"
+        },
+        "log_retention": {
+          "has": true,
+          "from": "Free",
+          "text": "1 day Free; 7 Starter; 30 Professional",
+          "source": "https://www.mailersend.com/pricing"
+        },
+        "broadcasts": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Via MailerLite, same login by SSO",
+          "source": "https://www.mailersend.com/features/marketing-emails"
+        },
+        "automations": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Via MailerLite, same login by SSO",
+          "source": "https://www.mailersend.com/features/marketing-emails"
+        },
+        "subaccounts": {
+          "has": true,
+          "from": "Starter",
+          "text": "Per-domain tokens; 10 domains Starter",
+          "source": "https://www.mailersend.com/features/multiple-domains"
+        },
+        "eu_region": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://www.mailersend.com/legal/privacy-policy"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://www.mailersend.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "email/mailersend-template-details.webp",
+          "width": 1600,
+          "height": 734,
+          "alt": "MailerSend template details for Overdue invoice, with a description listing its variables {{invoice_number}}, {{account_name}} and {{due_date}}, domain and category pickers, and a side panel with the template ID, type Drag & drop, creator and publish date.",
+          "caption": "A stored template with its variables and the template ID you send it by",
+          "feature": "hosted_templates",
+          "source": "https://www.mailersend.com/help/how-to-create-a-template",
+          "image": "https://storage.googleapis.com/mailersend-website-bucket/blog/template-details.png",
+          "credit": "MailerSend docs"
+        },
+        {
+          "file": "email/mailersend-analytics.webp",
+          "width": 1600,
+          "height": 1039,
+          "alt": "MailerSend Analytics page for 12 to 18 November 2026 showing 100,246 sent, 95.41% delivered, 1.42% bounced, 0% spam complaints, 36.29% opened and 9.94% clicked, with a line chart of each over the week and Export and Save buttons.",
+          "caption": "Open, click, bounce and complaint rates across all domains for a chosen week",
+          "feature": "open_click_tracking",
+          "source": "https://www.mailersend.com/features/email-activity",
+          "image": "https://storage.googleapis.com/mailersend-website-bucket/features-new/email-activity/analytics-dashboard.png",
+          "credit": "MailerSend website"
+        },
+        {
+          "file": "email/mailersend-webhook.webp",
+          "width": 1600,
+          "height": 810,
+          "alt": "MailerSend webhook named Bounces, version V2, posting to a webhook.site URL with status Active and subscribed to activity.soft_bounced and activity.hard_bounced, with Edit details and Test webhook buttons and a signing secret below.",
+          "caption": "A webhook for bounce events, with a test button and a signing secret",
+          "feature": "event_webhooks",
+          "source": "https://www.mailersend.com/help/webhooks",
+          "image": "https://storage.googleapis.com/mailersend-website-bucket/blog/webhook-details-1758016228.png",
+          "credit": "MailerSend docs"
+        },
+        {
+          "file": "email/mailersend-verification-results.webp",
+          "width": 1600,
+          "height": 763,
+          "alt": "MailerSend email verification results for emails-test.csv: a ring chart of 10 emails, 8 valid and 2 catch-all, with counts under Send to, Risky and Do not send to for categories such as typo, mailbox not found and disposable.",
+          "caption": "A verified list sorted into send, risky and do-not-send groups",
+          "feature": "email_validation",
+          "source": "https://www.mailersend.com/help/how-to-verify-email-addresses",
+          "image": "https://storage.googleapis.com/mailersend-website-bucket/blog/email-verification-results.webp",
+          "credit": "MailerSend docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "MailerSend's FAQ puts 100,000 emails on Starter at $68 a month; the plan cards don't show a US dollar price for that many.",
+        "Starter starts at $35 for 50,000 emails; Professional starts at $110 for 50,000.",
+        "A dedicated IP is $50 a month for accounts sending 500,000+ emails a month, requested through support; the pricing page instead says Enterprise accounts over 100K a week.",
+        "Marketing email is sold by MailerLite, a sister product with its own plans and sending account, reached from MailerSend by single sign-on."
+      ],
+      "sources": [
+        "https://www.mailersend.com/pricing",
+        "https://www.mailersend.com/help/plans-features-and-limits",
+        "https://www.mailersend.com/help/how-to-request-dedicated-ip",
+        "https://www.mailersend.com/features/marketing-emails"
+      ]
+    },
+    {
+      "id": "mailtrap",
+      "name": "Mailtrap",
+      "website": "https://mailtrap.io",
+      "domain": "mailtrap.io",
+      "pricing_url": "https://mailtrap.io/pricing/",
+      "status": "active",
+      "tagline": "Email sending API and sandbox for testing",
+      "best_for": "You want a testing inbox next to the service that sends the real email.",
+      "pricing_model": "monthly plan by emails sent",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "4,000/month (150/day cap)",
+          "value": 4000,
+          "source": "https://mailtrap.io/pricing/"
+        },
+        "paid_from": {
+          "text": "$15 (Basic, 10,000 emails)",
+          "value": 15,
+          "source": "https://mailtrap.io/pricing/"
+        },
+        "per_100k": {
+          "text": "$30 (Basic, 100,000 emails)",
+          "value": 30,
+          "source": "https://mailtrap.io/pricing/"
+        },
+        "marketing": {
+          "text": "Yes, Email Marketing on same account",
+          "value": true,
+          "source": "https://docs.mailtrap.io/account-and-organization/billing/plans"
+        },
+        "dedicated_ip": {
+          "text": "Included from Business, $85/mo",
+          "value": 85,
+          "source": "https://mailtrap.io/pricing/"
+        }
+      },
+      "features": {
+        "smtp_relay": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.mailtrap.io/account-and-organization/billing/plans"
+        },
+        "hosted_templates": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Handlebars variables",
+          "source": "https://docs.mailtrap.io/general/email-templates"
+        },
+        "scheduled_sending": {
+          "has": false,
+          "from": null,
+          "text": "No send-time parameter",
+          "source": "https://docs.mailtrap.io/developers/email-sending/transactional/send-transactional-email"
+        },
+        "inbound_email": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; counts toward send quota",
+          "source": "https://docs.mailtrap.io/account-and-organization/billing/plans"
+        },
+        "sandbox_testing": {
+          "has": true,
+          "from": "Free",
+          "text": "Email Sandbox; 50 test emails free",
+          "source": "https://docs.mailtrap.io/account-and-organization/billing/plans"
+        },
+        "dedicated_ip": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $85 a month",
+          "source": "https://mailtrap.io/pricing/"
+        },
+        "email_validation": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.mailtrap.io/account-and-organization/billing/plans"
+        },
+        "open_click_tracking": {
+          "has": true,
+          "from": "Free",
+          "text": "Opens every plan; clicks from Basic",
+          "source": "https://docs.mailtrap.io/account-and-organization/billing/plans"
+        },
+        "event_webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.mailtrap.io/general/webhooks"
+        },
+        "log_retention": {
+          "has": true,
+          "from": "Free",
+          "text": "3 days Free; 5 Basic; 15 Business",
+          "source": "https://docs.mailtrap.io/account-and-organization/billing/plans"
+        },
+        "broadcasts": {
+          "has": true,
+          "from": "Free",
+          "text": "Email Marketing plan, same account",
+          "source": "https://docs.mailtrap.io/account-and-organization/billing/plans"
+        },
+        "automations": {
+          "has": true,
+          "from": "Free",
+          "text": "Email Marketing, every plan",
+          "source": "https://docs.mailtrap.io/account-and-organization/billing/plans"
+        },
+        "subaccounts": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $85 a month",
+          "source": "https://docs.mailtrap.io/account-and-organization/billing/plans"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Free",
+          "text": "Separate EU-hosted account",
+          "source": "https://docs.mailtrap.io/general/eu-data-residency"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "No; only the local test sandbox",
+          "source": "https://docs.mailtrap.io/email-sandbox/local"
+        }
+      },
+      "shots": [
+        {
+          "file": "email/mailtrap-sandbox-inbox.webp",
+          "width": 1600,
+          "height": 790,
+          "alt": "Mailtrap Email Sandboxes screen: a list of captured test emails on the left and the selected message on the right, with tabs for HTML, Device Previews, HTML Source, Text, Raw, Spam Analysis, HTML Check and Tech Info.",
+          "caption": "Test emails land in a sandbox inbox with HTML, spam and source checks",
+          "feature": "sandbox_testing",
+          "source": "https://docs.mailtrap.io/email-sandbox/management/searching-messages",
+          "image": "https://1476453098-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FS3xyr7ba7aGO19rc8dSK%2Fuploads%2FbNWb4Pb4dj0H4nxNIEFu%2FSCR-20260929-resm.png?alt=media&token=0dd55bc5-191b-4d2e-ab03-b17ca19fa229",
+          "credit": "Mailtrap docs"
+        },
+        {
+          "file": "email/mailtrap-template-editor.webp",
+          "width": 1600,
+          "height": 787,
+          "alt": "Mailtrap drag-and-drop template editor showing a welcome email that greets {{name}}, with a Next Step button, beside a panel of blocks such as Columns, Button, Heading, Image and HTML.",
+          "caption": "Stored templates are built in a drag-and-drop editor with Handlebars variables",
+          "feature": "hosted_templates",
+          "source": "https://docs.mailtrap.io/general/email-templates",
+          "image": "https://1476453098-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FS3xyr7ba7aGO19rc8dSK%2Fuploads%2FCV4ktKCCmRY2mFu21HoZ%2FSCR-20260929-senk.png?alt=media&token=abb71e8d-74c9-4072-94f6-8c443e5e62d6",
+          "credit": "Mailtrap docs"
+        },
+        {
+          "file": "email/mailtrap-tracking-settings.webp",
+          "width": 1600,
+          "height": 895,
+          "alt": "Tracking Settings for a verified sending domain in Mailtrap, with Track Opened Emails and Track Clicks switched on, a custom domain for click tracking switched off, and recipient tracking opt-out switched on.",
+          "caption": "Open and click tracking are switched on per sending domain",
+          "feature": "open_click_tracking",
+          "source": "https://docs.mailtrap.io/email-live-sending/advanced/tracking-settings-opens-and-clicks-tracking",
+          "image": "https://1476453098-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FS3xyr7ba7aGO19rc8dSK%2Fuploads%2FuYQC8XZ2eZmWJYdOiLKM%2Fopens.png?alt=media&token=33c30eb6-7523-4784-ae5f-34d9e52f7093",
+          "credit": "Mailtrap docs"
+        },
+        {
+          "file": "email/mailtrap-inbound.webp",
+          "width": 1600,
+          "height": 895,
+          "alt": "Mailtrap Inbound page with a Create Your First Inbox button above four cards: Inbound API, Threads and replies, Webhooks with a sample JSON payload, and Routing rules that forward matching emails.",
+          "caption": "Inbound gives your app an address and sends each received email to a webhook",
+          "feature": "inbound_email",
+          "source": "https://docs.mailtrap.io/inbound-email/managing-inbound-emails-in-the-ui",
+          "image": "https://1476453098-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FS3xyr7ba7aGO19rc8dSK%2Fuploads%2FPadr776ADlrPYUSqSTRp%2FPasted%20image%202026-11-25%2007.08.29.png?alt=media&token=280521e2-8820-4d73-b262-e44f583f052d",
+          "credit": "Mailtrap docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Calendly",
+          "source": "https://mailtrap.io/case-studies/calendly/"
+        },
+        {
+          "name": "Kinsta",
+          "source": "https://mailtrap.io/case-studies/kinsta/"
+        },
+        {
+          "name": "Atlassian",
+          "source": "https://mailtrap.io/case-studies/"
+        },
+        {
+          "name": "Adobe",
+          "source": "https://mailtrap.io/case-studies/"
+        },
+        {
+          "name": "PayPal",
+          "source": "https://mailtrap.io/case-studies/"
+        },
+        {
+          "name": "Yelp",
+          "source": "https://mailtrap.io/case-studies/"
+        }
+      ],
+      "notes": [
+        "Annual billing lowers Basic 100k to $24/month.",
+        "Email Marketing is billed separately, with its own plans from $15/month and a free plan.",
+        "Business also has a 100,000 tier at $85/month with a dedicated IP and auto warm-up."
+      ],
+      "sources": [
+        "https://mailtrap.io/pricing/",
+        "https://docs.mailtrap.io/account-and-organization/billing/plans"
+      ]
+    },
+    {
+      "id": "cloudflare-email",
+      "name": "Cloudflare Email Service",
+      "website": "https://developers.cloudflare.com/email-service/",
+      "domain": "developers.cloudflare.com",
+      "pricing_url": "https://developers.cloudflare.com/email-service/platform/pricing/",
+      "status": "beta: open to every account since 2026-04-16",
+      "tagline": "Email sending from Workers, in public beta",
+      "best_for": "You already use Cloudflare Workers and need to send app email.",
+      "pricing_model": "3,000 included a month, then per 1,000, on Workers Paid",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Free only to verified addresses",
+          "value": null,
+          "source": "https://developers.cloudflare.com/email-service/platform/pricing/"
+        },
+        "paid_from": {
+          "text": "$5/mo Workers Paid, 3,000 emails",
+          "value": 5,
+          "shared": "Workers Paid",
+          "source": "https://developers.cloudflare.com/workers/platform/pricing/"
+        },
+        "per_100k": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "marketing": {
+          "text": "Transactional only (beta)",
+          "value": false,
+          "source": "https://developers.cloudflare.com/email-service/"
+        },
+        "dedicated_ip": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "smtp_relay": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; port 465",
+          "source": "https://developers.cloudflare.com/email-service/api/send-emails/smtp/"
+        },
+        "hosted_templates": {
+          "has": false,
+          "from": null,
+          "text": "Send API takes HTML or text only",
+          "source": "https://developers.cloudflare.com/api/resources/email_sending/methods/send/"
+        },
+        "scheduled_sending": {
+          "has": false,
+          "from": null,
+          "text": "No send-time parameter",
+          "source": "https://developers.cloudflare.com/api/resources/email_sending/methods/send/"
+        },
+        "inbound_email": {
+          "has": true,
+          "from": "Free",
+          "text": "Email Routing, unlimited; to Workers",
+          "source": "https://developers.cloudflare.com/email-service/platform/pricing/"
+        },
+        "sandbox_testing": {
+          "has": true,
+          "from": "Free",
+          "text": "Local simulation; free to own addresses",
+          "source": "https://developers.cloudflare.com/email-service/observability/local-development/sending/"
+        },
+        "dedicated_ip": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://developers.cloudflare.com/email-service/concepts/deliverability/"
+        },
+        "email_validation": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://developers.cloudflare.com/email-service/"
+        },
+        "open_click_tracking": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; delivery events only",
+          "source": "https://developers.cloudflare.com/email-service/reference/event-subscriptions/"
+        },
+        "event_webhooks": {
+          "has": true,
+          "from": "Free",
+          "text": "To a Queue, not an HTTP webhook",
+          "source": "https://developers.cloudflare.com/email-service/reference/event-subscriptions/"
+        },
+        "log_retention": {
+          "has": true,
+          "from": "Free",
+          "text": "30 days; message previews about 7",
+          "source": "https://developers.cloudflare.com/email-service/observability/logs/"
+        },
+        "broadcasts": {
+          "has": false,
+          "from": null,
+          "text": "Transactional only",
+          "source": "https://developers.cloudflare.com/email-service/reference/faq/"
+        },
+        "automations": {
+          "has": false,
+          "from": null,
+          "text": "Transactional only",
+          "source": "https://developers.cloudflare.com/email-service/reference/faq/"
+        },
+        "subaccounts": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://developers.cloudflare.com/email-service/"
+        },
+        "eu_region": {
+          "has": null,
+          "from": null,
+          "text": "No region choice published",
+          "source": "https://developers.cloudflare.com/email-service/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Cloudflare-hosted only",
+          "source": "https://developers.cloudflare.com/email-service/"
+        }
+      },
+      "shots": [
+        {
+          "file": "email/cloudflare-email-activity-preview.webp",
+          "width": 1600,
+          "height": 655,
+          "alt": "Preview panel of a sent email in the Cloudflare Email Service Activity log, on the HTML tab beside Text, Headers, Attachments and Raw, showing an order confirmation email with line items and a total of $109.00.",
+          "caption": "The Activity log previews a sent email's HTML, text, headers and raw source",
+          "feature": "log_retention",
+          "source": "https://developers.cloudflare.com/email-service/platform/changelog/",
+          "image": "https://developers.cloudflare.com/_astro/email-message-preview.Bj6Lk8Y6.png",
+          "credit": "Cloudflare changelog"
+        },
+        {
+          "file": "email/cloudflare-email-routing-rules.webp",
+          "width": 1600,
+          "height": 345,
+          "alt": "Cloudflare Email Routing rules table: a catch-all and admin address forwarding to mailboxes, invoice@yourdomain.com sent to a Worker named invoice-handler, and sink@yourdomain.com set to Drop, all Active.",
+          "caption": "Routing rules send incoming addresses to a mailbox, a Worker, or drop them",
+          "feature": "inbound_email",
+          "source": "https://developers.cloudflare.com/email-service/platform/changelog/",
+          "image": "https://developers.cloudflare.com/_astro/wrangler-email-routing-rules-dash.BZQZlAJI.png",
+          "credit": "Cloudflare changelog"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Email Sending is in public beta (changelog dated 2026-04-16) and is described as transactional.",
+        "Workers Paid includes 3,000 emails a month, then charges $0.35 per 1,000.",
+        "Sending to any other recipient needs Workers Paid; Email Routing inbound is unlimited."
+      ],
+      "sources": [
+        "https://developers.cloudflare.com/email-service/platform/pricing/",
+        "https://developers.cloudflare.com/email-service/",
+        "https://developers.cloudflare.com/changelog/post/2026-04-16-email-sending-public-beta/"
+      ]
+    }
+  ]
+}

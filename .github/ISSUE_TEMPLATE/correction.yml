@@ -1,0 +1,37 @@
+name: Correct a fact
+description: A price, limit, feature or date that's wrong or out of date
+title: "Correction: "
+labels: [correction]
+body:
+  - type: input
+    id: product
+    attributes:
+      label: Product or place
+      placeholder: Resend, or Texas
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should it say?
+      placeholder: The free plan now includes 5,000 emails a month, not 3,000.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Vendor or government page that says so
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page on Stack
+      placeholder: https://chatism.app/stack/email/resend/
+  - type: checkboxes
+    id: vendor
+    attributes:
+      label: Your connection
+      options:
+        - label: I work for this vendor or a competitor

@@ -1,0 +1,1782 @@
+[
+  {
+    "date": "2027-10-01",
+    "category": "sales-tax",
+    "tool": null,
+    "text": "Washington, DC raises its general sales tax rate from 6% to 7%.",
+    "source": "https://code.dccouncil.gov/us/dc/council/code/sections/47-2002",
+    "tags": [
+      "Law"
+    ]
+  },
+  {
+    "date": "2027-01-27",
+    "category": "email",
+    "tool": "mailersend",
+    "text": "MailerSend will take SMS out of its plans and sell it as a separate add-on.",
+    "source": "https://mailersend.com/newsroom/price-and-plans-changes",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2027-01-22",
+    "category": "payments",
+    "tool": "stripe",
+    "text": "Stripe will charge Radar Standard users per screened transaction from 22 January 2027. Radar Lite stays included with payment processing.",
+    "source": "https://support.stripe.com/questions/updates-to-radar-pricing-(january-2027)",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "sales-tax",
+    "tool": null,
+    "text": "California starts taxing SaaS and other digital products.",
+    "source": "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/definitions.htm",
+    "tags": [
+      "Law"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "auth",
+    "tool": "clerk",
+    "text": "Clerk will bill production Directory Sync connections separately from SSO: one per app is included on paid plans, then $75 a month each, less from the 16th.",
+    "source": "https://clerk.com/pricing",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "newsletters",
+    "tool": "mailerlite",
+    "text": "MailerLite's Legacy (Classic) plans offer only monthly billing from 1 January 2027. At renewal, annual plans paid by card switch to monthly; those paid by PayPal or bank transfer end.",
+    "source": "https://www.mailerlite.com/help/legacy-annual-plans-ending-faq",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "sales-tax",
+    "tool": null,
+    "text": "Colorado starts taxing most software sold to many customers, including downloads and SaaS.",
+    "source": "https://tax.colorado.gov/changes-taxability-computer-software",
+    "tags": [
+      "Law"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "category": "hosting",
+    "tool": "fly-io",
+    "text": "Fly.io added a Team plan at $250 a month with $150 of usage included, and renamed Pay As You Go to Developer.",
+    "source": "https://fly.io/changelog/new-team-plan-and-pay-as-you-go-is-now-developer/",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "category": "errors",
+    "tool": "sentry",
+    "text": "Sentry moved Seer to usage-based credits. Every paid plan now includes $5 of Seer credit each month.",
+    "source": "https://blog.sentry.io/babysitting-the-software-factory-with-sentry/",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "category": "hosting",
+    "tool": "railway",
+    "text": "Railway's Free plan now includes $5 of usage a month, up from $1, with no card required.",
+    "source": "https://railway.com/changelog/2026-12-04-free-plan-5-dollars",
+    "tags": [
+      "Free tier",
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "category": "hosting",
+    "tool": "heroku",
+    "text": "Heroku clarified its February update: new Enterprise contracts are available only in limited cases, and new customers can still sign up and pay by card.",
+    "source": "https://www.heroku.com/blog/an-update-on-heroku/",
+    "tags": [
+      "Shutdown"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "category": "analytics",
+    "tool": "mixpanel",
+    "text": "Mixpanel stopped counting feature flag exposure events outside experiments toward monthly events on event-based plans.",
+    "source": "https://docs.mixpanel.com/changelogs",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "category": "databases",
+    "tool": "neon",
+    "text": "Neon cut egress above the allowance from $0.10 to $0.09 per GB on paid plans.",
+    "source": "https://neon.com/blog/were-lowering-egress-prices",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "category": "newsletters",
+    "tool": "substack",
+    "text": "Substack now calculates, collects and remits sales tax and VAT on paid subscriptions where Stripe Tax is supported. Its 10% fee is unchanged.",
+    "source": "https://substack.com/taxes",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "category": "site-builders",
+    "tool": "super",
+    "text": "Super's free plan view limit now applies to every free site: a site is paused once it passes 1,000 views in a rolling 30 days. Upgrading to a paid plan removes the limit.",
+    "source": "https://changelog.super.so/",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "category": "ai-coding",
+    "tool": "grok-build",
+    "text": "Cursor was renamed Grok Build. The core app is unchanged; Slack and GitHub mentions move from @Cursor to @Build on 7 December.",
+    "source": "https://grok.com/news/cursor-is-now-grok-build",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "category": "email",
+    "tool": "cloudflare-email",
+    "text": "Cloudflare's email sending is now on the Workers Free plan for verified destination addresses; sending to anyone else still needs Workers Paid.",
+    "source": "https://developers.cloudflare.com/changelog/product/email-service/",
+    "tags": [
+      "Free tier",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-11-23",
+    "category": "hosting",
+    "tool": "fly-io",
+    "text": "Fly.io launched a Free plan with $5 of usage a month; going past it moves you to pay-as-you-go without shutting apps off.",
+    "source": "https://fly.io/changelog/introducing-the-free-plan/",
+    "tags": [
+      "Launch",
+      "Free tier"
+    ]
+  },
+  {
+    "date": "2026-11-23",
+    "category": "support",
+    "tool": "intercom",
+    "text": "Intercom made Fin Voice self-serve from the workspace, with the first 14 days of outcomes free. After that, each resolved call, or handoff in a Procedure, is charged.",
+    "source": "https://www.intercom.com/changes/en/164520-set-fin-live-over-the-phone-today",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "category": "newsletters",
+    "tool": "mailchimp",
+    "text": "Bending Spoons agreed to buy Mailchimp from Intuit for $3.68 billion.",
+    "source": "https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons",
+    "tags": [
+      "Acquisition"
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "category": "compliance",
+    "tool": "thoropass",
+    "text": "Thoropass relaunched as an AI audit firm partnering with Vanta and Drata, whose customers can use it as their auditor. Its compliance platform continues for existing customers.",
+    "source": "https://www.thoropass.com/blog/introducing-the-new-thoropass-the-ai-native-cybersecurity-auditor",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "category": "payments",
+    "tool": "lemon-squeezy",
+    "text": "Lemon Squeezy closed to new sign-ups. It stops processing payments on 31 March 2027.",
+    "source": "https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy",
+    "tags": [
+      "Shutdown"
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "category": "community",
+    "tool": "discord",
+    "text": "Discord gave every server listed in Server Discovery its own web page. Some public messages start appearing there and in web search from mid-December.",
+    "source": "https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover",
+    "tags": [
+      "Launch"
+    ]
+  },
+  {
+    "date": "2026-11-13",
+    "category": "hosting",
+    "tool": "cloudflare-workers-pages",
+    "text": "Cloudflare added account spending limits for Workers, which can block new invocations once the limit is reached.",
+    "source": "https://developers.cloudflare.com/changelog/post/2026-11-13-spend-management/",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-11-13",
+    "category": "site-builders",
+    "tool": "super",
+    "text": "Super added Multi-pack pricing for people building many sites: up to 75% off, from $4 a site on Personal and $7 on Pro.",
+    "source": "https://changelog.super.so/",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "category": "databases",
+    "tool": "xata",
+    "text": "ClickHouse bought Xata to add instant branching and cloning to its managed Postgres.",
+    "source": "https://clickhouse.com/blog/managed-postgres-ga-xata-acquisition",
+    "tags": [
+      "Acquisition"
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "category": "analytics",
+    "tool": "mixpanel",
+    "text": "Mixpanel's Free plan went from 5 saved reports to unlimited.",
+    "source": "https://docs.mixpanel.com/changelogs",
+    "tags": [
+      "Free tier",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "category": "analytics",
+    "tool": "posthog",
+    "text": "New PostHog paid plans now keep event data for 2 years by default, down from 7. Existing paid plans keep 7 years unless they downgrade.",
+    "source": "https://posthog.com/blog/events-data-retention-update",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-10-19",
+    "category": "errors",
+    "tool": "appsignal",
+    "text": "AppSignal changed its overage policy from 1 December 2026. Going over a plan limit starts a 30-day usage review before any upgrade, and the overage itself is not charged.",
+    "source": "https://www.appsignal.com/changelog/app/2026-10-19-upgrade-policy-changes",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-10-15",
+    "category": "support",
+    "tool": "hubspot-service-hub",
+    "text": "HubSpot turned on AI spend caps by default, set up to 50% above monthly credits. Customers can also move spend from seats to credits at any time, and buy credits pay-as-you-go.",
+    "source": "https://www.hubspot.com/company-news/flexible-pricing",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-10-02",
+    "category": "databases",
+    "tool": "neon",
+    "text": "Neon's free plan storage went from 0.5 GB to 1 GB per project.",
+    "source": "https://neon.com/docs/changelog/2026-10-02",
+    "tags": [
+      "Free tier",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-10-02",
+    "category": "databases",
+    "tool": "turso",
+    "text": "Supabase is buying Turso. Turso keeps operating and says nothing changes for existing users.",
+    "source": "https://supabase.com/blog/supabase-is-acquiring-turso",
+    "tags": [
+      "Acquisition"
+    ]
+  },
+  {
+    "date": "2026-10-01",
+    "category": "sales-tax",
+    "tool": "taxjar",
+    "text": "TaxJar's new pricing took effect. Starter starts at $39 a month and Professional at $99; accounts opened after 26 February 2026 keep their pricing.",
+    "source": "https://support.taxjar.com/article/1227-frequently-asked-questions-taxjar-pricing-changes",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-09-25",
+    "category": "databases",
+    "tool": "supabase",
+    "text": "Supabase moved logs to usage-based pricing. Existing organisations have a grace period through early 2027 before log usage is billed.",
+    "source": "https://supabase.com/changelog/50925-logs-usage-based-pricing",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-09-23",
+    "category": "errors",
+    "tool": "appsignal",
+    "text": "AppSignal cut its free plan from 50,000 to 30,000 requests a month. Existing free accounts kept the old limit until 31 October 2026.",
+    "source": "https://www.appsignal.com/changelog/app/2026-09-23-free-plan-request-limit",
+    "tags": [
+      "Free tier",
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-09-17",
+    "category": "databases",
+    "tool": "neon",
+    "text": "Neon made object storage, functions, managed Better Auth and an AI gateway generally available beside its Postgres.",
+    "source": "https://neon.com/blog/neon-backend-is-ga",
+    "tags": [
+      "Launch"
+    ]
+  },
+  {
+    "date": "2026-09-10",
+    "category": "support",
+    "tool": "intercom",
+    "text": "Salesforce completed its acquisition of Fin, the company formerly called Intercom.",
+    "source": "https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/",
+    "tags": [
+      "Acquisition"
+    ]
+  },
+  {
+    "date": "2026-09-08",
+    "category": "hosting",
+    "tool": "vercel",
+    "text": "Vercel Pro gained Flat Rate CDN: 1 TB and 1M requests included, with larger tiers at $20, $100 and $300 a month. It is the default for new Pro teams.",
+    "source": "https://vercel.com/blog/introducing-flat-rate-cdn",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-09-01",
+    "category": "payments",
+    "tool": "mollie",
+    "text": "Mollie completed its purchase of GoCardless, which keeps its brand. Mollie says existing customers see no immediate change to services or contracts.",
+    "source": "https://mollie.com/news/mollie-and-gocardless",
+    "tags": [
+      "Acquisition"
+    ]
+  },
+  {
+    "date": "2026-09-01",
+    "category": "databases",
+    "tool": "cloudflare-d1",
+    "text": "From 1 September 2026, Cloudflare D1 queries on the free plan fail once an account exceeds its daily row limits, until midnight UTC.",
+    "source": "https://developers.cloudflare.com/changelog/post/2026-09-01-d1-free-tier-limit-enforcement/",
+    "tags": [
+      "Free tier",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-08-28",
+    "category": "databases",
+    "tool": "prisma-postgres",
+    "text": "Prisma Postgres doubled its free plan to 200,000 operations a month. Prisma Compute, for running apps beside the database, became generally available.",
+    "source": "https://www.prisma.io/changelog/2026-08-28",
+    "tags": [
+      "Launch",
+      "Free tier"
+    ]
+  },
+  {
+    "date": "2026-08-25",
+    "category": "email",
+    "tool": "resend",
+    "text": "Resend's free plan now allows three verified domains per team, up from one.",
+    "source": "https://resend.com/changelog/three-domains-on-the-free-tier",
+    "tags": [
+      "Free tier",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-08-24",
+    "category": "analytics",
+    "tool": "mixpanel",
+    "text": "Mixpanel added experiments and feature flags to its Free plan (1,000 experiment users a month, 10 flags) and Growth plan (50 flags).",
+    "source": "https://docs.mixpanel.com/changelogs",
+    "tags": [
+      "Free tier",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-08-17",
+    "category": "site-builders",
+    "tool": "super",
+    "text": "Super's membership page protection became available on the Personal plan.",
+    "source": "https://super.so/changelog/core-services/clearer-more-accessible-membership-login-experience",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-08-14",
+    "category": "ai-coding",
+    "tool": "grok-build",
+    "text": "SpaceX completed its acquisition of Cursor.",
+    "source": "https://cursor.com/blog/joining-spacex",
+    "tags": [
+      "Acquisition"
+    ]
+  },
+  {
+    "date": "2026-08-01",
+    "category": "sales-tax",
+    "tool": null,
+    "text": "Kentucky dropped its 200-transaction test for remote sellers, so only $100,000 in yearly sales requires collecting its tax. It also began taxing data brokering services.",
+    "source": "https://revenue.ky.gov/News/Publications/Sales%20Tax%20Newsletters/Sales%20Tax%20Facts%20-%20Summer%202026.pdf",
+    "tags": [
+      "Law"
+    ]
+  },
+  {
+    "date": "2026-07-21",
+    "category": "email",
+    "tool": "ses",
+    "text": "New Amazon SES accounts start on the Essentials plan: $0.16 per 1,000 emails instead of $0.10.",
+    "source": "https://aws.amazon.com/ses/pricing/",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-07-21",
+    "category": "ai-coding",
+    "tool": "v0",
+    "text": "v0 renamed its Team plan to Plus.",
+    "source": "https://v0.app/changelog",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-07-15",
+    "category": "support",
+    "tool": "pylon",
+    "text": "Pylon moved its AI features to usage-based credits charged on top of seats. Professional is $89 and Advanced $139 per seat a month on an annual contract.",
+    "source": "https://www.usepylon.com/blog/pylon-becomes-the-agentic-support-platform",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-07-14",
+    "category": "hosting",
+    "tool": "netlify",
+    "text": "Netlify Pro now has five credit tiers, from 3,000 credits for $20 to 20,000 for $126 a month; tiers from 5,000 roll unused credits over.",
+    "source": "https://www.netlify.com/changelog/2026-07-14-pro-plan-credit-tiers/",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-07-14",
+    "category": "community",
+    "tool": "discourse",
+    "text": "Discourse launched a free hosted plan with unlimited members and chat, two staff seats and a discourse.group subdomain.",
+    "source": "https://blog.discourse.org/2026/07/introducing-the-discourse-free-plan/",
+    "tags": [
+      "Launch",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-07-10",
+    "category": "affiliate-software",
+    "tool": "dub-partners",
+    "text": "Dub's yearly plans now include 12 months of usage up front: Business gets 3M tracked events a year instead of 250,000 a month.",
+    "source": "https://dub.co/changelog/improved-yearly-pricing",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-07-07",
+    "category": "auth",
+    "tool": "better-auth",
+    "text": "Vercel is acquiring Better Auth, which stays MIT-licensed.",
+    "source": "https://vercel.com/blog/vercel-acquires-better-auth",
+    "tags": [
+      "Acquisition",
+      "Licence"
+    ]
+  },
+  {
+    "date": "2026-07-01",
+    "category": "payments",
+    "tool": "orb",
+    "text": "Orb is now owned by Adyen, which completed the purchase. Orb runs on its own for now, ahead of a combined billing and payments offering.",
+    "source": "https://www.adyen.com/knowledge-hub/talon-one-orb-acquisitions",
+    "tags": [
+      "Acquisition"
+    ]
+  },
+  {
+    "date": "2026-07-01",
+    "category": "payments",
+    "tool": "razorpay",
+    "text": "Razorpay waives its platform fee on domestic payments for new Indian merchants activated from 1 July 2026, for 90 days or the first ₹5 lakh, whichever comes first. GST still applies.",
+    "source": "https://razorpay.com/terms/90-day-free-pg-offer/",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-06-18",
+    "category": "ai-coding",
+    "tool": "google-antigravity",
+    "text": "Google stopped serving Gemini Code Assist and Gemini CLI on consumer tiers and points individual users to Antigravity.",
+    "source": "https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals",
+    "tags": [
+      "Shutdown"
+    ]
+  },
+  {
+    "date": "2026-06-16",
+    "category": "ai-coding",
+    "tool": "grok-build",
+    "text": "SpaceX agreed to buy Cursor for $60 billion in stock, expecting to close in the third quarter of 2026.",
+    "source": "https://techcrunch.com/2026/06/16/spacex-to-acquire-cursor-for-60b-in-stock-days-after-blockbuster-ipo/",
+    "tags": [
+      "Acquisition"
+    ]
+  },
+  {
+    "date": "2026-06-16",
+    "category": "site-builders",
+    "tool": "framer",
+    "text": "Framer retired its Scale plan and halved editor seats from $40 to $20. Basic now has 2 CMS collections, up from 1, and 50 GB bandwidth, up from 10 GB.",
+    "source": "https://www.framer.com/blog/ai-credits-simpler-plans-and-lower-prices/",
+    "tags": [
+      "Shutdown",
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-06-15",
+    "category": "support",
+    "tool": "intercom",
+    "text": "Salesforce agreed to buy Fin, the company formerly called Intercom, for about $3.6 billion.",
+    "source": "https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin/",
+    "tags": [
+      "Acquisition"
+    ]
+  },
+  {
+    "date": "2026-06-13",
+    "category": "ai-coding",
+    "tool": "lovable",
+    "text": "Lovable merged build credits and its separate Cloud and AI balance into one credit balance. Plan prices stay the same.",
+    "source": "https://lovable.dev/blog/simplifying-billing",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-06-03",
+    "category": "auth",
+    "tool": "supabase-auth",
+    "text": "Supabase stopped new Free projects that use its default email sender from customising auth email templates. Existing projects and custom SMTP are unaffected.",
+    "source": "https://supabase.com/changelog/46599-changes-to-email-template-customisation-on-free-tier",
+    "tags": [
+      "Free tier"
+    ]
+  },
+  {
+    "date": "2026-06-02",
+    "category": "ai-coding",
+    "tool": "devin",
+    "text": "Windsurf was renamed Devin Desktop, with the Devin Local agent replacing Cascade. Plans and prices stay the same.",
+    "source": "https://devin.ai/blog/windsurf-is-now-devin-desktop",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-06-02",
+    "category": "errors",
+    "tool": "rollbar",
+    "text": "Rollbar opened AI root cause analysis to its free plan through a credit subscription, from $5 a month for 15,000 credits.",
+    "source": "https://rollbar.com/blog/you-dont-need-a-paid-plan-to-use-ai-root-cause-analysis/",
+    "tags": [
+      "Free tier",
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-06-01",
+    "category": "databases",
+    "tool": "neon",
+    "text": "Neon raised the egress included on every paid plan from 100 GB to 500 GB a month.",
+    "source": "https://neon.com/blog/more-data-transfer-on-paid-plans",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-05-27",
+    "category": "payments",
+    "tool": "polar",
+    "text": "Polar's fee for new accounts is now 5% + 50¢, with lower rates on paid plans.",
+    "source": "https://polar.sh/docs/merchant-of-record/fees",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-05-25",
+    "category": "forms",
+    "tool": "formbricks",
+    "text": "Formbricks 5.0 launched the Experience Suite, an enterprise product for unified feedback, AI analysis and dashboards, run self-hosted or as a dedicated cloud instance.",
+    "source": "https://formbricks.com/blog/formbricks-5-xm-suite-and-hub",
+    "tags": [
+      "Launch"
+    ]
+  },
+  {
+    "date": "2026-05-19",
+    "category": "ai-coding",
+    "tool": "google-antigravity",
+    "text": "Google Antigravity gained a $100 Google AI Ultra tier, and the top Ultra plan fell from $250 to $200 a month. AI credits now only cover overage.",
+    "source": "https://antigravity.google/blog/changes-to-antigravity-plans/",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-05-13",
+    "category": "site-builders",
+    "tool": "webflow",
+    "text": "Webflow merged its CMS and Business site plans into Premium at $25 a month yearly ($39 monthly). Basic rose to $15 yearly ($25 monthly). Existing sites change from 29 June; agency, freelancer and legacy-priced sites from 16 November.",
+    "source": "https://webflow.com/blog/simplified-plans-and-updated-pricing-2026",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-05-12",
+    "category": "ai-coding",
+    "tool": "github-copilot",
+    "text": "GitHub Copilot Pro includes $15 of usage a month and Pro+ $70 from 1 June. A new Max plan costs $100 with $200 of usage.",
+    "source": "https://blog.github.com/news-insights/company-news/github-copilot-individual-plans-introducing-flex-allotments-in-pro-and-pro-and-a-new-max-plan/",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-05-12",
+    "category": "support",
+    "tool": "intercom",
+    "text": "Intercom renamed the company Fin, after its AI agent. Intercom remains the name of the helpdesk platform.",
+    "source": "https://www.intercom.com/blog/announcing-our-new-brand/",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-05-06",
+    "category": "ai-coding",
+    "tool": "zed",
+    "text": "Zed for Business became generally available at $30 per seat a month, with no bundled AI credits.",
+    "source": "https://zed.dev/blog/zed-for-business",
+    "tags": [
+      "Launch",
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-05-05",
+    "category": "errors",
+    "tool": "sentry",
+    "text": "Sentry Application Metrics became generally available. Every plan includes 5 GB, then $0.50 per GB, the same as logs.",
+    "source": "https://sentry.io/changelog/application-metrics-are-now-ga/",
+    "tags": [
+      "Launch",
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-05-03",
+    "category": "databases",
+    "tool": "turso",
+    "text": "Turso removed the cap on active databases from every paid plan, so paid users get unlimited databases.",
+    "source": "https://turso.tech/blog/turso-now-includes-unlimited-databases-for-everybody",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-04-27",
+    "category": "ai-coding",
+    "tool": "github-copilot",
+    "text": "GitHub Copilot replaces premium requests with GitHub AI Credits on 1 June 2026, metered by tokens at API rates. Pro stays $10 and Pro+ $39.",
+    "source": "https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-04-23",
+    "category": "hosting",
+    "tool": "render",
+    "text": "Render dropped seat fees: Pro is $25 a month with 25 GB bandwidth, Scale $499, Hobby 5 GB. Legacy workspaces moved over on 1 August 2026.",
+    "source": "https://render.com/blog/better-pricing-for-fast-growing-teams",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-04-22",
+    "category": "payments",
+    "tool": "stripe-managed-payments",
+    "text": "Stripe Managed Payments, Stripe's merchant of record service, became generally available to businesses in 39 countries, including Australia.",
+    "source": "https://docs.stripe.com/payments/managed-payments/changelog",
+    "tags": [
+      "Launch"
+    ]
+  },
+  {
+    "date": "2026-04-20",
+    "category": "databases",
+    "tool": "firebase-firestore",
+    "text": "Firestore's Enterprise edition reached general availability in Native mode, alongside the Pipeline operations query interface.",
+    "source": "https://docs.cloud.google.com/firestore/docs/release-notes",
+    "tags": [
+      "Launch"
+    ]
+  },
+  {
+    "date": "2026-04-17",
+    "category": "auth",
+    "tool": "clerk",
+    "text": "Clerk API keys are out of beta and now billed: 1,000 key creations and 100,000 verifications a month are free, then usage fees apply.",
+    "source": "https://clerk.com/changelog/2026-04-17-api-keys-ga",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-04-17",
+    "category": "databases",
+    "tool": "supabase",
+    "text": "Supabase announced it will add sales tax, VAT or GST to invoices based on billing address, rolling out from 1 May to 30 June 2026.",
+    "source": "https://supabase.com/changelog/44968-upcoming-tax-collection-on-supabase-invoices",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-04-16",
+    "category": "email",
+    "tool": "cloudflare-email",
+    "text": "Cloudflare's email sending opened as a public beta for transactional email.",
+    "source": "https://developers.cloudflare.com/changelog/post/2026-04-16-email-sending-public-beta/",
+    "tags": [
+      "Launch"
+    ]
+  },
+  {
+    "date": "2026-04-14",
+    "category": "hosting",
+    "tool": "netlify",
+    "text": "Netlify made seats free on its credit-based Pro plan, which stays at $20 a month. Bandwidth went from 10 to 20 credits per GB and compute from 5 to 10 per GB-hour.",
+    "source": "https://www.netlify.com/changelog/2026-04-14-pricing-updates-april-2026/",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-04-14",
+    "category": "ai-coding",
+    "tool": "devin",
+    "text": "Devin retired its Core and Team plans for Free, Pro at $20, Max at $200 and Teams with an $80 monthly minimum. Core users moved to Free.",
+    "source": "https://cognition.com/blog/new-self-serve-plans-for-devin",
+    "tags": [
+      "Shutdown",
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-04-14",
+    "category": "support",
+    "tool": "hubspot-service-hub",
+    "text": "HubSpot's Customer Agent went from $1 per conversation to $0.50 per resolved conversation, paid as 50 HubSpot Credits.",
+    "source": "https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-04-13",
+    "category": "errors",
+    "tool": "rollbar",
+    "text": "Rollbar added AI root cause analysis in beta, with 4,000 credits a month on Essentials and 8,000 on Advanced while the beta lasts.",
+    "source": "https://rollbar.com/blog/from-stack-trace-to-probable-cause-ai-root-cause-analysis-is-here/",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-04-06",
+    "category": "ai-coding",
+    "tool": "devin",
+    "text": "Windsurf removed the daily quota from its Max plan; the weekly limit still applies.",
+    "source": "https://devin.ai/blog/windsurf-adaptive",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-04-02",
+    "category": "databases",
+    "tool": "convex",
+    "text": "Convex added a Business plan with a $2,500 monthly minimum. Updated Free, Starter and Pro plans, with cheaper data egress, roll out from May 2026.",
+    "source": "https://news.convex.dev/enterprise-launch/",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-04-01",
+    "category": "sales-tax",
+    "tool": null,
+    "text": "South Africa raised the VAT registration threshold for foreign sellers of electronic services from R1 million to R2.3 million.",
+    "source": "https://www.sars.gov.za/wp-content/uploads/Ops/Guides/VAT-REG-02-G02-Supply-of-Electronic-Services-by-Foreign-Suppliers-and-Foreign-Intermediaries-External-Guide.pdf",
+    "tags": [
+      "Law"
+    ]
+  },
+  {
+    "date": "2026-03-30",
+    "category": "support",
+    "tool": "zendesk",
+    "text": "Zendesk announced it is merging its Essential and Advanced AI agent plans. Capabilities that needed the Advanced add-on, such as multi-step procedures, roll out to all Suite and Support plans from 11 May 2026.",
+    "source": "https://support.zendesk.com/hc/en-us/articles/10487730059034-Announcing-expanded-access-to-AI-agent-capabilities-for-all-Zendesk-customers",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-03-19",
+    "category": "ai-coding",
+    "tool": "devin",
+    "text": "Windsurf replaced credits with daily and weekly usage allowances and added a $200 Max plan. Pro is $20 and Teams $40 a seat; current subscribers keep their price.",
+    "source": "https://devin.ai/blog/windsurf-pricing-plans",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-03-13",
+    "category": "ai-coding",
+    "tool": "v0",
+    "text": "v0's monthly credits now expire after 65 days instead of 30.",
+    "source": "https://v0.app/changelog",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-03-12",
+    "category": "support",
+    "tool": "intercom",
+    "text": "Intercom changed Fin's billing unit from resolutions to outcomes. Handoffs that a team designs into a Procedure now count as billable outcomes at $0.99.",
+    "source": "https://www.intercom.com/help/en/articles/13513868-understanding-fin-outcomes",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-02-22",
+    "category": "errors",
+    "tool": "bugsink",
+    "text": "Bugsink's hosted free tier went from 5,000 to 15,000 events a month, with 5,000 retained. The first paid tier went from €15 for 50,000 events to $16 for 75,000.",
+    "source": "https://www.bugsink.com/blog/new-hosted-pricing/",
+    "tags": [
+      "Free tier",
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-02-19",
+    "category": "databases",
+    "tool": "planetscale",
+    "text": "PlanetScale now charges a flat $0.01 per GB for Postgres traffic over private connections instead of standard egress rates.",
+    "source": "https://planetscale.com/changelog/updated-pricing-for-postgres-private-traffic",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-02-17",
+    "category": "hosting",
+    "tool": "koyeb",
+    "text": "Mistral AI is buying Koyeb. New users can sign up only for Pro and above; existing organisations keep their plans.",
+    "source": "https://www.koyeb.com/blog/koyeb-is-joining-mistral-ai-to-build-the-future-of-ai-infrastructure",
+    "tags": [
+      "Acquisition",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-02-12",
+    "category": "auth",
+    "tool": "auth0",
+    "text": "Auth0's B2B Free plan now includes one enterprise connection, SCIM and self-service SSO; B2B Professional goes to 12 tenants.",
+    "source": "https://auth0.com/blog/auth0-b2b-plans-upgraded/",
+    "tags": [
+      "Free tier",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-02-06",
+    "category": "hosting",
+    "tool": "heroku",
+    "text": "Heroku moved to a sustaining engineering model, with an emphasis on stability and support rather than new features.",
+    "source": "https://web.archive.org/web/20260207002035/https://www.heroku.com/blog/an-update-on-heroku/",
+    "tags": [
+      "Shutdown"
+    ]
+  },
+  {
+    "date": "2026-02-05",
+    "category": "auth",
+    "tool": "clerk",
+    "text": "Clerk's free plan went from 10,000 to 50,000 monthly users.",
+    "source": "https://clerk.com/changelog/2026-02-05-new-plans-more-value",
+    "tags": [
+      "Free tier",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-02-03",
+    "category": "errors",
+    "tool": "glitchtip",
+    "text": "GlitchTip now expects for-profit companies that self-host it to buy an Enterprise Licence at $15 per user a month. The software stays open source.",
+    "source": "https://glitchtip.com/blog/2026-02-03-glitchtip-6-released",
+    "tags": [
+      "Licence",
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-02-02",
+    "category": "hosting",
+    "tool": "sevalla",
+    "text": "Kinsta moved its application, database and static site hosting customers to Sevalla, with pricing unchanged.",
+    "source": "https://kinsta.com/changelog/paas-moving-to-sevalla/",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2026-01-29",
+    "category": "analytics",
+    "tool": "posthog",
+    "text": "PostHog Logs became generally available: free up to 50 GB a month, then $0.25 per GB, with 14-day retention.",
+    "source": "https://posthog.com/changelog/2026",
+    "tags": [
+      "Launch",
+      "Free tier"
+    ]
+  },
+  {
+    "date": "2026-01-27",
+    "category": "errors",
+    "tool": "sentry",
+    "text": "Sentry moved Seer to $40 per active contributor a month with unlimited usage.",
+    "source": "https://sentry.io/about/press-releases/sentry-expands-seer-ai-debugging-agent/",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2026-01-22",
+    "category": "databases",
+    "tool": "mongodb-atlas",
+    "text": "MongoDB Atlas ended support for its M2, M5 and Serverless instances, including through its API and Terraform.",
+    "source": "https://www.mongodb.com/docs/atlas/flex-migration/",
+    "tags": [
+      "Shutdown"
+    ]
+  },
+  {
+    "date": "2026-01-01",
+    "category": "sales-tax",
+    "tool": null,
+    "text": "Illinois dropped its 200-transaction test for remote sellers. Only $100,000 or more in yearly sales into the state now requires collecting its tax.",
+    "source": "https://tax.illinois.gov/research/publications/bulletins/fy-2026-12.html",
+    "tags": [
+      "Law"
+    ]
+  },
+  {
+    "date": "2026-01-01",
+    "category": "sales-tax",
+    "tool": null,
+    "text": "Manitoba started charging retail sales tax on SaaS.",
+    "source": "https://gov.mb.ca/finance/taxation/pubs/bulletins/033.pdf",
+    "tags": [
+      "Law"
+    ]
+  },
+  {
+    "date": "2025-12-19",
+    "category": "databases",
+    "tool": "neon",
+    "text": "Neon's free plan went from 80 to 100 projects.",
+    "source": "https://neon.com/docs/changelog/2025-12-19",
+    "tags": [
+      "Free tier",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-12-15",
+    "category": "databases",
+    "tool": "planetscale",
+    "text": "PlanetScale Metal for Postgres now starts at $50 a month, down from $589.",
+    "source": "https://planetscale.com/blog/50-dollar-planetscale-metal-is-ga-for-postgres",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-12-11",
+    "category": "hosting",
+    "tool": "northflank",
+    "text": "Northflank cut egress from $0.15 to $0.06 per GB and dropped request pricing.",
+    "source": "https://northflank.com/changelog/reduced-network-pricing-and-introduced-melbourne-and-tokyo",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-12-05",
+    "category": "email",
+    "tool": "resend",
+    "text": "Resend's paid transactional plans can now keep sending past their quota, billed per 1,000 emails ($0.90 on Pro).",
+    "source": "https://resend.com/changelog/pay-as-you-go-pricing",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-12-05",
+    "category": "affiliate-software",
+    "tool": "rewardful",
+    "text": "Rewardful made Managed Payouts generally available: merchants fund one invoice and Rewardful pays affiliates by bank transfer, wire, PayPal or check.",
+    "source": "https://www.rewardful.com/product-updates",
+    "tags": [
+      "Launch"
+    ]
+  },
+  {
+    "date": "2025-11-18",
+    "category": "ai-coding",
+    "tool": "google-antigravity",
+    "text": "Google Antigravity launched in public preview, free for individuals, with rate limits that reset every five hours.",
+    "source": "https://antigravity.google/blog/introducing-google-antigravity/",
+    "tags": [
+      "Launch",
+      "Free tier"
+    ]
+  },
+  {
+    "date": "2025-11-17",
+    "category": "ai-coding",
+    "tool": "kiro",
+    "text": "Kiro became generally available, adding a CLI that shares credits with the IDE and team plans managed from the AWS console.",
+    "source": "https://kiro.dev/blog/general-availability/",
+    "tags": [
+      "Launch",
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-11-14",
+    "category": "auth",
+    "tool": "stytch",
+    "text": "Twilio completed its purchase of Stytch.",
+    "source": "https://www.twilio.com/en-us/blog/company/news/twilio-to-acquire-stytch",
+    "tags": [
+      "Acquisition"
+    ]
+  },
+  {
+    "date": "2025-11-14",
+    "category": "databases",
+    "tool": "planetscale",
+    "text": "PlanetScale launched single-node Postgres databases from $5 a month. Development branches fell from $10 to $5 a month.",
+    "source": "https://planetscale.com/blog/5-dollar-planetscale-is-here",
+    "tags": [
+      "Launch",
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-11-13",
+    "category": "support",
+    "tool": "freshdesk",
+    "text": "Freshdesk's Freddy AI Agent session packs cost $49 per 100 sessions for first-time purchases from 13 November 2025. Accounts that signed up earlier keep their existing session allowances.",
+    "source": "https://crmsupport.freshworks.com/support/solutions/articles/50000004664-freddy-ai-agent-sessions-faqs",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-11-12",
+    "category": "forms",
+    "tool": "fillout",
+    "text": "Fillout added a Team plan at $300 a month with unlimited seats and submissions, bundling forms with Zite apps. Enterprise Tier 1 became a legacy plan.",
+    "source": "https://www.fillout.com/blog/team-plan",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-11-05",
+    "category": "ai-coding",
+    "tool": "v0",
+    "text": "v0 gives every paid user $2 of free credits a day.",
+    "source": "https://v0.app/changelog",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-11-03",
+    "category": "databases",
+    "tool": "neon",
+    "text": "Neon cut compute prices: Launch from $0.14 to $0.106 per CU-hour and Scale from $0.26 to $0.222.",
+    "source": "https://neon.com/blog/major-compute-price-reduction-on-neon",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-10-31",
+    "category": "ai-coding",
+    "tool": "v0",
+    "text": "v0 added a Business plan at $100 per user a month, between Team and Enterprise.",
+    "source": "https://v0.app/changelog",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-10-09",
+    "category": "site-builders",
+    "tool": "framer",
+    "text": "Framer cut its plans from five to three: Basic $10 (was $15), Pro $30 and Scale $100. The Mini plan was dropped.",
+    "source": "https://www.framer.com/blog/pricing-update/",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-10-06",
+    "category": "ai-coding",
+    "tool": "openai-codex",
+    "text": "OpenAI Codex became generally available. From 20 October 2025, Codex cloud tasks count toward plan usage limits.",
+    "source": "https://openai.com/index/codex-now-generally-available/",
+    "tags": [
+      "Launch",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-10-01",
+    "category": "sales-tax",
+    "tool": null,
+    "text": "Washington began charging sales tax on IT services, custom software, website development and customising prewritten software.",
+    "source": "https://dor.wa.gov/forms-publications/publications-subject/special-notices/information-technology-website-and-software-development-services-now-subject-sales-tax",
+    "tags": [
+      "Law"
+    ]
+  },
+  {
+    "date": "2025-09-29",
+    "category": "ai-coding",
+    "tool": "lovable",
+    "text": "Lovable launched Lovable Cloud and AI. Cloud is free up to $25 of usage a month, then billed by usage.",
+    "source": "https://lovable.dev/blog/lovable-cloud",
+    "tags": [
+      "Launch",
+      "Free tier"
+    ]
+  },
+  {
+    "date": "2025-09-25",
+    "category": "email",
+    "tool": "cloudflare-email",
+    "text": "Cloudflare announced email sending from Workers, billed per message on the paid Workers plan, with a private beta planned for November 2025.",
+    "source": "https://blog.cloudflare.com/email-service/",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-09-24",
+    "category": "ai-coding",
+    "tool": "zed",
+    "text": "Zed Pro fell from $20 to $10 a month and swapped 500 prompts for $5 of tokens. The free plan no longer includes Zed-hosted prompts.",
+    "source": "https://zed.dev/blog/pricing-change-llm-usage-is-now-token-based",
+    "tags": [
+      "Shutdown",
+      "Free tier"
+    ]
+  },
+  {
+    "date": "2025-09-22",
+    "category": "auth",
+    "tool": "better-auth",
+    "text": "The Better Auth team took over maintenance of Auth.js (formerly NextAuth.js) and recommends Better Auth for new projects.",
+    "source": "https://better-auth.com/blog/authjs-joins-better-auth",
+    "tags": [
+      "Acquisition"
+    ]
+  },
+  {
+    "date": "2025-09-22",
+    "category": "databases",
+    "tool": "planetscale",
+    "text": "PlanetScale for Postgres left private preview and became generally available.",
+    "source": "https://planetscale.com/blog/planetscale-for-postgres-is-generally-available",
+    "tags": [
+      "Launch"
+    ]
+  },
+  {
+    "date": "2025-09-19",
+    "category": "databases",
+    "tool": "neon",
+    "text": "Neon's free plan compute doubled from 50 to 100 CU-hours a month per project.",
+    "source": "https://neon.com/docs/changelog/2025-09-19",
+    "tags": [
+      "Free tier",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-09-15",
+    "category": "ai-coding",
+    "tool": "kiro",
+    "text": "Kiro moved to one credit pool: Pro $20 for 1,000 credits, Pro+ $40 for 2,000, Power $200 for 10,000, overage $0.04 each. Billing starts 1 October.",
+    "source": "https://kiro.dev/blog/new-pricing-plans-and-auto/",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-09-09",
+    "category": "hosting",
+    "tool": "vercel",
+    "text": "Vercel Pro moved to a $20 monthly usage credit with free viewer seats; existing teams were moved over from October 2025.",
+    "source": "https://vercel.com/blog/new-pro-pricing-plan",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-09-04",
+    "category": "hosting",
+    "tool": "netlify",
+    "text": "Netlify moved all new accounts to credit-based plans; accounts created earlier stay on legacy plans unless they switch.",
+    "source": "https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/billing-faq-for-credit-based-plans/",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-09-03",
+    "category": "errors",
+    "tool": "sentry",
+    "text": "Sentry Logs became generally available. Every plan includes 5 GB of logs a month, then $0.50 per GB.",
+    "source": "https://sentry.io/changelog/logs-are-generally-available/",
+    "tags": [
+      "Launch",
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-09-01",
+    "category": "auth",
+    "tool": "logto",
+    "text": "Logto Pro went from $16 to $24 a month, and Free and Pro token allowances fell from 100,000 to 50,000, from 1 October 2025.",
+    "source": "https://blog.logto.io/pricing-sep-2025",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-08-27",
+    "category": "databases",
+    "tool": "firebase-firestore",
+    "text": "Firestore with MongoDB compatibility became generally available as part of the Enterprise edition, billed pay-as-you-go.",
+    "source": "https://cloud.google.com/blog/products/databases/firestore-with-mongodb-compatibility-is-now-ga",
+    "tags": [
+      "Launch"
+    ]
+  },
+  {
+    "date": "2025-08-22",
+    "category": "databases",
+    "tool": "supabase",
+    "text": "Supabase cut cached storage egress to $0.03 per GB against $0.09 for origin egress, with separate cached quotas of 5 GB on Free and 250 GB on paid plans.",
+    "source": "https://supabase.com/changelog/38119-3x-cheaper-egress-for-cache-hits",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-08-15",
+    "category": "ai-coding",
+    "tool": "kiro",
+    "text": "Kiro launched paid plans: Pro $20, Pro+ $40 and Power $200 a month, with separate vibe and spec request allowances.",
+    "source": "https://kiro.dev/blog/pricing-plans-are-live/",
+    "tags": [
+      "Launch",
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-08-14",
+    "category": "databases",
+    "tool": "neon",
+    "text": "Neon moved paid plans to usage-based billing with no monthly minimum: Launch compute at $0.14 per CU-hour and storage at $0.35 per GB-month.",
+    "source": "https://neon.com/blog/new-usage-based-pricing",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-08-12",
+    "category": "affiliate-software",
+    "tool": "dub-partners",
+    "text": "Dub Partners became generally available to Dub customers on the Business plan and above, after about nine months in beta.",
+    "source": "https://dub.co/blog/introducing-dub-partners",
+    "tags": [
+      "Launch",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-08-06",
+    "category": "email",
+    "tool": "postmark",
+    "text": "Postmark cut Pro features at 10,000 emails from $60.50 to $16.50 a month and Platform from $138 to $18; Basic stays $15.",
+    "source": "https://postmarkapp.com/blog/new-we-made-pro-and-platform-tier-features-accessible-to-lower-volume-email-plans",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-08-04",
+    "category": "newsletters",
+    "tool": "ghost-pro",
+    "text": "Ghost(Pro) raised its cheapest plans from $9 and $25 to $15 and $29 a month for new customers, and cut prices for large lists by up to 50%.",
+    "source": "https://ghost.org/changelog/6/",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-07-25",
+    "category": "forms",
+    "tool": "heyflow",
+    "text": "Heyflow replaced its plans with a Starter plan from €19 a month, about half the old entry price, add-on feature bundles, and pricing that scales with leads rather than traffic.",
+    "source": "https://heyflow.com/blog/new-pricing/",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-07-15",
+    "category": "email",
+    "tool": "ses",
+    "text": "New AWS customers from this date get up to $200 in Free Tier credits that can be spent on SES.",
+    "source": "https://aws.amazon.com/ses/faqs/",
+    "tags": [
+      "Free tier",
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-07-14",
+    "category": "ai-coding",
+    "tool": "devin",
+    "text": "Cognition, maker of Devin, agreed to buy Windsurf's product and remaining staff after Google hired Windsurf's leaders.",
+    "source": "https://techcrunch.com/2025/07/14/cognition-maker-of-the-ai-coding-agent-devin-acquires-windsurf/",
+    "tags": [
+      "Acquisition"
+    ]
+  },
+  {
+    "date": "2025-07-01",
+    "category": "sales-tax",
+    "tool": null,
+    "text": "Maryland began a 3% sales tax on data, IT and software publishing services, including application software publishing.",
+    "source": "https://www.marylandcomptroller.gov/legal-library/sut-ta-may-22-2025.html",
+    "tags": [
+      "Law"
+    ]
+  },
+  {
+    "date": "2025-07-01",
+    "category": "hosting",
+    "tool": "render",
+    "text": "Render halved bandwidth pricing from $30 to $15 per 100 GB, effective 1 August 2025.",
+    "source": "https://render.com/blog/new-bandwidth-pricing-on-render",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-06-30",
+    "category": "payments",
+    "tool": "stripe",
+    "text": "Stripe Billing's 0.5% transition rate for accounts on Starter or Scale before July 2024 ended. They now pay the standard 0.7% of Billing volume.",
+    "source": "https://support.stripe.com/questions/changes-to-the-stripe-billing-starter-and-scale-plans",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-06-18",
+    "category": "databases",
+    "tool": "convex",
+    "text": "Convex added a pay-as-you-go Starter plan: after adding a card you pay only for usage beyond the free allowances, instead of moving to the $25 Pro plan.",
+    "source": "https://news.convex.dev/introducing-the-new-convex-starter-plan-pay-for-only-what-you-need/",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-06-17",
+    "category": "payments",
+    "tool": "stripe",
+    "text": "Stripe added a $15 fee for countering a dispute, on top of the $15 dispute fee. It is returned if you win.",
+    "source": "https://support.stripe.com/questions/june-2025-pricing-updates-for-disputes",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-06-17",
+    "category": "databases",
+    "tool": "turso",
+    "text": "Turso paid plans allow unlimited databases from 4 July 2025, billed by monthly active databases: Developer includes 500, then $0.10 each.",
+    "source": "https://turso.tech/blog/unlimited-databases-are-here",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-06-17",
+    "category": "errors",
+    "tool": "sentry",
+    "text": "Sentry's Seer AI debugger became generally available as a $20 monthly add-on that includes $25 of usage credits.",
+    "source": "https://sentry.io/changelog/seer-sentrys-ai-debugger-is-generally-available/",
+    "tags": [
+      "Launch",
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-06-16",
+    "category": "ai-coding",
+    "tool": "grok-build",
+    "text": "Cursor added a $200 Ultra plan with 20 times Pro's usage, and moved Pro from a 500-request limit to unlimited use with rate limits.",
+    "source": "https://web.archive.org/web/20250619012810/https://www.cursor.com/blog/new-tier",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-06-02",
+    "category": "support",
+    "tool": "hubspot-service-hub",
+    "text": "HubSpot's Breeze Customer Agent became available to all Pro and Enterprise customers, paid for through HubSpot Credits.",
+    "source": "https://www.hubspot.com/company-news/customer-agent-expansion",
+    "tags": [
+      "Launch"
+    ]
+  },
+  {
+    "date": "2025-05-27",
+    "category": "email",
+    "tool": "sendgrid",
+    "text": "SendGrid retired its free Email API and Marketing Campaigns plans; free accounts could keep sending for 60 days.",
+    "source": "https://www.twilio.com/en-us/changelog/sendgrid-free-plan",
+    "tags": [
+      "Shutdown",
+      "Free tier"
+    ]
+  },
+  {
+    "date": "2025-05-27",
+    "category": "community",
+    "tool": "khoros",
+    "text": "IgniteTech bought Khoros and plans to add AI features across its community, service and social media products.",
+    "source": "https://www.prnewswire.com/news-releases/ignitetech-acquires-khoros-to-transform-customer-connections-in-the-ai-answer-engine-era-302465365.html",
+    "tags": [
+      "Acquisition",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-05-14",
+    "category": "databases",
+    "tool": "neon",
+    "text": "Databricks agreed to buy Neon, subject to regulatory clearances.",
+    "source": "https://databricks.com/company/newsroom/press-releases/databricks-agrees-acquire-neon-help-developers-deliver-ai-systems",
+    "tags": [
+      "Acquisition"
+    ]
+  },
+  {
+    "date": "2025-04-28",
+    "category": "payments",
+    "tool": "gumroad",
+    "text": "Gumroad moved its published source code from its own restrictive community licence to MIT, so anyone can use or self-host it.",
+    "source": "https://github.com/antiwork/gumroad/commit/66497ef4f01a48aac812b3241385a2f97151d390",
+    "tags": [
+      "Licence"
+    ]
+  },
+  {
+    "date": "2025-04-22",
+    "category": "databases",
+    "tool": "firebase-firestore",
+    "text": "Firestore added committed use discounts for one- or three-year spend commitments on reads, writes and deletes.",
+    "source": "https://docs.cloud.google.com/firestore/docs/release-notes",
+    "tags": [
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-04-03",
+    "category": "ai-coding",
+    "tool": "devin",
+    "text": "Devin 2.0 launched with a plan starting at $20.",
+    "source": "https://cognition.com/blog/devin-2",
+    "tags": [
+      "Launch",
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-03-19",
+    "category": "databases",
+    "tool": "turso",
+    "text": "Turso replaced its $9 Hobby plan with a Developer plan at $4.99 a month billed yearly, raising rows read from 1 billion to 2.5 billion.",
+    "source": "https://turso.tech/blog/turso-cloud-debuts-the-new-developer-plan",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-03-03",
+    "category": "auth",
+    "tool": "supabase-auth",
+    "text": "Supabase raised third-party auth allowances from 50 MAU to 50,000 on Free and 100,000 on Pro and Team.",
+    "source": "https://supabase.com/changelog/33959-greatly-increased-third-party-auth-mau-quota-for-free-and-paid-plans",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-02-16",
+    "category": "auth",
+    "tool": "descope",
+    "text": "Descope added a Growth plan and lowered its tenant pricing.",
+    "source": "https://www.descope.com/blog/post/2025-pricing-update",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-02-07",
+    "category": "databases",
+    "tool": "supabase",
+    "text": "Supabase ended Fly.io Postgres managed by Supabase: sign-ups closed and existing projects were removed on 11 April 2025.",
+    "source": "https://supabase.com/changelog/33413-deprecation-of-fly-io-postgres-managed-by-supabase-on-april-11-2025",
+    "tags": [
+      "Shutdown"
+    ]
+  },
+  {
+    "date": "2025-02-06",
+    "category": "databases",
+    "tool": "mongodb-atlas",
+    "text": "MongoDB Atlas Flex became generally available: an $8 base fee plus usage, capped at $30 a month, combining the old shared and serverless tiers.",
+    "source": "https://www.mongodb.com/products/updates/now-ga-mongodb-atlas-flex-tier/",
+    "tags": [
+      "Launch",
+      "Price"
+    ]
+  },
+  {
+    "date": "2025-02-03",
+    "category": "databases",
+    "tool": "prisma-postgres",
+    "text": "Prisma Postgres became generally available, priced by database operations and storage.",
+    "source": "https://www.prisma.io/blog/prisma-postgres-the-future-of-serverless-databases",
+    "tags": [
+      "Launch"
+    ]
+  },
+  {
+    "date": "2025-01-29",
+    "category": "site-builders",
+    "tool": "webflow",
+    "text": "Webflow began moving existing paid Workspaces to per-seat pricing: full seats $39 a month yearly ($45 monthly), limited seats $15 ($19), reviewers free.",
+    "source": "https://help.webflow.com/hc/en-us/articles/36037948441363-Updates-to-our-pricing-and-product-strategy-for-December-2024",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-01-27",
+    "category": "databases",
+    "tool": "supabase",
+    "text": "Supabase's 0.5 GB free plan database limit now applies per active project instead of across the whole organisation.",
+    "source": "https://supabase.com/changelog/33121-relaxing-database-size-limit-on-free-plan-0-5-gb-database-size-per-project",
+    "tags": [
+      "Free tier",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-01-16",
+    "category": "forms",
+    "tool": "google-forms",
+    "text": "Google Workspace Business Standard, the paid plan listed for Google Forms, went from $12 to $14 per user a month for new customers, with Gemini included.",
+    "source": "https://workspace.google.com/blog/product-announcements/empowering-businesses-with-ai",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-01-15",
+    "category": "errors",
+    "tool": "bugsink",
+    "text": "Bugsink switched to the PolyForm Shield licence, free for non-competing use, replacing a paid licence for production use. It also launched a hosted service.",
+    "source": "https://www.bugsink.com/blog/new-license-new-pricing/",
+    "tags": [
+      "Licence",
+      "Launch"
+    ]
+  },
+  {
+    "date": "2025-01-14",
+    "category": "errors",
+    "tool": "bugsnag",
+    "text": "BugSnag became part of SmartBear Insight Hub, which includes its error monitoring, performance monitoring and distributed tracing.",
+    "source": "https://smartbear.com/news/news-releases/smartbear-delivers-ai-driven-hubs-to-transform-sof/",
+    "tags": [
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-01-10",
+    "category": "databases",
+    "tool": "xata",
+    "text": "Xata's free plan lost the search and files APIs. Pro and Enterprise plans are unaffected.",
+    "source": "https://xata.io/blog/changes-free-tier",
+    "tags": [
+      "Free tier",
+      "Plans"
+    ]
+  },
+  {
+    "date": "2025-01-01",
+    "category": "payments",
+    "tool": "gumroad",
+    "text": "Gumroad became merchant of record for all sales, collecting and remitting sales tax worldwide. Direct sales cost 10% + 50¢ plus card fees; Discover sales 30%.",
+    "source": "https://gumroad.com/blog/p/gumroad-is-becoming-a-merchant-of-record-more-updates",
+    "tags": [
+      "Price",
+      "Plans"
+    ]
+  }
+]

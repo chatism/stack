@@ -1,0 +1,38 @@
+name: Add to the Log
+description: A launch, shutdown, acquisition, plan or price change
+title: "Log: "
+labels: [log]
+body:
+  - type: input
+    id: product
+    attributes:
+      label: Product
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date it takes effect
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed?
+      description: Give the old figure and the new one when there is one.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: The vendor's announcement
+      placeholder: https://
+    validations:
+      required: true
+  - type: checkboxes
+    id: vendor
+    attributes:
+      label: Your connection
+      options:
+        - label: I work for this vendor or a competitor

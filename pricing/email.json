@@ -1,0 +1,1474 @@
+{
+  "checked_on": "2026-12-21",
+  "category": "email",
+  "unit": "emails sent per month",
+  "products": {
+    "resend": {
+      "source": "https://resend.com/pricing",
+      "plans": [
+        {
+          "name": "Free",
+          "monthly": 0,
+          "free": true,
+          "included": 3000,
+          "overage": null,
+          "max": 3000,
+          "notes": "100 emails a day."
+        },
+        {
+          "name": "Pro 50K",
+          "monthly": 20,
+          "included": 50000,
+          "overage": [
+            {
+              "from": 50000,
+              "to": null,
+              "per": 1000,
+              "price": 0.9
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Pro 100K",
+          "monthly": 35,
+          "included": 100000,
+          "overage": [
+            {
+              "from": 100000,
+              "to": null,
+              "per": 1000,
+              "price": 0.9
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Scale 100K",
+          "monthly": 90,
+          "included": 100000,
+          "overage": [
+            {
+              "from": 100000,
+              "to": null,
+              "per": 1000,
+              "price": 0.9
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Scale 200K",
+          "monthly": 160,
+          "included": 200000,
+          "overage": [
+            {
+              "from": 200000,
+              "to": null,
+              "per": 1000,
+              "price": 0.8
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Scale 500K",
+          "monthly": 350,
+          "included": 500000,
+          "overage": [
+            {
+              "from": 500000,
+              "to": null,
+              "per": 1000,
+              "price": 0.7
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Scale 1M",
+          "monthly": 650,
+          "included": 1000000,
+          "overage": [
+            {
+              "from": 1000000,
+              "to": null,
+              "per": 1000,
+              "price": 0.65
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Scale 1.5M",
+          "monthly": 825,
+          "included": 1500000,
+          "overage": [
+            {
+              "from": 1500000,
+              "to": null,
+              "per": 1000,
+              "price": 0.52
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Scale 2.5M",
+          "monthly": 1150,
+          "included": 2500000,
+          "overage": [
+            {
+              "from": 2500000,
+              "to": null,
+              "per": 1000,
+              "price": 0.46
+            }
+          ],
+          "max": null
+        }
+      ],
+      "contact_sales_above": 3000000,
+      "check": {
+        "10000": 20,
+        "50000": 20,
+        "100000": 35,
+        "500000": 350,
+        "1000000": 650,
+        "5000000": null
+      }
+    },
+    "postmark": {
+      "source": "https://postmarkapp.com/pricing",
+      "plans": [
+        {
+          "name": "Free (Developer)",
+          "monthly": 0,
+          "free": true,
+          "included": 100,
+          "overage": null,
+          "max": 100
+        },
+        {
+          "name": "Basic 10K",
+          "monthly": 15,
+          "included": 10000,
+          "overage": [
+            {
+              "from": 10000,
+              "to": null,
+              "per": 1000,
+              "price": 1.8
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Basic 50K",
+          "monthly": 55,
+          "included": 50000,
+          "overage": [
+            {
+              "from": 50000,
+              "to": null,
+              "per": 1000,
+              "price": 1.8
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Basic 125K",
+          "monthly": 115,
+          "included": 125000,
+          "overage": [
+            {
+              "from": 125000,
+              "to": null,
+              "per": 1000,
+              "price": 1.8
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Basic 300K",
+          "monthly": 245,
+          "included": 300000,
+          "overage": [
+            {
+              "from": 300000,
+              "to": null,
+              "per": 1000,
+              "price": 1.7
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Basic 700K",
+          "monthly": 455,
+          "included": 700000,
+          "overage": [
+            {
+              "from": 700000,
+              "to": null,
+              "per": 1000,
+              "price": 1.7
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Basic 1.5M",
+          "monthly": 775,
+          "included": 1500000,
+          "overage": [
+            {
+              "from": 1500000,
+              "to": null,
+              "per": 1000,
+              "price": 1.7
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Pro 10K",
+          "monthly": 16.5,
+          "included": 10000,
+          "overage": [
+            {
+              "from": 10000,
+              "to": null,
+              "per": 1000,
+              "price": 1.3
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Pro 50K",
+          "monthly": 60.5,
+          "included": 50000,
+          "overage": [
+            {
+              "from": 50000,
+              "to": null,
+              "per": 1000,
+              "price": 1.3
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Pro 125K",
+          "monthly": 126.5,
+          "included": 125000,
+          "overage": [
+            {
+              "from": 125000,
+              "to": null,
+              "per": 1000,
+              "price": 1.3
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Pro 300K",
+          "monthly": 269.5,
+          "included": 300000,
+          "overage": [
+            {
+              "from": 300000,
+              "to": null,
+              "per": 1000,
+              "price": 1.25
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Pro 700K",
+          "monthly": 500.5,
+          "included": 700000,
+          "overage": [
+            {
+              "from": 700000,
+              "to": null,
+              "per": 1000,
+              "price": 1.25
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Pro 1.5M",
+          "monthly": 852.5,
+          "included": 1500000,
+          "overage": [
+            {
+              "from": 1500000,
+              "to": null,
+              "per": 1000,
+              "price": 1.2
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Platform 10K",
+          "monthly": 18,
+          "included": 10000,
+          "overage": [
+            {
+              "from": 10000,
+              "to": null,
+              "per": 1000,
+              "price": 1.2
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Platform 50K",
+          "monthly": 66,
+          "included": 50000,
+          "overage": [
+            {
+              "from": 50000,
+              "to": null,
+              "per": 1000,
+              "price": 1.2
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Platform 125K",
+          "monthly": 138,
+          "included": 125000,
+          "overage": [
+            {
+              "from": 125000,
+              "to": null,
+              "per": 1000,
+              "price": 1.2
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Platform 300K",
+          "monthly": 294,
+          "included": 300000,
+          "overage": [
+            {
+              "from": 300000,
+              "to": null,
+              "per": 1000,
+              "price": 1.15
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Platform 700K",
+          "monthly": 546,
+          "included": 700000,
+          "overage": [
+            {
+              "from": 700000,
+              "to": null,
+              "per": 1000,
+              "price": 1.15
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Platform 1.5M",
+          "monthly": 930,
+          "included": 1500000,
+          "overage": [
+            {
+              "from": 1500000,
+              "to": null,
+              "per": 1000,
+              "price": 1.15
+            }
+          ],
+          "max": null
+        }
+      ],
+      "contact_sales_above": 3000000,
+      "check": {
+        "10000": 15,
+        "50000": 55,
+        "100000": 115,
+        "500000": 455,
+        "1000000": 775,
+        "5000000": null
+      }
+    },
+    "sendgrid": {
+      "source": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "sources": [
+        "https://www.twilio.com/en-us/products/email-api/pricing",
+        "https://support.sendgrid.com/hc/en-us/articles/40779261694875-Twilio-SendGrid-Overage-Rates"
+      ],
+      "plans": [
+        {
+          "name": "Free Trial",
+          "free": true,
+          "monthly": 0,
+          "included": null,
+          "overage": null,
+          "max": null,
+          "notes": "100 emails a day for 60 days only; not a permanent plan.",
+          "trial": true
+        },
+        {
+          "name": "Essentials 50K",
+          "monthly": 19.95,
+          "included": 50000,
+          "overage": null,
+          "max": null
+        },
+        {
+          "name": "Essentials 100K",
+          "monthly": 34.95,
+          "included": 100000,
+          "overage": null,
+          "max": null
+        },
+        {
+          "name": "Pro 100K",
+          "monthly": 89.95,
+          "included": 100000,
+          "overage": null,
+          "max": null
+        },
+        {
+          "name": "Pro 300K",
+          "monthly": 249,
+          "included": 300000,
+          "overage": null,
+          "max": null
+        },
+        {
+          "name": "Pro 700K",
+          "monthly": 499,
+          "included": 700000,
+          "overage": null,
+          "max": null
+        },
+        {
+          "name": "Pro 1.5M",
+          "monthly": 799,
+          "included": 1500000,
+          "overage": null,
+          "max": null
+        },
+        {
+          "name": "Pro 2.5M",
+          "monthly": 1099,
+          "included": 2500000,
+          "overage": null,
+          "max": null
+        }
+      ],
+      "contact_sales_above": 2500000,
+      "check": {
+        "10000": 19.95,
+        "50000": 19.95,
+        "100000": 34.95,
+        "500000": 499,
+        "1000000": 799,
+        "5000000": null
+      }
+    },
+    "mailgun": {
+      "source": "https://www.mailgun.com/pricing/",
+      "plans": [
+        {
+          "name": "Free",
+          "monthly": 0,
+          "free": true,
+          "included": 3000,
+          "overage": null,
+          "max": 3000,
+          "notes": "100 emails a day."
+        },
+        {
+          "name": "Basic 10K",
+          "monthly": 15,
+          "included": 10000,
+          "overage": [
+            {
+              "from": 10000,
+              "to": null,
+              "per": 1000,
+              "price": 1.8
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Foundation 50K",
+          "monthly": 35,
+          "included": 50000,
+          "overage": [
+            {
+              "from": 50000,
+              "to": null,
+              "per": 1000,
+              "price": 1.3
+            }
+          ],
+          "max": null,
+          "notes": "First month free."
+        },
+        {
+          "name": "Foundation 100K",
+          "monthly": 75,
+          "included": 100000,
+          "overage": [
+            {
+              "from": 100000,
+              "to": null,
+              "per": 1000,
+              "price": 1.1
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Scale 100K",
+          "monthly": 90,
+          "included": 100000,
+          "overage": [
+            {
+              "from": 100000,
+              "to": null,
+              "per": 1000,
+              "price": 1.1
+            }
+          ],
+          "max": null,
+          "notes": "First month free."
+        },
+        {
+          "name": "Scale 250K",
+          "monthly": 215,
+          "included": 250000,
+          "overage": [
+            {
+              "from": 250000,
+              "to": null,
+              "per": 1000,
+              "price": 0.9
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Scale 500K",
+          "monthly": 400,
+          "included": 500000,
+          "overage": [
+            {
+              "from": 500000,
+              "to": null,
+              "per": 1000,
+              "price": 0.75
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Scale 750K",
+          "monthly": 550,
+          "included": 750000,
+          "overage": [
+            {
+              "from": 750000,
+              "to": null,
+              "per": 1000,
+              "price": 0.6
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Scale 1M",
+          "monthly": 700,
+          "included": 1000000,
+          "overage": [
+            {
+              "from": 1000000,
+              "to": null,
+              "per": 1000,
+              "price": 0.5
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Scale 2.5M",
+          "monthly": 1250,
+          "included": 2500000,
+          "overage": [
+            {
+              "from": 2500000,
+              "to": null,
+              "per": 1000,
+              "price": 0.4
+            }
+          ],
+          "max": null
+        }
+      ],
+      "contact_sales_above": 2500000,
+      "check": {
+        "10000": 15,
+        "50000": 35,
+        "100000": 75,
+        "500000": 400,
+        "1000000": 700.0,
+        "5000000": null
+      }
+    },
+    "ses": {
+      "source": "https://aws.amazon.com/ses/pricing/",
+      "plans": [
+        {
+          "name": "A la carte",
+          "monthly": 0,
+          "included": 0,
+          "max": null,
+          "overage": [
+            {
+              "from": 0,
+              "to": null,
+              "per": 1000,
+              "price": 0.1
+            }
+          ],
+          "notes": "No base fee. Attachments $0.12/GB. New accounts default to Essentials from 2026-07-21 but can switch to a la carte at any time."
+        },
+        {
+          "name": "Essentials",
+          "monthly": 0,
+          "included": 0,
+          "max": null,
+          "overage": [
+            {
+              "from": 0,
+              "to": 10000000,
+              "per": 1000,
+              "price": 0.16
+            },
+            {
+              "from": 10000000,
+              "to": 100000000,
+              "per": 1000,
+              "price": 0.14
+            },
+            {
+              "from": 100000000,
+              "to": null,
+              "per": 1000,
+              "price": 0.11
+            }
+          ],
+          "notes": "Default for new accounts from 2026-07-21. Marginal tiers."
+        },
+        {
+          "name": "Pro",
+          "monthly": 105,
+          "included": 0,
+          "max": null,
+          "overage": [
+            {
+              "from": 0,
+              "to": 10000000,
+              "per": 1000,
+              "price": 0.22
+            },
+            {
+              "from": 10000000,
+              "to": 100000000,
+              "per": 1000,
+              "price": 0.17
+            },
+            {
+              "from": 100000000,
+              "to": null,
+              "per": 1000,
+              "price": 0.12
+            }
+          ],
+          "notes": "$105 per account per region a month plus per-email fees; adds deliverability tooling."
+        },
+        {
+          "name": "Enterprise",
+          "monthly": 500,
+          "included": 0,
+          "max": null,
+          "overage": [
+            {
+              "from": 0,
+              "to": 10000000,
+              "per": 1000,
+              "price": 0.23
+            },
+            {
+              "from": 10000000,
+              "to": 100000000,
+              "per": 1000,
+              "price": 0.18
+            },
+            {
+              "from": 100000000,
+              "to": null,
+              "per": 1000,
+              "price": 0.13
+            }
+          ],
+          "notes": "$500 per account per region a month plus per-email fees."
+        }
+      ],
+      "contact_sales_above": null,
+      "check": {
+        "10000": 1.0,
+        "50000": 5.0,
+        "100000": 10.0,
+        "500000": 50.0,
+        "1000000": 100.0,
+        "5000000": 500.0
+      }
+    },
+    "loops": {
+      "source": "https://loops.so/pricing",
+      "unit_note": "Priced by subscribed contacts, not emails sent; paid plans have unlimited sends.",
+      "plans": [
+        {
+          "name": "Free",
+          "free": true,
+          "monthly": 0,
+          "included": 4000,
+          "overage": null,
+          "max": 4000,
+          "notes": "4,000 sends per rolling 30 days to the first 1,000 contacts; Loops branding."
+        },
+        {
+          "name": "Growth",
+          "monthly": 49,
+          "included": null,
+          "overage": null,
+          "max": null,
+          "notes": "Starts at $49/mo for up to 5,000 subscribed contacts; unlimited marketing and transactional sends. Prices for more contacts are not published."
+        }
+      ],
+      "contact_sales_above": null,
+      "check_null_reason": "Cost depends on subscribed contacts, not send volume; Growth starts at $49/mo for 5,000 contacts with unlimited sends.",
+      "check": {
+        "10000": null,
+        "50000": null,
+        "100000": null,
+        "500000": null,
+        "1000000": null,
+        "5000000": null
+      }
+    },
+    "plunk": {
+      "source": "https://www.useplunk.com/pricing",
+      "currency": "EUR",
+      "plans": [
+        {
+          "name": "Free",
+          "free": true,
+          "monthly": 0,
+          "included": 1000,
+          "overage": null,
+          "max": 1000,
+          "notes": "Plunk branding."
+        },
+        {
+          "name": "Pay as you grow",
+          "monthly": 0,
+          "included": 0,
+          "max": null,
+          "overage": [
+            {
+              "from": 0,
+              "to": null,
+              "per": 1,
+              "price": 0.001
+            }
+          ],
+          "notes": "EUR 0.001 per email, no base fee, monthly spend cap. Costs count every email as billed."
+        }
+      ],
+      "contact_sales_above": null,
+      "check": {
+        "10000": 10.0,
+        "50000": 50.0,
+        "100000": 100.0,
+        "500000": 500.0,
+        "1000000": 1000.0,
+        "5000000": 5000.0
+      }
+    },
+    "brevo": {
+      "source": "https://www.brevo.com/pricing/",
+      "sources": [
+        "https://www.brevo.com/pricing/",
+        "https://www.brevo.com/pricing.md",
+        "https://pricing-backend.brevo.com/public/pricing/api/plans/all?currency=USD"
+      ],
+      "plans": [
+        {
+          "name": "Free",
+          "free": true,
+          "monthly": 0,
+          "included": null,
+          "overage": null,
+          "max": null,
+          "daily_limit": 300,
+          "notes": "300 emails a day."
+        },
+        {
+          "name": "Starter",
+          "bands": [
+            {
+              "upTo": 5000,
+              "monthly": 9,
+              "yearly_monthly": 8.08
+            },
+            {
+              "upTo": 10000,
+              "monthly": 17,
+              "yearly_monthly": 15.25
+            },
+            {
+              "upTo": 15000,
+              "monthly": 25,
+              "yearly_monthly": 22.5
+            },
+            {
+              "upTo": 20000,
+              "monthly": 32,
+              "yearly_monthly": 28.75
+            },
+            {
+              "upTo": 30000,
+              "monthly": 39,
+              "yearly_monthly": 35.08
+            },
+            {
+              "upTo": 40000,
+              "monthly": 46,
+              "yearly_monthly": 41.42
+            },
+            {
+              "upTo": 50000,
+              "monthly": 56,
+              "yearly_monthly": 50.42
+            },
+            {
+              "upTo": 60000,
+              "monthly": 65,
+              "yearly_monthly": 58.5
+            },
+            {
+              "upTo": 80000,
+              "monthly": 74,
+              "yearly_monthly": 66.58
+            },
+            {
+              "upTo": 100000,
+              "monthly": 82,
+              "yearly_monthly": 73.75
+            }
+          ],
+          "contact_sales_above": 100000,
+          "notes": "$9 base plus an email-credit band; one seat. Transactional and marketing sends share the volume."
+        },
+        {
+          "name": "Standard",
+          "bands": [
+            {
+              "upTo": 5000,
+              "monthly": 18,
+              "yearly_monthly": 16.17
+            },
+            {
+              "upTo": 10000,
+              "monthly": 35,
+              "yearly_monthly": 31.5
+            },
+            {
+              "upTo": 15000,
+              "monthly": 49,
+              "yearly_monthly": 44.08
+            },
+            {
+              "upTo": 20000,
+              "monthly": 69,
+              "yearly_monthly": 62.08
+            },
+            {
+              "upTo": 30000,
+              "monthly": 79,
+              "yearly_monthly": 71.08
+            },
+            {
+              "upTo": 40000,
+              "monthly": 89,
+              "yearly_monthly": 80.08
+            },
+            {
+              "upTo": 50000,
+              "monthly": 97,
+              "yearly_monthly": 87.25
+            },
+            {
+              "upTo": 60000,
+              "monthly": 104,
+              "yearly_monthly": 93.58
+            },
+            {
+              "upTo": 80000,
+              "monthly": 119,
+              "yearly_monthly": 107.08
+            },
+            {
+              "upTo": 100000,
+              "monthly": 139,
+              "yearly_monthly": 125.08
+            },
+            {
+              "upTo": 150000,
+              "monthly": 179,
+              "yearly_monthly": 161.08
+            },
+            {
+              "upTo": 250000,
+              "monthly": 249,
+              "yearly_monthly": 224.08
+            },
+            {
+              "upTo": 350000,
+              "monthly": 309,
+              "yearly_monthly": 278.08
+            },
+            {
+              "upTo": 500000,
+              "monthly": 429,
+              "yearly_monthly": 386.08
+            }
+          ],
+          "contact_sales_above": 500000,
+          "notes": "$18 base plus an email-credit band; adds automation and A/B tests."
+        },
+        {
+          "name": "Professional",
+          "bands": [
+            {
+              "upTo": 150000,
+              "monthly": 499,
+              "yearly_monthly": 449.08
+            },
+            {
+              "upTo": 250000,
+              "monthly": 599,
+              "yearly_monthly": 539.08
+            },
+            {
+              "upTo": 500000,
+              "monthly": 699,
+              "yearly_monthly": 629.08
+            },
+            {
+              "upTo": 1000000,
+              "monthly": 999,
+              "yearly_monthly": 899.08
+            },
+            {
+              "upTo": 2000000,
+              "monthly": 1479,
+              "yearly_monthly": 1331.08
+            },
+            {
+              "upTo": 3000000,
+              "monthly": 1863,
+              "yearly_monthly": 1676.67
+            },
+            {
+              "upTo": 4000000,
+              "monthly": 2170,
+              "yearly_monthly": 1953.0
+            },
+            {
+              "upTo": 5000000,
+              "monthly": 2447,
+              "yearly_monthly": 2202.33
+            },
+            {
+              "upTo": 6000000,
+              "monthly": 2866,
+              "yearly_monthly": 2579.42
+            },
+            {
+              "upTo": 7000000,
+              "monthly": 3285,
+              "yearly_monthly": 2956.5
+            },
+            {
+              "upTo": 8000000,
+              "monthly": 3705,
+              "yearly_monthly": 3334.5
+            },
+            {
+              "upTo": 10000000,
+              "monthly": 4543,
+              "yearly_monthly": 4088.67
+            }
+          ],
+          "contact_sales_above": 10000000,
+          "notes": "$350 base plus credit band ($499 entry at 150K). Brevo also lists a $109 a month 'Professional plan fees' item and doesn't say if it's charged on top."
+        }
+      ],
+      "contact_sales_above": 10000000,
+      "check": {
+        "10000": 17,
+        "50000": 56,
+        "100000": 82,
+        "500000": 429,
+        "1000000": 999,
+        "5000000": 2447
+      }
+    },
+    "mailersend": {
+      "source": "https://www.mailersend.com/pricing",
+      "plans": [
+        {
+          "name": "Free",
+          "monthly": 0,
+          "free": true,
+          "included": 500,
+          "overage": null,
+          "max": 500
+        },
+        {
+          "name": "Hobby",
+          "monthly": 7,
+          "yearly_monthly": 5.6,
+          "included": 5000,
+          "overage": [
+            {
+              "from": 5000,
+              "to": null,
+              "per": 1000,
+              "price": 1.5
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Starter 50K",
+          "monthly": 35,
+          "yearly_monthly": 31.5,
+          "included": 50000,
+          "overage": [
+            {
+              "from": 50000,
+              "to": null,
+              "per": 1000,
+              "price": 1.3
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Starter 100K",
+          "monthly": 68,
+          "yearly_monthly": 61.2,
+          "included": 100000,
+          "overage": [
+            {
+              "from": 100000,
+              "to": null,
+              "per": 1000,
+              "price": 1.3
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Starter 250K",
+          "monthly": 162.5,
+          "yearly_monthly": 146.25,
+          "included": 250000,
+          "overage": [
+            {
+              "from": 250000,
+              "to": null,
+              "per": 1000,
+              "price": 1.1
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Starter 500K",
+          "monthly": 325,
+          "yearly_monthly": 292.5,
+          "included": 500000,
+          "overage": [
+            {
+              "from": 500000,
+              "to": null,
+              "per": 1000,
+              "price": 1.1
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Starter 1M",
+          "monthly": 600,
+          "yearly_monthly": 540,
+          "included": 1000000,
+          "overage": [
+            {
+              "from": 1000000,
+              "to": null,
+              "per": 1000,
+              "price": 1.0
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Professional 50K",
+          "monthly": 110,
+          "yearly_monthly": 99,
+          "included": 50000,
+          "overage": [
+            {
+              "from": 50000,
+              "to": null,
+              "per": 1000,
+              "price": 1.3
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Professional 100K",
+          "monthly": 140,
+          "yearly_monthly": 126,
+          "included": 100000,
+          "overage": [
+            {
+              "from": 100000,
+              "to": null,
+              "per": 1000,
+              "price": 1.3
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Professional 250K",
+          "monthly": 275,
+          "yearly_monthly": 247.5,
+          "included": 250000,
+          "overage": [
+            {
+              "from": 250000,
+              "to": null,
+              "per": 1000,
+              "price": 1.0
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Professional 500K",
+          "monthly": 525,
+          "yearly_monthly": 472.5,
+          "included": 500000,
+          "overage": [
+            {
+              "from": 500000,
+              "to": null,
+              "per": 1000,
+              "price": 0.8
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Professional 1M",
+          "monthly": 1000,
+          "yearly_monthly": 900,
+          "included": 1000000,
+          "overage": [
+            {
+              "from": 1000000,
+              "to": null,
+              "per": 1000,
+              "price": 0.6
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Professional 1.5M",
+          "monthly": 1350,
+          "yearly_monthly": 1215,
+          "included": 1500000,
+          "overage": [
+            {
+              "from": 1500000,
+              "to": null,
+              "per": 1000,
+              "price": 0.6
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Professional 2M",
+          "monthly": 1600,
+          "yearly_monthly": 1440,
+          "included": 2000000,
+          "overage": [
+            {
+              "from": 2000000,
+              "to": null,
+              "per": 1000,
+              "price": 0.5
+            }
+          ],
+          "max": null
+        }
+      ],
+      "contact_sales_above": 2000000,
+      "check": {
+        "10000": 14.5,
+        "50000": 35,
+        "100000": 68,
+        "500000": 325,
+        "1000000": 600,
+        "5000000": null
+      }
+    },
+    "mailtrap": {
+      "source": "https://mailtrap.io/pricing/",
+      "plans": [
+        {
+          "name": "Free",
+          "monthly": 0,
+          "free": true,
+          "included": 4000,
+          "overage": null,
+          "max": 4000,
+          "notes": "150 emails a day; sending stops at the limit."
+        },
+        {
+          "name": "Basic 10K",
+          "monthly": 15,
+          "yearly_monthly": 12,
+          "included": 10000,
+          "overage": [
+            {
+              "from": 10000,
+              "to": null,
+              "per": 1000,
+              "price": 1.0
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Basic 50K",
+          "monthly": 20,
+          "yearly_monthly": 16,
+          "included": 50000,
+          "overage": [
+            {
+              "from": 50000,
+              "to": null,
+              "per": 1000,
+              "price": 1.0
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Basic 100K",
+          "monthly": 30,
+          "yearly_monthly": 24,
+          "included": 100000,
+          "overage": [
+            {
+              "from": 100000,
+              "to": null,
+              "per": 1000,
+              "price": 1.0
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Business 100K",
+          "monthly": 85,
+          "yearly_monthly": 68,
+          "included": 100000,
+          "overage": [
+            {
+              "from": 100000,
+              "to": null,
+              "per": 1000,
+              "price": 0.88
+            }
+          ],
+          "max": null,
+          "notes": "Dedicated IP and auto warm-up."
+        },
+        {
+          "name": "Business 250K",
+          "monthly": 200,
+          "yearly_monthly": 160,
+          "included": 250000,
+          "overage": [
+            {
+              "from": 250000,
+              "to": null,
+              "per": 1000,
+              "price": 0.88
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Business 500K",
+          "monthly": 300,
+          "yearly_monthly": 240,
+          "included": 500000,
+          "overage": [
+            {
+              "from": 500000,
+              "to": null,
+              "per": 1000,
+              "price": 0.88
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Business 750K",
+          "monthly": 450,
+          "yearly_monthly": 360,
+          "included": 750000,
+          "overage": [
+            {
+              "from": 750000,
+              "to": null,
+              "per": 1000,
+              "price": 0.88
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Enterprise 1.5M",
+          "monthly": 750,
+          "yearly_monthly": 600,
+          "included": 1500000,
+          "overage": [
+            {
+              "from": 1500000,
+              "to": null,
+              "per": 1000,
+              "price": 0.55
+            }
+          ],
+          "max": null
+        },
+        {
+          "name": "Enterprise 2.5M",
+          "monthly": 1250,
+          "yearly_monthly": 1000,
+          "included": 2500000,
+          "overage": [
+            {
+              "from": 2500000,
+              "to": null,
+              "per": 1000,
+              "price": 0.55
+            }
+          ],
+          "max": null
+        }
+      ],
+      "contact_sales_above": 2500000,
+      "check": {
+        "10000": 15,
+        "50000": 20,
+        "100000": 30,
+        "500000": 300,
+        "1000000": 670.0,
+        "5000000": null
+      }
+    },
+    "cloudflare-email": {
+      "source": "https://developers.cloudflare.com/email-service/platform/pricing/",
+      "sources": [
+        "https://developers.cloudflare.com/email-service/platform/pricing/",
+        "https://developers.cloudflare.com/workers/platform/pricing/"
+      ],
+      "plans": [
+        {
+          "name": "Workers Free",
+          "free": true,
+          "monthly": 0,
+          "included": null,
+          "overage": null,
+          "max": 0,
+          "notes": "Sends only to your own verified addresses."
+        },
+        {
+          "name": "Workers Paid",
+          "monthly": 5,
+          "included": 3000,
+          "max": null,
+          "overage": [
+            {
+              "from": 3000,
+              "to": null,
+              "per": 1000,
+              "price": 0.35
+            }
+          ],
+          "notes": "$5/mo is the Workers Paid account minimum, which also covers other Workers usage."
+        }
+      ],
+      "contact_sales_above": null,
+      "check": {
+        "10000": 7.45,
+        "50000": 21.45,
+        "100000": 38.95,
+        "500000": 178.95,
+        "1000000": 353.95,
+        "5000000": 1753.95
+      }
+    }
+  }
+}

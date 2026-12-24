@@ -1,0 +1,5974 @@
+{
+  "checked_on": "2026-12-21",
+  "bucket_definitions": {
+    "domestic": "card issued in the seller's country (for Stripe's EEA pages: any 'standard European Economic Area card')",
+    "eea": "card issued in another EEA country",
+    "uk": "card issued in the UK",
+    "us": "card issued in the US",
+    "international": "any other card",
+    "note": "Every bucket is the full rate (base + surcharge), percent of the charge plus a fixed fee in the entry's currency. A region the vendor does not split out carries the rate of the bucket the vendor puts it in (usually international). 'fx' is the extra percent when currency conversion is needed; 'billing' is the extra percent for subscriptions."
+  },
+  "countries": [
+    {
+      "code": "US",
+      "name": "United States",
+      "currency": "USD",
+      "regions": [
+        "domestic",
+        "international"
+      ]
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "currency": "GBP",
+      "regions": [
+        "domestic",
+        "eea",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "currency": "EUR",
+      "regions": [
+        "domestic",
+        "eea",
+        "uk",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "currency": "EUR",
+      "regions": [
+        "domestic",
+        "eea",
+        "uk",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "currency": "EUR",
+      "regions": [
+        "domestic",
+        "eea",
+        "uk",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "currency": "EUR",
+      "regions": [
+        "domestic",
+        "eea",
+        "uk",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "currency": "EUR",
+      "regions": [
+        "domestic",
+        "eea",
+        "uk",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "currency": "PLN",
+      "regions": [
+        "domestic",
+        "eea",
+        "uk",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "currency": "CHF",
+      "regions": [
+        "domestic",
+        "eea",
+        "uk",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "currency": "CAD",
+      "regions": [
+        "domestic",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "currency": "AUD",
+      "regions": [
+        "domestic",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "NZ",
+      "name": "New Zealand",
+      "currency": "NZD",
+      "regions": [
+        "domestic",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "currency": "INR",
+      "regions": [
+        "domestic",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "currency": "SGD",
+      "regions": [
+        "domestic",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "HK",
+      "name": "Hong Kong",
+      "currency": "HKD",
+      "regions": [
+        "domestic",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "currency": "JPY",
+      "regions": [
+        "domestic",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "currency": "BRL",
+      "regions": [
+        "domestic",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "currency": "MXN",
+      "regions": [
+        "domestic",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "currency": "AED",
+      "regions": [
+        "domestic",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "NG",
+      "name": "Nigeria",
+      "currency": "NGN",
+      "regions": [
+        "domestic",
+        "us",
+        "international"
+      ]
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "currency": "ZAR",
+      "regions": [
+        "domestic",
+        "us",
+        "international"
+      ]
+    }
+  ],
+  "products": {
+    "stripe": {
+      "US": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 2.9,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 4.4,
+            "fixed": 0.3
+          }
+        },
+        "fx": 1,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": 0.5,
+          "complete": [
+            {
+              "up_to": 200,
+              "monthly": 90
+            },
+            {
+              "up_to": 1000,
+              "monthly": 430
+            },
+            {
+              "up_to": 2500,
+              "monthly": 1000
+            },
+            {
+              "up_to": 5000,
+              "monthly": 1500
+            }
+          ],
+          "currency": "USD",
+          "source": "https://stripe.com/tax/pricing",
+          "notes": "Tax Complete tiers are by transactions a month, on a 1-year contract, and also cap registrations (2, 4, 6, 10 a year) and filings. Over 5,000 transactions: contact sales."
+        },
+        "source": "https://stripe.com/payments/pricing",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://stripe.com/payments/pricing"
+        }
+      },
+      "GB": {
+        "available": true,
+        "currency": "GBP",
+        "buckets": {
+          "domestic": {
+            "percent": 1.5,
+            "fixed": 0.2
+          },
+          "eea": {
+            "percent": 2.5,
+            "fixed": 0.2
+          },
+          "us": {
+            "percent": 3.15,
+            "fixed": 0.2
+          },
+          "international": {
+            "percent": 3.15,
+            "fixed": 0.2
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": 0.4,
+          "complete": [
+            {
+              "up_to": 200,
+              "monthly": 70
+            },
+            {
+              "up_to": 1000,
+              "monthly": 340
+            },
+            {
+              "up_to": 2500,
+              "monthly": 800
+            },
+            {
+              "up_to": 5000,
+              "monthly": 1200
+            }
+          ],
+          "currency": "GBP",
+          "source": "https://stripe.com/gb/tax/pricing",
+          "notes": "Tax Complete tiers are by transactions a month, on a 1-year contract, and also cap registrations (2, 4, 6, 10 a year) and filings. Over 5,000 transactions: contact sales."
+        },
+        "source": "https://stripe.com/gb/payments/pricing",
+        "dispute": {
+          "fee": 20,
+          "currency": "GBP",
+          "source": "https://stripe.com/gb/payments/pricing"
+        }
+      },
+      "DE": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 1.5,
+            "fixed": 0.25
+          },
+          "eea": {
+            "percent": 1.5,
+            "fixed": 0.25
+          },
+          "uk": {
+            "percent": 2.5,
+            "fixed": 0.25
+          },
+          "us": {
+            "percent": 3.15,
+            "fixed": 0.25
+          },
+          "international": {
+            "percent": 3.15,
+            "fixed": 0.25
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": 0.45,
+          "complete": [
+            {
+              "up_to": 200,
+              "monthly": 80
+            },
+            {
+              "up_to": 1000,
+              "monthly": 400
+            },
+            {
+              "up_to": 2500,
+              "monthly": 930
+            },
+            {
+              "up_to": 5000,
+              "monthly": 1400
+            }
+          ],
+          "currency": "EUR",
+          "source": "https://stripe.com/en-de/tax/pricing",
+          "notes": "Tax Complete tiers are by transactions a month, on a 1-year contract, and also cap registrations (2, 4, 6, 10 a year) and filings. Over 5,000 transactions: contact sales."
+        },
+        "source": "https://stripe.com/en-de/payments/pricing",
+        "dispute": {
+          "fee": 20,
+          "currency": "EUR",
+          "source": "https://stripe.com/en-de/payments/pricing"
+        }
+      },
+      "FR": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 1.5,
+            "fixed": 0.25
+          },
+          "eea": {
+            "percent": 1.5,
+            "fixed": 0.25
+          },
+          "uk": {
+            "percent": 2.5,
+            "fixed": 0.25
+          },
+          "us": {
+            "percent": 3.15,
+            "fixed": 0.25
+          },
+          "international": {
+            "percent": 3.15,
+            "fixed": 0.25
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": null,
+          "complete": [
+            {
+              "up_to": 200,
+              "monthly": 80
+            },
+            {
+              "up_to": 1000,
+              "monthly": 400
+            },
+            {
+              "up_to": 2500,
+              "monthly": 930
+            },
+            {
+              "up_to": 5000,
+              "monthly": 1400
+            }
+          ],
+          "currency": "EUR",
+          "source": "https://stripe.com/en-fr/tax/pricing",
+          "notes": "Tax Complete tiers are by transactions a month, on a 1-year contract, and also cap registrations (2, 4, 6, 10 a year) and filings. Over 5,000 transactions: contact sales."
+        },
+        "source": "https://stripe.com/en-fr/payments/pricing",
+        "dispute": {
+          "fee": 20,
+          "currency": "EUR",
+          "source": "https://stripe.com/en-fr/payments/pricing"
+        }
+      },
+      "NL": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 1.5,
+            "fixed": 0.25
+          },
+          "eea": {
+            "percent": 1.5,
+            "fixed": 0.25
+          },
+          "uk": {
+            "percent": 2.5,
+            "fixed": 0.25
+          },
+          "us": {
+            "percent": 3.15,
+            "fixed": 0.25
+          },
+          "international": {
+            "percent": 3.15,
+            "fixed": 0.25
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": null,
+          "complete": [
+            {
+              "up_to": 200,
+              "monthly": 80
+            },
+            {
+              "up_to": 1000,
+              "monthly": 400
+            },
+            {
+              "up_to": 2500,
+              "monthly": 930
+            },
+            {
+              "up_to": 5000,
+              "monthly": 1400
+            }
+          ],
+          "currency": "EUR",
+          "source": "https://stripe.com/en-nl/tax/pricing",
+          "notes": "Tax Complete tiers are by transactions a month, on a 1-year contract, and also cap registrations (2, 4, 6, 10 a year) and filings. Over 5,000 transactions: contact sales."
+        },
+        "source": "https://stripe.com/en-nl/payments/pricing",
+        "dispute": {
+          "fee": 20,
+          "currency": "EUR",
+          "source": "https://stripe.com/en-nl/payments/pricing"
+        }
+      },
+      "IE": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 1.5,
+            "fixed": 0.25
+          },
+          "eea": {
+            "percent": 1.5,
+            "fixed": 0.25
+          },
+          "uk": {
+            "percent": 2.5,
+            "fixed": 0.25
+          },
+          "us": {
+            "percent": 3.15,
+            "fixed": 0.25
+          },
+          "international": {
+            "percent": 3.15,
+            "fixed": 0.25
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": null,
+          "complete": [
+            {
+              "up_to": 200,
+              "monthly": 80
+            },
+            {
+              "up_to": 1000,
+              "monthly": 400
+            },
+            {
+              "up_to": 2500,
+              "monthly": 930
+            },
+            {
+              "up_to": 5000,
+              "monthly": 1400
+            }
+          ],
+          "currency": "EUR",
+          "source": "https://stripe.com/ie/tax/pricing",
+          "notes": "Tax Complete tiers are by transactions a month, on a 1-year contract, and also cap registrations (2, 4, 6, 10 a year) and filings. Over 5,000 transactions: contact sales."
+        },
+        "source": "https://stripe.com/ie/payments/pricing",
+        "dispute": {
+          "fee": 20,
+          "currency": "EUR",
+          "source": "https://stripe.com/ie/payments/pricing"
+        }
+      },
+      "ES": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 1.5,
+            "fixed": 0.25
+          },
+          "eea": {
+            "percent": 1.5,
+            "fixed": 0.25
+          },
+          "uk": {
+            "percent": 2.5,
+            "fixed": 0.25
+          },
+          "us": {
+            "percent": 3.15,
+            "fixed": 0.25
+          },
+          "international": {
+            "percent": 3.15,
+            "fixed": 0.25
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": null,
+          "complete": [
+            {
+              "up_to": 200,
+              "monthly": 80
+            },
+            {
+              "up_to": 1000,
+              "monthly": 400
+            },
+            {
+              "up_to": 2500,
+              "monthly": 930
+            },
+            {
+              "up_to": 5000,
+              "monthly": 1400
+            }
+          ],
+          "currency": "EUR",
+          "source": "https://stripe.com/en-es/tax/pricing",
+          "notes": "Tax Complete tiers are by transactions a month, on a 1-year contract, and also cap registrations (2, 4, 6, 10 a year) and filings. Over 5,000 transactions: contact sales."
+        },
+        "source": "https://stripe.com/en-es/payments/pricing",
+        "dispute": {
+          "fee": 20,
+          "currency": "EUR",
+          "source": "https://stripe.com/en-es/payments/pricing"
+        }
+      },
+      "PL": {
+        "available": true,
+        "currency": "PLN",
+        "buckets": {
+          "domestic": {
+            "percent": 1.5,
+            "fixed": 1.0
+          },
+          "eea": {
+            "percent": 1.5,
+            "fixed": 1.0
+          },
+          "uk": {
+            "percent": 2.5,
+            "fixed": 1.0
+          },
+          "us": {
+            "percent": 3.25,
+            "fixed": 1.0
+          },
+          "international": {
+            "percent": 3.25,
+            "fixed": 1.0
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": 2.0,
+          "complete": [
+            {
+              "up_to": 200,
+              "monthly": 360
+            },
+            {
+              "up_to": 1000,
+              "monthly": 1700
+            },
+            {
+              "up_to": 2500,
+              "monthly": 4000
+            },
+            {
+              "up_to": 5000,
+              "monthly": 6000
+            }
+          ],
+          "currency": "PLN",
+          "source": "https://stripe.com/en-pl/tax/pricing",
+          "notes": "Tax Complete tiers are by transactions a month, on a 1-year contract, and also cap registrations (2, 4, 6, 10 a year) and filings. Over 5,000 transactions: contact sales."
+        },
+        "source": "https://stripe.com/en-pl/payments/pricing",
+        "dispute": {
+          "fee": 90,
+          "currency": "PLN",
+          "source": "https://stripe.com/en-pl/payments/pricing"
+        }
+      },
+      "CH": {
+        "available": true,
+        "currency": "CHF",
+        "buckets": {
+          "domestic": {
+            "percent": 2.9,
+            "fixed": 0.3
+          },
+          "eea": {
+            "percent": 3.25,
+            "fixed": 0.3
+          },
+          "uk": {
+            "percent": 3.25,
+            "fixed": 0.3
+          },
+          "us": {
+            "percent": 3.25,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 3.25,
+            "fixed": 0.3
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": 0.5,
+          "complete": [
+            {
+              "up_to": 200,
+              "monthly": 80
+            },
+            {
+              "up_to": 1000,
+              "monthly": 400
+            },
+            {
+              "up_to": 2500,
+              "monthly": 930
+            },
+            {
+              "up_to": 5000,
+              "monthly": 1300
+            }
+          ],
+          "currency": "CHF",
+          "source": "https://stripe.com/en-ch/tax/pricing",
+          "notes": "Tax Complete tiers are by transactions a month, on a 1-year contract, and also cap registrations (2, 4, 6, 10 a year) and filings. Over 5,000 transactions: contact sales."
+        },
+        "source": "https://stripe.com/en-ch/payments/pricing",
+        "dispute": {
+          "fee": 20,
+          "currency": "CHF",
+          "source": "https://stripe.com/en-ch/payments/pricing"
+        }
+      },
+      "CA": {
+        "available": true,
+        "currency": "CAD",
+        "buckets": {
+          "domestic": {
+            "percent": 2.9,
+            "fixed": 0.3
+          },
+          "us": {
+            "percent": 3.7,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 3.7,
+            "fixed": 0.3
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": 0.5,
+          "complete": [
+            {
+              "up_to": 200,
+              "monthly": 120
+            },
+            {
+              "up_to": 1000,
+              "monthly": 580
+            },
+            {
+              "up_to": 2500,
+              "monthly": 1350
+            },
+            {
+              "up_to": 5000,
+              "monthly": 2000
+            }
+          ],
+          "currency": "CAD",
+          "source": "https://stripe.com/en-ca/tax/pricing",
+          "notes": "Tax Complete tiers are by transactions a month, on a 1-year contract, and also cap registrations (2, 4, 6, 10 a year) and filings. Over 5,000 transactions: contact sales."
+        },
+        "source": "https://stripe.com/en-ca/payments/pricing",
+        "dispute": {
+          "fee": 15,
+          "currency": "CAD",
+          "source": "https://stripe.com/en-ca/payments/pricing"
+        }
+      },
+      "AU": {
+        "available": true,
+        "currency": "AUD",
+        "buckets": {
+          "domestic": {
+            "percent": 1.65,
+            "fixed": 0.3
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 3.5,
+            "fixed": 0.3
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": 0.75,
+          "complete": [
+            {
+              "up_to": 200,
+              "monthly": 140
+            },
+            {
+              "up_to": 1000,
+              "monthly": 650
+            },
+            {
+              "up_to": 2500,
+              "monthly": 1500
+            },
+            {
+              "up_to": 5000,
+              "monthly": 2300
+            }
+          ],
+          "currency": "AUD",
+          "source": "https://stripe.com/au/tax/pricing",
+          "notes": "Tax Complete tiers are by transactions a month, on a 1-year contract, and also cap registrations (2, 4, 6, 10 a year) and filings. Over 5,000 transactions: contact sales."
+        },
+        "source": "https://stripe.com/au/payments/pricing",
+        "dispute": {
+          "fee": 25,
+          "currency": "AUD",
+          "source": "https://stripe.com/au/payments/pricing"
+        }
+      },
+      "NZ": {
+        "available": true,
+        "currency": "NZD",
+        "buckets": {
+          "domestic": {
+            "percent": 2.65,
+            "fixed": 0.3
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 3.5,
+            "fixed": 0.3
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": 0.75,
+          "complete": [
+            {
+              "up_to": 200,
+              "monthly": 150
+            },
+            {
+              "up_to": 1000,
+              "monthly": 700
+            },
+            {
+              "up_to": 2500,
+              "monthly": 1600
+            },
+            {
+              "up_to": 5000,
+              "monthly": 2500
+            }
+          ],
+          "currency": "NZD",
+          "source": "https://stripe.com/nz/tax/pricing",
+          "notes": "Tax Complete tiers are by transactions a month, on a 1-year contract, and also cap registrations (2, 4, 6, 10 a year) and filings. Over 5,000 transactions: contact sales."
+        },
+        "source": "https://stripe.com/nz/payments/pricing",
+        "dispute": {
+          "fee": 25,
+          "currency": "NZD",
+          "source": "https://stripe.com/nz/payments/pricing"
+        }
+      },
+      "IN": {
+        "available": true,
+        "currency": "INR",
+        "buckets": {
+          "domestic": {
+            "percent": 2.0,
+            "fixed": 0
+          },
+          "us": {
+            "percent": 3.0,
+            "fixed": 0
+          },
+          "international": {
+            "percent": 3.0,
+            "fixed": 0
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "source": "https://stripe.com/in/payments/pricing",
+        "availability": "preview, invite only",
+        "dispute": {
+          "fee": 1000,
+          "currency": "INR",
+          "source": "https://stripe.com/in/payments/pricing"
+        }
+      },
+      "SG": {
+        "available": true,
+        "currency": "SGD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.4,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.5
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": 0.7,
+          "complete": null,
+          "currency": null,
+          "source": "https://stripe.com/en-sg/tax#pricing",
+          "notes": "Stripe shows $0.70 without naming the currency. Tax Complete has no published price for Singapore. It includes filing through Taxually."
+        },
+        "source": "https://stripe.com/en-sg/payments/pricing",
+        "dispute": {
+          "fee": 15,
+          "currency": "SGD",
+          "source": "https://stripe.com/en-sg/payments/pricing"
+        }
+      },
+      "HK": {
+        "available": true,
+        "currency": "HKD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.4,
+            "fixed": 2.35
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 2.35
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 2.35
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": 3.5,
+          "complete": [
+            {
+              "up_to": 200,
+              "monthly": 700
+            },
+            {
+              "up_to": 1000,
+              "monthly": 3400
+            },
+            {
+              "up_to": 2500,
+              "monthly": 7800
+            },
+            {
+              "up_to": 5000,
+              "monthly": 11700
+            }
+          ],
+          "currency": "HKD",
+          "source": "https://stripe.com/en-hk/tax/pricing",
+          "notes": "Tax Complete tiers are by transactions a month, on a 1-year contract, and also cap registrations (2, 4, 6, 10 a year) and filings. Over 5,000 transactions: contact sales."
+        },
+        "source": "https://stripe.com/en-hk/payments/pricing",
+        "dispute": {
+          "fee": 85,
+          "currency": "HKD",
+          "source": "https://stripe.com/en-hk/payments/pricing"
+        }
+      },
+      "JP": {
+        "available": true,
+        "currency": "JPY",
+        "buckets": {
+          "domestic": {
+            "percent": 3.6,
+            "fixed": 0
+          },
+          "us": {
+            "percent": 3.6,
+            "fixed": 0
+          },
+          "international": {
+            "percent": 3.6,
+            "fixed": 0
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": 65,
+          "complete": null,
+          "currency": "JPY",
+          "source": "https://stripe.com/en-jp/tax#pricing",
+          "notes": "Tax Complete has no published price for Japan."
+        },
+        "source": "https://stripe.com/en-jp/payments/pricing",
+        "dispute": {
+          "fee": 1500,
+          "currency": "JPY",
+          "source": "https://stripe.com/en-jp/payments/pricing"
+        }
+      },
+      "BR": {
+        "available": true,
+        "currency": "BRL",
+        "buckets": {
+          "domestic": {
+            "percent": 3.99,
+            "fixed": 0.39
+          },
+          "us": {
+            "percent": 5.99,
+            "fixed": 0.39
+          },
+          "international": {
+            "percent": 5.99,
+            "fixed": 0.39
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://stripe.com/en-br/payments/pricing",
+        "dispute": {
+          "fee": 55,
+          "currency": "BRL",
+          "source": "https://stripe.com/en-br/payments/pricing"
+        }
+      },
+      "MX": {
+        "available": true,
+        "currency": "MXN",
+        "buckets": {
+          "domestic": {
+            "percent": 3.6,
+            "fixed": 3.0
+          },
+          "us": {
+            "percent": 4.1,
+            "fixed": 3.0
+          },
+          "international": {
+            "percent": 4.1,
+            "fixed": 3.0
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": 9.43,
+          "complete": null,
+          "currency": "MXN",
+          "source": "https://stripe.com/en-mx/tax#pricing",
+          "notes": "The API price is in Mexican pesos. Tax Complete has no published price for Mexico."
+        },
+        "source": "https://stripe.com/en-mx/payments/pricing",
+        "dispute": {
+          "fee": 150,
+          "currency": "MXN",
+          "source": "https://stripe.com/en-mx/payments/pricing"
+        }
+      },
+      "AE": {
+        "available": true,
+        "currency": "AED",
+        "buckets": {
+          "domestic": {
+            "percent": 2.9,
+            "fixed": 1.0
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 1.0
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 1.0
+          }
+        },
+        "fx": 1,
+        "billing": 0.7,
+        "tax": {
+          "basic_percent": 0.5,
+          "api_fixed": 2.0,
+          "complete": [
+            {
+              "up_to": 200,
+              "monthly": 330
+            },
+            {
+              "up_to": 1000,
+              "monthly": 1600
+            },
+            {
+              "up_to": 2500,
+              "monthly": 3700
+            },
+            {
+              "up_to": 5000,
+              "monthly": 5500
+            }
+          ],
+          "currency": "AED",
+          "source": "https://stripe.com/ae/tax/pricing",
+          "notes": "Tax Complete tiers are by transactions a month, on a 1-year contract, and also cap registrations (2, 4, 6, 10 a year) and filings. Over 5,000 transactions: contact sales."
+        },
+        "source": "https://stripe.com/ae/payments/pricing",
+        "dispute": {
+          "fee": 60,
+          "currency": "AED",
+          "source": "https://stripe.com/ae/payments/pricing"
+        }
+      },
+      "NG": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://stripe.com/global",
+        "via_paystack": {
+          "currency": "NGN",
+          "buckets": {
+            "domestic": {
+              "percent": 1.5,
+              "fixed": 100
+            },
+            "us": {
+              "percent": 3.9,
+              "fixed": 100
+            },
+            "international": {
+              "percent": 3.9,
+              "fixed": 100
+            }
+          },
+          "source": "https://paystack.com/pricing",
+          "notes": "Local: 1.5% + NGN 100, NGN 100 waived under NGN 2,500, capped at NGN 2,000. International cards 3.9% + NGN 100."
+        }
+      },
+      "ZA": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://stripe.com/global",
+        "via_paystack": {
+          "currency": "ZAR",
+          "buckets": {
+            "domestic": {
+              "percent": 2.9,
+              "fixed": 1
+            },
+            "us": {
+              "percent": 3.1,
+              "fixed": 1
+            },
+            "international": {
+              "percent": 3.1,
+              "fixed": 1
+            }
+          },
+          "source": "https://paystack.com/za/pricing",
+          "notes": "Local: 2.9% + ZAR 1 excluding VAT (ZAR 1 waived under ZAR 10); international 3.1% + ZAR 1 excluding VAT; payouts free."
+        }
+      }
+    },
+    "stripe-managed-payments": {
+      "US": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.4,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 7.9,
+            "fixed": 0.3
+          }
+        },
+        "fx": 1,
+        "billing": 0.7,
+        "source": "https://stripe.com/managed-payments/pricing",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        }
+      },
+      "GB": {
+        "available": true,
+        "currency": "GBP",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.2
+          },
+          "eea": {
+            "percent": 6.0,
+            "fixed": 0.2
+          },
+          "us": {
+            "percent": 6.65,
+            "fixed": 0.2
+          },
+          "international": {
+            "percent": 6.65,
+            "fixed": 0.2
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "source": "https://stripe.com/gb/managed-payments/pricing",
+        "dispute": {
+          "fee": 20,
+          "currency": "GBP",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        }
+      },
+      "DE": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.25
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.25
+          },
+          "uk": {
+            "percent": 6.0,
+            "fixed": 0.25
+          },
+          "us": {
+            "percent": 6.65,
+            "fixed": 0.25
+          },
+          "international": {
+            "percent": 6.65,
+            "fixed": 0.25
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "source": "https://stripe.com/en-de/managed-payments/pricing",
+        "dispute": {
+          "fee": 20,
+          "currency": "EUR",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        }
+      },
+      "FR": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.25
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.25
+          },
+          "uk": {
+            "percent": 6.0,
+            "fixed": 0.25
+          },
+          "us": {
+            "percent": 6.65,
+            "fixed": 0.25
+          },
+          "international": {
+            "percent": 6.65,
+            "fixed": 0.25
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "source": "https://stripe.com/en-fr/managed-payments/pricing",
+        "dispute": {
+          "fee": 20,
+          "currency": "EUR",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        }
+      },
+      "NL": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.25
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.25
+          },
+          "uk": {
+            "percent": 6.0,
+            "fixed": 0.25
+          },
+          "us": {
+            "percent": 6.65,
+            "fixed": 0.25
+          },
+          "international": {
+            "percent": 6.65,
+            "fixed": 0.25
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "source": "https://stripe.com/en-nl/managed-payments/pricing",
+        "dispute": {
+          "fee": 20,
+          "currency": "EUR",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        }
+      },
+      "IE": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.25
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.25
+          },
+          "uk": {
+            "percent": 6.0,
+            "fixed": 0.25
+          },
+          "us": {
+            "percent": 6.65,
+            "fixed": 0.25
+          },
+          "international": {
+            "percent": 6.65,
+            "fixed": 0.25
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "source": "https://stripe.com/ie/managed-payments/pricing",
+        "dispute": {
+          "fee": 20,
+          "currency": "EUR",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        }
+      },
+      "ES": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.25
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.25
+          },
+          "uk": {
+            "percent": 6.0,
+            "fixed": 0.25
+          },
+          "us": {
+            "percent": 6.65,
+            "fixed": 0.25
+          },
+          "international": {
+            "percent": 6.65,
+            "fixed": 0.25
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "source": "https://stripe.com/en-es/managed-payments/pricing",
+        "dispute": {
+          "fee": 20,
+          "currency": "EUR",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        }
+      },
+      "PL": {
+        "available": true,
+        "currency": "PLN",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 1.0
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 1.0
+          },
+          "uk": {
+            "percent": 6.0,
+            "fixed": 1.0
+          },
+          "us": {
+            "percent": 6.75,
+            "fixed": 1.0
+          },
+          "international": {
+            "percent": 6.75,
+            "fixed": 1.0
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "source": "https://stripe.com/en-pl/managed-payments/pricing",
+        "dispute": {
+          "fee": 90,
+          "currency": "PLN",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        }
+      },
+      "CH": {
+        "available": true,
+        "currency": "CHF",
+        "buckets": {
+          "domestic": {
+            "percent": 6.4,
+            "fixed": 0.3
+          },
+          "eea": {
+            "percent": 6.75,
+            "fixed": 0.3
+          },
+          "uk": {
+            "percent": 6.75,
+            "fixed": 0.3
+          },
+          "us": {
+            "percent": 6.75,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 6.75,
+            "fixed": 0.3
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "source": "https://stripe.com/en-ch/managed-payments/pricing",
+        "dispute": {
+          "fee": 20,
+          "currency": "CHF",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        }
+      },
+      "CA": {
+        "available": true,
+        "currency": "CAD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.4,
+            "fixed": 0.3
+          },
+          "us": {
+            "percent": 7.2,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 7.2,
+            "fixed": 0.3
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "source": "https://stripe.com/en-ca/managed-payments/pricing",
+        "dispute": {
+          "fee": 15,
+          "currency": "CAD",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        }
+      },
+      "AU": {
+        "available": true,
+        "currency": "AUD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.15,
+            "fixed": 0.3
+          },
+          "us": {
+            "percent": 7.0,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 7.0,
+            "fixed": 0.3
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "source": "https://stripe.com/au/managed-payments/pricing",
+        "dispute": {
+          "fee": 25,
+          "currency": "AUD",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        }
+      },
+      "NZ": {
+        "available": null,
+        "currency": "NZD",
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://docs.stripe.com/payments/managed-payments/eligibility"
+      },
+      "IN": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://docs.stripe.com/payments/managed-payments/eligibility"
+      },
+      "SG": {
+        "available": true,
+        "currency": "SGD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.9,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 7.4,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 7.4,
+            "fixed": 0.5
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "source": "https://stripe.com/en-sg/managed-payments/pricing",
+        "dispute": {
+          "fee": 15,
+          "currency": "SGD",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        }
+      },
+      "HK": {
+        "available": true,
+        "currency": "HKD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.9,
+            "fixed": 2.35
+          },
+          "us": {
+            "percent": 7.4,
+            "fixed": 2.35
+          },
+          "international": {
+            "percent": 7.4,
+            "fixed": 2.35
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "source": "https://stripe.com/en-hk/managed-payments/pricing",
+        "dispute": {
+          "fee": 85,
+          "currency": "HKD",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        }
+      },
+      "JP": {
+        "available": true,
+        "currency": "JPY",
+        "buckets": {
+          "domestic": {
+            "percent": 7.1,
+            "fixed": 0
+          },
+          "us": {
+            "percent": 7.1,
+            "fixed": 0
+          },
+          "international": {
+            "percent": 7.1,
+            "fixed": 0
+          }
+        },
+        "fx": 2,
+        "billing": 0.7,
+        "source": "https://stripe.com/en-jp/managed-payments/pricing",
+        "dispute": {
+          "fee": 1500,
+          "currency": "JPY",
+          "source": "https://docs.stripe.com/payments/managed-payments/how-it-works"
+        }
+      },
+      "BR": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://docs.stripe.com/payments/managed-payments/eligibility"
+      },
+      "MX": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://docs.stripe.com/payments/managed-payments/eligibility"
+      },
+      "AE": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://docs.stripe.com/payments/managed-payments/eligibility"
+      },
+      "NG": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://docs.stripe.com/payments/managed-payments/eligibility"
+      },
+      "ZA": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://docs.stripe.com/payments/managed-payments/eligibility"
+      }
+    },
+    "polar": {
+      "US": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "GB": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "DE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "uk": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "FR": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "uk": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "NL": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "uk": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "IE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "uk": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "ES": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "uk": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "PL": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "uk": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "CH": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "uk": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "CA": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "AU": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "NZ": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "IN": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "SG": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "HK": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "JP": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "BR": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "MX": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "AE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "NG": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      },
+      "ZA": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 6.5,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 6.5,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://polar.sh/docs/merchant-of-record/fees",
+        "payouts_source": "https://polar.sh/docs/features/finance/payouts",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://polar.sh/docs/merchant-of-record/fees"
+        }
+      }
+    },
+    "paddle": {
+      "US": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "USD",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "GB": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "GBP",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "DE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "uk": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "EUR",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "FR": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "uk": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "EUR",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "NL": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "uk": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "EUR",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "IE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "uk": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "EUR",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "ES": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "uk": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "EUR",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "PL": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "uk": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "USD",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "CH": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "uk": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "USD",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "CA": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 40,
+          "currency": "CAD",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "AU": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 40,
+          "currency": "AUD",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "NZ": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "USD",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "IN": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "USD",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "SG": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "USD",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "HK": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "USD",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "JP": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "USD",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "BR": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "USD",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "MX": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "USD",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "AE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "USD",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "NG": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "USD",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      },
+      "ZA": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 5.0,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.5
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.paddle.com/pricing",
+        "availability_source": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+        "dispute": {
+          "fee": 20,
+          "currency": "USD",
+          "source": "https://www.paddle.com/help/manage/risk-prevention/understanding-chargebacks-with-paddle"
+        }
+      }
+    },
+    "creem": {
+      "US": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "GB": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "DE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "EUR",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "FR": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "EUR",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "NL": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "EUR",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "IE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "EUR",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "ES": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "EUR",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "PL": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "CH": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "CA": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "AU": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "NZ": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "IN": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "SG": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "HK": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "JP": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "BR": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "MX": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "AE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "NG": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      },
+      "ZA": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.9,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.9,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.creem.io/pricing",
+        "availability_source": "https://docs.creem.io/merchant-of-record/supported-countries",
+        "dispute": {
+          "fee": 25,
+          "currency": "USD",
+          "source": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks"
+        }
+      }
+    },
+    "dodo-payments": {
+      "US": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "GB": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "DE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "FR": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "NL": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "IE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "ES": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "PL": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "CH": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "CA": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "AU": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "NZ": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "IN": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 4.0,
+            "fixed": 0.15
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "SG": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "HK": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "JP": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "BR": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "MX": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "AE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "NG": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      },
+      "ZA": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.5,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.5,
+        "source": "https://dodopayments.com/pricing",
+        "availability_source": "https://docs.dodopayments.com/miscellaneous/accepted-countries-and-territories",
+        "dispute": {
+          "fee": 30,
+          "currency": "USD",
+          "source": "https://dodopayments.com/pricing"
+        }
+      }
+    },
+    "gumroad": {
+      "US": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "GB": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "eea": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "DE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "eea": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "uk": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "FR": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "eea": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "uk": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "NL": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "eea": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "uk": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "IE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "eea": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "uk": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "ES": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "eea": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "uk": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "PL": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "eea": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "uk": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "CH": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "eea": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "uk": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "CA": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "AU": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "NZ": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "IN": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "SG": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "HK": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "JP": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "BR": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "MX": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "AE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "NG": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      },
+      "ZA": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "us": {
+            "percent": 12.9,
+            "fixed": 0.8
+          },
+          "international": {
+            "percent": 12.9,
+            "fixed": 0.8
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://gumroad.com/help/article/66-gumroads-fees",
+        "payouts_source": "https://gumroad.com/help/article/13-getting-paid",
+        "dispute": {
+          "fee": 0,
+          "currency": "USD",
+          "source": "https://gumroad.com/help/article/134-how-does-gumroad-handle-chargebacks"
+        }
+      }
+    },
+    "paypal": {
+      "US": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 2.89,
+            "fixed": 0.29
+          },
+          "international": {
+            "percent": 4.39,
+            "fixed": 0.29
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/us/business/paypal-business-fees",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://www.paypal.com/us/business/paypal-business-fees"
+        }
+      },
+      "GB": {
+        "available": true,
+        "currency": "GBP",
+        "buckets": {
+          "domestic": {
+            "percent": 1.2,
+            "fixed": 0.3
+          },
+          "eea": {
+            "percent": 2.49,
+            "fixed": 0.3
+          },
+          "us": {
+            "percent": 3.19,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 3.19,
+            "fixed": 0.3
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/uk/business/paypal-business-fees",
+        "dispute": {
+          "fee": 12,
+          "currency": "GBP",
+          "source": "https://www.paypal.com/gb/business/paypal-business-fees"
+        }
+      },
+      "DE": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 2.99,
+            "fixed": 0.39
+          },
+          "eea": {
+            "percent": 2.99,
+            "fixed": 0.39
+          },
+          "uk": {
+            "percent": 4.28,
+            "fixed": 0.39
+          },
+          "us": {
+            "percent": 4.98,
+            "fixed": 0.39
+          },
+          "international": {
+            "percent": 4.98,
+            "fixed": 0.39
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/de/business/paypal-business-fees",
+        "dispute": {
+          "fee": 14,
+          "currency": "EUR",
+          "source": "https://www.paypal.com/de/business/paypal-business-fees"
+        }
+      },
+      "FR": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 1.2,
+            "fixed": 0.35
+          },
+          "eea": {
+            "percent": 1.2,
+            "fixed": 0.35
+          },
+          "uk": {
+            "percent": 2.49,
+            "fixed": 0.35
+          },
+          "us": {
+            "percent": 3.19,
+            "fixed": 0.35
+          },
+          "international": {
+            "percent": 3.19,
+            "fixed": 0.35
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/fr/business/paypal-business-fees?locale.x=en_FR",
+        "dispute": {
+          "fee": 14,
+          "currency": "EUR",
+          "source": "https://www.paypal.com/fr/business/paypal-business-fees"
+        }
+      },
+      "NL": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 1.8,
+            "fixed": 0.35
+          },
+          "eea": {
+            "percent": 1.8,
+            "fixed": 0.35
+          },
+          "uk": {
+            "percent": 3.09,
+            "fixed": 0.35
+          },
+          "us": {
+            "percent": 3.79,
+            "fixed": 0.35
+          },
+          "international": {
+            "percent": 3.79,
+            "fixed": 0.35
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/nl/business/paypal-business-fees",
+        "dispute": {
+          "fee": 14,
+          "currency": "EUR",
+          "source": "https://www.paypal.com/nl/business/paypal-business-fees"
+        }
+      },
+      "IE": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 1.2,
+            "fixed": 0.35
+          },
+          "eea": {
+            "percent": 1.2,
+            "fixed": 0.35
+          },
+          "uk": {
+            "percent": 2.49,
+            "fixed": 0.35
+          },
+          "us": {
+            "percent": 3.19,
+            "fixed": 0.35
+          },
+          "international": {
+            "percent": 3.19,
+            "fixed": 0.35
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/ie/business/paypal-business-fees",
+        "dispute": {
+          "fee": 14,
+          "currency": "EUR",
+          "source": "https://www.paypal.com/ie/business/paypal-business-fees"
+        }
+      },
+      "ES": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 1.2,
+            "fixed": 0.35
+          },
+          "eea": {
+            "percent": 1.2,
+            "fixed": 0.35
+          },
+          "uk": {
+            "percent": 2.49,
+            "fixed": 0.35
+          },
+          "us": {
+            "percent": 3.19,
+            "fixed": 0.35
+          },
+          "international": {
+            "percent": 3.19,
+            "fixed": 0.35
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/es/business/paypal-business-fees",
+        "dispute": {
+          "fee": 14,
+          "currency": "EUR",
+          "source": "https://www.paypal.com/es/business/paypal-business-fees"
+        }
+      },
+      "PL": {
+        "available": true,
+        "currency": "PLN",
+        "buckets": {
+          "domestic": {
+            "percent": 1.9,
+            "fixed": 1.35
+          },
+          "eea": {
+            "percent": 1.9,
+            "fixed": 1.35
+          },
+          "uk": {
+            "percent": 3.19,
+            "fixed": 1.35
+          },
+          "us": {
+            "percent": 3.89,
+            "fixed": 1.35
+          },
+          "international": {
+            "percent": 3.89,
+            "fixed": 1.35
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/pl/business/paypal-business-fees",
+        "dispute": {
+          "fee": 60,
+          "currency": "PLN",
+          "source": "https://www.paypal.com/pl/business/paypal-business-fees"
+        }
+      },
+      "CH": {
+        "available": true,
+        "currency": "CHF",
+        "buckets": {
+          "domestic": {
+            "percent": 3.4,
+            "fixed": 0.55
+          },
+          "eea": {
+            "percent": 4.69,
+            "fixed": 0.55
+          },
+          "uk": {
+            "percent": 4.69,
+            "fixed": 0.55
+          },
+          "us": {
+            "percent": 5.39,
+            "fixed": 0.55
+          },
+          "international": {
+            "percent": 5.39,
+            "fixed": 0.55
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/ch/business/paypal-business-fees",
+        "dispute": {
+          "fee": 15,
+          "currency": "CHF",
+          "source": "https://www.paypal.com/ch/business/paypal-business-fees"
+        }
+      },
+      "CA": {
+        "available": true,
+        "currency": "CAD",
+        "buckets": {
+          "domestic": {
+            "percent": 2.7,
+            "fixed": 0.3
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 3.7,
+            "fixed": 0.3
+          }
+        },
+        "fx": 4,
+        "billing": null,
+        "source": "https://www.paypal.com/ca/business/paypal-business-fees",
+        "dispute": {
+          "fee": 20,
+          "currency": "CAD",
+          "source": "https://www.paypal.com/ca/business/paypal-business-fees"
+        }
+      },
+      "AU": {
+        "available": true,
+        "currency": "AUD",
+        "buckets": {
+          "domestic": {
+            "percent": 1.5,
+            "fixed": 0.3
+          },
+          "us": {
+            "percent": 3.6,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 3.6,
+            "fixed": 0.3
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/au/business/paypal-business-fees",
+        "dispute": {
+          "fee": 15,
+          "currency": "AUD",
+          "source": "https://www.paypal.com/au/business/paypal-business-fees"
+        }
+      },
+      "NZ": {
+        "available": true,
+        "currency": "NZD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.4,
+            "fixed": 0.45
+          },
+          "us": {
+            "percent": 4.4,
+            "fixed": 0.45
+          },
+          "international": {
+            "percent": 4.4,
+            "fixed": 0.45
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/nz/business/paypal-business-fees",
+        "dispute": {
+          "fee": 13,
+          "currency": "NZD",
+          "source": "https://www.paypal.com/nz/business/paypal-business-fees"
+        }
+      },
+      "IN": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": null,
+          "us": {
+            "percent": 4.4,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 4.4,
+            "fixed": 0.3
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/in/business/paypal-business-fees",
+        "dispute": {
+          "fee": 580,
+          "currency": "INR",
+          "source": "https://www.paypal.com/in/business/paypal-business-fees"
+        }
+      },
+      "SG": {
+        "available": true,
+        "currency": "SGD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.4,
+            "fixed": 0.5
+          },
+          "us": {
+            "percent": 4.1,
+            "fixed": 0.5
+          },
+          "international": {
+            "percent": 4.1,
+            "fixed": 0.5
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/sg/business/paypal-business-fees",
+        "dispute": {
+          "fee": 11,
+          "currency": "SGD",
+          "source": "https://www.paypal.com/sg/business/paypal-business-fees"
+        }
+      },
+      "HK": {
+        "available": true,
+        "currency": "HKD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.4,
+            "fixed": 2.35
+          },
+          "us": {
+            "percent": 4.1,
+            "fixed": 2.35
+          },
+          "international": {
+            "percent": 4.1,
+            "fixed": 2.35
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/hk/business/paypal-business-fees",
+        "dispute": {
+          "fee": 65,
+          "currency": "HKD",
+          "source": "https://www.paypal.com/hk/business/paypal-business-fees"
+        }
+      },
+      "JP": {
+        "available": true,
+        "currency": "JPY",
+        "buckets": {
+          "domestic": {
+            "percent": 3.2,
+            "fixed": 40
+          },
+          "us": {
+            "percent": 3.7,
+            "fixed": 40
+          },
+          "international": {
+            "percent": 3.7,
+            "fixed": 40
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/jp/business/paypal-business-fees",
+        "dispute": {
+          "fee": 1630,
+          "currency": "JPY",
+          "source": "https://www.paypal.com/jp/business/paypal-business-fees"
+        }
+      },
+      "BR": {
+        "available": true,
+        "currency": "BRL",
+        "buckets": {
+          "domestic": {
+            "percent": 4.79,
+            "fixed": 0.6
+          },
+          "us": {
+            "percent": 6.4,
+            "fixed": 0.6
+          },
+          "international": {
+            "percent": 6.4,
+            "fixed": 0.6
+          }
+        },
+        "fx": 3.5,
+        "billing": null,
+        "source": "https://www.paypal.com/br/business/paypal-business-fees?locale.x=en_BR",
+        "dispute": {
+          "fee": 35,
+          "currency": "BRL",
+          "source": "https://www.paypal.com/br/business/paypal-business-fees?locale.x=en_BR"
+        }
+      },
+      "MX": {
+        "available": true,
+        "currency": "MXN",
+        "buckets": {
+          "domestic": {
+            "percent": 3.55,
+            "fixed": 4.0
+          },
+          "us": {
+            "percent": 4.05,
+            "fixed": 4.0
+          },
+          "international": {
+            "percent": 4.05,
+            "fixed": 4.0
+          }
+        },
+        "fx": 3.5,
+        "billing": null,
+        "source": "https://www.paypal.com/mx/business/paypal-business-fees?locale.x=en_MX",
+        "dispute": {
+          "fee": 110,
+          "currency": "MXN",
+          "source": "https://www.paypal.com/mx/business/paypal-business-fees?locale.x=en_MX"
+        }
+      },
+      "AE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.4,
+            "fixed": 0.3
+          },
+          "us": {
+            "percent": 4.4,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 4.4,
+            "fixed": 0.3
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/ae/business/paypal-business-fees",
+        "dispute": {
+          "fee": 8,
+          "currency": "USD",
+          "source": "https://www.paypal.com/ae/business/paypal-business-fees"
+        }
+      },
+      "NG": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.4,
+            "fixed": 0.3
+          },
+          "us": {
+            "percent": 4.9,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 4.9,
+            "fixed": 0.3
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/ng/business/paypal-business-fees",
+        "dispute": {
+          "fee": 8,
+          "currency": "USD",
+          "source": "https://www.paypal.com/ng/business/paypal-business-fees"
+        }
+      },
+      "ZA": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.4,
+            "fixed": 0.3
+          },
+          "us": {
+            "percent": 4.4,
+            "fixed": 0.3
+          },
+          "international": {
+            "percent": 4.4,
+            "fixed": 0.3
+          }
+        },
+        "fx": 3,
+        "billing": null,
+        "source": "https://www.paypal.com/za/business/paypal-business-fees",
+        "dispute": {
+          "fee": 8,
+          "currency": "USD",
+          "source": "https://www.paypal.com/za/business/paypal-business-fees"
+        }
+      }
+    },
+    "mollie": {
+      "US": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollie-s-services-in-my-country"
+      },
+      "GB": {
+        "available": true,
+        "currency": "GBP",
+        "buckets": {
+          "domestic": {
+            "percent": 1.2,
+            "fixed": 0.2
+          },
+          "eea": {
+            "percent": 2.9,
+            "fixed": 0.2
+          },
+          "us": {
+            "percent": 3.25,
+            "fixed": 0.2
+          },
+          "international": {
+            "percent": 3.25,
+            "fixed": 0.2
+          }
+        },
+        "fx": 2,
+        "billing": null,
+        "source": "https://www.mollie.com/gb/pricing"
+      },
+      "DE": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 1.8,
+            "fixed": 0.25
+          },
+          "eea": {
+            "percent": 1.8,
+            "fixed": 0.25
+          },
+          "uk": {
+            "percent": 3.25,
+            "fixed": 0.25
+          },
+          "us": {
+            "percent": 3.25,
+            "fixed": 0.25
+          },
+          "international": {
+            "percent": 3.25,
+            "fixed": 0.25
+          }
+        },
+        "fx": 2,
+        "billing": null,
+        "source": "https://www.mollie.com/de/pricing"
+      },
+      "FR": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 1.8,
+            "fixed": 0.25
+          },
+          "eea": {
+            "percent": 1.8,
+            "fixed": 0.25
+          },
+          "uk": {
+            "percent": 3.25,
+            "fixed": 0.25
+          },
+          "us": {
+            "percent": 3.25,
+            "fixed": 0.25
+          },
+          "international": {
+            "percent": 3.25,
+            "fixed": 0.25
+          }
+        },
+        "fx": 2,
+        "billing": null,
+        "source": "https://www.mollie.com/fr/pricing"
+      },
+      "NL": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 1.8,
+            "fixed": 0.25
+          },
+          "eea": {
+            "percent": 1.8,
+            "fixed": 0.25
+          },
+          "uk": {
+            "percent": 3.25,
+            "fixed": 0.25
+          },
+          "us": {
+            "percent": 3.25,
+            "fixed": 0.25
+          },
+          "international": {
+            "percent": 3.25,
+            "fixed": 0.25
+          }
+        },
+        "fx": 2,
+        "billing": null,
+        "source": "https://www.mollie.com/nl/pricing"
+      },
+      "IE": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 1.8,
+            "fixed": 0.25
+          },
+          "eea": {
+            "percent": 1.8,
+            "fixed": 0.25
+          },
+          "uk": {
+            "percent": 3.25,
+            "fixed": 0.25
+          },
+          "us": {
+            "percent": 3.25,
+            "fixed": 0.25
+          },
+          "international": {
+            "percent": 3.25,
+            "fixed": 0.25
+          }
+        },
+        "fx": 2,
+        "billing": null,
+        "source": "https://www.mollie.com/pricing"
+      },
+      "ES": {
+        "available": true,
+        "currency": "EUR",
+        "buckets": {
+          "domestic": {
+            "percent": 1.2,
+            "fixed": 0.25
+          },
+          "eea": {
+            "percent": 1.8,
+            "fixed": 0.25
+          },
+          "uk": {
+            "percent": 3.25,
+            "fixed": 0.25
+          },
+          "us": {
+            "percent": 3.25,
+            "fixed": 0.25
+          },
+          "international": {
+            "percent": 3.25,
+            "fixed": 0.25
+          }
+        },
+        "fx": 2,
+        "billing": null,
+        "source": "https://www.mollie.com/es/pricing"
+      },
+      "PL": {
+        "available": true,
+        "currency": "PLN",
+        "buckets": {
+          "domestic": {
+            "percent": 1.2,
+            "fixed": 1.0
+          },
+          "eea": {
+            "percent": 1.8,
+            "fixed": 1.0
+          },
+          "uk": {
+            "percent": 3.25,
+            "fixed": 1.0
+          },
+          "us": {
+            "percent": 3.25,
+            "fixed": 1.0
+          },
+          "international": {
+            "percent": 3.25,
+            "fixed": 1.0
+          }
+        },
+        "fx": null,
+        "billing": null,
+        "source": "https://www.mollie.com/pl/pricing"
+      },
+      "CH": {
+        "available": true,
+        "currency": "CHF",
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollie-s-services-in-my-country"
+      },
+      "CA": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollie-s-services-in-my-country"
+      },
+      "AU": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollie-s-services-in-my-country"
+      },
+      "NZ": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollie-s-services-in-my-country"
+      },
+      "IN": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollie-s-services-in-my-country"
+      },
+      "SG": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollie-s-services-in-my-country"
+      },
+      "HK": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollie-s-services-in-my-country"
+      },
+      "JP": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollie-s-services-in-my-country"
+      },
+      "BR": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollie-s-services-in-my-country"
+      },
+      "MX": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollie-s-services-in-my-country"
+      },
+      "AE": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollie-s-services-in-my-country"
+      },
+      "NG": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollie-s-services-in-my-country"
+      },
+      "ZA": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://help.mollie.com/hc/en-us/articles/115002116105-Can-I-use-Mollie-s-services-in-my-country"
+      }
+    },
+    "razorpay": {
+      "US": {
+        "available": null,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/us/"
+      },
+      "GB": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "DE": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "FR": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "NL": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "IE": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "ES": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "PL": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "CH": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "CA": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "AU": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "NZ": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "IN": {
+        "available": true,
+        "currency": "INR",
+        "buckets": {
+          "domestic": {
+            "percent": 2.0,
+            "fixed": 0
+          },
+          "us": {
+            "percent": 4.0,
+            "fixed": 0
+          },
+          "international": {
+            "percent": 4.0,
+            "fixed": 0
+          }
+        },
+        "fx": null,
+        "billing": 0.9,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "SG": {
+        "available": true,
+        "currency": "SGD",
+        "buckets": {
+          "domestic": {
+            "percent": 2.9,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 3.5,
+            "fixed": 0.4
+          }
+        },
+        "fx": 2.5,
+        "billing": null,
+        "source": "https://razorpay.com/sg/pricing/"
+      },
+      "HK": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "JP": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "BR": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "MX": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "AE": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "NG": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      },
+      "ZA": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://razorpay.com/pricing/"
+      }
+    }
+  },
+  "mor_global_rates": {
+    "paddle": {
+      "one_global_rate": true,
+      "percent": 5.0,
+      "fixed": 0.5,
+      "currency": "USD",
+      "seller_country_surcharges": null
+    },
+    "creem": {
+      "one_global_rate": true,
+      "percent": 3.9,
+      "fixed": 0.4,
+      "currency": "USD",
+      "seller_country_surcharges": null,
+      "note": "no international card fees"
+    },
+    "polar": {
+      "one_global_rate": true,
+      "percent": 5.0,
+      "fixed": 0.5,
+      "currency": "USD",
+      "seller_country_surcharges": null,
+      "buyer_surcharge": "+1.5% non-US cards",
+      "payout_cross_border": "0–1.25% by payout country"
+    },
+    "dodo-payments": {
+      "one_global_rate": true,
+      "percent": 4.0,
+      "fixed": 0.4,
+      "currency": "USD",
+      "seller_country_surcharges": null,
+      "buyer_surcharge": "+1.5% non-US cards/APMs; India INR cards/UPI 4% + 15¢",
+      "payout": "$25 USD SWIFT for non-US businesses"
+    },
+    "gumroad": {
+      "one_global_rate": true,
+      "percent": 12.9,
+      "fixed": 0.8,
+      "currency": "USD",
+      "seller_country_surcharges": null,
+      "payout": "PayPal payouts 2% where no bank payout (e.g. Brazil, new India accounts)"
+    },
+    "stripe-managed-payments": {
+      "one_global_rate": false,
+      "note": "3.5% on top of the seller country's standard Stripe pricing, so it varies by seller country."
+    }
+  },
+  "fx": {
+    "date": "2026-12-18",
+    "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+    "usd_per_unit": {
+      "AED": 0.27229408,
+      "AUD": 0.64684554,
+      "BRL": 0.17619173,
+      "CAD": 0.69268103,
+      "CHF": 1.15183471,
+      "EUR": 1.0704,
+      "GBP": 1.27964805,
+      "HKD": 0.12762913,
+      "INR": 0.01083258,
+      "JPY": 0.00619194,
+      "MXN": 0.05002828,
+      "NGN": 0.0007160819,
+      "NZD": 0.53549452,
+      "PLN": 0.24117342,
+      "SGD": 0.76824804,
+      "ZAR": 0.05643308
+    }
+  }
+}

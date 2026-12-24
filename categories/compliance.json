@@ -1,0 +1,2267 @@
+{
+  "id": "compliance",
+  "name": "SOC 2 and security compliance",
+  "checked_on": "2026-12-21",
+  "summary": "Collect evidence and track controls for SOC 2, ISO 27001 and similar frameworks. Check which frameworks you get, whether the audit is included, and how it connects to the tools you already use.",
+  "columns": [
+    {
+      "key": "frameworks",
+      "label": "Frameworks"
+    },
+    {
+      "key": "pricing",
+      "label": "Published pricing"
+    },
+    {
+      "key": "audit",
+      "label": "Audit included"
+    },
+    {
+      "key": "startup",
+      "label": "Startup plan or discount"
+    },
+    {
+      "key": "open_source",
+      "label": "Open source"
+    }
+  ],
+  "features": [
+    {
+      "key": "hipaa",
+      "label": "HIPAA",
+      "group": "Frameworks",
+      "about": "Controls and evidence for HIPAA, which US health companies and their suppliers must meet when they handle patient data."
+    },
+    {
+      "key": "pci_dss",
+      "label": "PCI DSS",
+      "group": "Frameworks",
+      "about": "Controls and evidence for PCI DSS, the card industry's standard for anyone who stores, processes or transmits card numbers."
+    },
+    {
+      "key": "iso_42001",
+      "label": "ISO 42001 (AI)",
+      "group": "Frameworks",
+      "about": "Controls for ISO 42001, the standard for managing AI systems, which buyers of AI products have started to ask for."
+    },
+    {
+      "key": "government_frameworks",
+      "label": "CMMC or FedRAMP",
+      "group": "Frameworks",
+      "about": "Controls for US government frameworks: CMMC for defense suppliers, FedRAMP for cloud services sold to federal agencies."
+    },
+    {
+      "key": "audit_included",
+      "label": "Audit included",
+      "group": "Getting audited",
+      "about": "The price covers the audit itself, so you don't hire and pay a separate audit firm for the report."
+    },
+    {
+      "key": "pen_test",
+      "label": "Penetration test",
+      "group": "Getting audited",
+      "about": "A security firm tries to break into your product and writes up what it found, which most auditors and many buyers expect to see."
+    },
+    {
+      "key": "auditor_workspace",
+      "label": "Auditor access",
+      "group": "Getting audited",
+      "about": "Your auditor signs in to the platform and reviews evidence there, instead of you exporting files and answering requests by email."
+    },
+    {
+      "key": "device_monitoring",
+      "label": "Device monitoring",
+      "group": "Day-to-day controls",
+      "about": "An agent on staff laptops reports disk encryption, screen lock, updates and antivirus, so you can show every device is set up safely."
+    },
+    {
+      "key": "access_reviews",
+      "label": "Access reviews",
+      "group": "Day-to-day controls",
+      "about": "On a schedule, managers confirm who can reach each system and remove access people no longer need, with a record of each decision."
+    },
+    {
+      "key": "vendor_risk",
+      "label": "Vendor risk management",
+      "group": "Day-to-day controls",
+      "about": "A list of the outside services you rely on, with each one's risk, its security documents and when it was last reviewed."
+    },
+    {
+      "key": "security_training",
+      "label": "Security awareness training",
+      "group": "Day-to-day controls",
+      "about": "Staff take the yearly security and privacy training frameworks require, and completion is tracked as evidence."
+    },
+    {
+      "key": "trust_center",
+      "label": "Trust center",
+      "group": "Selling to enterprises",
+      "about": "A public page showing your certifications and policies, where buyers can request your report under NDA instead of emailing you."
+    },
+    {
+      "key": "questionnaire_automation",
+      "label": "Questionnaire answering",
+      "group": "Selling to enterprises",
+      "about": "Drafts answers to the security questionnaires buyers send, using your policies and past answers, so a review takes hours instead of days."
+    },
+    {
+      "key": "self_hosting",
+      "label": "Self-hosting",
+      "group": "Running it",
+      "about": "You can run the platform on your own servers, keeping your evidence and policies on infrastructure you control."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "b2b-saas-first-soc2-report",
+      "title": "A first SOC 2 report for a B2B startup",
+      "question": "Which compliance platforms include the audit and pen test, and check staff laptops, for a first SOC 2?",
+      "why": "A first SOC 2 usually stalls on finding and paying an auditor and a pen tester, and on proving every laptop is encrypted. A bundle that covers all three turns two extra contracts into one.",
+      "needs": [
+        "audit_included",
+        "pen_test",
+        "device_monitoring",
+        "security_training"
+      ]
+    },
+    {
+      "id": "healthtech-hipaa-program",
+      "title": "A HIPAA program for a health tech product",
+      "question": "Which compliance platforms cover HIPAA with training, vendor reviews and access reviews?",
+      "why": "HIPAA asks for yearly staff training, agreements with every vendor that touches patient data, and proof that access is limited to the people who need it. Those are the parts a spreadsheet stops tracking first.",
+      "needs": [
+        "hipaa",
+        "security_training",
+        "vendor_risk",
+        "access_reviews"
+      ]
+    },
+    {
+      "id": "saas-enterprise-security-reviews",
+      "title": "Getting through enterprise security reviews",
+      "question": "Which compliance platforms give you a trust center and draft security questionnaire answers?",
+      "why": "Once you have a report, every large buyer still sends a questionnaire of a few hundred rows. A trust center answers many of them before they are asked, and drafted answers cover the rest.",
+      "needs": [
+        "trust_center",
+        "questionnaire_automation"
+      ]
+    },
+    {
+      "id": "ai-product-iso-42001",
+      "title": "ISO 42001 for an AI product",
+      "question": "Which compliance platforms support ISO 42001, the AI management standard?",
+      "why": "Enterprise buyers of AI products have begun to ask how models and training data are governed. ISO 42001 is the certifiable answer, and not every platform maps its controls yet.",
+      "needs": [
+        "iso_42001",
+        "audit_included"
+      ]
+    },
+    {
+      "id": "defense-supplier-cmmc",
+      "title": "CMMC for a defense supplier",
+      "question": "Which compliance platforms cover CMMC or FedRAMP, with device monitoring and access reviews?",
+      "why": "Selling to the US Department of Defense now needs a CMMC level, and federal cloud sales need FedRAMP. Both lean hard on device settings and access control.",
+      "needs": [
+        "government_frameworks",
+        "device_monitoring",
+        "access_reviews"
+      ]
+    },
+    {
+      "id": "self-hosted-compliance-program",
+      "title": "A compliance program you run yourself",
+      "question": "Which compliance platforms can you host on your own servers, with a trust center?",
+      "why": "Evidence includes screenshots of your infrastructure and staff records, which some teams would rather keep in-house. Open-source platforms let you run it yourself and avoid a yearly contract.",
+      "needs": [
+        "self_hosting",
+        "trust_center",
+        "vendor_risk"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "vanta",
+      "name": "Vanta",
+      "website": "https://www.vanta.com",
+      "domain": "vanta.com",
+      "pricing_url": "https://www.vanta.com/pricing",
+      "status": "active",
+      "tagline": "Compliance automation for SOC 2, ISO 27001 and other frameworks",
+      "best_for": "You want the best-known platform and don't mind a demo before you see a quote.",
+      "pricing_model": "quote only; Essentials, Plus, Professional, Enterprise",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "frameworks": {
+          "text": "SOC 2, ISO 27001, HIPAA, GDPR, HITRUST, +more",
+          "value": null,
+          "source": "https://www.vanta.com/pricing"
+        },
+        "pricing": {
+          "text": "Quote only",
+          "value": null,
+          "source": "https://www.vanta.com/pricing"
+        },
+        "audit": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "startup": {
+          "text": "Startup pricing on request",
+          "value": null,
+          "source": "https://www.vanta.com/startups"
+        },
+        "open_source": {
+          "text": "No",
+          "value": false,
+          "source": "https://www.vanta.com/pricing"
+        }
+      },
+      "features": {
+        "hipaa": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Listed framework; one on Essentials",
+          "source": "https://www.vanta.com/pricing"
+        },
+        "pci_dss": {
+          "has": true,
+          "from": "Essentials",
+          "text": "PCI DSS 4.0 framework",
+          "source": "https://www.vanta.com/products/pci-dss"
+        },
+        "iso_42001": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Listed framework",
+          "source": "https://www.vanta.com/pricing"
+        },
+        "government_frameworks": {
+          "has": true,
+          "from": "Essentials",
+          "text": "CMMC and FedRAMP listed",
+          "source": "https://www.vanta.com/pricing"
+        },
+        "audit_included": {
+          "has": false,
+          "from": null,
+          "text": "No; auditor network or your own",
+          "source": "https://www.vanta.com/pricing"
+        },
+        "pen_test": {
+          "has": true,
+          "from": "Plus",
+          "text": "Plus: 1 a year by XBOW (2025 terms)",
+          "source": "https://www.vanta.com/resources/security-capabilities-for-startups"
+        },
+        "auditor_workspace": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Auditors work in Vanta; Auditor API",
+          "source": "https://www.vanta.com/products/audit"
+        },
+        "device_monitoring": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Vanta Device Monitor, every plan",
+          "source": "https://www.vanta.com/pricing"
+        },
+        "access_reviews": {
+          "has": true,
+          "from": "Plus",
+          "text": "Plus; add-on on Essentials",
+          "source": "https://www.vanta.com/pricing"
+        },
+        "vendor_risk": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Basic reviews; more on add-on",
+          "source": "https://www.vanta.com/pricing"
+        },
+        "security_training": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Every plan",
+          "source": "https://www.vanta.com/pricing"
+        },
+        "trust_center": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Every plan; advanced on Professional",
+          "source": "https://www.vanta.com/pricing"
+        },
+        "questionnaire_automation": {
+          "has": true,
+          "from": "Plus",
+          "text": "Plus: 25 a year; 144 on Professional",
+          "source": "https://www.vanta.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; cloud only",
+          "source": "https://www.vanta.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "compliance/vanta-device-monitor.webp",
+          "width": 1438,
+          "height": 892,
+          "alt": "Vanta Computers table on the Monitored tab, listing five staff laptops on macOS, ChromeOS and Windows, each checked 3 minutes ago, with green ticks for password, disk encryption, antivirus and screen lock.",
+          "caption": "Device Monitor checks each laptop's password, disk encryption, antivirus and screen lock",
+          "feature": "device_monitoring",
+          "source": "https://www.vanta.com/products/personnel-access",
+          "image": "https://cdn.prod.website-files.com/64009032676f24f376f002fc/68111b05d476e80890dcf641_Keep%20every%20device%20compliant.webp",
+          "credit": "Vanta website"
+        },
+        {
+          "file": "compliance/vanta-vendor-review.webp",
+          "width": 1205,
+          "height": 899,
+          "alt": "Vanta vendor security assessment for TaskNimbus, in progress and due Nov 27, with Evidence, Findings and Activity tabs, a list of SOC 2 and ISO 27001 documents, and an Add evidence menu offering Add from live Trust Center, Request from vendor, Upload file, Add link and Import from past security review.",
+          "caption": "A vendor security review, pulling the vendor's SOC 2 report from its trust center",
+          "feature": "vendor_risk",
+          "source": "https://www.vanta.com/products/third-party-risk-management",
+          "image": "https://cdn.prod.website-files.com/64009032676f24f376f002fc/691b69b1dbebc00b8123d65e_faa-vendor-security-reviews.webp",
+          "credit": "Vanta website"
+        },
+        {
+          "file": "compliance/vanta-trust-center-access.webp",
+          "width": 1330,
+          "height": 821,
+          "alt": "Vanta Trust Center Access table on the Viewers granted access tab, listing four companies with the viewer's email, whether they opened the documents, the NDA signed through Docusign, Salesforce, HubSpot or Ironclad, and the date access was granted.",
+          "caption": "Who has been given access to the trust center's documents, and where each NDA was signed",
+          "feature": "trust_center",
+          "source": "https://www.vanta.com/products/trust-center",
+          "image": "https://cdn.prod.website-files.com/64009032676f24f376f002fc/683de25b08e30bcbf275b695_trust%205050%202.webp",
+          "credit": "Vanta website"
+        },
+        {
+          "file": "compliance/vanta-security-training.webp",
+          "width": 823,
+          "height": 488,
+          "alt": "Vanta Outstanding security tasks card listing Complete security training, GDPR training, CCPA training and AI Risk training, each with a due date in March.",
+          "caption": "Training each person still has to complete, with due dates",
+          "feature": "security_training",
+          "source": "https://www.vanta.com/products/personnel-access",
+          "image": "https://cdn.prod.website-files.com/64009032676f24f376f002fc/68111b05d7cc62409a86b4ee_PM%20-%20Security%20training.webp",
+          "credit": "Vanta website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Ramp",
+          "source": "https://www.vanta.com/customers/ramp"
+        },
+        {
+          "name": "Duolingo",
+          "source": "https://www.vanta.com/customers/duolingo"
+        },
+        {
+          "name": "GitHub",
+          "source": "https://www.vanta.com/customers/github"
+        },
+        {
+          "name": "Clay",
+          "source": "https://www.vanta.com/customers/clay"
+        },
+        {
+          "name": "Cursor",
+          "source": "https://www.vanta.com/"
+        },
+        {
+          "name": "Snowflake",
+          "source": "https://www.vanta.com/"
+        }
+      ],
+      "notes": [
+        "No prices on the pricing page; plans are Essentials, Plus, Professional and Enterprise.",
+        "The startups page says startup-specific pricing exists but gives no amount or eligibility.",
+        "Offers a free production-level trial of about five to seven days.",
+        "The pricing page does not say an audit is included; it lists access to expert partners."
+      ],
+      "sources": [
+        "https://www.vanta.com/pricing",
+        "https://www.vanta.com/startups",
+        "https://www.vanta.com/company/press"
+      ]
+    },
+    {
+      "id": "drata",
+      "name": "Drata",
+      "website": "https://drata.com",
+      "domain": "drata.com",
+      "pricing_url": "https://drata.com/pricing",
+      "status": "active",
+      "tagline": "Compliance automation platform with an audit hub and trust center",
+      "best_for": "You want to choose frameworks tier by tier and are fine asking for a quote.",
+      "pricing_model": "quote only; Foundation, Advanced, Enterprise",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "frameworks": {
+          "text": "SOC 2, ISO 27001, HIPAA, GDPR and more",
+          "value": null,
+          "source": "https://drata.com/pricing"
+        },
+        "pricing": {
+          "text": "Quote only",
+          "value": null,
+          "source": "https://drata.com/pricing"
+        },
+        "audit": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "startup": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "open_source": {
+          "text": "No",
+          "value": false,
+          "source": "https://drata.com/pricing"
+        }
+      },
+      "features": {
+        "hipaa": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Foundation: one of five frameworks",
+          "source": "https://drata.com/pricing"
+        },
+        "pci_dss": {
+          "has": true,
+          "from": "Advanced",
+          "text": "Advanced; not on Foundation",
+          "source": "https://drata.com/pricing"
+        },
+        "iso_42001": {
+          "has": true,
+          "from": "Advanced",
+          "text": "Advanced; not on Foundation",
+          "source": "https://drata.com/pricing"
+        },
+        "government_frameworks": {
+          "has": true,
+          "from": "Advanced",
+          "text": "FedRAMP and CMMC from Advanced",
+          "source": "https://drata.com/pricing"
+        },
+        "audit_included": {
+          "has": false,
+          "from": null,
+          "text": "No; Audit Hub works with your auditor",
+          "source": "https://drata.com/pricing"
+        },
+        "pen_test": {
+          "has": false,
+          "from": null,
+          "text": "Partner firms only",
+          "source": "https://drata.com/partners/channel/directory/breachlock"
+        },
+        "auditor_workspace": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Audit Hub, every plan",
+          "source": "https://drata.com/pricing"
+        },
+        "device_monitoring": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Drata Agent on each laptop",
+          "source": "https://help.drata.com/en/articles/4742932-how-does-the-drata-agent-work"
+        },
+        "access_reviews": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on; included on Enterprise",
+          "source": "https://drata.com/pricing"
+        },
+        "vendor_risk": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Separate TPRM product",
+          "source": "https://drata.com/pricing"
+        },
+        "security_training": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Built in; or KnowBe4, Huntress",
+          "source": "https://help.drata.com/en/articles/13566994-organization-settings-security-awareness-hipaa-and-ai-training"
+        },
+        "trust_center": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Standard on Foundation",
+          "source": "https://drata.com/pricing"
+        },
+        "questionnaire_automation": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Standard on Foundation",
+          "source": "https://drata.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; cloud only",
+          "source": "https://drata.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "compliance/drata-audit-hub.webp",
+          "width": 1213,
+          "height": 936,
+          "alt": "Drata audit page for ISO 27001:2022 control 4.4, marked Prepared, with a note that audit pages can also be accessed by assigned auditors, Overview, Evidence and Controls tabs, and a Messages panel where the owner tells the auditor the evidence was renewed.",
+          "caption": "An audit page your assigned auditor can open, with a message thread about the evidence",
+          "feature": "auditor_workspace",
+          "source": "https://drata.com/products/compliance/audit-hub",
+          "image": "https://cdn.builder.io/api/v1/image/assets%2F8245869222a5472eb60b3801c6f43179%2Fa85acedced584faab65aed645081c63d",
+          "credit": "Drata website"
+        },
+        {
+          "file": "compliance/drata-access-review.webp",
+          "width": 1148,
+          "height": 815,
+          "alt": "Drata user access review for January 1 to February 28, 2026, listing AWS, Azure, GCP, Okta, OneDrive and Slack as Completed, with warning counts and whether each is a direct connection or manually added, and a Download Evidence Package button.",
+          "caption": "An access review across six applications, with warnings and an evidence package",
+          "feature": "access_reviews",
+          "source": "https://drata.com/products/governance/user-access-reviews",
+          "image": "https://cdn.builder.io/api/v1/image/assets%2F8245869222a5472eb60b3801c6f43179%2Fb304ee6d6594427d819263ca47b8ed2c",
+          "credit": "Drata website"
+        },
+        {
+          "file": "compliance/drata-trust-center-settings.webp",
+          "width": 1280,
+          "height": 962,
+          "alt": "Drata Trust Center Settings on the Functionality tab, with toggles for fields on access request forms, required consent, update subscriptions, sharing, bulk downloads, contact and report-issue buttons, preview mode and public mode.",
+          "caption": "Trust center settings: what buyers fill in to request documents, and what is public",
+          "feature": "trust_center",
+          "source": "https://drata.com/products/trust-center",
+          "image": "https://cdn.builder.io/api/v1/image/assets%2F8245869222a5472eb60b3801c6f43179%2F44de916d638a4f41bdc5d043802d862b",
+          "credit": "Drata website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Okta",
+          "source": "https://drata.com/customers/okta"
+        },
+        {
+          "name": "Brex",
+          "source": "https://drata.com/customers/brex"
+        },
+        {
+          "name": "UiPath",
+          "source": "https://drata.com/customers/uipath"
+        },
+        {
+          "name": "GitLab",
+          "source": "https://drata.com/customers/gitlab"
+        },
+        {
+          "name": "Fortinet",
+          "source": "https://drata.com/customers/fortinet"
+        },
+        {
+          "name": "Lemonade",
+          "source": "https://drata.com/customers/lemonade"
+        }
+      ],
+      "notes": [
+        "Foundation covers one pre-mapped framework from SOC 2, ISO 27001, Cyber Essentials, HIPAA and GDPR; extra frameworks are an add-on.",
+        "Advanced covers any available framework.",
+        "Audit Hub is a tool for working with your auditor, not an audit; the page does not say audits are included.",
+        "The pricing page lists no startup offer."
+      ],
+      "sources": [
+        "https://drata.com/pricing",
+        "https://drata.com/solutions/startups",
+        "https://drata.com/startups"
+      ]
+    },
+    {
+      "id": "secureframe",
+      "name": "Secureframe",
+      "website": "https://secureframe.com",
+      "domain": "secureframe.com",
+      "pricing_url": "https://secureframe.com/pricing",
+      "status": "active",
+      "tagline": "Compliance automation with an audit partner network",
+      "best_for": "You want the platform to introduce you to an auditor.",
+      "pricing_model": "quote only; Fundamentals, Complete, Defense",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "frameworks": {
+          "text": "CMMC, plus others (list not shown)",
+          "value": null,
+          "source": "https://secureframe.com/pricing"
+        },
+        "pricing": {
+          "text": "Quote only",
+          "value": null,
+          "source": "https://secureframe.com/pricing"
+        },
+        "audit": {
+          "text": "Audit Partner Network",
+          "value": null,
+          "source": "https://secureframe.com/pricing"
+        },
+        "startup": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "open_source": {
+          "text": "No",
+          "value": false,
+          "source": "https://secureframe.com/pricing"
+        }
+      },
+      "features": {
+        "hipaa": {
+          "has": true,
+          "from": "Fundamentals",
+          "text": "One framework included per plan",
+          "source": "https://secureframe.com/pricing"
+        },
+        "pci_dss": {
+          "has": true,
+          "from": "Fundamentals",
+          "text": "One framework included per plan",
+          "source": "https://secureframe.com/pricing"
+        },
+        "iso_42001": {
+          "has": true,
+          "from": "Fundamentals",
+          "text": "Listed framework",
+          "source": "https://secureframe.com/frameworks"
+        },
+        "government_frameworks": {
+          "has": true,
+          "from": "Defense",
+          "text": "CMMC on Defense; FedRAMP listed",
+          "source": "https://secureframe.com/pricing"
+        },
+        "audit_included": {
+          "has": false,
+          "from": null,
+          "text": "No; Audit Partner Network access",
+          "source": "https://secureframe.com/pricing"
+        },
+        "pen_test": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://secureframe.com/pricing"
+        },
+        "auditor_workspace": {
+          "has": true,
+          "from": "Fundamentals",
+          "text": "Auditor role inside Secureframe",
+          "source": "https://support.secureframe.com/en/articles/15111005-admin-super-admin-auditor-custom-role-permissions"
+        },
+        "device_monitoring": {
+          "has": true,
+          "from": "Fundamentals",
+          "text": "Secureframe Agent for Devices",
+          "source": "https://secureframe.com/pricing"
+        },
+        "access_reviews": {
+          "has": true,
+          "from": "Complete",
+          "text": "Complete only",
+          "source": "https://secureframe.com/pricing"
+        },
+        "vendor_risk": {
+          "has": true,
+          "from": "Fundamentals",
+          "text": "Every plan; more on Complete",
+          "source": "https://secureframe.com/pricing"
+        },
+        "security_training": {
+          "has": true,
+          "from": "Fundamentals",
+          "text": "Every plan",
+          "source": "https://secureframe.com/pricing"
+        },
+        "trust_center": {
+          "has": true,
+          "from": "Fundamentals",
+          "text": "15 document requests a year",
+          "source": "https://secureframe.com/pricing"
+        },
+        "questionnaire_automation": {
+          "has": true,
+          "from": "Fundamentals",
+          "text": "100 questions a year; 15,000 Complete",
+          "source": "https://secureframe.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; cloud only",
+          "source": "https://secureframe.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "compliance/secureframe-access-review.webp",
+          "width": 1299,
+          "height": 824,
+          "alt": "Secureframe Microsoft Entra ID access review, in progress from Mar 1 to May 1, 2026, listing accounts with their owners, scope, status and roles, two service accounts with no owner, and a side panel for one account with Access and Account owner fields and options to add a note or create a task.",
+          "caption": "An access review of one application, with a panel to change or revoke an account",
+          "feature": "access_reviews",
+          "source": "https://secureframe.com/features/user-access-reviews",
+          "image": "https://images.prismic.io/secureframe-com/adSM4pGXnQHGZTOM_UAR.png",
+          "credit": "Secureframe website"
+        },
+        {
+          "file": "compliance/secureframe-vendors.webp",
+          "width": 1600,
+          "height": 1137,
+          "alt": "Secureframe Vendors list with 41 active vendors and a notice that 4 new applications were detected, showing ADP, Jira, AWS, Asana and Rippling with risk level, department, owner and review status such as Overdue or In progress.",
+          "caption": "Vendors with their risk level and review status, plus newly detected applications",
+          "feature": "vendor_risk",
+          "source": "https://secureframe.com/features/vendor-risk-management",
+          "image": "https://images.prismic.io/secureframe-com/ZjFjpUMTzAJOCdRV_VRM-1_shadow.png",
+          "credit": "Secureframe website"
+        },
+        {
+          "file": "compliance/secureframe-trust-center-requests.webp",
+          "width": 1565,
+          "height": 948,
+          "alt": "Secureframe Trust Center Requests table listing four requesters with their company, request date, reason such as SOC 2 inquiry or HIPAA evaluation, the documents requested, and a Decisioned status, with Site Designer and Add Request buttons.",
+          "caption": "Document requests from buyers, with what each asked for and the decision",
+          "feature": "trust_center",
+          "source": "https://secureframe.com/features/trust-center",
+          "image": "https://images.prismic.io/secureframe-com/Zfytjc68zyqdRpjU_trustcenter-3%401.5x.png",
+          "credit": "Secureframe website"
+        },
+        {
+          "file": "compliance/secureframe-personnel.webp",
+          "width": 1488,
+          "height": 1072,
+          "alt": "Secureframe Personnel page listing staff with ticks or crosses for audit scope, accepted policies, security training and managed computer, with search, filter, columns and export controls.",
+          "caption": "Each person's policy acceptance, security training and managed laptop at a glance",
+          "feature": "security_training",
+          "source": "https://secureframe.com/features/personnel-management",
+          "image": "https://images.prismic.io/secureframe-com/7f09aba6-f32f-4fa6-87e1-e65e0d6030b8_Personnel+Management%402x.png",
+          "credit": "Secureframe website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Coda",
+          "source": "https://secureframe.com/customers/coda"
+        },
+        {
+          "name": "Rootly",
+          "source": "https://secureframe.com/customers/rootly"
+        },
+        {
+          "name": "Basis Theory",
+          "source": "https://secureframe.com/customers/basis-theory"
+        },
+        {
+          "name": "Base Power",
+          "source": "https://secureframe.com/customers/base-power"
+        }
+      ],
+      "notes": [
+        "Plans are Fundamentals, Complete and Defense (CMMC).",
+        "The pricing page lists access to the Audit Partner Network but does not say audit fees are included.",
+        "It publishes no startup offer of its own; some partner perk sites list a discount.",
+        "The pricing page names CMMC for Defense but gives no full list of frameworks."
+      ],
+      "sources": [
+        "https://secureframe.com/pricing",
+        "https://secureframe.com/solutions/startups"
+      ]
+    },
+    {
+      "id": "sprinto",
+      "name": "Sprinto",
+      "website": "https://sprinto.com",
+      "domain": "sprinto.com",
+      "pricing_url": "https://sprinto.com/pricing",
+      "status": "active",
+      "tagline": "Compliance automation for startups and growing teams",
+      "best_for": "You are getting your first certification and want to know how many frameworks a plan covers.",
+      "pricing_model": "quote only; Foundation, Growth",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "frameworks": {
+          "text": "25+ automated, 200+ digitised",
+          "value": null,
+          "source": "https://sprinto.com/pricing"
+        },
+        "pricing": {
+          "text": "Quote only",
+          "value": null,
+          "source": "https://sprinto.com/pricing"
+        },
+        "audit": {
+          "text": "Auditor network access",
+          "value": null,
+          "source": "https://sprinto.com/pricing"
+        },
+        "startup": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "open_source": {
+          "text": "No",
+          "value": false,
+          "source": "https://sprinto.com/pricing"
+        }
+      },
+      "features": {
+        "hipaa": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Supported framework",
+          "source": "https://sprinto.com/frameworks/hipaa/"
+        },
+        "pci_dss": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Supported framework",
+          "source": "https://sprinto.com/frameworks/pci-dss/"
+        },
+        "iso_42001": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Supported; AI governance on every plan",
+          "source": "https://sprinto.com/frameworks/iso-42001/"
+        },
+        "government_frameworks": {
+          "has": true,
+          "from": "Foundation",
+          "text": "CMMC; FedRAMP not listed",
+          "source": "https://sprinto.com/frameworks/cmmc/"
+        },
+        "audit_included": {
+          "has": false,
+          "from": null,
+          "text": "No; pick from its auditor list",
+          "source": "https://sprinto.com/frameworks/soc-2/"
+        },
+        "pen_test": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Arranged via partners, paid apart",
+          "source": "https://sprinto.com/frameworks/soc-2/"
+        },
+        "auditor_workspace": {
+          "has": true,
+          "from": "Foundation",
+          "text": "In-app auditor channel, every plan",
+          "source": "https://sprinto.com/pricing"
+        },
+        "device_monitoring": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Device agent, every plan",
+          "source": "https://sprinto.com/pricing"
+        },
+        "access_reviews": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Every plan",
+          "source": "https://sprinto.com/pricing"
+        },
+        "vendor_risk": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Every plan; enterprise TPRM add-on",
+          "source": "https://sprinto.com/pricing"
+        },
+        "security_training": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Every plan; custom modules on Growth",
+          "source": "https://sprinto.com/pricing"
+        },
+        "trust_center": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Every plan, on your own domain",
+          "source": "https://sprinto.com/pricing"
+        },
+        "questionnaire_automation": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Foundation: 20 a year",
+          "source": "https://sprinto.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; cloud only",
+          "source": "https://sprinto.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "compliance/sprinto-staff-devices.webp",
+          "width": 1600,
+          "height": 760,
+          "alt": "Sprinto Staff Devices page with Dr. Sprinto as the MDM provider, checks for disk encryption and an up-to-date OS both marked All passing, the SOC 2 controls they map to, and a row of MDM tools to add.",
+          "caption": "Device checks from the Sprinto agent, each mapped to the SOC 2 controls it proves",
+          "feature": "device_monitoring",
+          "source": "https://docs.sprinto.com/data-library/staff-devices/dashboard-actions/set-up-device-health-reporting-via-mdm",
+          "image": "https://3220032727-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEsyn5VMU6e0OyGjRtKgx%2Fuploads%2FaiSKLvfy5fRXPRt64bQ2%2FScreenshot%202025-11-03%20at%2012.38.29.png?alt=media&token=4aa9c4b2-9de4-4899-b625-470dddc7a993",
+          "credit": "Sprinto docs"
+        },
+        {
+          "file": "compliance/sprinto-access-review.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "Sprinto access page for Office 365 on the Users tab, with 15 staff selected and a Delegate access review dialog setting the reporting manager as reviewer, beside tabs for Access review, Revoked accounts and Access review tasks.",
+          "caption": "Handing an access review for one system to each person's reporting manager",
+          "feature": "access_reviews",
+          "source": "https://docs.sprinto.com/product-updates/march-2026",
+          "image": "https://3220032727-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEsyn5VMU6e0OyGjRtKgx%2Fuploads%2Ft2YwaSPx6v4hsqtdWzpd%2FImage.png?alt=media&token=b2dc468a-8f45-426c-aa0f-fe9375820ea8",
+          "credit": "Sprinto docs"
+        },
+        {
+          "file": "compliance/sprinto-share-audit.webp",
+          "width": 1440,
+          "height": 900,
+          "alt": "Sprinto ISO 27001 surveillance audit with a Share audit drawer: auditor emails to invite, a switch to restrict evidence downloads for the auditor, and an Audit Communication section for messaging the auditor in the app.",
+          "caption": "Inviting the auditor to the audit dashboard, with an option to block evidence downloads",
+          "feature": "auditor_workspace",
+          "source": "https://docs.sprinto.com/product-updates/september-2026",
+          "image": "https://3220032727-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEsyn5VMU6e0OyGjRtKgx%2Fuploads%2FcwV1ykacPO3OSWqwRSXh%2Fimage.png?alt=media&token=d8192fe8-aa9e-4dbd-8981-b31153edc05b",
+          "credit": "Sprinto docs"
+        },
+        {
+          "file": "compliance/sprinto-trust-center-ask-ai.webp",
+          "width": 1600,
+          "height": 818,
+          "alt": "A Sprinto-hosted trust center with a Request access button, Compliances, Controls and Resources tabs, and an Ask AI panel answering which security certifications the company holds.",
+          "caption": "A hosted trust center, with the Ask AI add-on answering a visitor's question",
+          "feature": "trust_center",
+          "source": "https://docs.sprinto.com/product-updates/march-2026",
+          "image": "https://3220032727-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEsyn5VMU6e0OyGjRtKgx%2Fuploads%2FVYMslfockady2Fvmebp2%2FScreenshot%202026-04-07%20at%2015.54.55.png?alt=media&token=676615e9-59ee-415a-b2c1-41eebada8ba2",
+          "credit": "Sprinto docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "HackerRank",
+          "source": "https://sprinto.com/"
+        },
+        {
+          "name": "WeWork",
+          "source": "https://sprinto.com/"
+        },
+        {
+          "name": "Anaconda",
+          "source": "https://sprinto.com/"
+        },
+        {
+          "name": "CodeRabbit",
+          "source": "https://sprinto.com/"
+        },
+        {
+          "name": "Whatfix",
+          "source": "https://sprinto.com/"
+        },
+        {
+          "name": "Nium",
+          "source": "https://sprinto.com/"
+        }
+      ],
+      "notes": [
+        "Foundation is aimed at startups on a first certification; Growth adds bring-your-own-auditor and internal audit management.",
+        "Add-ons such as extra frameworks and professional services are listed without prices.",
+        "Links a startup page but states no discount.",
+        "The pricing page doesn't mention an open-source version."
+      ],
+      "sources": [
+        "https://sprinto.com/pricing",
+        "https://sprinto.com/startups"
+      ]
+    },
+    {
+      "id": "thoropass",
+      "name": "Thoropass",
+      "website": "https://www.thoropass.com",
+      "domain": "thoropass.com",
+      "pricing_url": null,
+      "status": "active",
+      "tagline": "Compliance software run by a licensed auditor",
+      "best_for": "You want the software and the audit from one vendor.",
+      "pricing_model": "quote only; tailored by frameworks, scope, size",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "frameworks": {
+          "text": "SOC 2, ISO 27001, HIPAA, PCI DSS, +12",
+          "value": null,
+          "source": "https://www.thoropass.com"
+        },
+        "pricing": {
+          "text": "Quote only",
+          "value": null,
+          "source": "https://www.thoropass.com"
+        },
+        "audit": {
+          "text": "Yes, licensed auditor",
+          "value": null,
+          "source": "https://www.thoropass.com"
+        },
+        "startup": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "open_source": {
+          "text": "No",
+          "value": false,
+          "source": "https://www.thoropass.com"
+        }
+      },
+      "features": {
+        "hipaa": {
+          "has": true,
+          "from": "Quote",
+          "text": "HIPAA assessments",
+          "source": "https://www.thoropass.com/frameworks/hipaa"
+        },
+        "pci_dss": {
+          "has": true,
+          "from": "Quote",
+          "text": "PCI DSS assessments",
+          "source": "https://www.thoropass.com/frameworks/pci-dss"
+        },
+        "iso_42001": {
+          "has": true,
+          "from": "Quote",
+          "text": "ISO 42001 certification",
+          "source": "https://www.thoropass.com/frameworks/iso-42001"
+        },
+        "government_frameworks": {
+          "has": true,
+          "from": "Quote",
+          "text": "CMMC Level 1 assessments",
+          "source": "https://www.thoropass.com/frameworks/cmmc-level-1"
+        },
+        "audit_included": {
+          "has": true,
+          "from": "Quote",
+          "text": "Thoropass is the licensed auditor",
+          "source": "https://www.thoropass.com"
+        },
+        "pen_test": {
+          "has": true,
+          "from": "Quote",
+          "text": "CREST-accredited testers",
+          "source": "https://www.thoropass.com/platform/penetration-testing"
+        },
+        "auditor_workspace": {
+          "has": true,
+          "from": "Quote",
+          "text": "Auditors work inside the platform",
+          "source": "https://www.thoropass.com/solutions/audit-lifecycle-platform"
+        },
+        "device_monitoring": {
+          "has": null,
+          "from": null,
+          "text": "Not described on the current site",
+          "source": null
+        },
+        "access_reviews": {
+          "has": null,
+          "from": null,
+          "text": "Not described on the current site",
+          "source": null
+        },
+        "vendor_risk": {
+          "has": null,
+          "from": null,
+          "text": "Not described on the current site",
+          "source": null
+        },
+        "security_training": {
+          "has": null,
+          "from": null,
+          "text": "Not described on the current site",
+          "source": null
+        },
+        "trust_center": {
+          "has": null,
+          "from": null,
+          "text": "Not described on the current site",
+          "source": null
+        },
+        "questionnaire_automation": {
+          "has": null,
+          "from": null,
+          "text": "Not described on the current site",
+          "source": null
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://www.thoropass.com"
+        }
+      },
+      "shots": [],
+      "used_by": [
+        {
+          "name": "GoTo",
+          "source": "https://www.thoropass.com"
+        },
+        {
+          "name": "Nord Security",
+          "source": "https://www.thoropass.com/advantage/customer-stories"
+        },
+        {
+          "name": "The Access Group",
+          "source": "https://www.thoropass.com/advantage/customer-stories"
+        }
+      ],
+      "notes": [
+        "Describes itself as a licensed auditor; its audit team does the independent assessment.",
+        "It has no pricing page; its FAQ says price depends on frameworks, audit scope, company size and services, and each organisation gets a tailored quote.",
+        "Since 2026-11-17 it calls itself an AI-native cybersecurity auditor working with Drata and Vanta; existing customers keep its Compliance Suite, and it does not say whether new customers can still buy it.",
+        "No startup offer stated."
+      ],
+      "sources": [
+        "https://www.thoropass.com",
+        "https://www.thoropass.com/blog/introducing-the-new-thoropass-the-ai-native-cybersecurity-auditor",
+        "https://www.thoropass.com/company/newsroom/thoropass-announces-strategic-partnerships-with-drata-and-vanta"
+      ]
+    },
+    {
+      "id": "oneleet",
+      "name": "Oneleet",
+      "website": "https://www.oneleet.com",
+      "domain": "oneleet.com",
+      "pricing_url": "https://www.oneleet.com/pricing",
+      "status": "active",
+      "tagline": "Compliance platform bundled with pen testing and the audit",
+      "best_for": "You want the pen test and the SOC 2 audit in one flat fee.",
+      "pricing_model": "quote only; flat fee from a scoping questionnaire",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "frameworks": {
+          "text": "SOC 2, ISO 27001, HIPAA, GDPR, PCI DSS, +4",
+          "value": null,
+          "source": "https://www.oneleet.com/pricing"
+        },
+        "pricing": {
+          "text": "Quote only",
+          "value": null,
+          "source": "https://www.oneleet.com/pricing"
+        },
+        "audit": {
+          "text": "Yes, auditor fee in the flat fee",
+          "value": null,
+          "source": "https://www.oneleet.com/soc-2-audit"
+        },
+        "startup": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "open_source": {
+          "text": "No",
+          "value": false,
+          "source": "https://www.oneleet.com/pricing"
+        }
+      },
+      "features": {
+        "hipaa": {
+          "has": true,
+          "from": "Quote",
+          "text": "Framework in the flat fee",
+          "source": "https://www.oneleet.com/pricing"
+        },
+        "pci_dss": {
+          "has": true,
+          "from": "Quote",
+          "text": "Framework in the flat fee",
+          "source": "https://www.oneleet.com/pricing"
+        },
+        "iso_42001": {
+          "has": true,
+          "from": "Quote",
+          "text": "Framework in the flat fee",
+          "source": "https://www.oneleet.com/pricing"
+        },
+        "government_frameworks": {
+          "has": true,
+          "from": "Quote",
+          "text": "CMMC in the quote form; no FedRAMP",
+          "source": "https://www.oneleet.com/pricing"
+        },
+        "audit_included": {
+          "has": true,
+          "from": "Quote",
+          "text": "SOC 2 auditor fee in the flat fee",
+          "source": "https://www.oneleet.com/soc-2-audit"
+        },
+        "pen_test": {
+          "has": true,
+          "from": "Quote",
+          "text": "Manual pen test in the flat fee",
+          "source": "https://www.oneleet.com"
+        },
+        "auditor_workspace": {
+          "has": true,
+          "from": "Quote",
+          "text": "Built-in Auditor role",
+          "source": "https://docs.oneleet.com/access/role-based-access-control/"
+        },
+        "device_monitoring": {
+          "has": true,
+          "from": "Quote",
+          "text": "Oneleet Agent, plus its own MDM",
+          "source": "https://docs.oneleet.com/oneleet-agent/overview/"
+        },
+        "access_reviews": {
+          "has": true,
+          "from": "Quote",
+          "text": "Periodic access reviews",
+          "source": "https://www.oneleet.com"
+        },
+        "vendor_risk": {
+          "has": true,
+          "from": "Quote",
+          "text": "Vendors tracked with risk level",
+          "source": "https://docs.oneleet.com/organization/vendors/"
+        },
+        "security_training": {
+          "has": true,
+          "from": "Quote",
+          "text": "Training in the employee portal",
+          "source": "https://docs.oneleet.com/organization/people/"
+        },
+        "trust_center": {
+          "has": true,
+          "from": "Quote",
+          "text": "Trust center",
+          "source": "https://www.oneleet.com/platform/trust-center"
+        },
+        "questionnaire_automation": {
+          "has": true,
+          "from": "Quote",
+          "text": "AI drafts, team reviews",
+          "source": "https://docs.oneleet.com/questionnaires/overview/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://www.oneleet.com"
+        }
+      },
+      "shots": [
+        {
+          "file": "compliance/oneleet-agent-overview.webp",
+          "width": 1120,
+          "height": 689,
+          "alt": "Oneleet Agent overview on a Mac: three failing checks (disk encryption, Gatekeeper, System Integrity Protection), two passing (firewall, screen lock), with device model, OS, serial number and MDM enrollment.",
+          "caption": "The device agent lists failing and passing laptop checks beside the device's details",
+          "feature": "device_monitoring",
+          "source": "https://docs.oneleet.com/oneleet-agent/overview/",
+          "image": "https://docs.oneleet.com/oneleet-agent/agent-overview.png",
+          "credit": "Oneleet docs"
+        },
+        {
+          "file": "compliance/oneleet-agent-check-fix.webp",
+          "width": 1053,
+          "height": 676,
+          "alt": "Oneleet Agent detail for a failing Gatekeeper Enabled check, with a Fix it for me button and four manual steps to turn it back on.",
+          "caption": "A failing laptop check with a one-click fix and manual steps",
+          "feature": "device_monitoring",
+          "source": "https://docs.oneleet.com/oneleet-agent/device-checks/",
+          "image": "https://docs.oneleet.com/oneleet-agent/agent-check-fix.png",
+          "credit": "Oneleet docs"
+        },
+        {
+          "file": "compliance/oneleet-auditor-role.webp",
+          "width": 1600,
+          "height": 609,
+          "alt": "Oneleet role-based access control settings listing system roles Admin (422 permissions), Auditor (177 permissions) and Auditor (Oneleet) (5 permissions), with a Create organization role button.",
+          "caption": "System roles include an Auditor role, so your auditor works inside the platform",
+          "feature": "auditor_workspace",
+          "source": "https://docs.oneleet.com/access/role-based-access-control/",
+          "image": "https://docs.oneleet.com/access/rbac/rbac-overview.png",
+          "credit": "Oneleet docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Midjourney",
+          "source": "https://www.oneleet.com"
+        },
+        {
+          "name": "Pydantic",
+          "source": "https://www.oneleet.com"
+        },
+        {
+          "name": "Photoroom",
+          "source": "https://www.oneleet.com"
+        },
+        {
+          "name": "Trigger.dev",
+          "source": "https://www.oneleet.com"
+        },
+        {
+          "name": "Gumloop",
+          "source": "https://www.oneleet.com"
+        }
+      ],
+      "notes": [
+        "The flat fee covers the platform, a manual pen test, audit support and the independent auditor's SOC 2 fee; other third-party fees are quoted before signing.",
+        "You answer a short questionnaire to get a quote.",
+        "No startup discount stated.",
+        "The pricing page doesn't mention an open-source version."
+      ],
+      "sources": [
+        "https://www.oneleet.com/pricing",
+        "https://www.oneleet.com",
+        "https://www.oneleet.com/soc-2-audit"
+      ]
+    },
+    {
+      "id": "delve",
+      "name": "Delve",
+      "website": "https://delve.co",
+      "domain": "delve.co",
+      "pricing_url": "https://delve.co",
+      "status": "active",
+      "tagline": "AI compliance automation platform with a startup tier",
+      "best_for": "You want AI-led compliance prep with a startup plan, and will check who signs the audit report.",
+      "pricing_model": "quote only; customised proposal after demo",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "frameworks": {
+          "text": "SOC 2, ISO 27001, HIPAA, GDPR, PCI, +more",
+          "value": null,
+          "source": "https://delve.co"
+        },
+        "pricing": {
+          "text": "Quote only",
+          "value": null,
+          "source": "https://delve.co"
+        },
+        "audit": {
+          "text": "Independent firms; fee not stated",
+          "value": null,
+          "source": "https://delve.co/blog/response-to-misleading-claims"
+        },
+        "startup": {
+          "text": "Startup tier, no discount stated",
+          "value": null,
+          "source": "https://delve.co"
+        },
+        "open_source": {
+          "text": "No",
+          "value": false,
+          "source": "https://delve.co"
+        }
+      },
+      "features": {
+        "hipaa": {
+          "has": true,
+          "from": "Quote",
+          "text": "HIPAA program",
+          "source": "https://delve.co/product/framework/hipaa"
+        },
+        "pci_dss": {
+          "has": true,
+          "from": "Quote",
+          "text": "PCI DSS program",
+          "source": "https://delve.co/product/framework/pci-dss"
+        },
+        "iso_42001": {
+          "has": true,
+          "from": "Quote",
+          "text": "ISO 42001 program",
+          "source": "https://delve.co/product/framework/iso-42001"
+        },
+        "government_frameworks": {
+          "has": true,
+          "from": "Quote",
+          "text": "FedRAMP listed; no detail page",
+          "source": "https://delve.co"
+        },
+        "audit_included": {
+          "has": null,
+          "from": null,
+          "text": "Audit support; fee not stated",
+          "source": "https://delve.co/product/framework/soc-2"
+        },
+        "pen_test": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Paid add-on",
+          "source": "https://delve.co"
+        },
+        "auditor_workspace": {
+          "has": true,
+          "from": "Quote",
+          "text": "Auditors get an audit dashboard",
+          "source": "https://delve.co/blog/response-to-misleading-claims"
+        },
+        "device_monitoring": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "access_reviews": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "vendor_risk": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "security_training": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "trust_center": {
+          "has": true,
+          "from": "Free",
+          "text": "Free trust report",
+          "source": "https://delve.co"
+        },
+        "questionnaire_automation": {
+          "has": true,
+          "from": "Free",
+          "text": "Free autofill",
+          "source": "https://delve.co"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted only",
+          "source": "https://delve.co"
+        }
+      },
+      "shots": [
+        {
+          "file": "compliance/delve-trust-report.webp",
+          "width": 1280,
+          "height": 1200,
+          "alt": "Delve Compliance Report page with a Request access button, tabs for Certifications, Resources, Controls, Subprocessors and FAQs, and cards for SOC 2 Type 2 (last audit July 2025) and HIPAA (continuously monitored).",
+          "caption": "The free trust report, with certifications, controls and subprocessors on tabs",
+          "feature": "trust_center",
+          "source": "https://delve.co",
+          "image": "https://cdn.prod.website-files.com/686c116534831e8f603168b9/687f5e02cbe23e5141dccc6a_ai-native_5.webp",
+          "credit": "Delve website"
+        },
+        {
+          "file": "compliance/delve-questionnaire-autofill.webp",
+          "width": 1522,
+          "height": 730,
+          "alt": "Spreadsheet-style information security questionnaire with an Auto-Fill button, where Delve AI is writing answers about the security program, encryption and quarterly access reviews.",
+          "caption": "Questionnaire answers filled in by AI from your policies",
+          "feature": "questionnaire_automation",
+          "source": "https://delve.co",
+          "image": "https://cdn.prod.website-files.com/686c116534831e8f603168b9/687b5a6426c827007b30d779_da436678499eecdfdd27274598afb99d_AI%20security%20questionnaire%20automation%20%281%29.webp",
+          "credit": "Delve website"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "In March 2026 an anonymous post accused it of misleading customers about compliance. Delve disputes this.",
+        "Still trading in April 2026, with new blog posts and demo bookings open.",
+        "Reports in March 2026 say it turned off demo booking; the site later offers demo booking again.",
+        "Delve's own posts say licensed independent auditors sign reports, not Delve, and that active customers get a free re-audit and pen test through independent firms."
+      ],
+      "sources": [
+        "https://delve.co",
+        "https://techcrunch.com/2026/03/24/delve-accused-of-misleading-customers-with-fake-compliance/",
+        "https://mezha.net/eng/news/delve_disabled_demo/",
+        "https://delve.co/blog/response-to-misleading-claims",
+        "https://delve.co/blog/delve-announces-changes-and-new-customer-support-measures",
+        "https://delve.co/blog/delve-sets-the-record-straight-on-anonymous-attacks"
+      ]
+    },
+    {
+      "id": "comp-ai",
+      "name": "Comp AI",
+      "website": "https://trycomp.ai",
+      "domain": "trycomp.ai",
+      "pricing_url": "https://trycomp.ai/pricing",
+      "status": "active",
+      "tagline": "Open-source compliance platform positioned as a Vanta and Drata alternative",
+      "best_for": "You have engineers who want to read the code or run it themselves.",
+      "pricing_model": "quote only; scoped on a 20-minute call",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/trycompai/comp",
+        "license": "AGPL-3.0"
+      },
+      "self_host": true,
+      "facts": {
+        "frameworks": {
+          "text": "SOC 2, ISO 27001, HIPAA, GDPR, +8",
+          "value": null,
+          "source": "https://trycomp.ai/pricing"
+        },
+        "pricing": {
+          "text": "Quote only",
+          "value": null,
+          "source": "https://trycomp.ai/pricing"
+        },
+        "audit": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "startup": {
+          "text": "Startup tier, no discount stated",
+          "value": null,
+          "source": "https://trycomp.ai"
+        },
+        "open_source": {
+          "text": "AGPL-3.0 (Community Edition)",
+          "value": true,
+          "source": "https://github.com/trycompai/comp"
+        }
+      },
+      "features": {
+        "hipaa": {
+          "has": true,
+          "from": "Quote",
+          "text": "Listed; priced in the quote",
+          "source": "https://trycomp.ai/pricing"
+        },
+        "pci_dss": {
+          "has": true,
+          "from": "Quote",
+          "text": "Listed; priced in the quote",
+          "source": "https://trycomp.ai/pricing"
+        },
+        "iso_42001": {
+          "has": true,
+          "from": "Quote",
+          "text": "Listed; priced in the quote",
+          "source": "https://trycomp.ai/pricing"
+        },
+        "government_frameworks": {
+          "has": true,
+          "from": "Quote",
+          "text": "FedRAMP quoted; no CMMC listed",
+          "source": "https://trycomp.ai/pricing"
+        },
+        "audit_included": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Can be added to the quote",
+          "source": "https://trycomp.ai/pricing"
+        },
+        "pen_test": {
+          "has": true,
+          "from": "Add-on",
+          "text": "AI-run test, not a human firm",
+          "source": "https://www.trycomp.ai/docs/penetration-tests"
+        },
+        "auditor_workspace": {
+          "has": true,
+          "from": "Quote",
+          "text": "Built-in Auditor role",
+          "source": "https://www.trycomp.ai/docs/penetration-tests"
+        },
+        "device_monitoring": {
+          "has": true,
+          "from": "Quote",
+          "text": "Open-source device agent",
+          "source": "https://www.trycomp.ai/docs/device-agent"
+        },
+        "access_reviews": {
+          "has": null,
+          "from": null,
+          "text": "Access evidence only; no review flow listed",
+          "source": "https://www.trycomp.ai/docs/integrations/ramp"
+        },
+        "vendor_risk": {
+          "has": true,
+          "from": "Quote",
+          "text": "Vendor risk scoring",
+          "source": "https://trycomp.ai"
+        },
+        "security_training": {
+          "has": true,
+          "from": "Quote",
+          "text": "Tracks training completion",
+          "source": "https://www.trycomp.ai/docs/api-reference/training/list-training-completions"
+        },
+        "trust_center": {
+          "has": true,
+          "from": "Quote",
+          "text": "Trust portal with NDA requests",
+          "source": "https://www.trycomp.ai/docs/trust-access"
+        },
+        "questionnaire_automation": {
+          "has": true,
+          "from": "Quote",
+          "text": "AI answers, plus Chrome extension",
+          "source": "https://www.trycomp.ai/docs/security-questionnaire"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Community Edition, AGPL-3.0",
+          "source": "https://www.trycomp.ai/docs/self-hosting/docker"
+        }
+      },
+      "shots": [
+        {
+          "file": "compliance/comp-ai-trust-center.webp",
+          "width": 1560,
+          "height": 1662,
+          "alt": "Comp AI Trust Center page with Visit and Request Access buttons, a framework overview showing ISO 27001, SOC 2 Type 1 and GDPR as compliant, a list of 27 published policies and 16 controls.",
+          "caption": "A trust center listing frameworks, published policies and controls, with access requests",
+          "feature": "trust_center",
+          "source": "https://trycomp.ai",
+          "image": "https://trycomp.ai/how-it-works/trust_center.webp",
+          "credit": "Comp AI website"
+        },
+        {
+          "file": "compliance/comp-ai-device-agent.webp",
+          "width": 978,
+          "height": 692,
+          "alt": "Comp AI Device Agent panel marked Running, with disk encryption, firewall, screen lock and antivirus checks all passing.",
+          "caption": "The device agent checks disk encryption, firewall, screen lock and antivirus",
+          "feature": "device_monitoring",
+          "source": "https://trycomp.ai",
+          "image": "https://trycomp.ai/features/device_agent.webp",
+          "credit": "Comp AI website"
+        },
+        {
+          "file": "compliance/comp-ai-vendor-management.webp",
+          "width": 978,
+          "height": 752,
+          "alt": "Comp AI Vendor Management card scoring four vendors: Amazon Web Services 94%, Google Cloud Platform 78%, GitHub 91% and Supabase 96%.",
+          "caption": "Vendors scored by risk, with the weakest highlighted",
+          "feature": "vendor_risk",
+          "source": "https://trycomp.ai",
+          "image": "https://trycomp.ai/features/vendor_risk_monitoring.webp",
+          "credit": "Comp AI website"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Community Edition is AGPL-3.0; the repository has 2.2k stars.",
+        "Pricing page says there is no rate card; the quote depends on frameworks, size and deadline.",
+        "The docs cover self-hosting with Docker Compose; it needs your own Postgres, a Resend account and hosted Trigger.dev."
+      ],
+      "sources": [
+        "https://trycomp.ai/pricing",
+        "https://trycomp.ai",
+        "https://github.com/trycompai/comp",
+        "https://www.trycomp.ai/docs/self-hosting/docker"
+      ]
+    },
+    {
+      "id": "scrut",
+      "name": "Scrut",
+      "website": "https://scrut.io",
+      "domain": "scrut.io",
+      "pricing_url": "https://scrut.io/pricing",
+      "status": "active",
+      "tagline": "Compliance automation with plans by entity workspaces",
+      "best_for": "You manage many frameworks, or several companies under one roof.",
+      "pricing_model": "quote only; Foundation, Growth, Scale, annual",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "frameworks": {
+          "text": "SOC 2, ISO 27001, HIPAA, 80+ total",
+          "value": null,
+          "source": "https://scrut.io/pricing"
+        },
+        "pricing": {
+          "text": "Quote only",
+          "value": null,
+          "source": "https://scrut.io/pricing"
+        },
+        "audit": {
+          "text": "No; an independent firm audits",
+          "value": null,
+          "source": "https://www.scrut.io/faqs/soc-2"
+        },
+        "startup": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "open_source": {
+          "text": "No",
+          "value": false,
+          "source": "https://scrut.io/pricing"
+        }
+      },
+      "features": {
+        "hipaa": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Every plan",
+          "source": "https://www.scrut.io/pricing"
+        },
+        "pci_dss": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Every plan",
+          "source": "https://www.scrut.io/pricing"
+        },
+        "iso_42001": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Listed framework",
+          "source": "https://www.scrut.io/solutions/all-frameworks"
+        },
+        "government_frameworks": {
+          "has": true,
+          "from": "Foundation",
+          "text": "CMMC 2.0; FedRAMP not listed",
+          "source": "https://www.scrut.io/solutions/all-frameworks"
+        },
+        "audit_included": {
+          "has": false,
+          "from": null,
+          "text": "No; connects you to audit firms",
+          "source": "https://www.scrut.io/faqs/soc-2"
+        },
+        "pen_test": {
+          "has": true,
+          "from": "Add-on",
+          "text": "CREST-accredited service, priced apart",
+          "source": "https://www.scrut.io/"
+        },
+        "auditor_workspace": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Auditor requests and findings, every plan",
+          "source": "https://www.scrut.io/pricing"
+        },
+        "device_monitoring": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Endpoint agent, every plan",
+          "source": "https://www.scrut.io/pricing"
+        },
+        "access_reviews": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Every plan",
+          "source": "https://www.scrut.io/pricing"
+        },
+        "vendor_risk": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Every plan; AI assessments on Scale",
+          "source": "https://www.scrut.io/pricing"
+        },
+        "security_training": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Every plan",
+          "source": "https://www.scrut.io/pricing"
+        },
+        "trust_center": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Every plan, custom domain and NDA",
+          "source": "https://www.scrut.io/pricing"
+        },
+        "questionnaire_automation": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth: 150 a year; add-on below",
+          "source": "https://www.scrut.io/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; cloud only",
+          "source": "https://www.scrut.io/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "compliance/scrut-access-review.webp",
+          "width": 1600,
+          "height": 1455,
+          "alt": "Scrut Bi-Annual Access Reviews marked Active, with start and due dates, a review timeline, and a table of applications such as Salesforce showing access data pulled by integration, progress like 10 of 10 completed, and each reviewer and approver.",
+          "caption": "An access review in progress, with a reviewer and an approver for each application",
+          "feature": "access_reviews",
+          "source": "https://www.scrut.io/platform/access-reviews",
+          "image": "https://cdn.prod.website-files.com/6798a9f2afba026ef37a64ed/6864b62c3a147bafc1dfc63a_Frame%202087332585.webp",
+          "credit": "Scrut website"
+        },
+        {
+          "file": "compliance/scrut-device-checks.webp",
+          "width": 1600,
+          "height": 1455,
+          "alt": "Scrut employee page for John Smith on the Technicals tab, showing his Mac's serial number, OS version and last check 5 minutes ago, with disk encryption, antivirus and screen lock passing, no password manager, and an installed endpoint agent.",
+          "caption": "One person's laptop checks: encryption, antivirus, screen lock and password manager",
+          "feature": "device_monitoring",
+          "source": "https://www.scrut.io/platform/security-training-and-device-monitoring",
+          "image": "https://cdn.prod.website-files.com/6798a9f2afba026ef37a64ed/684d87df7579219ac46962a7_Frame%202087333273.webp",
+          "credit": "Scrut website"
+        },
+        {
+          "file": "compliance/scrut-trust-vault.webp",
+          "width": 1600,
+          "height": 1455,
+          "alt": "A Scrut Trust Vault page for ACME Ltd. with a Log In / Get Access button and tabs for Compliances, Controls, Sub-processors, FAQs and Updates, listing SOC 2, ISO 27001, GDPR, PCI DSS and CCPA as achieved.",
+          "caption": "The public trust center, listing frameworks met and a button to request access",
+          "feature": "trust_center",
+          "source": "https://www.scrut.io/platform/trust-center",
+          "image": "https://cdn.prod.website-files.com/6798a9f2afba026ef37a64ed/684ffd2f77cdac4ef764d2dd_Frame%202087332586.webp",
+          "credit": "Scrut website"
+        },
+        {
+          "file": "compliance/scrut-auditor-comments.webp",
+          "width": 1600,
+          "height": 1455,
+          "alt": "Scrut audit comments thread where a user tagged Auditor and a user tagged Customer discuss missing key expiry dates for a PCI requirement, with tabs for Control and Audit Logs.",
+          "caption": "The auditor and your team discussing evidence in a thread inside the audit",
+          "feature": "auditor_workspace",
+          "source": "https://www.scrut.io/platform/audit-center",
+          "image": "https://cdn.prod.website-files.com/6798a9f2afba026ef37a64ed/6864b92ca455d6c45576d188_Frame%202087332585.webp",
+          "credit": "Scrut website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Nintex",
+          "source": "https://www.scrut.io/"
+        },
+        {
+          "name": "Contentstack",
+          "source": "https://www.scrut.io/"
+        },
+        {
+          "name": "SmartAsset",
+          "source": "https://www.scrut.io/"
+        },
+        {
+          "name": "Fastned",
+          "source": "https://www.scrut.io/"
+        },
+        {
+          "name": "CHC Helicopter",
+          "source": "https://www.scrut.io/"
+        }
+      ],
+      "notes": [
+        "Says 80+ frameworks on all plans; custom frameworks only on Growth and Scale.",
+        "Audit workflows are in every plan; its SOC 2 FAQ says an independent firm does the audit and lists audit fees apart from the platform.",
+        "Price depends on plan, frameworks and add-ons.",
+        "No startup discount stated."
+      ],
+      "sources": [
+        "https://scrut.io/pricing",
+        "https://www.scrut.io/faqs/soc-2"
+      ]
+    },
+    {
+      "id": "probo",
+      "name": "Probo",
+      "website": "https://www.probo.com",
+      "domain": "probo.com",
+      "pricing_url": "https://www.probo.com/pricing",
+      "status": "active",
+      "tagline": "Open-source compliance platform with optional managed compliance officers",
+      "best_for": "You want an MIT-licensed tool you can host yourself.",
+      "pricing_model": "free self-hosted; Cloud and Done for you quoted",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/getprobo/probo",
+        "license": "MIT"
+      },
+      "self_host": true,
+      "facts": {
+        "frameworks": {
+          "text": "SOC 2, ISO 27001, GDPR, HIPAA, +7",
+          "value": null,
+          "source": "https://www.probo.com"
+        },
+        "pricing": {
+          "text": "Free self-hosted; Done for you $10k/yr+",
+          "value": null,
+          "source": "https://www.probo.com/pricing"
+        },
+        "audit": {
+          "text": "Done for you only; at cost or own firm",
+          "value": null,
+          "source": "https://www.probo.com/pricing"
+        },
+        "startup": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "open_source": {
+          "text": "Yes, MIT",
+          "value": true,
+          "source": "https://github.com/getprobo/probo"
+        }
+      },
+      "features": {
+        "hipaa": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Every plan, open source included",
+          "source": "https://www.probo.com/pricing"
+        },
+        "pci_dss": {
+          "has": null,
+          "from": null,
+          "text": "Not in its published framework list",
+          "source": "https://www.probo.com/pricing"
+        },
+        "iso_42001": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Every plan, open source included",
+          "source": "https://www.probo.com/pricing"
+        },
+        "government_frameworks": {
+          "has": null,
+          "from": null,
+          "text": "Not in its published framework list",
+          "source": "https://www.probo.com/pricing"
+        },
+        "audit_included": {
+          "has": true,
+          "from": "Done for you",
+          "text": "Done for you; audit billed via Probo",
+          "source": "https://www.probo.com/pricing"
+        },
+        "pen_test": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": "https://www.probo.com/pricing"
+        },
+        "auditor_workspace": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Auditor role on every plan",
+          "source": "https://www.probo.com/pricing"
+        },
+        "device_monitoring": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Device Agent for macOS, Windows, Linux",
+          "source": "https://www.probo.com/pricing"
+        },
+        "access_reviews": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Every plan; run for you on Done for you",
+          "source": "https://www.probo.com/pricing"
+        },
+        "vendor_risk": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Every plan; auto scoring on Cloud",
+          "source": "https://www.probo.com/pricing"
+        },
+        "security_training": {
+          "has": true,
+          "from": "Done for you",
+          "text": "Done for you only",
+          "source": "https://www.probo.com/pricing"
+        },
+        "trust_center": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Compliance Portal, every plan",
+          "source": "https://www.probo.com/pricing"
+        },
+        "questionnaire_automation": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Through your own AI agent over MCP",
+          "source": "https://www.probo.com/pricing"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "MIT; Docker Compose or Kubernetes",
+          "source": "https://github.com/getprobo/probo"
+        }
+      },
+      "shots": [
+        {
+          "file": "compliance/probo-device-agent.webp",
+          "width": 1600,
+          "height": 1097,
+          "alt": "Probo Devices page for maya-macbook-pro, a connected macOS laptop last active 2 minutes ago, with Passed badges for disk encryption, screen lock, firewall, time sync, OS version, automatic updates, password policy, remote login and malware protection; a Windows laptop is listed beside it.",
+          "caption": "The Device Agent's checks for one laptop, from disk encryption to malware protection",
+          "feature": "device_monitoring",
+          "source": "https://www.probo.com/device-agent",
+          "image": "https://www.probo.com/probo-agent/hero-probo-agent-2x.webp",
+          "credit": "Probo website"
+        },
+        {
+          "file": "compliance/probo-access-review.webp",
+          "width": 1600,
+          "height": 1037,
+          "alt": "Probo Q3 Access Review campaign listing HubSpot and Slack accounts, each with the person's name and email, admin or not, MFA enabled or disabled, sign-in method, last login date and a Review menu, with a Complete campaign button.",
+          "caption": "An access review: each account's role, MFA and last login, with a decision per row",
+          "feature": "access_reviews",
+          "source": "https://www.probo.com/products/access-review",
+          "image": "https://www.probo.com/access-review/hero-access-review.svg",
+          "credit": "Probo website"
+        },
+        {
+          "file": "compliance/probo-compliance-portal.webp",
+          "width": 1000,
+          "height": 720,
+          "alt": "Probo Compliance Portal card listing certifications SOC 2 Type I and ISO 27001 behind Request access buttons, GDPR with a Download button, and an architecture diagram under Security behind Request access.",
+          "caption": "The public Compliance Portal: some documents download freely, others need a request",
+          "feature": "trust_center",
+          "source": "https://www.probo.com/",
+          "image": "https://www.probo.com/videos/keyshot3.webp",
+          "credit": "Probo website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Ahrefs",
+          "source": "https://www.probo.com/stories/ahrefs-iso"
+        },
+        {
+          "name": "Typebot",
+          "source": "https://www.probo.com/"
+        }
+      ],
+      "notes": [
+        "Repository is MIT-licensed with a Docker Compose self-host guide.",
+        "Three plans: Open Source (free, self-hosted), Probo Cloud (price on request) and Done for you, from $10,000 a year.",
+        "Only Done for you manages the audit, invoiced through Probo at cost or paid to your own auditor."
+      ],
+      "sources": [
+        "https://www.probo.com",
+        "https://github.com/getprobo/probo",
+        "https://www.probo.com/pricing"
+      ]
+    },
+    {
+      "id": "strike-graph",
+      "name": "Strike Graph",
+      "website": "https://www.strikegraph.com",
+      "domain": "strikegraph.com",
+      "pricing_url": "https://www.strikegraph.com/pricing",
+      "status": "active",
+      "tagline": "Compliance platform with a free SOC 2 tier and published prices",
+      "best_for": "You want to see paid prices before you talk to sales.",
+      "pricing_model": "annual plans: Launch free, Certify, Scale, Enterprise",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "frameworks": {
+          "text": "SOC 2, ISO 27001, HIPAA, CMMC, +8",
+          "value": null,
+          "source": "https://www.strikegraph.com"
+        },
+        "pricing": {
+          "text": "Free Launch; paid from $21,500/yr",
+          "value": 0,
+          "source": "https://www.strikegraph.com/pricing"
+        },
+        "audit": {
+          "text": "Audit services $4K-$8K/yr; auditor fee extra",
+          "value": null,
+          "source": "https://www.strikegraph.com/pricing"
+        },
+        "startup": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "open_source": {
+          "text": "No",
+          "value": false,
+          "source": "https://www.strikegraph.com/pricing"
+        }
+      },
+      "features": {
+        "hipaa": {
+          "has": true,
+          "from": "Certify",
+          "text": "Certify's included Tier 1 framework",
+          "source": "https://www.strikegraph.com/pricing"
+        },
+        "pci_dss": {
+          "has": true,
+          "from": "Certify",
+          "text": "Certify add-on $5K/yr; 1 incl. on Scale",
+          "source": "https://www.strikegraph.com/pricing"
+        },
+        "iso_42001": {
+          "has": true,
+          "from": "Certify",
+          "text": "Certify add-on $5K/yr; 1 incl. on Scale",
+          "source": "https://www.strikegraph.com/pricing"
+        },
+        "government_frameworks": {
+          "has": true,
+          "from": "Certify",
+          "text": "CMMC and FedRAMP; $5K-$8K/yr on Certify",
+          "source": "https://www.strikegraph.com/pricing"
+        },
+        "audit_included": {
+          "has": false,
+          "from": null,
+          "text": "No; partner auditors set their own fee",
+          "source": "https://www.strikegraph.com/pricing"
+        },
+        "pen_test": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on, $10K per test",
+          "source": "https://www.strikegraph.com/pricing"
+        },
+        "auditor_workspace": {
+          "has": true,
+          "from": "Certify",
+          "text": "Auditor role from Certify",
+          "source": "https://www.strikegraph.com/pricing"
+        },
+        "device_monitoring": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": "https://www.strikegraph.com/pricing"
+        },
+        "access_reviews": {
+          "has": null,
+          "from": null,
+          "text": "Evidence task only; no review workflow",
+          "source": "https://help.strikegraph.com/en/articles/6086054-deep-dive-user-access-review"
+        },
+        "vendor_risk": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on from $7,500/yr for 25 vendors",
+          "source": "https://www.strikegraph.com/pricing"
+        },
+        "security_training": {
+          "has": null,
+          "from": null,
+          "text": "Policy template only",
+          "source": "https://help.strikegraph.com/en/articles/13534463-security-awareness-and-training-policy-provided-by-strike-graph-cis-and-ms-isac"
+        },
+        "trust_center": {
+          "has": true,
+          "from": "Certify",
+          "text": "Certify and up; not on free Launch",
+          "source": "https://www.strikegraph.com/pricing"
+        },
+        "questionnaire_automation": {
+          "has": true,
+          "from": "Scale",
+          "text": "Scale; add-on on Certify",
+          "source": "https://www.strikegraph.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; cloud only",
+          "source": "https://www.strikegraph.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "compliance/strike-graph-trust-center-request.webp",
+          "width": 1600,
+          "height": 1390,
+          "alt": "Strike Graph trust center Request Access dialog for the trust asset Vulnerability Scan Results, with fields for name, company, email address and a message, and Cancel and Submit Request buttons, over a faded Company Co. Trust Center page.",
+          "caption": "A buyer requests a gated document from a trust center",
+          "feature": "trust_center",
+          "source": "https://www.strikegraph.com/trust-center",
+          "image": "https://www.strikegraph.com/hs-fs/hubfs/illustration_trust-center-request-access.webp",
+          "credit": "Strike Graph website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Sanmina",
+          "source": "https://www.strikegraph.com/case-studies/sanmina"
+        }
+      ],
+      "notes": [
+        "Launch is free with the SOC 2 security criteria and limited templates; Scale starts at $21,500 a year, Enterprise at $35,000; Certify has no base price shown.",
+        "Extra frameworks cost $2K-$8K a year depending on plan.",
+        "Pen test $10K, quarterly scan $4K-$5K, HIPAA certification $4K-$5K, each yearly.",
+        "Auditor fees are set by the auditor."
+      ],
+      "sources": [
+        "https://www.strikegraph.com/pricing",
+        "https://www.strikegraph.com"
+      ]
+    }
+  ]
+}

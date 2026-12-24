@@ -1,0 +1,2760 @@
+{
+  "id": "support",
+  "name": "Customer support and live chat",
+  "checked_on": "2026-12-21",
+  "summary": "A support inbox, live chat and help center, increasingly with an AI agent that answers first. Look at the channels covered, how the AI hands over to a person, and what it connects to.",
+  "columns": [
+    {
+      "key": "free_tier",
+      "label": "Free tier"
+    },
+    {
+      "key": "paid_from",
+      "label": "Paid plans from"
+    },
+    {
+      "key": "pricing_unit",
+      "label": "Priced by"
+    },
+    {
+      "key": "ai_resolution",
+      "label": "AI answer price"
+    },
+    {
+      "key": "live_chat",
+      "label": "Live chat widget"
+    }
+  ],
+  "features": [
+    {
+      "key": "live_chat",
+      "label": "Live chat widget",
+      "group": "Channels",
+      "about": "A chat window on your website where visitors message your team and get answers while they are still on the page."
+    },
+    {
+      "key": "whatsapp",
+      "label": "WhatsApp",
+      "group": "Channels",
+      "about": "Customers message your business on WhatsApp and your team replies from the same inbox as email and chat."
+    },
+    {
+      "key": "slack_support",
+      "label": "Shared Slack channels",
+      "group": "Channels",
+      "about": "Business customers ask for help in a Slack channel they share with you, and each request becomes a tracked conversation."
+    },
+    {
+      "key": "phone_voice",
+      "label": "Phone calls",
+      "group": "Channels",
+      "about": "Your team takes customer calls inside the support tool, so each call sits on the same record as the customer's emails and chats."
+    },
+    {
+      "key": "ai_agent",
+      "label": "AI agent",
+      "group": "AI",
+      "about": "An AI answers customers on its own from your help articles and passes the conversation to a person when it can't solve it."
+    },
+    {
+      "key": "ai_copilot",
+      "label": "AI reply drafts",
+      "group": "AI",
+      "about": "AI suggests or drafts a reply for your team to check and send, using past answers and your help content."
+    },
+    {
+      "key": "help_center",
+      "label": "Help center",
+      "group": "Self-service and in-app",
+      "about": "A public, searchable site of help articles, so customers can find answers without writing to you."
+    },
+    {
+      "key": "mobile_sdk",
+      "label": "Mobile app SDK",
+      "group": "Self-service and in-app",
+      "about": "A library for iOS and Android that puts the chat window, and often your help articles, inside your own mobile app."
+    },
+    {
+      "key": "proactive_messages",
+      "label": "Proactive messages",
+      "group": "Self-service and in-app",
+      "about": "Messages shown in your site or app before anyone asks, triggered by who the visitor is or what they are doing."
+    },
+    {
+      "key": "sla_policies",
+      "label": "SLA targets",
+      "group": "Team workflow",
+      "about": "Response and resolution deadlines per customer or priority, with timers that warn your team before one is missed."
+    },
+    {
+      "key": "csat_surveys",
+      "label": "Satisfaction surveys",
+      "group": "Team workflow",
+      "about": "Customers rate the help they got once a conversation closes, and the scores are reported per agent and over time."
+    },
+    {
+      "key": "self_hosting",
+      "label": "Self-hosting",
+      "group": "Data and compliance",
+      "about": "You run the software on your own servers, so customer conversations never leave infrastructure you control."
+    },
+    {
+      "key": "eu_data_residency",
+      "label": "EU data storage",
+      "group": "Data and compliance",
+      "about": "Customer conversations and contact data are stored in the European Union, which many EU buyers ask for."
+    },
+    {
+      "key": "hipaa",
+      "label": "HIPAA (BAA)",
+      "group": "Data and compliance",
+      "about": "The vendor signs a business associate agreement, which you need before US patient health information can pass through it."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "b2b-saas-support-in-shared-slack-channels",
+      "title": "Support for a B2B SaaS in shared Slack channels",
+      "question": "Which support tools turn customers' Slack messages into tracked conversations with response targets?",
+      "why": "Business customers often expect to reach you in a Slack channel you share with them. Without a tool that turns those messages into conversations with deadlines, requests scroll away unanswered, and AI drafts help a small team keep up.",
+      "needs": [
+        "slack_support",
+        "sla_policies",
+        "ai_copilot"
+      ]
+    },
+    {
+      "id": "mobile-app-in-app-customer-support",
+      "title": "In-app support for a mobile app",
+      "question": "Which support tools put chat, help articles and targeted messages inside an iOS or Android app?",
+      "why": "People using a mobile app rarely switch to email for help. An SDK keeps the chat and help articles inside the app, and proactive messages let you reach users at the moment they get stuck.",
+      "needs": [
+        "mobile_sdk",
+        "live_chat",
+        "help_center",
+        "proactive_messages"
+      ]
+    },
+    {
+      "id": "online-store-chat-whatsapp-ai-answers",
+      "title": "Chat and WhatsApp for an online store",
+      "question": "Which support tools answer shoppers on your site and on WhatsApp, with AI handling routine questions and prompts for browsing visitors?",
+      "why": "Shoppers ask the same questions about orders, delivery and returns, often on WhatsApp rather than email. An AI agent that answers on both channels clears most of them, and a well-timed message to someone lingering on a product page can answer a question before it stops a sale.",
+      "needs": [
+        "whatsapp",
+        "live_chat",
+        "ai_agent",
+        "proactive_messages"
+      ]
+    },
+    {
+      "id": "health-app-patient-support-hipaa",
+      "title": "Patient support for a US health app",
+      "question": "Which support tools sign a HIPAA BAA and still give you live chat and response targets?",
+      "why": "Patients will mention symptoms and prescriptions in a support chat, so the tool holding those messages needs a signed BAA. Response targets matter more when a delayed reply affects someone's care.",
+      "needs": [
+        "hipaa",
+        "live_chat",
+        "sla_policies"
+      ]
+    },
+    {
+      "id": "eu-company-support-data-in-europe",
+      "title": "Support for a company whose customers want EU data storage",
+      "question": "Which support tools keep conversations in the EU and still offer chat, a help center and an AI agent?",
+      "why": "European customers and their procurement teams often ask where support conversations are stored. Some tools store everything in the EU, some only on a contract or an add-on, and one lets you host it yourself.",
+      "needs": [
+        "eu_data_residency",
+        "live_chat",
+        "help_center",
+        "ai_agent"
+      ]
+    },
+    {
+      "id": "service-business-phone-and-chat-support",
+      "title": "Phone and chat support in one inbox",
+      "question": "Which support tools take phone calls and chats in one place, with satisfaction scores for both?",
+      "why": "Some customers will always call. Handling calls in the same tool as chat keeps one history per customer, and satisfaction scores show whether either channel is letting people down.",
+      "needs": [
+        "phone_voice",
+        "live_chat",
+        "csat_surveys"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "intercom",
+      "name": "Intercom",
+      "website": "https://www.intercom.com",
+      "domain": "intercom.com",
+      "pricing_url": "https://www.intercom.com/pricing",
+      "status": "acquired: by Salesforce, 2026-09-10",
+      "tagline": "Helpdesk and in-app messenger with the Fin AI agent",
+      "best_for": "You run a software company and want in-app chat with an AI agent.",
+      "pricing_model": "per seat, plus Fin AI agent per outcome",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No free plan; 14-day trial",
+          "value": null,
+          "source": "https://www.intercom.com/pricing"
+        },
+        "paid_from": {
+          "text": "$19/seat yearly ($29 monthly)",
+          "value": 19,
+          "source": "https://www.intercom.com/help/en/articles/18348339-fin-and-intercom-plans-explained"
+        },
+        "pricing_unit": {
+          "text": "Seat",
+          "value": null,
+          "source": "https://www.intercom.com/pricing"
+        },
+        "ai_resolution": {
+          "text": "$0.99 per Fin outcome",
+          "value": 0.99,
+          "source": "https://www.intercom.com/pricing"
+        },
+        "live_chat": {
+          "text": "Yes, Messenger on all plans",
+          "value": true,
+          "source": "https://www.intercom.com/pricing"
+        }
+      },
+      "features": {
+        "live_chat": {
+          "has": true,
+          "from": "Essential",
+          "text": "Messenger on every plan",
+          "source": "https://www.intercom.com/pricing"
+        },
+        "whatsapp": {
+          "has": true,
+          "from": "Essential",
+          "text": "Every plan; billed per message sent",
+          "source": "https://www.intercom.com/pricing"
+        },
+        "slack_support": {
+          "has": true,
+          "from": "Essential",
+          "text": "Every plan; Slack Connect channels",
+          "source": "https://www.intercom.com/help/en/articles/11534476-connect-your-slack-channel"
+        },
+        "phone_voice": {
+          "has": true,
+          "from": "Essential",
+          "text": "Every plan; calls billed by usage",
+          "source": "https://www.intercom.com/pricing"
+        },
+        "ai_agent": {
+          "has": true,
+          "from": "Essential",
+          "text": "Fin, $0.99 an outcome",
+          "source": "https://www.intercom.com/pricing"
+        },
+        "ai_copilot": {
+          "has": true,
+          "from": "Essential",
+          "text": "10 free a month; unlimited $29 a seat",
+          "source": "https://www.intercom.com/pricing"
+        },
+        "help_center": {
+          "has": true,
+          "from": "Essential",
+          "text": "Every plan; multilingual on Advanced",
+          "source": "https://www.intercom.com/pricing"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Essential",
+          "text": "iOS, Android, React Native, Cordova",
+          "source": "https://www.intercom.com/help/en/articles/6705301-use-the-messenger-in-your-mobile-app"
+        },
+        "proactive_messages": {
+          "has": true,
+          "from": "Essential",
+          "text": "Chats and banners; tours $99 a month",
+          "source": "https://www.intercom.com/pricing"
+        },
+        "sla_policies": {
+          "has": true,
+          "from": "Expert",
+          "text": "Expert, $132 a seat",
+          "source": "https://www.intercom.com/pricing"
+        },
+        "csat_surveys": {
+          "has": true,
+          "from": "Essential",
+          "text": "Conversation ratings, every plan",
+          "source": "https://www.intercom.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; Intercom hosts it",
+          "source": "https://www.intercom.com/help/en/articles/6124430-regional-data-hosting"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "EU hosting for contract accounts",
+          "source": "https://www.intercom.com/help/en/articles/6124430-regional-data-hosting"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Expert",
+          "text": "Expert, $132 a seat",
+          "source": "https://www.intercom.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "support/intercom-slack-inbox.webp",
+          "width": 1600,
+          "height": 1178,
+          "alt": "Intercom Inbox with a conversation from Bethany Clark that arrived through Slack, showing an AI answer with numbered steps to regain account access, source links, and a reply box set to the Slack channel.",
+          "caption": "A customer's Slack message in the Inbox, with Fin's answer going back to Slack",
+          "feature": "slack_support",
+          "source": "https://www.intercom.com/help/en/articles/11534476-connect-your-slack-channel",
+          "image": "https://downloads.intercomcdn.com/i/o/tx2p130c/1816242652/43b2db913752ba25acb15a091e1a/CleanShot+2025-11-06+at+09_36_05%402x.png",
+          "credit": "Intercom help center"
+        },
+        {
+          "file": "support/intercom-copilot.webp",
+          "width": 1600,
+          "height": 1194,
+          "alt": "Intercom conversation with a customer asking how to transfer money, beside the Copilot panel showing a drafted step-by-step answer with numbered source citations and an Add to composer button.",
+          "caption": "Copilot drafts a cited answer beside the conversation, ready to add to the reply",
+          "feature": "ai_copilot",
+          "source": "https://www.intercom.com/help/en/articles/8587194-how-to-use-copilot",
+          "image": "https://downloads.intercomcdn.com/i/o/tx2p130c/1394273150/a514f17a11a5f8f5ce87a7313497/CleanShot+2025-02-24+at+14_21_00%402x.png",
+          "credit": "Intercom help center"
+        },
+        {
+          "file": "support/intercom-sla-settings.webp",
+          "width": 1600,
+          "height": 869,
+          "alt": "Intercom SLA settings listing policies such as Platinum Support and VIP Customers with their response targets, and an Edit SLA panel setting first and next response times, time to close, time to resolve, and pause options.",
+          "caption": "SLA policies with first response, next response and resolution targets",
+          "feature": "sla_policies",
+          "source": "https://www.intercom.com/help/en/articles/6546152-set-slas-for-conversations-and-tickets",
+          "image": "https://downloads.intercomcdn.com/i/o/tx2p130c/2492323095/6bd293d88334effc321aee145028/CleanShot%2B2026-06-22%2Bat%2B08_33_11-402x.png",
+          "credit": "Intercom help center"
+        },
+        {
+          "file": "support/intercom-mobile-install.webp",
+          "width": 1600,
+          "height": 909,
+          "alt": "Intercom Messenger settings on the Install tab, with Install for web and Install for mobile both marked securely installed, and a choice of iOS, Android or React Native to install the Messenger in a mobile app.",
+          "caption": "Installing the Messenger in a mobile app, with iOS, Android and React Native options",
+          "feature": "mobile_sdk",
+          "source": "https://www.intercom.com/help/en/articles/6705301-use-the-messenger-in-your-mobile-app",
+          "image": "https://downloads.intercomcdn.com/i/o/tx2p130c/2502673298/24acde13ebfda69a70ad7d79ee09/CleanShot+2026-06-26+at+14_34_21%402x.png",
+          "credit": "Intercom help center"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Anthropic",
+          "source": "https://fin.ai/customers/anthropic"
+        },
+        {
+          "name": "Atlassian",
+          "source": "https://www.intercom.com/customers/atlassian"
+        },
+        {
+          "name": "Vanta",
+          "source": "https://fin.ai/customers/vanta"
+        },
+        {
+          "name": "Synthesia",
+          "source": "https://fin.ai/customers/synthesia"
+        },
+        {
+          "name": "Clay",
+          "source": "https://fin.ai/customers/clay"
+        },
+        {
+          "name": "Glean",
+          "source": "https://fin.ai/customers/glean"
+        }
+      ],
+      "notes": [
+        "Essential is $19/seat billed yearly or $29 billed monthly; Advanced is $85 ($99 monthly) and Expert $132 ($139 monthly).",
+        "Fin has a minimum monthly commitment (the FAQ gives 50 outcomes as an example); Fin Voice is $1.99 per outcome, and Fin can be bought on its own for another helpdesk.",
+        "The company renamed itself Fin on 2026-05-12 and Salesforce completed buying it on 2026-09-10; Intercom is still sold as its own helpdesk, with its own pricing and sign-up.",
+        "The Early Stage program gives startups under $10M raised the Advanced plan and 300 free Fin outcomes a month in year one."
+      ],
+      "sources": [
+        "https://www.intercom.com/pricing",
+        "https://www.intercom.com/help/en/articles/18348339-fin-and-intercom-plans-explained",
+        "https://www.intercom.com/blog/announcing-our-new-brand/",
+        "https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/"
+      ]
+    },
+    {
+      "id": "zendesk",
+      "name": "Zendesk",
+      "website": "https://www.zendesk.com",
+      "domain": "zendesk.com",
+      "pricing_url": "https://www.zendesk.com/pricing/",
+      "status": "active",
+      "tagline": "Ticketing helpdesk with messaging, voice and AI agents in Suite plans",
+      "best_for": "You expect support to grow into many agents and channels.",
+      "pricing_model": "per agent, plus automated resolutions",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No free plan; 14-day trial",
+          "value": null,
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        "paid_from": {
+          "text": "$19/agent yearly ($25 monthly)",
+          "value": 19,
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        "pricing_unit": {
+          "text": "Seat (agent)",
+          "value": null,
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        "ai_resolution": {
+          "text": "$1.50 committed, $2.00 pay-as-you-go",
+          "value": 1.5,
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        "live_chat": {
+          "text": "Yes, Suite plans from $55/agent",
+          "value": true,
+          "source": "https://www.zendesk.com/pricing/"
+        }
+      },
+      "features": {
+        "live_chat": {
+          "has": true,
+          "from": "Suite Team",
+          "text": "Suite Team, $55 an agent",
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        "whatsapp": {
+          "has": true,
+          "from": "Suite Team",
+          "text": "Suite Team, $55 an agent",
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        "slack_support": {
+          "has": true,
+          "from": "Suite Team",
+          "text": "Slack DMs; @zendesk tickets in Connect",
+          "source": "https://support.zendesk.com/hc/en-us/articles/4629038081306-Adding-the-Slack-Direct-Messages-channel"
+        },
+        "phone_voice": {
+          "has": true,
+          "from": "Suite Team",
+          "text": "Suite Team; numbers and minutes extra",
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        "ai_agent": {
+          "has": true,
+          "from": "Support Team",
+          "text": "Every plan; $1.50 to $2.00 a resolution",
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        "ai_copilot": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Copilot add-on, Suite Professional",
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        "help_center": {
+          "has": true,
+          "from": "Suite Team",
+          "text": "Suite Team, $55 an agent",
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Support Team",
+          "text": "iOS, Android and Unity, every plan",
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        "proactive_messages": {
+          "has": true,
+          "from": "Suite Team",
+          "text": "Suite Team, $55 an agent",
+          "source": "https://support.zendesk.com/hc/en-us/articles/5381304334234-About-proactive-messages"
+        },
+        "sla_policies": {
+          "has": true,
+          "from": "Suite Professional",
+          "text": "Suite Professional, $115 an agent",
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        "csat_surveys": {
+          "has": true,
+          "from": "Suite Team",
+          "text": "Chat ratings Suite Team; CSAT on Pro",
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; cloud only",
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on on Suite Professional",
+          "source": "https://www.zendesk.com/pricing/"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Suite Professional",
+          "text": "Suite Professional, $115 an agent",
+          "source": "https://www.zendesk.com/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "support/zendesk-auto-assist.webp",
+          "width": 1160,
+          "height": 725,
+          "alt": "Zendesk Agent Workspace on a messaging ticket from Riley Green about returning a scarf, with an Auto assist panel under the conversation proposing a reply and Edit and Approve buttons, and the customer's details and past interactions on the right.",
+          "caption": "Auto assist proposes the next reply in a ticket for the agent to edit or approve",
+          "feature": "ai_copilot",
+          "source": "https://support.zendesk.com/hc/en-us/articles/9945148867866-About-auto-assist",
+          "image": "https://zen-marketing-documentation.s3.amazonaws.com/docs/en/ai_auto_assist_approve.png",
+          "credit": "Zendesk help center"
+        },
+        {
+          "file": "support/zendesk-sla-targets.webp",
+          "width": 1600,
+          "height": 1203,
+          "alt": "Zendesk SLA policy editor at step 3, Add targets for SLA metrics, with a first reply time target set per priority: 30m 30s for Urgent, 1h 30m High, 4h 30m Normal and 6h 30m Low, and a Save policy button.",
+          "caption": "An SLA policy with first reply time targets for each ticket priority",
+          "feature": "sla_policies",
+          "source": "https://support.zendesk.com/hc/en-us/articles/4408829459866-Defining-SLA-policies",
+          "image": "https://zen-marketing-documentation.s3.amazonaws.com/docs/en/sla_metric_defined_new.png",
+          "credit": "Zendesk help center"
+        },
+        {
+          "file": "support/zendesk-proactive-messages.webp",
+          "width": 1286,
+          "height": 452,
+          "alt": "Zendesk Proactive messages list with messages such as Delivery delay notice and Welcome greeting, each with a status of Live, Paused or Draft, a web or iOS channel, and counts of sent, opened and replied to.",
+          "caption": "Proactive messages for web and iOS, with open and reply rates for each",
+          "feature": "proactive_messages",
+          "source": "https://support.zendesk.com/hc/en-us/articles/5381304334234-About-proactive-messages",
+          "image": "https://zen-marketing-documentation.s3.amazonaws.com/docs/en/PM-admin_page.png",
+          "credit": "Zendesk help center"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Uber",
+          "source": "https://www.zendesk.com/customer/uber/"
+        },
+        {
+          "name": "Squarespace",
+          "source": "https://www.zendesk.com/customer/squarespace/"
+        },
+        {
+          "name": "GitHub",
+          "source": "https://www.zendesk.com/customer/github/"
+        },
+        {
+          "name": "Skyscanner",
+          "source": "https://www.zendesk.com/customer/skyscanner/"
+        },
+        {
+          "name": "Riot Games",
+          "source": "https://www.zendesk.com/customer/riot-games/"
+        },
+        {
+          "name": "OpenTable",
+          "source": "https://www.zendesk.com/customer/opentable/"
+        }
+      ],
+      "notes": [
+        "The $19 Support Team plan lists the web widget and AI agents for messaging, but messaging and live chat with agents start at Suite Team ($55 yearly, $69 monthly).",
+        "Plans include 5 automated resolutions per agent a month (10 on Suite Professional).",
+        "Qualifying startups can get the Suite free for six months (up to 50 agents)."
+      ],
+      "sources": [
+        "https://www.zendesk.com/pricing/",
+        "https://support.zendesk.com/hc/en-us/articles/4429429087002-Comparing-the-Zendesk-Web-Widgets"
+      ]
+    },
+    {
+      "id": "help-scout",
+      "name": "Help Scout",
+      "website": "https://www.helpscout.com",
+      "domain": "helpscout.com",
+      "pricing_url": "https://www.helpscout.com/pricing/",
+      "status": "active",
+      "tagline": "Shared inbox helpdesk with live chat, docs and a per-resolution AI agent",
+      "best_for": "You have a small team and want a simple helpdesk built around email.",
+      "pricing_model": "per user, plus AI agent per resolution",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "5 users, 1 inbox, 1 Docs site",
+          "value": null,
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        "paid_from": {
+          "text": "$25/user yearly ($30 monthly)",
+          "value": 25,
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        "pricing_unit": {
+          "text": "Seat (user)",
+          "value": null,
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        "ai_resolution": {
+          "text": "$0.75 per resolution (Envoy)",
+          "value": 0.75,
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        "live_chat": {
+          "text": "Standard and up; not on Free",
+          "value": true,
+          "source": "https://www.helpscout.com/pricing/"
+        }
+      },
+      "features": {
+        "live_chat": {
+          "has": true,
+          "from": "Standard",
+          "text": "Standard, $25 a user",
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        "whatsapp": {
+          "has": true,
+          "from": "Standard",
+          "text": "Standard, $25 a user",
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        "slack_support": {
+          "has": false,
+          "from": null,
+          "text": "Slack notifications only",
+          "source": "https://docs.helpscout.com/article/271-connect-slack-with-help-scout-get-notifications-in-slack"
+        },
+        "phone_voice": {
+          "has": false,
+          "from": null,
+          "text": "Integrations only",
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        "ai_agent": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on, $0.75 a resolution",
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        "ai_copilot": {
+          "has": true,
+          "from": "Plus",
+          "text": "Plus, $45 a user",
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        "help_center": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 1 Docs site on Free",
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Free",
+          "text": "iOS and Android; chat from Standard",
+          "source": "https://developer.helpscout.com/beacon-2/mobile/"
+        },
+        "proactive_messages": {
+          "has": true,
+          "from": "Standard",
+          "text": "Standard, $25 a user",
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        "sla_policies": {
+          "has": true,
+          "from": "Standard",
+          "text": "Standard: 1 policy; Pro unlimited",
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        "csat_surveys": {
+          "has": true,
+          "from": "Standard",
+          "text": "Standard, $25 a user",
+          "source": "https://www.helpscout.com/pricing/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted on AWS",
+          "source": "https://www.helpscout.com/company/legal/security/"
+        },
+        "eu_data_residency": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; US-hosted",
+          "source": "https://docs.helpscout.com/article/1263-security-at-help-scout"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $75 a user; add-on on Plus",
+          "source": "https://www.helpscout.com/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "support/help-scout-inbox.webp",
+          "width": 1600,
+          "height": 620,
+          "alt": "Help Scout inbox list with folders for Chat, Unassigned, Mine, Drafts and Assigned on the left, and a table of conversations showing customer, tags, subject preview, assignee, number and waiting time.",
+          "caption": "The shared inbox: conversations with tags, assignees and how long each has waited",
+          "feature": null,
+          "source": "https://www.helpscout.com/inbox/",
+          "image": "https://images.ctfassets.net/p15sglj92v6o/4t9zfX2s3nAbCPoqk8VGWi/041fa9561d1f54e0728a55fe0bc54232/product-inbox-hero-image.png",
+          "credit": "Help Scout website"
+        },
+        {
+          "file": "support/help-scout-ai-agent.webp",
+          "width": 1540,
+          "height": 2053,
+          "alt": "Help Scout's Scout AI assistant panel greeting the visitor, offering to find answers from the help center, with suggested questions and an Ask a question field.",
+          "caption": "Scout, the AI agent, answering from the help center inside the Beacon widget",
+          "feature": "ai_agent",
+          "source": "https://www.helpscout.com/envoy/",
+          "image": "https://images.ctfassets.net/p15sglj92v6o/32d1NCJkYFEdvi6ABt0rFP/9b24c1b92acd3508da32358b44a7c349/hs-scout-ai.png",
+          "credit": "Help Scout website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "DigitalOcean",
+          "source": "https://www.helpscout.com/customers/"
+        },
+        {
+          "name": "GoDaddy",
+          "source": "https://www.helpscout.com/customers/"
+        },
+        {
+          "name": "Gusto",
+          "source": "https://www.helpscout.com/customers/"
+        },
+        {
+          "name": "Buffer",
+          "source": "https://www.helpscout.com/customers/"
+        },
+        {
+          "name": "TeamSnap",
+          "source": "https://articles.helpscout.com/customers/teamsnap/"
+        },
+        {
+          "name": "Mixmax",
+          "source": "https://articles.helpscout.com/customers/mixmax/"
+        }
+      ],
+      "notes": [
+        "Envoy charges once per conversation it resolves, however many questions it answers; new accounts get three months of unlimited resolutions.",
+        "The Free plan has no live chat; the plan comparison starts it on Standard."
+      ],
+      "sources": [
+        "https://www.helpscout.com/pricing/"
+      ]
+    },
+    {
+      "id": "crisp",
+      "name": "Crisp",
+      "website": "https://crisp.chat",
+      "domain": "crisp.chat",
+      "pricing_url": "https://crisp.chat/en/pricing/",
+      "status": "active",
+      "tagline": "Live chat and shared inbox priced per workspace, not per seat",
+      "best_for": "You have a small team and want one price for several agents.",
+      "pricing_model": "flat monthly price per workspace, with seat limits",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "2 seats, 100 customer profiles",
+          "value": null,
+          "source": "https://crisp.chat/en/pricing/"
+        },
+        "paid_from": {
+          "text": "$45/workspace (Mini, 4 seats)",
+          "value": 45,
+          "unit": "workspace",
+          "source": "https://crisp.chat/en/pricing/"
+        },
+        "pricing_unit": {
+          "text": "Workspace",
+          "value": null,
+          "source": "https://crisp.chat/en/pricing/"
+        },
+        "ai_resolution": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "live_chat": {
+          "text": "Yes, including Free",
+          "value": true,
+          "source": "https://crisp.chat/en/pricing/"
+        }
+      },
+      "features": {
+        "live_chat": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://crisp.chat/en/pricing/"
+        },
+        "whatsapp": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Essentials, $95 a month",
+          "source": "https://crisp.chat/en/pricing/"
+        },
+        "slack_support": {
+          "has": false,
+          "from": null,
+          "text": "Team replies from Slack only",
+          "source": "https://help.crisp.chat/en/article/how-does-the-slack-integration-work-ufmigu/"
+        },
+        "phone_voice": {
+          "has": false,
+          "from": null,
+          "text": "Integrations only",
+          "source": "https://help.crisp.chat/en/article/how-to-connect-aircall-with-crisp-5qq4k6/"
+        },
+        "ai_agent": {
+          "has": true,
+          "from": "Mini",
+          "text": "Mini, $45 a month; uses AI credits",
+          "source": "https://crisp.chat/en/pricing/"
+        },
+        "ai_copilot": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Essentials, $95 a month",
+          "source": "https://crisp.chat/en/pricing/"
+        },
+        "help_center": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Essentials, $95 a month",
+          "source": "https://crisp.chat/en/pricing/"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Free",
+          "text": "iOS, Android, React Native, Flutter",
+          "source": "https://crisp.chat/en/sdk/"
+        },
+        "proactive_messages": {
+          "has": true,
+          "from": "Mini",
+          "text": "Mini, $45 a month",
+          "source": "https://crisp.chat/en/pricing/"
+        },
+        "sla_policies": {
+          "has": null,
+          "from": null,
+          "text": "SLA report only; no timers published",
+          "source": "https://help.crisp.chat/en/article/dashboard-templates-for-customer-support-teams-1f02z4o/"
+        },
+        "csat_surveys": {
+          "has": true,
+          "from": "Essentials",
+          "text": "Essentials, $95 a month",
+          "source": "https://crisp.chat/en/pricing/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; cloud only",
+          "source": "https://crisp.chat/en/pricing/"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; hosted in the EU",
+          "source": "https://crisp.chat/en/pricing/"
+        },
+        "hipaa": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": "https://help.crisp.chat/en/category/legal-security-1t29poq/"
+        }
+      },
+      "shots": [
+        {
+          "file": "support/crisp-inbox.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "Crisp inbox with an inbox list and conversation list on the left, a conversation about disabling 2FA with a private note and a reply sent via WhatsApp in the middle, and the customer's profile, routing and visitor data on the right.",
+          "caption": "The shared inbox with chat and WhatsApp replies in one thread beside the customer profile",
+          "feature": null,
+          "source": "https://crisp.chat/en/",
+          "image": "https://crisp.chat/_ipx/f_png/components/home/HomeHeroApp/screenshot.png",
+          "credit": "Crisp website"
+        },
+        {
+          "file": "support/crisp-chat-widget.webp",
+          "width": 720,
+          "height": 1120,
+          "alt": "Crisp chat widget with Messages, Articles and News tabs, a conversation with Claire from Crisp showing read receipts and a shared PDF, and a message composer.",
+          "caption": "The website chat widget, with help articles and news in tabs beside messages",
+          "feature": "live_chat",
+          "source": "https://crisp.chat/en/livechat/",
+          "image": "https://crisp.chat/_ipx/f_png/components/widget/WidgetHeroScene/widget.webp",
+          "credit": "Crisp website"
+        },
+        {
+          "file": "support/crisp-rating.webp",
+          "width": 644,
+          "height": 1024,
+          "alt": "Crisp chat widget showing a How did we do? prompt with five stars, three selected, a comment box and a Send your rating button below a short conversation.",
+          "caption": "A conversation rating asked inside the chat widget once the issue is fixed",
+          "feature": "csat_surveys",
+          "source": "https://crisp.chat/en/livechat/",
+          "image": "https://crisp.chat/_ipx/f_png/components/widget/WidgetMessageTypes/ratings.png",
+          "credit": "Crisp website"
+        },
+        {
+          "file": "support/crisp-help-center.webp",
+          "width": 1545,
+          "height": 1019,
+          "alt": "Crisp's own help center with a How can we help you? search box, a list of frequently read articles and category cards for Getting Started, Install Crisp, Developers and Customization.",
+          "caption": "A Crisp-hosted help center with search, popular articles and categories",
+          "feature": "help_center",
+          "source": "https://crisp.chat/en/knowledge/",
+          "image": "https://crisp.chat/_ipx/f_png/components/knowledge/KnowledgeHeroScene/screenshot.png",
+          "credit": "Crisp website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Decathlon",
+          "source": "https://crisp.chat/en/testimonials/decathlon/"
+        },
+        {
+          "name": "B&B Hotels",
+          "source": "https://crisp.chat/en/testimonials/hotelbb/"
+        },
+        {
+          "name": "Air France",
+          "source": "https://crisp.chat/en/"
+        }
+      ],
+      "notes": [
+        "No per-resolution AI price is published; paid plans bundle AI credits ($5 on Mini, $25 on Essentials, $75 on Plus) and the page does not say what extra usage costs.",
+        "Extra agents are $10 a month each on Plus only; the comparison table offers no extra seats on Free, Mini or Essentials. Prices exclude VAT."
+      ],
+      "sources": [
+        "https://crisp.chat/en/pricing/"
+      ]
+    },
+    {
+      "id": "plain",
+      "name": "Plain",
+      "website": "https://www.plain.com",
+      "domain": "plain.com",
+      "pricing_url": "https://www.plain.com/pricing",
+      "status": "active",
+      "tagline": "API-first support platform for B2B software teams",
+      "best_for": "You sell B2B software and want Slack, email and chat in one queue, with an API to build on.",
+      "pricing_model": "per member seat; AI by credits",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No free plan; 7-day trial",
+          "value": null,
+          "source": "https://www.plain.com/pricing"
+        },
+        "paid_from": {
+          "text": "$45/seat yearly ($55 monthly)",
+          "value": 45,
+          "source": "https://www.plain.com/pricing"
+        },
+        "pricing_unit": {
+          "text": "Seat (member)",
+          "value": null,
+          "source": "https://www.plain.com/pricing"
+        },
+        "ai_resolution": {
+          "text": "100 credits ($10 per 1,000 top-up)",
+          "value": null,
+          "source": "https://www.plain.com/pricing"
+        },
+        "live_chat": {
+          "text": "Yes",
+          "value": true,
+          "source": "https://www.plain.com/pricing"
+        }
+      },
+      "features": {
+        "live_chat": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Foundation, $45 a user",
+          "source": "https://www.plain.com/pricing"
+        },
+        "whatsapp": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.plain.com/docs/product/channels"
+        },
+        "slack_support": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Foundation: 25 channels; then unlimited",
+          "source": "https://www.plain.com/docs/product/channels/slack"
+        },
+        "phone_voice": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.plain.com/docs/product/channels"
+        },
+        "ai_agent": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Every plan; 100 credits a resolution",
+          "source": "https://www.plain.com/pricing"
+        },
+        "ai_copilot": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Every plan; Sidekick drafts replies",
+          "source": "https://www.plain.com/pricing"
+        },
+        "help_center": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Foundation, $45 a user",
+          "source": "https://www.plain.com/pricing"
+        },
+        "mobile_sdk": {
+          "has": false,
+          "from": null,
+          "text": "Web chat widget only",
+          "source": "https://www.plain.com/docs/product/channels/chat"
+        },
+        "proactive_messages": {
+          "has": false,
+          "from": null,
+          "text": "Slack broadcasts only, not in-app",
+          "source": "https://www.plain.com/docs/product/broadcasts"
+        },
+        "sla_policies": {
+          "has": true,
+          "from": "Horizon",
+          "text": "Horizon, $99 a user",
+          "source": "https://www.plain.com/docs/product/platform/slas"
+        },
+        "csat_surveys": {
+          "has": true,
+          "from": "Foundation",
+          "text": "Foundation, $45 a user",
+          "source": "https://www.plain.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted on AWS",
+          "source": "https://www.plain.com/docs/product/security"
+        },
+        "eu_data_residency": {
+          "has": false,
+          "from": null,
+          "text": "UK or US region, not EU",
+          "source": "https://www.plain.com/docs/product/security"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Frontier",
+          "text": "Frontier, custom price",
+          "source": "https://www.plain.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "support/plain-slack.webp",
+          "width": 1600,
+          "height": 842,
+          "alt": "Slack logo connected by a line to a Plain thread titled Transcription API setup via #ext-atrium-coreline, showing the customer's message, a label added by Plain AI, and a prompt to reply or start with the suggested reply.",
+          "caption": "A message from a shared Slack channel arriving in Plain as a thread",
+          "feature": "slack_support",
+          "source": "https://www.plain.com/docs/product/channels/slack",
+          "image": "https://www.plain.com/docs/images/slack.png",
+          "credit": "Plain docs"
+        },
+        {
+          "file": "support/plain-chat.webp",
+          "width": 1600,
+          "height": 842,
+          "alt": "Plain chat widget titled Chat with Atrium support, where a customer pastes a TypeScript snippet, beside the same conversation shown as a Plain thread via Chat with a label and assignment.",
+          "caption": "The chat widget on the left and the same conversation as a thread in Plain",
+          "feature": "live_chat",
+          "source": "https://www.plain.com/docs/product/channels/chat",
+          "image": "https://www.plain.com/docs/images/chat.png",
+          "credit": "Plain docs"
+        },
+        {
+          "file": "support/plain-suggested-response.webp",
+          "width": 1600,
+          "height": 842,
+          "alt": "A Plain AI suggested reply above the composer, explaining API pagination parameters with a code example, with Use this response and Not helpful buttons.",
+          "caption": "An AI-drafted reply the team can use, edit or reject before sending",
+          "feature": "ai_copilot",
+          "source": "https://www.plain.com/docs/product/agents/ari/suggested-responses",
+          "image": "https://www.plain.com/docs/images/suggested-responses.png",
+          "credit": "Plain docs"
+        },
+        {
+          "file": "support/plain-sla-policy.webp",
+          "width": 850,
+          "height": 422,
+          "alt": "Plain SLA policy form with a 2 hour first response time, conditions on High or Urgent priority and a Bug label, and options to notify 15 minutes before breach and when the SLA breaches.",
+          "caption": "An SLA policy with a response target and a warning 15 minutes before breach",
+          "feature": "sla_policies",
+          "source": "https://www.plain.com/docs/product/platform/slas/tier-slas",
+          "image": "https://www.plain.com/docs/images/slas.png",
+          "credit": "Plain docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Vercel",
+          "source": "https://www.plain.com/customers/vercel"
+        },
+        {
+          "name": "Framer",
+          "source": "https://www.plain.com/customers/framer"
+        },
+        {
+          "name": "Raycast",
+          "source": "https://www.plain.com/customers/raycast"
+        },
+        {
+          "name": "Clerk",
+          "source": "https://www.plain.com/customers/clerk"
+        },
+        {
+          "name": "Granola",
+          "source": "https://www.plain.com/customers/granola"
+        },
+        {
+          "name": "n8n",
+          "source": "https://www.plain.com/customers/n8n"
+        }
+      ],
+      "notes": [
+        "An AI agent resolution costs 100 credits; at the $10-per-1,000 top-up rate that is $1, but the plans' included credit allowances are what most teams draw on first.",
+        "Foundation is capped at 5 member seats; viewer seats are free and unlimited."
+      ],
+      "sources": [
+        "https://www.plain.com/pricing"
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "website": "https://front.com",
+      "domain": "front.com",
+      "pricing_url": "https://front.com/pricing",
+      "status": "active",
+      "tagline": "Shared inbox for email, chat and SMS with ticketing",
+      "best_for": "You run support and account management from shared inboxes.",
+      "pricing_model": "per seat; AI agent per conversation",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No free plan; 14-day trial",
+          "value": null,
+          "source": "https://front.com/pricing"
+        },
+        "paid_from": {
+          "text": "$25/seat yearly (Starter)",
+          "value": 25,
+          "source": "https://front.com/pricing"
+        },
+        "pricing_unit": {
+          "text": "Seat",
+          "value": null,
+          "source": "https://front.com/pricing"
+        },
+        "ai_resolution": {
+          "text": "$0.89 per resolution (Autopilot)",
+          "value": 0.89,
+          "source": "https://help.front.com/en/articles/4890624"
+        },
+        "live_chat": {
+          "text": "Yes; Starter allows one channel type",
+          "value": true,
+          "source": "https://front.com/pricing"
+        }
+      },
+      "features": {
+        "live_chat": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter, if chat is its one channel",
+          "source": "https://front.com/pricing"
+        },
+        "whatsapp": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Professional add-on, Meta fees + 20%",
+          "source": "https://front.com/pricing"
+        },
+        "slack_support": {
+          "has": true,
+          "from": "Starter",
+          "text": "Slack Connect; Starter if its one channel",
+          "source": "https://help.front.com/en/articles/2053"
+        },
+        "phone_voice": {
+          "has": false,
+          "from": null,
+          "text": "Integrations only (Aircall, Dialpad)",
+          "source": "https://front.com/pricing"
+        },
+        "ai_agent": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Autopilot, $0.89 a resolution",
+          "source": "https://help.front.com/en/articles/4890624"
+        },
+        "ai_copilot": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on, $20 a seat; in Enterprise",
+          "source": "https://front.com/pricing"
+        },
+        "help_center": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; custom domain Professional",
+          "source": "https://front.com/pricing"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Starter",
+          "text": "Native iOS and Android, in beta",
+          "source": "https://dev.frontapp.com/docs/install-the-chat-widget-in-an-ios-app"
+        },
+        "proactive_messages": {
+          "has": true,
+          "from": "Starter",
+          "text": "Chat proactive messages, every plan",
+          "source": "https://front.com/pricing"
+        },
+        "sla_policies": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $65 a seat",
+          "source": "https://front.com/pricing"
+        },
+        "csat_surveys": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $65 a seat",
+          "source": "https://help.front.com/en/articles/2255"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Cloud only, hosted on AWS",
+          "source": "https://front.com/security"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Starter",
+          "text": "US or EEA region, on request",
+          "source": "https://help.front.com/en/articles/2349"
+        },
+        "hipaa": {
+          "has": true,
+          "from": null,
+          "text": "BAA above a contract-size threshold",
+          "source": "https://front.com/legal/hipaa-compliance"
+        }
+      },
+      "shots": [
+        {
+          "file": "support/front-inbox.webp",
+          "width": 1500,
+          "height": 846,
+          "alt": "Front shared inbox with folders and shared inboxes including Live chat on the left, an Open conversation list in the middle, and a ticket SU-2131 titled Re: Battery Not Charging with an AI summary line, customer emails and an internal comment box on the right.",
+          "caption": "The shared inbox, with a ticket's AI summary above the customer thread",
+          "feature": null,
+          "source": "https://front.com/product/ticketing-system",
+          "image": "https://cdn.sanity.io/images/w4cz5cl0/production/b8d09bafc6128d26802efdf3249e52de520ceb73-1500x846.png",
+          "credit": "Front website"
+        },
+        {
+          "file": "support/front-resolve-ai-agent.webp",
+          "width": 1600,
+          "height": 785,
+          "alt": "A Resolve chat window on a travel site where the AI reports a trip cancelled and refunded, beside the steps of the Autopilot Playbook that ran: extract the booking number, apply the policy, issue a refund in Stripe, email confirmation, mark resolved.",
+          "caption": "Autopilot answering in the Resolve chat widget, with the Playbook steps it followed",
+          "feature": "ai_agent",
+          "source": "https://front.com/product/resolve-self-serve-ai-support",
+          "image": "https://cdn.sanity.io/images/w4cz5cl0/production/f41f67e23a7b32ec357e458681d17bccceea1c62-1908x936.png",
+          "credit": "Front website"
+        },
+        {
+          "file": "support/front-help-center.webp",
+          "width": 1600,
+          "height": 1012,
+          "alt": "A help center built with Front's knowledge base at help.acme.com, with a How can we help? search box, Log in and Contact us buttons, and Browse categories cards for Getting started and Managing your account.",
+          "caption": "A public help center from Front's knowledge base, with search and categories",
+          "feature": "help_center",
+          "source": "https://front.com/product/knowledge-base",
+          "image": "https://cdn.sanity.io/images/w4cz5cl0/production/b17967a9a3a904fdf7ab1f8b72116f22c51482a8-4344x2748.png",
+          "credit": "Front website"
+        },
+        {
+          "file": "support/front-csat-report.webp",
+          "width": 1494,
+          "height": 702,
+          "alt": "Front analytics Ratings card showing a Customer CSAT score of 91.7 percent in a donut chart, a breakdown by star rating, and an Edit goal popover set to 85 percent.",
+          "caption": "The customer satisfaction report, with the CSAT score against a goal",
+          "feature": "csat_surveys",
+          "source": "https://help.front.com/en/articles/2155",
+          "image": "https://usw2.frontkb-cdn.com/attachments/11/1/5ee3dc29-587e-4e1c-9991-55c00b8c7760.png",
+          "credit": "Front help center"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Uber Freight",
+          "source": "https://front.com/customer-stories/uber-freight"
+        },
+        {
+          "name": "MongoDB",
+          "source": "https://front.com/customer-stories/mongodb"
+        },
+        {
+          "name": "Hootsuite",
+          "source": "https://front.com/customer-stories/hootsuite"
+        },
+        {
+          "name": "Cisco Meraki",
+          "source": "https://front.com/customer-stories/cisco-meraki"
+        },
+        {
+          "name": "Y Combinator",
+          "source": "https://front.com/customer-stories/y-combinator"
+        },
+        {
+          "name": "Instructure",
+          "source": "https://front.com/customer-stories/instructure"
+        }
+      ],
+      "notes": [
+        "Monthly-billing prices are not shown; the page says yearly billing saves 24%.",
+        "Starter supports a single channel type (email, chat or SMS) and up to 10 seats.",
+        "Autopilot charges once per conversation: $0.89 when it resolves it, $0.39 when it hands it to a person. Copilot is a $20/seat add-on on Starter and Professional."
+      ],
+      "sources": [
+        "https://front.com/pricing",
+        "https://help.front.com/en/articles/4890624"
+      ]
+    },
+    {
+      "id": "freshdesk",
+      "name": "Freshdesk",
+      "website": "https://www.freshworks.com/freshdesk/",
+      "domain": "freshworks.com",
+      "pricing_url": "https://www.freshworks.com/freshdesk/pricing/",
+      "status": "active",
+      "tagline": "Freshworks' ticketing helpdesk with the Freddy AI agent",
+      "best_for": "You want straightforward ticketing from a large vendor.",
+      "pricing_model": "per agent, plus AI agent sessions",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No free plan; 14-day trial",
+          "value": null,
+          "source": "https://www.freshworks.com/freshdesk/pricing/"
+        },
+        "paid_from": {
+          "text": "$19/agent yearly ($23 monthly)",
+          "value": 19,
+          "source": "https://www.freshworks.com/freshdesk/pricing/"
+        },
+        "pricing_unit": {
+          "text": "Seat (agent)",
+          "value": null,
+          "source": "https://www.freshworks.com/freshdesk/pricing/"
+        },
+        "ai_resolution": {
+          "text": "$49 per 100 sessions",
+          "value": 0.49,
+          "unit": "session",
+          "source": "https://www.freshworks.com/freshdesk/pricing/"
+        },
+        "live_chat": {
+          "text": "No; needs Freshchat or Freshdesk Omni",
+          "value": false,
+          "source": "https://www.freshworks.com/live-chat-software/pricing/"
+        }
+      },
+      "features": {
+        "live_chat": {
+          "has": false,
+          "from": null,
+          "text": "Freshdesk Omni only; basic widget here",
+          "source": "https://support.freshdesk.com/support/solutions/articles/50000011578-create-widgets"
+        },
+        "whatsapp": {
+          "has": false,
+          "from": null,
+          "text": "Freshdesk Omni only",
+          "source": "https://support.freshdesk.com/support/solutions/articles/50000011785-getting-started-with-freshdesk-omni"
+        },
+        "slack_support": {
+          "has": false,
+          "from": null,
+          "text": "Slack app for internal collaboration",
+          "source": "https://support.freshdesk.com/support/solutions/articles/50000001687-simplifying-collaboration-using-the-latest-slack-app"
+        },
+        "phone_voice": {
+          "has": false,
+          "from": null,
+          "text": "Omni Voice add-on or Contact Center",
+          "source": "https://support.freshdesk.com/support/solutions/articles/50000014394-manage-voice-add-on"
+        },
+        "ai_agent": {
+          "has": true,
+          "from": "Growth",
+          "text": "Email only; $49 per 100 sessions",
+          "source": "https://www.freshworks.com/freshdesk/pricing/"
+        },
+        "ai_copilot": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Pro add-on, $29 an agent",
+          "source": "https://www.freshworks.com/freshdesk/pricing/"
+        },
+        "help_center": {
+          "has": true,
+          "from": "Growth",
+          "text": "Every plan; multilingual on Pro",
+          "source": "https://www.freshworks.com/freshdesk/pricing/"
+        },
+        "mobile_sdk": {
+          "has": false,
+          "from": null,
+          "text": "Freshdesk Omni only (iOS, Android)",
+          "source": "https://support.freshdesk.com/support/solutions/articles/50000011673-mobile-sdk-ios-setup-guide"
+        },
+        "proactive_messages": {
+          "has": false,
+          "from": null,
+          "text": "No live chat in Freshdesk itself",
+          "source": "https://support.freshdesk.com/support/solutions/articles/50000011785-getting-started-with-freshdesk-omni"
+        },
+        "sla_policies": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $55 an agent; one default on Growth",
+          "source": "https://support.freshdesk.com/support/solutions/articles/37626-understanding-sla-policies"
+        },
+        "csat_surveys": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $55 an agent",
+          "source": "https://support.freshdesk.com/support/solutions/articles/50000007448-setting-up-customer-satisfaction-surveys-legacy-csat-"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Cloud only",
+          "source": "https://support.freshdesk.com/support/solutions/articles/235810-where-is-your-data-servers-located-"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Growth",
+          "text": "EEA data center, chosen at sign-up",
+          "source": "https://support.freshdesk.com/support/solutions/articles/235810-where-is-your-data-servers-located-"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "BAA; needs Enterprise IP allowlisting",
+          "source": "https://support.freshworks.com/support/solutions/articles/238735-hipaa-configuration-guide"
+        }
+      },
+      "shots": [
+        {
+          "file": "support/freshdesk-ticket-sla.webp",
+          "width": 1600,
+          "height": 876,
+          "alt": "Freshdesk Omni ticket view: a ticket list on the left, a conversation in the middle with an AI summary and replies from an AI agent, and a properties panel showing first response due in 1 minute and resolution due in 1 day, with Shopify order details on the right.",
+          "caption": "A ticket with its SLA due times, an AI summary and AI agent replies (Freshdesk Omni)",
+          "feature": "sla_policies",
+          "source": "https://support.freshdesk.com/support/solutions/articles/50000011785-getting-started-with-freshdesk-omni",
+          "image": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/50017479163/original/Hns4Q3gFp-QfkEpRO3wqgqjckcUX-txyxQ.png",
+          "credit": "Freshdesk help center"
+        },
+        {
+          "file": "support/freshdesk-ai-agent-studio.webp",
+          "width": 1600,
+          "height": 1046,
+          "alt": "Freddy AI Agent Studio listing pre-built AI agents for e-commerce, travel, fintech, logistics and HR, with a Create AI agent button and a meter showing 32% of sessions consumed.",
+          "caption": "AI Agent Studio, where Freddy AI agents are built, with session usage",
+          "feature": "ai_agent",
+          "source": "https://support.freshdesk.com/support/solutions/articles/50000011785-getting-started-with-freshdesk-omni",
+          "image": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/50020094374/original/XILz0vIMeWTJkgl-yF6XmihhISvYi1SyZQ.png",
+          "credit": "Freshdesk help center"
+        },
+        {
+          "file": "support/freshdesk-csat-surveys.webp",
+          "width": 1600,
+          "height": 339,
+          "alt": "Freshdesk Admin, Customer Satisfaction page listing two surveys, Feedback for Saul's customers and Default Survey, each with an on-off toggle and Edit button, and a New Survey button.",
+          "caption": "Customer satisfaction surveys set up in Freshdesk admin",
+          "feature": "csat_surveys",
+          "source": "https://support.freshdesk.com/support/solutions/articles/50000007448-setting-up-customer-satisfaction-surveys-legacy-csat-",
+          "image": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/50012705051/original/CENNL0duLMtfJFji4R9sbkEl5nw90grCOA.png",
+          "credit": "Freshdesk help center"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Decathlon",
+          "source": "https://www.freshworks.com/customers/stories/decathlon/"
+        },
+        {
+          "name": "Cineworld",
+          "source": "https://www.freshworks.com/customers/stories/cineworld/"
+        },
+        {
+          "name": "Frasers Group",
+          "source": "https://www.freshworks.com/customers/stories/frasers/"
+        },
+        {
+          "name": "Daikin",
+          "source": "https://www.freshworks.com/customers/stories/daikin/"
+        },
+        {
+          "name": "Tata Consumer Products",
+          "source": "https://www.freshworks.com/customers/stories/tata-consumer-products/"
+        }
+      ],
+      "notes": [
+        "Freddy AI Agent is billed per session, not per resolution: Freshworks' session FAQ says a session lasts up to 24 hours, while the pricing page defines an email session as 72 hours from the first email. The first 500 sessions are free once per account.",
+        "Freshdesk's own plans list no chat widget; chat comes with Freshchat (from $19/agent) or Freshdesk Omni (from $29/agent), both billed yearly.",
+        "The pricing page shows no free plan; a separate Free program for up to 2 agents, free for 6 months, is switched on from the account's billing settings."
+      ],
+      "sources": [
+        "https://www.freshworks.com/freshdesk/pricing/",
+        "https://www.freshworks.com/live-chat-software/pricing/",
+        "https://www.freshworks.com/freshdesk/omni/pricing/",
+        "https://crmsupport.freshworks.com/support/solutions/articles/50000004664-freddy-ai-agent-sessions-faqs",
+        "https://support.freshdesk.com/support/solutions/articles/50000010099"
+      ]
+    },
+    {
+      "id": "tidio",
+      "name": "Tidio",
+      "website": "https://www.tidio.com",
+      "domain": "tidio.com",
+      "pricing_url": "https://www.tidio.com/pricing/",
+      "status": "active",
+      "tagline": "Live chat and Lyro AI agent priced by monthly conversations",
+      "best_for": "You run a small shop or site and want chat with an AI agent.",
+      "pricing_model": "monthly conversation quota (AI and human combined)",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "50 human conversations/month",
+          "value": 50,
+          "source": "https://www.tidio.com/pricing/"
+        },
+        "paid_from": {
+          "text": "$33/mo billed yearly ($390/yr, Starter)",
+          "value": 33,
+          "unit": "workspace",
+          "source": "https://www.tidio.com/pricing/"
+        },
+        "pricing_unit": {
+          "text": "Conversations (up to 10 seats)",
+          "value": null,
+          "source": "https://www.tidio.com/pricing/"
+        },
+        "ai_resolution": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "live_chat": {
+          "text": "Yes, including Free",
+          "value": true,
+          "source": "https://www.tidio.com/pricing/"
+        }
+      },
+      "features": {
+        "live_chat": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, including Free",
+          "source": "https://www.tidio.com/pricing/"
+        },
+        "whatsapp": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, including Free",
+          "source": "https://www.tidio.com/pricing/"
+        },
+        "slack_support": {
+          "has": false,
+          "from": null,
+          "text": "Not among its channels",
+          "source": "https://www.tidio.com/pricing/"
+        },
+        "phone_voice": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on, $16 a month; US, CA, AU, UK",
+          "source": "https://www.tidio.com/pricing/"
+        },
+        "ai_agent": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter, $33 a month; 50 free once",
+          "source": "https://www.tidio.com/pricing/"
+        },
+        "ai_copilot": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Inbox AI add-on, from $8 a month",
+          "source": "https://www.tidio.com/pricing/"
+        },
+        "help_center": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on, $10 a month",
+          "source": "https://www.tidio.com/pricing/"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Premium",
+          "text": "Premium, custom price",
+          "source": "https://www.tidio.com/pricing/"
+        },
+        "proactive_messages": {
+          "has": true,
+          "from": "Free",
+          "text": "Flows; 100 visitors a month free",
+          "source": "https://www.tidio.com/pricing/"
+        },
+        "sla_policies": {
+          "has": true,
+          "from": null,
+          "text": "Tickets only; plan not stated",
+          "source": "https://help.tidio.com/hc/en-us/articles/13991292488348-Service-Level-Agreements-SLA"
+        },
+        "csat_surveys": {
+          "has": true,
+          "from": "Growth",
+          "text": "Growth, from $63 a month",
+          "source": "https://www.tidio.com/pricing/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; cloud only",
+          "source": "https://www.tidio.com/pricing/"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; stored in the EEA",
+          "source": "https://help.tidio.com/hc/en-us/articles/5462910440220-Privacy-Policy-GDPR-Compliance"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Tailored contracts only",
+          "source": "https://www.tidio.com/pricing/"
+        }
+      },
+      "shots": [
+        {
+          "file": "support/tidio-lyro-channels.webp",
+          "width": 1600,
+          "height": 861,
+          "alt": "Tidio Lyro AI Agent settings on the Channels page: Lyro is active for live conversations and emails, with toggles for live chat, Messenger, Instagram and WhatsApp, and a choice of whether Lyro always responds or only when agents are offline.",
+          "caption": "Choose where the Lyro AI agent answers: chat, email, Messenger, Instagram, WhatsApp",
+          "feature": "ai_agent",
+          "source": "https://help.tidio.com/hc/en-us/articles/15607494952604-Lyro-a-quick-setup",
+          "image": "https://help.tidio.com/article-media/lyro-a-quick-setup/52.4.png",
+          "credit": "Tidio help center"
+        },
+        {
+          "file": "support/tidio-proactive-role.webp",
+          "width": 805,
+          "height": 653,
+          "alt": "Tidio Create Proactive role form with fields for a name, a trigger for when Lyro should start the conversation, the first message, and instructions, with Test it out, Save and close, and Activate buttons.",
+          "caption": "A proactive role: Lyro opens the chat on a trigger you pick, with your first message",
+          "feature": "proactive_messages",
+          "source": "https://help.tidio.com/hc/en-us/articles/28063333059356-Lyro-Proactive-roles",
+          "image": "https://help.tidio.com/article-media/lyro-proactive-roles/legacy-28123248168732.webp",
+          "credit": "Tidio help center"
+        },
+        {
+          "file": "support/tidio-sla-policies.webp",
+          "width": 1600,
+          "height": 350,
+          "alt": "Tidio Settings on Service Level Agreements, listing one policy, Email tickets, applied to a mailbox with a 4 hour first reply and 8 hour next reply target in calendar hours, and a Create policy button.",
+          "caption": "SLA policies set first and next reply targets for tickets from each mailbox",
+          "feature": "sla_policies",
+          "source": "https://help.tidio.com/hc/en-us/articles/13991292488348-Service-Level-Agreements-SLA",
+          "image": "https://help.tidio.com/article-media/sla/13.1.png",
+          "credit": "Tidio help center"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "ADT",
+          "source": "https://www.tidio.com/customers/adt-security/"
+        },
+        {
+          "name": "Rapyd",
+          "source": "https://www.tidio.com/customers/rapyd/"
+        },
+        {
+          "name": "Secureframe",
+          "source": "https://www.tidio.com/customers/secureframe/"
+        },
+        {
+          "name": "Glovo",
+          "source": "https://www.tidio.com/pricing/"
+        },
+        {
+          "name": "Under Armour",
+          "source": "https://www.tidio.com/pricing/"
+        },
+        {
+          "name": "The Body Shop",
+          "source": "https://www.tidio.com/pricing/"
+        }
+      ],
+      "notes": [
+        "No per-resolution AI price is published; AI and human conversations share one quota, and pay-per-resolution is offered only on Premium by agreement.",
+        "The Free plan also includes a one-time 50 Lyro AI conversations that do not renew.",
+        "The page does not state Starter's monthly-billing price."
+      ],
+      "sources": [
+        "https://www.tidio.com/pricing/"
+      ]
+    },
+    {
+      "id": "chatwoot",
+      "name": "Chatwoot",
+      "website": "https://www.chatwoot.com",
+      "domain": "chatwoot.com",
+      "pricing_url": "https://www.chatwoot.com/pricing",
+      "status": "active",
+      "tagline": "Open-source customer support inbox, cloud or self-hosted",
+      "best_for": "You want to self-host your support inbox, or use the hosted version of an open-source one.",
+      "pricing_model": "per agent (cloud); free to self-host",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/chatwoot/chatwoot",
+        "license": "MIT (enterprise/ directory excluded)"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "2 agents, 500 conversations/month",
+          "value": 500,
+          "source": "https://www.chatwoot.com/pricing"
+        },
+        "paid_from": {
+          "text": "$19/agent (Startups)",
+          "value": 19,
+          "source": "https://www.chatwoot.com/pricing"
+        },
+        "pricing_unit": {
+          "text": "Seat (agent)",
+          "value": null,
+          "source": "https://www.chatwoot.com/pricing"
+        },
+        "ai_resolution": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "live_chat": {
+          "text": "Yes, including Free",
+          "value": true,
+          "source": "https://www.chatwoot.com/pricing"
+        }
+      },
+      "features": {
+        "live_chat": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, including Hacker",
+          "source": "https://www.chatwoot.com/pricing"
+        },
+        "whatsapp": {
+          "has": true,
+          "from": "Startups",
+          "text": "Startups, $19 an agent",
+          "source": "https://www.chatwoot.com/pricing"
+        },
+        "slack_support": {
+          "has": false,
+          "from": null,
+          "text": "Slack is for agent replies only",
+          "source": "https://www.chatwoot.com/features/slack-integration"
+        },
+        "phone_voice": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $39 an agent; via Twilio",
+          "source": "https://www.chatwoot.com/features/voice-channel"
+        },
+        "ai_agent": {
+          "has": true,
+          "from": "Startups",
+          "text": "Startups, 300 AI credits a month",
+          "source": "https://www.chatwoot.com/captain"
+        },
+        "ai_copilot": {
+          "has": true,
+          "from": "Startups",
+          "text": "Startups, uses AI credits",
+          "source": "https://www.chatwoot.com/pricing"
+        },
+        "help_center": {
+          "has": true,
+          "from": "Startups",
+          "text": "Startups, $19 an agent",
+          "source": "https://www.chatwoot.com/pricing"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Free",
+          "text": "React Native and Flutter widgets",
+          "source": "https://www.chatwoot.com/hc/user-guide/articles/1677672686-how-to-install-live_chat-on-a-react-native-app"
+        },
+        "proactive_messages": {
+          "has": true,
+          "from": "Startups",
+          "text": "Live chat campaigns, Startups",
+          "source": "https://www.chatwoot.com/pricing"
+        },
+        "sla_policies": {
+          "has": true,
+          "from": "Business",
+          "text": "Business, $39 an agent",
+          "source": "https://www.chatwoot.com/pricing"
+        },
+        "csat_surveys": {
+          "has": true,
+          "from": "Startups",
+          "text": "Startups, $19 an agent",
+          "source": "https://www.chatwoot.com/pricing"
+        },
+        "self_hosting": {
+          "has": true,
+          "from": "Free",
+          "text": "Community Edition, free",
+          "source": "https://www.chatwoot.com/pricing/self-hosted-plans"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Only by self-hosting; cloud is in US",
+          "source": "https://www.chatwoot.com/pricing"
+        },
+        "hipaa": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": "https://www.chatwoot.com/security"
+        }
+      },
+      "shots": [
+        {
+          "file": "support/chatwoot-inbox.webp",
+          "width": 1600,
+          "height": 863,
+          "alt": "Chatwoot inbox: a sidebar of folders, teams and channels, a conversation list mixing website, Facebook, WhatsApp and email conversations, an open website chat with a private note, and the contact panel with a Copilot tab.",
+          "caption": "One inbox for website chat, WhatsApp, Facebook and email conversations",
+          "feature": "live_chat",
+          "source": "https://github.com/chatwoot/chatwoot",
+          "image": "https://raw.githubusercontent.com/chatwoot/chatwoot/develop/.github/screenshots/dashboard.png",
+          "credit": "Chatwoot GitHub"
+        },
+        {
+          "file": "support/chatwoot-captain-overview.webp",
+          "width": 1480,
+          "height": 1032,
+          "alt": "Captain assistant overview with a written summary and tiles for conversations handled, auto-resolution rate, handoff rate, reopen rate, time saved and messages per conversation, above a knowledge coverage bar.",
+          "caption": "Captain's overview: how many conversations the AI resolved and how many it handed off",
+          "feature": "ai_agent",
+          "source": "https://www.chatwoot.com/blog/captain-gets-sharper-faq-suggestions-assistant-overview",
+          "image": "https://www-internal-blog.chatwoot.com/content/images/2026/07/image-1.png",
+          "credit": "Chatwoot blog"
+        },
+        {
+          "file": "support/chatwoot-sla-report.webp",
+          "width": 1600,
+          "height": 1028,
+          "alt": "SLA overview report showing a 20% hit rate and 5 breaches, a table of breached conversations under Premium SLA, and a popover listing first response, next response and resolution breach times.",
+          "caption": "The SLA report: hit rate, breaches and which target each conversation missed",
+          "feature": "sla_policies",
+          "source": "https://www.chatwoot.com/blog/change-log-sla-reports",
+          "image": "https://www-internal-blog.chatwoot.com/content/images/2024/04/sla-reports.png",
+          "credit": "Chatwoot blog"
+        },
+        {
+          "file": "support/chatwoot-help-center.webp",
+          "width": 1600,
+          "height": 906,
+          "alt": "A public help center built with Chatwoot, with a search field, popular topics, a category sidebar and topic cards for getting started, plans and billing, and projects and tasks.",
+          "caption": "A public help center with search and article categories",
+          "feature": "help_center",
+          "source": "https://www.chatwoot.com/",
+          "image": "https://www.chatwoot.com/images/dashboard/help-center/en-light.webp",
+          "credit": "Chatwoot website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Beeper",
+          "source": "https://www.chatwoot.com/"
+        },
+        {
+          "name": "Pax8",
+          "source": "https://www.chatwoot.com/"
+        },
+        {
+          "name": "Entrata",
+          "source": "https://www.chatwoot.com/"
+        }
+      ],
+      "notes": [
+        "Captain AI is measured in credits (300 to 800 included a month on paid plans, extra at $20 per 1,000); the page does not say how many credits an answer uses.",
+        "The code is MIT-licensed except the enterprise/ directory, which has its own licence.",
+        "The free Hacker plan keeps 30 days of data and has no Captain AI, help center or automation rules."
+      ],
+      "sources": [
+        "https://www.chatwoot.com/pricing",
+        "https://github.com/chatwoot/chatwoot/blob/develop/LICENSE"
+      ]
+    },
+    {
+      "id": "pylon",
+      "name": "Pylon",
+      "website": "https://usepylon.com",
+      "domain": "usepylon.com",
+      "pricing_url": "https://usepylon.com/pricing",
+      "status": "active",
+      "tagline": "B2B support platform for Slack, Teams, email and chat",
+      "best_for": "You support business customers in shared Slack or Teams channels.",
+      "pricing_model": "per seat on annual contract; AI by credits",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No free plan; trials on request",
+          "value": null,
+          "source": "https://usepylon.com/pricing"
+        },
+        "paid_from": {
+          "text": "$89/seat, annual contract",
+          "value": 89,
+          "source": "https://usepylon.com/pricing"
+        },
+        "pricing_unit": {
+          "text": "Seat",
+          "value": null,
+          "source": "https://usepylon.com/pricing"
+        },
+        "ai_resolution": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "live_chat": {
+          "text": "Yes, all plans",
+          "value": true,
+          "source": "https://usepylon.com/pricing"
+        }
+      },
+      "features": {
+        "live_chat": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $89 a seat",
+          "source": "https://usepylon.com/pricing"
+        },
+        "whatsapp": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $89 a seat",
+          "source": "https://usepylon.com/pricing"
+        },
+        "slack_support": {
+          "has": true,
+          "from": "Professional",
+          "text": "Slack Connect on every plan",
+          "source": "https://usepylon.com/pricing"
+        },
+        "phone_voice": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on, $35 a seat a month",
+          "source": "https://usepylon.com/pricing"
+        },
+        "ai_agent": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional; uses AI credits",
+          "source": "https://docs.usepylon.com/pylon-docs/agents/support-agent"
+        },
+        "ai_copilot": {
+          "has": true,
+          "from": "Professional",
+          "text": "Assist Agent; uses AI credits",
+          "source": "https://usepylon.com/pricing"
+        },
+        "help_center": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $89 a seat",
+          "source": "https://usepylon.com/pricing"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Professional",
+          "text": "iOS, Android and React Native",
+          "source": "https://docs.usepylon.com/pylon-docs/chat-widget/mobile-sdks"
+        },
+        "proactive_messages": {
+          "has": false,
+          "from": null,
+          "text": "Broadcasts go to Slack, email, Telegram",
+          "source": "https://docs.usepylon.com/pylon-docs/broadcasts/create-a-broadcast"
+        },
+        "sla_policies": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional; team SLAs on Advanced",
+          "source": "https://usepylon.com/pricing"
+        },
+        "csat_surveys": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $89 a seat",
+          "source": "https://usepylon.com/pricing"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; AWS in US or EU",
+          "source": "https://www.usepylon.com/security"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Professional",
+          "text": "Every plan; choose US or EU",
+          "source": "https://usepylon.com/pricing"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Advanced",
+          "text": "Advanced, $139 a seat, minimum contract",
+          "source": "https://usepylon.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "support/pylon-issues-board.webp",
+          "width": 1600,
+          "height": 902,
+          "alt": "Pylon issues view laid out as a kanban board with New, On you, On customer, On hold and Closed columns of customer issues from accounts such as Spotify and Brex, filtered to enterprise customers, with Slack, Salesforce, Pipedrive and HubSpot connections in the sidebar.",
+          "caption": "Customer issues as a kanban board, filtered by account segment",
+          "feature": null,
+          "source": "https://docs.usepylon.com/pylon-docs/support-workflows/issues",
+          "image": "https://982123570-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F9hXBoCTTNw5flARlUVJf%2Fuploads%2FC5FJlWf9DVKD5nH4ftdm%2FCleanShot%202024-10-06%20at%2020.55.57.png?alt=media&token=307cc88c-1f6d-4cae-8ee3-a8ef5e096a2d",
+          "credit": "Pylon docs"
+        },
+        {
+          "file": "support/pylon-assist-agent.webp",
+          "width": 1600,
+          "height": 1216,
+          "alt": "A customer question from a Slack channel on the left, and the Assist Agent panel on the right with investigation notes, account context, the help article it found, suggested next steps and a drafted reply to accept or discard.",
+          "caption": "Assist Agent investigates a Slack question and drafts the reply for the agent",
+          "feature": "ai_copilot",
+          "source": "https://docs.usepylon.com/pylon-docs/agents/assist-agent",
+          "image": "https://982123570-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F9hXBoCTTNw5flARlUVJf%2Fuploads%2FdlSYnXLsojcDRrMtIVkP%2Fimage.png?alt=media&token=c378bdfa-773c-4d9c-a666-2d6915ad62fb",
+          "credit": "Pylon docs"
+        },
+        {
+          "file": "support/pylon-support-agent-analytics.webp",
+          "width": 1600,
+          "height": 1436,
+          "alt": "Support Agent analytics with assign, response, resolution and escalation rates, and bar charts of issues assigned, responded to, escalated versus resolved, and a breakdown of agent escalations.",
+          "caption": "How often the AI Support Agent responded, resolved and escalated to a person",
+          "feature": "ai_agent",
+          "source": "https://docs.usepylon.com/pylon-docs/agents/support-agent/monitor-and-iterate",
+          "image": "https://982123570-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F9hXBoCTTNw5flARlUVJf%2Fuploads%2FKTEdU5SOekNnKyGn5YkL%2FCleanShot%202025-06-05%20at%2023.11.28%402x.png?alt=media&token=a14817bf-0798-4d6e-a9bb-bb467b0c9191",
+          "credit": "Pylon docs"
+        },
+        {
+          "file": "support/pylon-chat-widget.webp",
+          "width": 437,
+          "height": 738,
+          "alt": "Pylon chat widget home screen with a knowledge base search field, a Start new chat button, past conversations, ticket forms for bug reports and feature requests, and bookmark links.",
+          "caption": "The chat widget: start a chat, search the knowledge base or submit a ticket",
+          "feature": "live_chat",
+          "source": "https://docs.usepylon.com/pylon-docs/chat-widget/styling",
+          "image": "https://982123570-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F9hXBoCTTNw5flARlUVJf%2Fuploads%2FYuMB3Y7TvuFrT9vKubVo%2Fimage.png?alt=media&token=448b5dd7-65d9-43c7-8b4a-c636701f8451",
+          "credit": "Pylon docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Together AI",
+          "source": "https://www.usepylon.com/case-study/together-ai"
+        },
+        {
+          "name": "AssemblyAI",
+          "source": "https://www.usepylon.com/case-study/assembly-ai"
+        },
+        {
+          "name": "Builder.io",
+          "source": "https://www.usepylon.com/case-study/builder-io"
+        },
+        {
+          "name": "CodeRabbit",
+          "source": "https://www.usepylon.com/case-study/coderabbit"
+        },
+        {
+          "name": "Hightouch",
+          "source": "https://www.usepylon.com/case-study/hightouch"
+        },
+        {
+          "name": "Writer",
+          "source": "https://www.usepylon.com/case-study/writer"
+        }
+      ],
+      "notes": [
+        "No per-resolution price is published; AI credits can be bought as you go or committed yearly at a discount, and sales sizes them from ticket volume.",
+        "Seat prices are quoted on an annual contract, though the FAQ says monthly billing is offered; new customers have a minimum seat count.",
+        "Custom chat icons and multiple widgets need Advanced ($139/seat)."
+      ],
+      "sources": [
+        "https://usepylon.com/pricing",
+        "https://support.usepylon.com/articles/3909702443-when-can-i-get-access-to-agentic-support"
+      ]
+    },
+    {
+      "id": "gist",
+      "name": "Gist",
+      "website": "https://getgist.com",
+      "domain": "getgist.com",
+      "pricing_url": "https://getgist.com/pricing/",
+      "status": "active",
+      "tagline": "Live chat, helpdesk and email marketing in one small-business tool",
+      "best_for": "You run a small business and want chat, a help center and email marketing together.",
+      "pricing_model": "flat monthly plans by support-seat bundle",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "2 support seats",
+          "value": null,
+          "source": "https://getgist.com/pricing/"
+        },
+        "paid_from": {
+          "text": "$29/mo (Professional, 5 seats)",
+          "value": 29,
+          "unit": "workspace",
+          "source": "https://getgist.com/pricing/"
+        },
+        "pricing_unit": {
+          "text": "Workspace (seat bundles)",
+          "value": null,
+          "source": "https://getgist.com/pricing/"
+        },
+        "ai_resolution": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "live_chat": {
+          "text": "Yes, including Free",
+          "value": true,
+          "source": "https://getgist.com/pricing/"
+        }
+      },
+      "features": {
+        "live_chat": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, including Free",
+          "source": "https://getgist.com/pricing/"
+        },
+        "whatsapp": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; Facebook and Twitter only",
+          "source": "https://getgist.com/pricing/"
+        },
+        "slack_support": {
+          "has": false,
+          "from": null,
+          "text": "Slack notifications only",
+          "source": "https://docs.getgist.com/en/article/444-connect-slack-with-gist-to-get-notifications-and-stay-in-loop"
+        },
+        "phone_voice": {
+          "has": false,
+          "from": null,
+          "text": "Video calls in chat only, no phone",
+          "source": "https://docs.getgist.com/en/article/405-start-a-video-call-with-your-customers-right-inside-messenger"
+        },
+        "ai_agent": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Premium add-on; price not published",
+          "source": "https://getgist.com/pricing/"
+        },
+        "ai_copilot": {
+          "has": true,
+          "from": null,
+          "text": "AI Assist; plan not stated",
+          "source": "https://docs.getgist.com/en/article/447-ai-assist-for-inbox"
+        },
+        "help_center": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $29 a month",
+          "source": "https://getgist.com/pricing/"
+        },
+        "mobile_sdk": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "proactive_messages": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $29 a month",
+          "source": "https://getgist.com/pricing/"
+        },
+        "sla_policies": {
+          "has": null,
+          "from": null,
+          "text": "Not published",
+          "source": null
+        },
+        "csat_surveys": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $29 a month",
+          "source": "https://getgist.com/pricing/"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; runs on AWS",
+          "source": "https://getgist.com/security/"
+        },
+        "eu_data_residency": {
+          "has": null,
+          "from": null,
+          "text": "AWS location not disclosed",
+          "source": "https://getgist.com/security/"
+        },
+        "hipaa": {
+          "has": false,
+          "from": null,
+          "text": "Not HIPAA compliant",
+          "source": "https://docs.getgist.com/en/article/332-is-gist-hipaa-compliant"
+        }
+      },
+      "shots": [
+        {
+          "file": "support/gist-post-message.webp",
+          "width": 1218,
+          "height": 664,
+          "alt": "Gist message composer at step 1 of 4, with From and Assign replies to fields and a Large style selected, previewing a full-screen post titled Announce new features to drive adoption that greets the contact by first name.",
+          "caption": "Composing a post message, a full-screen announcement shown to chosen contacts",
+          "feature": "proactive_messages",
+          "source": "https://docs.getgist.com/en/article/317-introduction-to-post-messages",
+          "image": "https://d258lu9myqkejp.cloudfront.net/attachment_images/c56e955d1da3c751e1903932ba21451a2278d053241a417a8f84152c94655c7bpost2.1.png",
+          "credit": "Gist help center"
+        },
+        {
+          "file": "support/gist-satisfaction-survey.webp",
+          "width": 720,
+          "height": 551,
+          "alt": "Gist setting Send satisfaction survey for closed conversations switched on, enabled for chat and email, with an editor for the survey email asking how would you rate the support you received.",
+          "caption": "A satisfaction survey sent after chat and email conversations close",
+          "feature": "csat_surveys",
+          "source": "https://docs.getgist.com/en/article/391-measure-customer-satisfaction-with-conversation-ratings",
+          "image": "https://cdn.getgist.com/attachment_images/f0e3ede1ea6df3dc21199bb482e5d6e9aa198268501335abaa2dea2387c3eab51697806031450.png",
+          "credit": "Gist help center"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "No AI price is published; the support bot is a Premium add-on with no stated price.",
+        "Premium is labelled 'ENDING SOON' and shows both $99/mo and $499/m without explaining which applies.",
+        "The page does not say whether $29 is a monthly or yearly-billing rate; the FAQ says yearly billing is 15% cheaper."
+      ],
+      "sources": [
+        "https://getgist.com/pricing/"
+      ]
+    },
+    {
+      "id": "tawk-to",
+      "name": "tawk.to",
+      "website": "https://www.tawk.to",
+      "domain": "tawk.to",
+      "pricing_url": "https://www.tawk.to/pricing/",
+      "status": "active",
+      "tagline": "Free live chat widget with paid add-ons",
+      "best_for": "You want free live chat and can live with the tawk.to branding.",
+      "pricing_model": "free; optional monthly add-ons",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Live chat, ticketing, help center",
+          "value": null,
+          "source": "https://www.tawk.to/pricing/"
+        },
+        "paid_from": {
+          "text": "Add-ons from $29/mo",
+          "value": 29,
+          "unit": "add-on",
+          "source": "https://www.tawk.to/pricing/"
+        },
+        "pricing_unit": {
+          "text": "Free; add-ons",
+          "value": null,
+          "source": "https://www.tawk.to/pricing/"
+        },
+        "ai_resolution": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "live_chat": {
+          "text": "Yes, free",
+          "value": true,
+          "source": "https://www.tawk.to/pricing/"
+        }
+      },
+      "features": {
+        "live_chat": {
+          "has": true,
+          "from": "Free",
+          "text": "Free, unlimited agents",
+          "source": "https://www.tawk.to/products/live-chat/"
+        },
+        "whatsapp": {
+          "has": true,
+          "from": "Free",
+          "text": "Free; Meta charges past 1,000 replies",
+          "source": "https://help.tawk.to/article/connecting-whatsapp-to-tawkto"
+        },
+        "slack_support": {
+          "has": false,
+          "from": null,
+          "text": "Not among its channels",
+          "source": "https://www.tawk.to/products/inbox/"
+        },
+        "phone_voice": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Voice add-on, from $29 a month",
+          "source": "https://www.tawk.to/add-ons/"
+        },
+        "ai_agent": {
+          "has": true,
+          "from": "Free",
+          "text": "Free for 200 credits; $29 a month after",
+          "source": "https://help.tawk.to/article/ai-assist-plans-and-subscriptions"
+        },
+        "ai_copilot": {
+          "has": true,
+          "from": "Free",
+          "text": "Smart Reply, uses AI Assist credits",
+          "source": "https://help.tawk.to/article/using-smart-reply"
+        },
+        "help_center": {
+          "has": true,
+          "from": "Free",
+          "text": "Free; own domain $29 a month",
+          "source": "https://www.tawk.to/products/knowledge-base/"
+        },
+        "mobile_sdk": {
+          "has": false,
+          "from": null,
+          "text": "No SDK; chat link in a WebView",
+          "source": "https://help.tawk.to/article/how-to-add-the-tawkto-widget-to-your-mobile-application"
+        },
+        "proactive_messages": {
+          "has": true,
+          "from": "Free",
+          "text": "Triggers, free",
+          "source": "https://help.tawk.to/article/how-to-greet-visitors-with-a-welcome-message-using-a-trigger"
+        },
+        "sla_policies": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": "https://help.tawk.to/article/understanding-reporting"
+        },
+        "csat_surveys": {
+          "has": true,
+          "from": "Free",
+          "text": "Thumbs up or down after chat, free",
+          "source": "https://help.tawk.to/article/understanding-reporting"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Hosted only",
+          "source": "https://www.tawk.to/faqs/"
+        },
+        "eu_data_residency": {
+          "has": false,
+          "from": null,
+          "text": "Stored in the US only",
+          "source": "https://help.tawk.to/article/where-and-how-do-we-host-our-data"
+        },
+        "hipaa": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": "https://www.tawk.to/security/"
+        }
+      },
+      "shots": [
+        {
+          "file": "support/tawk-to-inbox.webp",
+          "width": 1600,
+          "height": 704,
+          "alt": "tawk.to Inbox with All, Chats, Tickets, Trash and Spam folders on the left and a list of conversations showing contact, channel type, channel user, message preview and assigned agent.",
+          "caption": "The shared inbox, with live chats and email tickets in one list",
+          "feature": "live_chat",
+          "source": "https://help.tawk.to/article/getting-started-with-messaging",
+          "image": "https://tawk.link/521727297ca1334016000005/kb/attachments/Zmp0dsJaQ2.png",
+          "credit": "tawk.to help center"
+        },
+        {
+          "file": "support/tawk-to-ai-agent.webp",
+          "width": 1400,
+          "height": 862,
+          "alt": "AI Assist setup finishing with the message Nora is ready, a list of channels to connect such as Facebook, SMS, WhatsApp and email, and a test chat on the right where the agent answers a pricing question.",
+          "caption": "AI Assist setup: the agent is ready, with channels to connect and a test chat",
+          "feature": "ai_agent",
+          "source": "https://help.tawk.to/article/getting-started-with-ai-assist",
+          "image": "https://tawk.link/521727297ca1334016000005/kb/attachments/LaMCIpjvhI.png",
+          "credit": "tawk.to help center"
+        },
+        {
+          "file": "support/tawk-to-smart-reply.webp",
+          "width": 1600,
+          "height": 743,
+          "alt": "Reply box with Reply, Whisper and Smart reply tabs, holding a drafted answer about an instructor's experience and the studio's address, ready to send.",
+          "caption": "Smart Reply drafts an answer from your data sources for the agent to send",
+          "feature": "ai_copilot",
+          "source": "https://help.tawk.to/article/using-smart-reply",
+          "image": "https://tawk.link/521727297ca1334016000005/kb/attachments/IMOgWogYDM.png",
+          "credit": "tawk.to help center"
+        },
+        {
+          "file": "support/tawk-to-trigger.webp",
+          "width": 1600,
+          "height": 1005,
+          "alt": "Trigger editor with type Basic - Site Notification, name Welcome message, no delay, agent name Customer Support and the message Hi! How can we help?, with a preview of the chat widget on the right.",
+          "caption": "A trigger that greets visitors with a message in the chat widget",
+          "feature": "proactive_messages",
+          "source": "https://help.tawk.to/article/how-to-greet-visitors-with-a-welcome-message-using-a-trigger",
+          "image": "https://tawk.link/521727297ca1334016000005/kb/attachments/2UzkZPoeSX.png",
+          "credit": "tawk.to help center"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Suzuki",
+          "source": "https://www.tawk.to/"
+        }
+      ],
+      "notes": [
+        "Removing 'Powered by tawk.to' costs $29/month; AI Assist starts at $29/month with no per-answer price published.",
+        "Human chat agents can be hired at $1/hour."
+      ],
+      "sources": [
+        "https://www.tawk.to/pricing/"
+      ]
+    },
+    {
+      "id": "hubspot-service-hub",
+      "name": "HubSpot Service Hub",
+      "website": "https://www.hubspot.com/products/service",
+      "domain": "hubspot.com",
+      "pricing_url": "https://www.hubspot.com/pricing/service",
+      "status": "active",
+      "tagline": "HubSpot's helpdesk on its CRM, with a Customer Agent AI",
+      "best_for": "You already use HubSpot CRM and want support tied to contact records.",
+      "pricing_model": "per seat, plus HubSpot credits for AI",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Up to 2 users, branded live chat",
+          "value": null,
+          "source": "https://www.hubspot.com/pricing/service"
+        },
+        "paid_from": {
+          "text": "$20/seat (Starter); $7 new-customer offer",
+          "value": 20,
+          "source": "https://www.hubspot.com/pricing/service/starter"
+        },
+        "pricing_unit": {
+          "text": "Seat",
+          "value": null,
+          "source": "https://www.hubspot.com/pricing/service"
+        },
+        "ai_resolution": {
+          "text": "$0.50 per resolved conversation",
+          "value": 0.5,
+          "source": "https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete"
+        },
+        "live_chat": {
+          "text": "Yes, including Free",
+          "value": true,
+          "source": "https://www.hubspot.com/pricing/service"
+        }
+      },
+      "features": {
+        "live_chat": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; branded on Free",
+          "source": "https://knowledge.hubspot.com/chatflows/create-a-live-chat"
+        },
+        "whatsapp": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $90 a seat yearly",
+          "source": "https://knowledge.hubspot.com/help-desk/connect-a-whatsapp-channel-to-help-desk"
+        },
+        "slack_support": {
+          "has": null,
+          "from": null,
+          "text": "Slack is for internal ticket updates",
+          "source": "https://knowledge.hubspot.com/help-desk/sync-and-manage-help-desk-tickets-in-slack"
+        },
+        "phone_voice": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter, 500 minutes a month",
+          "source": "https://knowledge.hubspot.com/calling/receive-calls-in-hubspot"
+        },
+        "ai_agent": {
+          "has": true,
+          "from": "Starter",
+          "text": "Starter; $0.50 a resolution in credits",
+          "source": "https://knowledge.hubspot.com/customer-agent/set-up-the-customer-agent"
+        },
+        "ai_copilot": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $90 a seat yearly",
+          "source": "https://knowledge.hubspot.com/help-desk/use-reply-recommendations-in-help-desk"
+        },
+        "help_center": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $90 a seat yearly",
+          "source": "https://knowledge.hubspot.com/knowledge-base/create-a-knowledge-base"
+        },
+        "mobile_sdk": {
+          "has": true,
+          "from": "Free",
+          "text": "iOS and Android, every plan",
+          "source": "https://knowledge.hubspot.com/chatflows/integrate-a-hubspot-chatflow-with-a-mobile-app"
+        },
+        "proactive_messages": {
+          "has": true,
+          "from": "Free",
+          "text": "Chat targeting rules, every plan",
+          "source": "https://knowledge.hubspot.com/forms/use-targeting-rules-in-ctas-and-chatflows"
+        },
+        "sla_policies": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $90 a seat yearly",
+          "source": "https://knowledge.hubspot.com/help-desk/set-sla-goals-in-help-desk"
+        },
+        "csat_surveys": {
+          "has": true,
+          "from": "Professional",
+          "text": "Professional, $90 a seat yearly",
+          "source": "https://knowledge.hubspot.com/customer-feedback/create-and-send-customer-satisfaction-surveys"
+        },
+        "self_hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; hosted on AWS",
+          "source": "https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions"
+        },
+        "eu_data_residency": {
+          "has": true,
+          "from": "Free",
+          "text": "EU (Germany) data center",
+          "source": "https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise, $150 a seat",
+          "source": "https://knowledge.hubspot.com/account-security/store-sensitive-data"
+        }
+      },
+      "shots": [
+        {
+          "file": "support/hubspot-service-hub-customer-agent.webp",
+          "width": 1186,
+          "height": 774,
+          "alt": "HubSpot Create customer agent dialog with an agent name, a Friendly personality, existing knowledge and website pages to sync as knowledge, beside a chat preview where the agent answers a question about resetting a password.",
+          "caption": "Setting up the Customer Agent: its name, tone and the knowledge it answers from",
+          "feature": "ai_agent",
+          "source": "https://knowledge.hubspot.com/customer-agent/set-up-the-customer-agent",
+          "image": "https://knowledge.hubspot.com/hubfs/customr-agent-auto-setup.png",
+          "credit": "HubSpot Knowledge Base"
+        },
+        {
+          "file": "support/hubspot-service-hub-reply-recommendation.webp",
+          "width": 1094,
+          "height": 1190,
+          "alt": "HubSpot help desk reply recommendation marked AI, drafting an answer about cancelling a trip with the refund policy as a bulleted list, with an Edit button and a link to its one source.",
+          "caption": "An AI reply recommendation in the help desk, with its source, ready to edit",
+          "feature": "ai_copilot",
+          "source": "https://knowledge.hubspot.com/help-desk/use-reply-recommendations-in-help-desk",
+          "image": "https://knowledge.hubspot.com/hubfs/Knowledge_Base_2023-24-25/KB-Help-Desk/Screenshot%202026-02-10%20at%204.50.18%20PM.png",
+          "credit": "HubSpot Knowledge Base"
+        },
+        {
+          "file": "support/hubspot-service-hub-sla-goals.webp",
+          "width": 986,
+          "height": 572,
+          "alt": "HubSpot help desk SLA goals table with Low, Medium, High and Urgent priorities, each with a time to first reply of 4 hours and a time to next reply of 2 hours.",
+          "caption": "SLA goals for first and next reply times, set per ticket priority",
+          "feature": "sla_policies",
+          "source": "https://knowledge.hubspot.com/help-desk/set-sla-goals-in-help-desk",
+          "image": "https://knowledge.hubspot.com/hubfs/Knowledge_Base_2023-24-25/KB-Help-Desk/help-desk-sla-goals.png",
+          "credit": "HubSpot Knowledge Base"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Babbel",
+          "source": "https://www.hubspot.com/case-studies/babbel"
+        },
+        {
+          "name": "Kahoot!",
+          "source": "https://www.hubspot.com/case-studies/kahoot"
+        },
+        {
+          "name": "Kaplan",
+          "source": "https://www.hubspot.com/case-studies/kaplan"
+        }
+      ],
+      "notes": [
+        "The pricing page shows $7 and $20 per seat for Starter without labelling them; the footnote says discounts are for new customers only.",
+        "Customer Agent costs 50 HubSpot credits per resolution since 14 April 2026 (previously $1 per conversation); extra credits are $0.01 each.",
+        "Professional and Enterprise carry one-time onboarding fees of $1,500 and $3,500.",
+        "Professional is $90 a seat a month billed yearly, or $100 paying monthly."
+      ],
+      "sources": [
+        "https://www.hubspot.com/pricing/service",
+        "https://www.hubspot.com/pricing/service/starter",
+        "https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete"
+      ]
+    }
+  ]
+}

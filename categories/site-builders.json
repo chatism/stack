@@ -1,0 +1,1805 @@
+{
+  "id": "site-builders",
+  "name": "Landing pages and site builders",
+  "checked_on": "2026-12-21",
+  "summary": "Build and host a marketing site or landing page without code. Check whether a blog and forms are built in, how much you can change the design, and whether you can take the code with you.",
+  "columns": [
+    {
+      "key": "free_tier",
+      "label": "Free tier"
+    },
+    {
+      "key": "paid_from",
+      "label": "Custom domain from"
+    },
+    {
+      "key": "cms",
+      "label": "Blog or CMS"
+    },
+    {
+      "key": "forms",
+      "label": "Forms built in"
+    },
+    {
+      "key": "code_export",
+      "label": "Code export"
+    }
+  ],
+  "features": [
+    {
+      "key": "cms_collections",
+      "label": "CMS collections",
+      "group": "Content",
+      "about": "You keep repeating content such as blog posts, case studies or job listings in a structured list, and pages are built from it."
+    },
+    {
+      "key": "localization",
+      "label": "Multiple languages",
+      "group": "Content",
+      "about": "Visitors can read the site in more than one language, with each translation kept as its own version of a page."
+    },
+    {
+      "key": "ecommerce",
+      "label": "Online store",
+      "group": "Content",
+      "about": "You can list products, take card payments and handle orders on the site itself."
+    },
+    {
+      "key": "member_logins",
+      "label": "Member logins",
+      "group": "Content",
+      "about": "Visitors create an account and sign in to see pages or content kept for members."
+    },
+    {
+      "key": "bookings",
+      "label": "Appointment booking",
+      "group": "Content",
+      "about": "Visitors pick a time and book a call, class or service straight from the site."
+    },
+    {
+      "key": "forms",
+      "label": "Built-in forms",
+      "group": "Getting leads",
+      "about": "Visitors send you their details through a form on the site, and you see the submissions without a separate form tool."
+    },
+    {
+      "key": "ab_testing",
+      "label": "A/B testing",
+      "group": "Getting leads",
+      "about": "You show two versions of a page to different visitors and see which one gets more sign-ups."
+    },
+    {
+      "key": "analytics",
+      "label": "Built-in analytics",
+      "group": "Getting leads",
+      "about": "You see visits, traffic sources and form sign-ups without adding a separate analytics tool."
+    },
+    {
+      "key": "ai_generation",
+      "label": "AI site generation",
+      "group": "Building it",
+      "about": "You describe the site in a sentence or two and get a first draft of pages, layout and text to edit."
+    },
+    {
+      "key": "custom_code",
+      "label": "Custom code",
+      "group": "Building it",
+      "about": "You can add your own HTML, CSS or JavaScript, such as a tracking script or a widget the builder doesn't offer."
+    },
+    {
+      "key": "collaboration",
+      "label": "Multiple editors",
+      "group": "Building it",
+      "about": "Several people on your team can edit the site, each with their own login."
+    },
+    {
+      "key": "code_export",
+      "label": "Code export",
+      "group": "Running it",
+      "about": "You can download the site's code and host it somewhere else, so leaving doesn't mean rebuilding."
+    },
+    {
+      "key": "password_protection",
+      "label": "Password-protected pages",
+      "group": "Running it",
+      "about": "You can put a password on a page or the whole site, for a client preview or a private launch."
+    },
+    {
+      "key": "version_history",
+      "label": "Version history",
+      "group": "Running it",
+      "about": "You can see earlier versions of the site and restore one when an edit goes wrong."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "paid-ads-landing-pages",
+      "title": "Landing pages for paid ad campaigns",
+      "question": "Which builders let you test landing page versions and see which one turns ad clicks into sign-ups?",
+      "why": "Paid traffic costs money per click, so a page that converts a little better pays for itself. You need forms to capture the lead, a way to split visitors between versions, and numbers on which version won, plus room for your ad platform's tracking script.",
+      "needs": [
+        "ab_testing",
+        "forms",
+        "analytics",
+        "custom_code"
+      ]
+    },
+    {
+      "id": "startup-marketing-site-blog",
+      "title": "A startup marketing site with a blog",
+      "question": "Which builders suit a startup site that a whole team keeps adding posts and pages to?",
+      "why": "A marketing site grows a blog, changelog and customer stories that several people edit. Collections keep that content structured, separate logins let marketers publish without a developer, and version history undoes a bad edit on a live site.",
+      "needs": [
+        "cms_collections",
+        "collaboration",
+        "custom_code",
+        "version_history"
+      ]
+    },
+    {
+      "id": "multilingual-marketing-site",
+      "title": "A marketing site in several languages",
+      "question": "Which builders can publish the same site in more than one language?",
+      "why": "Selling in more than one country usually means translated pages, and each language needs its own address so search engines can find it. Translating a blog as well means the collections have to be translatable too.",
+      "needs": [
+        "localization",
+        "cms_collections"
+      ]
+    },
+    {
+      "id": "service-business-site-bookings",
+      "title": "A site for a service business that takes bookings",
+      "question": "Which builders let clients book and pay for a service on your own site?",
+      "why": "A coach, studio or clinic needs clients to pick a time, pay or buy a package, and get in touch. Having booking and payments in the builder saves stitching three separate tools together.",
+      "needs": [
+        "bookings",
+        "ecommerce",
+        "forms"
+      ]
+    },
+    {
+      "id": "members-only-content-site",
+      "title": "A members-only site or course",
+      "question": "Which builders can keep pages behind a login or a password?",
+      "why": "Paid content, a course or a private community needs people to sign in before they read. A shared password is enough for a preview; selling access needs real member accounts and a way to take payment.",
+      "needs": [
+        "member_logins",
+        "password_protection",
+        "ecommerce"
+      ]
+    },
+    {
+      "id": "portable-landing-page-code-export",
+      "title": "A landing page you can move off the builder later",
+      "question": "Which builders let you download the code so you can host the site yourself later?",
+      "why": "A launch page built in an afternoon often becomes something a developer takes over. Export means the move starts from what you already have, and custom code lets you add tracking or widgets until then.",
+      "needs": [
+        "code_export",
+        "custom_code",
+        "forms"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "framer",
+      "name": "Framer",
+      "website": "https://www.framer.com",
+      "domain": "framer.com",
+      "pricing_url": "https://www.framer.com/pricing",
+      "status": "active",
+      "tagline": "Visual website builder with CMS, hosting and AI site generation",
+      "best_for": "You want a polished marketing site without writing code.",
+      "pricing_model": "monthly plan per site",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Yes, Framer subdomain, 5 GB bandwidth",
+          "value": null,
+          "source": "https://www.framer.com/pricing"
+        },
+        "paid_from": {
+          "text": "$10 (Basic)",
+          "value": 10,
+          "source": "https://www.framer.com/pricing"
+        },
+        "cms": {
+          "text": "Yes, 2 collections on Basic",
+          "value": true,
+          "source": "https://www.framer.com/pricing"
+        },
+        "forms": {
+          "text": "Yes, unlimited submissions",
+          "value": true,
+          "source": "https://www.framer.com/blog/pricing-update/"
+        },
+        "code_export": {
+          "text": "No",
+          "value": false,
+          "source": "https://www.framer.com/help/articles/can-i-export-my-website-to-html-and-self-host-it/"
+        }
+      },
+      "features": {
+        "cms_collections": {
+          "has": true,
+          "from": "Basic",
+          "text": "Basic: 2 collections; Pro: 10",
+          "source": "https://www.framer.com/pricing"
+        },
+        "localization": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Add-on, $20 per locale, from Basic",
+          "source": "https://www.framer.com/pricing"
+        },
+        "ecommerce": {
+          "has": false,
+          "from": null,
+          "text": "Only through third-party plugins",
+          "source": "https://www.framer.com/marketplace/plugins/framer-commerce/"
+        },
+        "member_logins": {
+          "has": false,
+          "from": null,
+          "text": "Only through third-party plugins",
+          "source": "https://www.framer.com/marketplace/plugins/frameauth/"
+        },
+        "bookings": {
+          "has": false,
+          "from": null,
+          "text": "Not built in",
+          "source": "https://www.framer.com/pricing"
+        },
+        "forms": {
+          "has": true,
+          "from": "Free",
+          "text": "Unlimited submissions",
+          "source": "https://www.framer.com/blog/pricing-update/"
+        },
+        "ab_testing": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Pro add-on, $50 per 500k events",
+          "source": "https://www.framer.com/pricing"
+        },
+        "analytics": {
+          "has": true,
+          "from": "Basic",
+          "text": "Basic, 30 days of history",
+          "source": "https://www.framer.com/pricing"
+        },
+        "ai_generation": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 500 AI credits a month free",
+          "source": "https://www.framer.com/pricing"
+        },
+        "custom_code": {
+          "has": true,
+          "from": null,
+          "text": "Yes; no plan named",
+          "source": "https://www.framer.com/help/articles/how-to-add-custom-code/"
+        },
+        "collaboration": {
+          "has": true,
+          "from": "Free",
+          "text": "3 editors free; $20 each on paid plans",
+          "source": "https://www.framer.com/pricing"
+        },
+        "code_export": {
+          "has": false,
+          "from": null,
+          "text": "No HTML export",
+          "source": "https://www.framer.com/help/articles/can-i-export-my-website-to-html-and-self-host-it/"
+        },
+        "password_protection": {
+          "has": true,
+          "from": "Basic",
+          "text": "Basic, $10 a month",
+          "source": "https://www.framer.com/pricing"
+        },
+        "version_history": {
+          "has": true,
+          "from": null,
+          "text": "Snapshots to copy from; no full restore",
+          "source": "https://www.framer.com/help/articles/how-can-i-revert-to-a-previous-working-version-of-my-file/"
+        }
+      },
+      "shots": [
+        {
+          "file": "site-builders/framer-cms-collections.webp",
+          "width": 1600,
+          "height": 694,
+          "alt": "Framer CMS in dark mode: a sidebar of collections (Blog, Careers, Events with Categories, Speakers and Talks) beside a table of items with title, image, category tags and a Live status.",
+          "caption": "CMS collections: items in a table, each with category tags and a publish status",
+          "feature": "cms_collections",
+          "source": "https://www.framer.com/",
+          "image": "https://framerusercontent.com/images/FPQ4FXMwRYUBxqzfyucPNYjEw.png",
+          "credit": "Framer website"
+        },
+        {
+          "file": "site-builders/framer-analytics.webp",
+          "width": 1600,
+          "height": 615,
+          "alt": "Framer analytics panel showing live visitors, unique visitors, total pageviews, bounce rate and average session, above a line chart of pageviews and visitors through August.",
+          "caption": "Built-in analytics: visitors, pageviews and bounce rate over a month",
+          "feature": "analytics",
+          "source": "https://www.framer.com/",
+          "image": "https://framerusercontent.com/images/0XETMD0vwcv1CvzlPp347WS7wto.png",
+          "credit": "Framer website"
+        },
+        {
+          "file": "site-builders/framer-ab-test-results.webp",
+          "width": 1042,
+          "height": 664,
+          "alt": "Framer A/B test result: a funnel from View Home to Start for free, and a table comparing Control and Variant by views, events, conversion, lift and chance to be best.",
+          "caption": "A/B test results: conversion and lift for a control and a variant",
+          "feature": "ab_testing",
+          "source": "https://www.framer.com/",
+          "image": "https://framerusercontent.com/images/cx33Szho2JH4WtC4g35W4zvk4.png",
+          "credit": "Framer website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Perplexity",
+          "source": "https://www.framer.com/customers/"
+        },
+        {
+          "name": "Miro",
+          "source": "https://www.framer.com/customers/"
+        },
+        {
+          "name": "Zapier",
+          "source": "https://www.framer.com/customers/"
+        },
+        {
+          "name": "Mixpanel",
+          "source": "https://www.framer.com/customers/"
+        },
+        {
+          "name": "Ramp",
+          "source": "https://www.framer.com/customers/"
+        },
+        {
+          "name": "DoorDash",
+          "source": "https://www.framer.com/customers/"
+        }
+      ],
+      "notes": [
+        "The pricing page shows Basic $10 and Pro $30 with a yearly-billing toggle but does not label which period the figures are; a complimentary domain comes only with yearly billing.",
+        "The pricing table gives Free no CMS collections while its FAQ mentions 10 for Free; the two disagree.",
+        "Framer's help centre says sites cannot be exported as HTML for self-hosting.",
+        "Unlimited form submissions come from Framer's October 2025 pricing post; the current pricing page does not mention forms."
+      ],
+      "sources": [
+        "https://www.framer.com/pricing",
+        "https://www.framer.com/blog/pricing-update/",
+        "https://www.framer.com/help/articles/can-i-export-my-website-to-html-and-self-host-it/"
+      ]
+    },
+    {
+      "id": "webflow",
+      "name": "Webflow",
+      "website": "https://webflow.com",
+      "domain": "webflow.com",
+      "pricing_url": "https://webflow.com/pricing",
+      "status": "active",
+      "tagline": "Visual web design tool with CMS, hosting and code export",
+      "best_for": "You want control over the design, a real CMS, and the option to export the HTML.",
+      "pricing_model": "site plan per site plus optional Workspace plan",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Yes: webflow.io, 2 pages, 50 CMS items",
+          "value": null,
+          "source": "https://webflow.com/pricing"
+        },
+        "paid_from": {
+          "text": "$15 (Basic yearly; $25 monthly)",
+          "value": 15,
+          "source": "https://webflow.com/pricing"
+        },
+        "cms": {
+          "text": "Yes, from Premium ($25 yearly)",
+          "value": true,
+          "source": "https://webflow.com/pricing"
+        },
+        "forms": {
+          "text": "Yes, unlimited on paid plans",
+          "value": true,
+          "source": "https://webflow.com/pricing"
+        },
+        "code_export": {
+          "text": "Yes, paid Workspace plan",
+          "value": true,
+          "source": "https://webflow.com/pricing"
+        }
+      },
+      "features": {
+        "cms_collections": {
+          "has": true,
+          "from": "Free",
+          "text": "50 items free; 20,000 on Premium",
+          "source": "https://webflow.com/pricing"
+        },
+        "localization": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Localize add-on, from $9 a month",
+          "source": "https://webflow.com/pricing"
+        },
+        "ecommerce": {
+          "has": true,
+          "from": "Ecommerce Standard",
+          "text": "Ecommerce plan, $29 a month yearly",
+          "source": "https://webflow.com/pricing"
+        },
+        "member_logins": {
+          "has": false,
+          "from": null,
+          "text": "User Accounts retired January 2026",
+          "source": "https://help.webflow.com/hc/en-us/articles/36046006227731"
+        },
+        "bookings": {
+          "has": false,
+          "from": null,
+          "text": "Not built in",
+          "source": "https://webflow.com/pricing"
+        },
+        "forms": {
+          "has": true,
+          "from": "Free",
+          "text": "50 submissions free; unlimited paid",
+          "source": "https://webflow.com/pricing"
+        },
+        "ab_testing": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Optimize add-on, from $299 a month",
+          "source": "https://webflow.com/pricing"
+        },
+        "analytics": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Analyze add-on, from $9 a month",
+          "source": "https://webflow.com/pricing"
+        },
+        "ai_generation": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, including free Starter",
+          "source": "https://webflow.com/ai"
+        },
+        "custom_code": {
+          "has": true,
+          "from": "Basic",
+          "text": "Basic, $15 a month yearly",
+          "source": "https://webflow.com/pricing"
+        },
+        "collaboration": {
+          "has": true,
+          "from": "Basic",
+          "text": "1 free client seat; seats from $15",
+          "source": "https://webflow.com/pricing"
+        },
+        "code_export": {
+          "has": true,
+          "from": "Core Workspace",
+          "text": "Core Workspace, $19 a month yearly",
+          "source": "https://webflow.com/pricing"
+        },
+        "password_protection": {
+          "has": true,
+          "from": "Basic",
+          "text": "Basic, whole site or single pages",
+          "source": "https://webflow.com/pricing"
+        },
+        "version_history": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; one-click restore",
+          "source": "https://webflow.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "site-builders/webflow-ai-site-builder.webp",
+          "width": 1600,
+          "height": 1200,
+          "alt": "Webflow AI site builder preview for a florist called Petal & Clay, showing four generated pages (Home, About, Services, Online Store) side by side, with a panel to customise the theme and continue building.",
+          "caption": "AI site builder: four pages generated from a prompt, ready to edit",
+          "feature": "ai_generation",
+          "source": "https://webflow.com/ai",
+          "image": "https://cdn.prod.website-files.com/686294e263eb7e215bd232f7/68b8abb1e8603c3e989a1866_09a4c0a77f0f78f4e3d59949760399b1_ai_design-assistant_build.avif",
+          "credit": "Webflow website"
+        },
+        {
+          "file": "site-builders/webflow-localized-cms-item.webp",
+          "width": 1600,
+          "height": 944,
+          "alt": "Webflow CMS editor showing a French article with a Translate all fields button and a table of locales: English published, German staged for publish, French draft.",
+          "caption": "Localization: one CMS item with its English, German and French versions",
+          "feature": "localization",
+          "source": "https://webflow.com/localization",
+          "image": "https://cdn.prod.website-files.com/686294e263eb7e215bd232f7/689513cae8d111ad04d58a6f_Localize-static-and-CMS.avif",
+          "credit": "Webflow website"
+        },
+        {
+          "file": "site-builders/webflow-cms-items.webp",
+          "width": 1441,
+          "height": 1620,
+          "alt": "Webflow Designer with a CMS collection list open over the canvas, listing articles with statuses such as Published, Staged Changes, Archived and Staged for Publish, beside article cards on the page.",
+          "caption": "CMS items with their publish status, shown over the page that uses them",
+          "feature": "cms_collections",
+          "source": "https://webflow.com/cms",
+          "image": "https://cdn.prod.website-files.com/686294e263eb7e215bd232f7/68b7583318956198d9f6327b_276dbd2b05f3f768b9c273b9f48686c7_cms_manage-content_tab-1.png",
+          "credit": "Webflow website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Dropbox",
+          "source": "https://webflow.com/customers/dropbox"
+        },
+        {
+          "name": "DocuSign",
+          "source": "https://webflow.com/customers/docusign"
+        },
+        {
+          "name": "Lattice",
+          "source": "https://webflow.com/customers/lattice"
+        },
+        {
+          "name": "Spotify",
+          "source": "https://webflow.com/customers"
+        },
+        {
+          "name": "Reddit",
+          "source": "https://webflow.com/customers"
+        },
+        {
+          "name": "The New York Times",
+          "source": "https://webflow.com/customers"
+        }
+      ],
+      "notes": [
+        "Since 2026-05-13 site plans are Starter (free), Basic ($15 yearly, $25 monthly, no CMS) and Premium ($25 yearly, $39 monthly); Premium replaced the CMS and Business plans and includes 20,000 CMS items.",
+        "Code export needs a paid Workspace plan (Core, $19/month billed yearly); CMS items cannot be exported and forms stop working on an exported site.",
+        "A Team platform plan is listed at $2,500/month on an annual contract.",
+        "The free Starter plan allows 50 form submissions per site; Basic and Premium are unlimited."
+      ],
+      "sources": [
+        "https://webflow.com/pricing",
+        "https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026"
+      ]
+    },
+    {
+      "id": "carrd",
+      "name": "Carrd",
+      "website": "https://carrd.com",
+      "domain": "carrd.com",
+      "pricing_url": "https://carrd.com/pro",
+      "status": "active",
+      "tagline": "Builder for simple one-page sites, billed by the year",
+      "best_for": "You need a one-page landing site on your own domain.",
+      "pricing_model": "yearly plan by number of sites",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Yes, up to 3 sites",
+          "value": null,
+          "source": "https://carrd.com"
+        },
+        "paid_from": {
+          "text": "$19/year (Pro Standard)",
+          "value": 1.58,
+          "source": "https://carrd.com/pro"
+        },
+        "cms": {
+          "text": "No",
+          "value": false,
+          "source": "https://carrd.com/pro"
+        },
+        "forms": {
+          "text": "Yes, from Pro Standard",
+          "value": true,
+          "source": "https://carrd.com/pro"
+        },
+        "code_export": {
+          "text": "Yes, from Pro Plus ($49/year)",
+          "value": true,
+          "source": "https://carrd.com/pro"
+        }
+      },
+      "features": {
+        "cms_collections": {
+          "has": false,
+          "from": null,
+          "text": "No CMS or blog",
+          "source": "https://carrd.com/docs/pro/features"
+        },
+        "localization": {
+          "has": false,
+          "from": null,
+          "text": "Only sets the page language",
+          "source": "https://carrd.com/docs/sites"
+        },
+        "ecommerce": {
+          "has": false,
+          "from": null,
+          "text": "No store; payment forms on Pro Plus",
+          "source": "https://carrd.com/docs/forms/setting-up-payments"
+        },
+        "member_logins": {
+          "has": false,
+          "from": null,
+          "text": "Site password only, no accounts",
+          "source": "https://carrd.com/docs/pro/features"
+        },
+        "bookings": {
+          "has": false,
+          "from": null,
+          "text": "Not built in; embed a widget",
+          "source": "https://carrd.com/docs/pro/features"
+        },
+        "forms": {
+          "has": true,
+          "from": "Pro Standard",
+          "text": "Pro Standard, $19 a year",
+          "source": "https://carrd.com/docs/pro/plans"
+        },
+        "ab_testing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://carrd.com/docs/pro/features"
+        },
+        "analytics": {
+          "has": true,
+          "from": "Pro Standard",
+          "text": "Pro Standard; cookie-free",
+          "source": "https://carrd.com/docs/sites/setting-up-site-analytics"
+        },
+        "ai_generation": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://carrd.com/docs/pro/features"
+        },
+        "custom_code": {
+          "has": true,
+          "from": "Pro Standard",
+          "text": "Pro Standard, $19 a year",
+          "source": "https://carrd.com/docs/pro/plans"
+        },
+        "collaboration": {
+          "has": true,
+          "from": "Pro Lite",
+          "text": "Pro Lite, $9 a year; share a site",
+          "source": "https://carrd.com/docs/sites/sharing"
+        },
+        "code_export": {
+          "has": true,
+          "from": "Pro Plus",
+          "text": "Pro Plus, $49 a year",
+          "source": "https://carrd.com/pro"
+        },
+        "password_protection": {
+          "has": true,
+          "from": "Pro Plus",
+          "text": "Pro Plus, $49 a year",
+          "source": "https://carrd.com/pro"
+        },
+        "version_history": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://carrd.com/docs/sites"
+        }
+      },
+      "shots": [
+        {
+          "file": "site-builders/carrd-builder.webp",
+          "width": 1600,
+          "height": 900,
+          "alt": "Carrd builder: a sidebar editing a Site Title text element with a list of supported Markdown formatting, beside a one-page demo site with a photo, a heading and social icons, and a toolbar at the top right.",
+          "caption": "The one-page builder: edit an element in the sidebar and see it on the page",
+          "feature": null,
+          "source": "https://carrd.com/docs/building/overview",
+          "image": "https://carrd.com/assets/docs/images/building/overview/1.jpg",
+          "credit": "Carrd docs"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Prices are per year: $19 for Pro Standard works out at $1.58 a month. Pro Lite ($9 a year) doesn't allow a custom domain.",
+        "Neither the pricing page nor the home page mentions a blog or CMS.",
+        "carrd.co now redirects to carrd.com."
+      ],
+      "sources": [
+        "https://carrd.com/pro",
+        "https://carrd.com"
+      ]
+    },
+    {
+      "id": "super",
+      "name": "Super",
+      "website": "https://super.so",
+      "domain": "super.so",
+      "pricing_url": "https://super.so/pricing",
+      "status": "active",
+      "tagline": "Turns Notion pages into a hosted website",
+      "best_for": "You already write in Notion and want it served as a fast site on your domain.",
+      "pricing_model": "monthly plan per site",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Yes, super.site, 1,000 views/30 days",
+          "value": null,
+          "source": "https://super.so/pricing"
+        },
+        "paid_from": {
+          "text": "$16 (Personal)",
+          "value": 16,
+          "source": "https://super.so/pricing"
+        },
+        "cms": {
+          "text": "Yes, Notion is the CMS",
+          "value": true,
+          "source": "https://super.so/pricing"
+        },
+        "forms": {
+          "text": "No, embed Notion or Tally forms",
+          "value": false,
+          "source": "https://docs.super.so/notion-forms"
+        },
+        "code_export": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "cms_collections": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Notion databases",
+          "source": "https://docs.super.so/help/uncategorised/managing-content-in-notion-using-databases"
+        },
+        "localization": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $28 a month",
+          "source": "https://super.so/pricing"
+        },
+        "ecommerce": {
+          "has": false,
+          "from": null,
+          "text": "No; embed Gumroad instead",
+          "source": "https://docs.super.so/help/add-ons/how-to-extend-and-enhance-your-site-with-some-common-integrations"
+        },
+        "member_logins": {
+          "has": true,
+          "from": "Personal",
+          "text": "Personal, $16 a month",
+          "source": "https://super.so/pricing"
+        },
+        "bookings": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": null
+        },
+        "forms": {
+          "has": false,
+          "from": null,
+          "text": "No; embed Notion or Tally forms",
+          "source": "https://docs.super.so/notion-forms"
+        },
+        "ab_testing": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": null
+        },
+        "analytics": {
+          "has": true,
+          "from": "Free",
+          "text": "Basic on Free; full: $10 a month add-on",
+          "source": "https://super.so/pricing"
+        },
+        "ai_generation": {
+          "has": true,
+          "from": "Free",
+          "text": "AI chat on every plan",
+          "source": "https://docs.super.so/ai-chat"
+        },
+        "custom_code": {
+          "has": true,
+          "from": "Personal",
+          "text": "Personal, $16 a month",
+          "source": "https://super.so/pricing"
+        },
+        "collaboration": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Teams add-on, $5 per member a month",
+          "source": "https://super.so/pricing"
+        },
+        "code_export": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": null
+        },
+        "password_protection": {
+          "has": true,
+          "from": "Personal",
+          "text": "Personal, $16 a month",
+          "source": "https://super.so/pricing"
+        },
+        "version_history": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": null
+        }
+      },
+      "shots": [
+        {
+          "file": "site-builders/super-ai-editor.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "Super dashboard with the Super AI editor chat open on the left, a prompt asking to make the hero bigger and use a serif font, and a live preview of a job board site called Wharf on the right.",
+          "caption": "The AI chat changes design, code and Notion content beside a live preview",
+          "feature": "ai_generation",
+          "source": "https://docs.super.so/ai-chat",
+          "image": "https://assets.super.so/e3d9e58e-05f5-4688-8d29-fc36dccbe9b7/images/3b0782ff-6312-4ba0-a318-f52715e8896e/ai-chat-site-preview.png?width=1600",
+          "credit": "Super docs"
+        },
+        {
+          "file": "site-builders/super-analytics.webp",
+          "width": 1600,
+          "height": 824,
+          "alt": "Super Analytics dashboard showing unique visits, total visits, total views, views per visit, bounce rate and visit duration above a line chart of daily unique visits, with a world map and a views heatmap below.",
+          "caption": "Super Analytics: visits, bounce rate and a daily chart, a $10 a month add-on",
+          "feature": "analytics",
+          "source": "https://docs.super.so/help/add-ons/what-is-super-analytics",
+          "image": "https://assets.super.so/e3d9e58e-05f5-4688-8d29-fc36dccbe9b7/images/da54da53-7cca-43da-8718-864b1afda1e6/screenshot_2026-09-10_at_1.49.17_pm.png?width=1600",
+          "credit": "Super docs"
+        },
+        {
+          "file": "site-builders/super-languages.webp",
+          "width": 1600,
+          "height": 487,
+          "alt": "Super Languages settings listing English and Spanish with an Add Language button, beside a site preview whose menu offers English and Spanish.",
+          "caption": "Adding a second language, with a language switcher on the live site",
+          "feature": "localization",
+          "source": "https://docs.super.so/help/super-how-tos/adding-multilingual-navigation",
+          "image": "https://assets.super.so/e3d9e58e-05f5-4688-8d29-fc36dccbe9b7/images/67de7ca8-54a2-42bf-b190-058874babf47/f86e060f4d48783a.png?width=1600",
+          "credit": "Super docs"
+        },
+        {
+          "file": "site-builders/super-password-page.webp",
+          "width": 642,
+          "height": 856,
+          "alt": "Super Protect Page settings with a password field and checkboxes to show the navbar, sidebar and footer on the password page and to also protect sub-pages.",
+          "caption": "Putting a password on a page and its sub-pages",
+          "feature": "password_protection",
+          "source": "https://docs.super.so/help/super-how-tos/using-password-protect-on-super-site",
+          "image": "https://assets.super.so/e3d9e58e-05f5-4688-8d29-fc36dccbe9b7/images/50d04307-98df-4b9c-9493-08527cadf30f/image.png?width=1600",
+          "credit": "Super docs"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Raycast",
+          "source": "https://super.so"
+        },
+        {
+          "name": "Strapi",
+          "source": "https://super.so"
+        },
+        {
+          "name": "Clubhouse",
+          "source": "https://super.so"
+        }
+      ],
+      "notes": [
+        "Multi-pack plans bring Personal down to $4 per site. The pricing page lists no yearly prices for single sites.",
+        "Code export is not mentioned on the pricing page or in its docs.",
+        "Analytics is a separate $10/month add-on per account."
+      ],
+      "sources": [
+        "https://super.so/pricing",
+        "https://docs.super.so/notion-forms"
+      ]
+    },
+    {
+      "id": "notion-sites",
+      "name": "Notion Sites",
+      "website": "https://www.notion.com/product/sites",
+      "domain": "notion.com",
+      "pricing_url": "https://www.notion.com/pricing",
+      "status": "active",
+      "tagline": "Publishes Notion pages as a website from your workspace",
+      "best_for": "You already use Notion and want a simple public page or docs site.",
+      "pricing_model": "per-seat workspace plan plus per-domain add-on",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Yes, notion.site domain",
+          "value": null,
+          "source": "https://www.notion.com/pricing"
+        },
+        "paid_from": {
+          "text": "$18 ($10 Plus + $8 domain, yearly)",
+          "value": 18,
+          "source": "https://www.notion.com/pricing"
+        },
+        "cms": {
+          "text": "Yes, Notion databases",
+          "value": true,
+          "source": "https://www.notion.com/product/sites"
+        },
+        "forms": {
+          "text": "Yes, basic forms on Free",
+          "value": true,
+          "source": "https://www.notion.com/pricing"
+        },
+        "code_export": {
+          "text": null,
+          "value": null,
+          "source": null
+        }
+      },
+      "features": {
+        "cms_collections": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Notion databases",
+          "source": "https://www.notion.com/product/sites"
+        },
+        "localization": {
+          "has": false,
+          "from": null,
+          "text": "No language settings for sites",
+          "source": "https://www.notion.com/help/edit-and-customize-your-notion-sites"
+        },
+        "ecommerce": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": null
+        },
+        "member_logins": {
+          "has": false,
+          "from": null,
+          "text": "No; invite Notion accounts instead",
+          "source": "https://www.notion.com/help/public-pages-and-web-publishing"
+        },
+        "bookings": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": null
+        },
+        "forms": {
+          "has": true,
+          "from": "Free",
+          "text": "Notion forms on every plan",
+          "source": "https://www.notion.com/help/forms"
+        },
+        "ab_testing": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": null
+        },
+        "analytics": {
+          "has": false,
+          "from": null,
+          "text": "No; Google Analytics hookup on Plus",
+          "source": "https://www.notion.com/help/edit-and-customize-your-notion-sites"
+        },
+        "ai_generation": {
+          "has": true,
+          "from": "Business",
+          "text": "Notion AI writes pages; Business, $20",
+          "source": "https://www.notion.com/pricing"
+        },
+        "custom_code": {
+          "has": false,
+          "from": null,
+          "text": "No",
+          "source": "https://www.notion.com/help/edit-and-customize-your-notion-sites"
+        },
+        "collaboration": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; teams on Plus, $10 a seat",
+          "source": "https://www.notion.com/pricing"
+        },
+        "code_export": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": null
+        },
+        "password_protection": {
+          "has": false,
+          "from": null,
+          "text": "No",
+          "source": "https://www.notion.com/help/public-pages-and-web-publishing"
+        },
+        "version_history": {
+          "has": true,
+          "from": "Free",
+          "text": "Page history: 7 days Free, 30 on Plus",
+          "source": "https://www.notion.com/pricing"
+        }
+      },
+      "shots": [
+        {
+          "file": "site-builders/notion-sites-site-settings.webp",
+          "width": 1600,
+          "height": 998,
+          "alt": "Notion Sites settings beside a preview of a personal site on a custom domain, with a share preview, a System, Light or Dark theme choice, and rows for favicon, header and Google Analytics.",
+          "caption": "Site settings: theme, favicon, header and a Google Analytics ID, and nothing more",
+          "feature": "analytics",
+          "source": "https://www.notion.com/help/edit-and-customize-your-notion-sites",
+          "image": "https://images.ctfassets.net/spoqsaf9291f/5TBmXaW6OPMqDc8qyMv0EH/c75733c688fea3d803a6a98689d7555c/Group_77.png",
+          "credit": "Notion help centre"
+        },
+        {
+          "file": "site-builders/notion-sites-careers-database.webp",
+          "width": 1600,
+          "height": 1000,
+          "alt": "A published Notion site at careers.acmelabs.com listing open jobs grouped by location from a database, with tabs to sort by location or by function.",
+          "caption": "A careers site built from a Notion database of open jobs",
+          "feature": "cms_collections",
+          "source": "https://www.notion.com/product/sites",
+          "image": "https://images.ctfassets.net/spoqsaf9291f/3oY6TeqcVes3MYJe2ze3qT/dec0a281e745d4e06c47c0ce03622357/sites-careers.png",
+          "credit": "Notion website"
+        },
+        {
+          "file": "site-builders/notion-sites-publish-menu.webp",
+          "width": 1600,
+          "height": 996,
+          "alt": "A Notion page with the Publish tab of the Share menu open, showing a Publish to web preview of the site and a blue Publish button.",
+          "caption": "Any Notion page becomes a site from the Publish menu",
+          "feature": null,
+          "source": "https://www.notion.com/help/public-pages-and-web-publishing",
+          "image": "https://images.ctfassets.net/spoqsaf9291f/6fVDtZutWNptZ9cEa303Du/9f78de54758a64d37088a19f3a5c9c3b/Group_80.png",
+          "credit": "Notion help centre"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "A custom domain needs a paid plan (Plus, Business or Enterprise) and costs $8/month per domain paid yearly or $10 paid monthly.",
+        "Plus is $10 per seat a month billed yearly, or $12 paid monthly.",
+        "Notion exports workspace content as HTML, but no export of the published site for hosting elsewhere is described."
+      ],
+      "sources": [
+        "https://www.notion.com/pricing",
+        "https://www.notion.com/product/sites"
+      ]
+    },
+    {
+      "id": "wix",
+      "name": "Wix",
+      "website": "https://www.wix.com",
+      "domain": "wix.com",
+      "pricing_url": "https://www.wix.com/plans",
+      "status": "active",
+      "tagline": "Drag-and-drop website builder with hosting, blog, forms and ecommerce",
+      "best_for": "You run a small business and want templates, booking and selling in one tool.",
+      "pricing_model": "yearly or monthly plan per site",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Yes, Wix subdomain with Wix ads",
+          "value": null,
+          "source": "https://www.wix.com/blog/wix-premium-plans"
+        },
+        "paid_from": {
+          "text": "$17 (Light yearly; $24 monthly)",
+          "value": 17,
+          "source": "https://www.wix.com/blog/wix-premium-plans"
+        },
+        "cms": {
+          "text": "Yes, blog on all plans",
+          "value": true,
+          "source": "https://www.wix.com/blog/wix-premium-plans"
+        },
+        "forms": {
+          "text": "Yes, 4 forms on Free",
+          "value": true,
+          "source": "https://support.wix.com/en/article/wix-harmony-editor-adding-and-setting-up-a-form-on-your-site"
+        },
+        "code_export": {
+          "text": "No",
+          "value": false,
+          "source": "https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere"
+        }
+      },
+      "features": {
+        "cms_collections": {
+          "has": true,
+          "from": "Free",
+          "text": "Free: 1,000 items; Light 1,500",
+          "source": "https://support.wix.com/en/article/cms-understanding-collection-storage-limits-and-quotas"
+        },
+        "localization": {
+          "has": true,
+          "from": "Free",
+          "text": "No plan gate stated; credits extra",
+          "source": "https://support.wix.com/en/article/wix-multilingual-auto-translating-your-site"
+        },
+        "ecommerce": {
+          "has": true,
+          "from": "Core",
+          "text": "Core, $29 a month (yearly)",
+          "source": "https://www.wix.com/blog/is-wix-free"
+        },
+        "member_logins": {
+          "has": true,
+          "from": "Free",
+          "text": "Members Area; no plan gate stated",
+          "source": "https://support.wix.com/en/article/site-members-about-the-members-area"
+        },
+        "bookings": {
+          "has": true,
+          "from": "Core",
+          "text": "Core, $29 a month (yearly)",
+          "source": "https://www.wix.com/blog/is-wix-free"
+        },
+        "forms": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 4 forms on Free",
+          "source": "https://support.wix.com/en/article/wix-harmony-editor-adding-and-setting-up-a-form-on-your-site"
+        },
+        "ab_testing": {
+          "has": true,
+          "from": "Free",
+          "text": "Traffic split only, no result stats",
+          "source": "https://support.wix.com/en/article/test-sites-creating-a-test-site"
+        },
+        "analytics": {
+          "has": true,
+          "from": "Light",
+          "text": "Paid plans; Light, $17 a month",
+          "source": "https://www.wix.com/blog/is-wix-free"
+        },
+        "ai_generation": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan, including Free",
+          "source": "https://www.wix.com/blog/is-wix-free"
+        },
+        "custom_code": {
+          "has": true,
+          "from": "Light",
+          "text": "Needs a connected domain: Light, $17",
+          "source": "https://support.wix.com/en/article/embedding-custom-code-on-your-site"
+        },
+        "collaboration": {
+          "has": true,
+          "from": "Light",
+          "text": "Light: 2; Core: 5; Business: 10",
+          "source": "https://www.wix.com/blog/wix-premium-plans"
+        },
+        "code_export": {
+          "has": false,
+          "from": null,
+          "text": "No; sites run on Wix's servers",
+          "source": "https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere"
+        },
+        "password_protection": {
+          "has": true,
+          "from": "Free",
+          "text": "Pages or whole site; no plan gate",
+          "source": "https://support.wix.com/en/article/password-protecting-your-site-or-a-specific-page"
+        },
+        "version_history": {
+          "has": true,
+          "from": "Free",
+          "text": "Last 1,000 versions; no plan gate",
+          "source": "https://support.wix.com/en/article/viewing-and-managing-your-site-history"
+        }
+      },
+      "shots": [
+        {
+          "file": "site-builders/wix-ai-site-ready.webp",
+          "width": 840,
+          "height": 555,
+          "alt": "Wix editor showing a generated perfume shop home page titled Blossom, with a toast reading Your site is ready! Take a look, and the page picker and Tools menu in the top bar.",
+          "caption": "A site generated by the AI builder, open in the editor",
+          "feature": "ai_generation",
+          "source": "https://www.wix.com/ai-website-builder",
+          "image": "https://static.wixstatic.com/media/bb826b_ca0b6c445acd45bcaa05e5894f8da0d4~mv2.jpg",
+          "credit": "Wix website"
+        },
+        {
+          "file": "site-builders/wix-bookings-checkout.webp",
+          "width": 700,
+          "height": 342,
+          "alt": "Wix Bookings checkout form with first name, last name, email, phone and message fields beside a booking summary for a group swim class showing a $40 total, a $10 deposit and a Pay Now button.",
+          "caption": "Booking checkout, taking a deposit for a class",
+          "feature": "bookings",
+          "source": "https://support.wix.com/en/article/wix-bookings-about-wix-bookings",
+          "image": "https://d2x3xhvgiqkx42.cloudfront.net/12345678-1234-1234-1234-1234567890ab/6c3762e1-9c1a-4295-a5a9-bf8de5216635/2022/03/31/74be99ac-02c0-4bd8-ba79-7153833acb67/a0a3f346-45e8-4963-8fb3-b43d283b7a6c.png",
+          "credit": "Wix Help Center"
+        },
+        {
+          "file": "site-builders/wix-member-account.webp",
+          "width": 1251,
+          "height": 666,
+          "alt": "A signed-in member's Account Settings page on a Wix site, with My Account, My Addresses, My Wallet and Settings tabs, a display name field and a profile image.",
+          "caption": "A signed-in member's account page in the Members Area",
+          "feature": "member_logins",
+          "source": "https://support.wix.com/en/article/site-members-about-the-members-area",
+          "image": "https://d2x3xhvgiqkx42.cloudfront.net/12345678-1234-1234-1234-1234567890ab/50f70a50-058e-44ed-a4da-8b9312f94060/2026/02/02/a5b9e6f0-3130-46b6-9b61-0fda5ddfb759/a1829e1a-eba2-46a2-8acb-6a4cca11f3a1.png",
+          "credit": "Wix Help Center"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Wix shows local prices, so yours may differ from these US dollar ones.",
+        "Monthly billing costs more: Light $24, Core $36, Business $46 and Business Elite $172 a month.",
+        "Wix support says sites must run on Wix's servers; a separate support article describes a beta React code export for the Studio Two editor only."
+      ],
+      "sources": [
+        "https://www.wix.com/plans",
+        "https://www.wix.com/blog/wix-premium-plans",
+        "https://support.wix.com/en/article/wix-harmony-editor-adding-and-setting-up-a-form-on-your-site",
+        "https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere",
+        "https://support.wix.com/en/article/studio-two-editor-exporting-and-importing-site-code-files"
+      ]
+    },
+    {
+      "id": "squarespace",
+      "name": "Squarespace",
+      "website": "https://www.squarespace.com",
+      "domain": "squarespace.com",
+      "pricing_url": "https://www.squarespace.com/pricing",
+      "status": "active",
+      "tagline": "Template-based website builder with hosting, blog, forms and commerce",
+      "best_for": "You want a good-looking site from a template with little setup.",
+      "pricing_model": "yearly or monthly plan per site",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No, 14-day trial",
+          "value": null,
+          "source": "https://www.squarespace.com/pricing"
+        },
+        "paid_from": {
+          "text": "$19 (Basic, yearly; $25 monthly)",
+          "value": 19,
+          "source": "https://www.squarespace.com/assets/pricing.txt"
+        },
+        "cms": {
+          "text": "Yes, blog pages",
+          "value": true,
+          "source": "https://support.squarespace.com/hc/en-us/articles/206543727-Add-edit-and-publish-blog-posts"
+        },
+        "forms": {
+          "text": "Yes, form blocks on all plans",
+          "value": true,
+          "source": "https://www.squarespace.com/pricing"
+        },
+        "code_export": {
+          "text": "No, WordPress XML of content only",
+          "value": false,
+          "source": "https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content"
+        }
+      },
+      "features": {
+        "cms_collections": {
+          "has": true,
+          "from": "Basic",
+          "text": "Blog, event and portfolio pages",
+          "source": "https://support.squarespace.com/hc/en-us/articles/206543727-Add-edit-and-publish-blog-posts"
+        },
+        "localization": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Through Weglot; free for 1 language",
+          "source": "https://support.squarespace.com/hc/en-us/articles/205809778-Creating-a-multilingual-site-with-Weglot"
+        },
+        "ecommerce": {
+          "has": true,
+          "from": "Basic",
+          "text": "Every plan; 2% fee on Basic",
+          "source": "https://www.squarespace.com/pricing"
+        },
+        "member_logins": {
+          "has": true,
+          "from": "Basic",
+          "text": "Every plan; 7% fee on Basic",
+          "source": "https://support.squarespace.com/hc/en-us/articles/206536797-Choose-the-right-Squarespace-plan"
+        },
+        "bookings": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Acuity add-on, from $16 a month",
+          "source": "https://acuityscheduling.com/pricing"
+        },
+        "forms": {
+          "has": true,
+          "from": "Basic",
+          "text": "Every plan",
+          "source": "https://www.squarespace.com/pricing"
+        },
+        "ab_testing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://www.squarespace.com/pricing"
+        },
+        "analytics": {
+          "has": true,
+          "from": "Basic",
+          "text": "Every plan; conversions from Core",
+          "source": "https://www.squarespace.com/pricing"
+        },
+        "ai_generation": {
+          "has": true,
+          "from": "Basic",
+          "text": "Every plan, and on the trial",
+          "source": "https://www.squarespace.com/feature-index"
+        },
+        "custom_code": {
+          "has": true,
+          "from": "Basic",
+          "text": "HTML/CSS on Basic; scripts from Core",
+          "source": "https://www.squarespace.com/pricing"
+        },
+        "collaboration": {
+          "has": true,
+          "from": "Basic",
+          "text": "Basic: 2; unlimited from Core",
+          "source": "https://www.squarespace.com/pricing"
+        },
+        "code_export": {
+          "has": false,
+          "from": null,
+          "text": "No, WordPress XML of content only",
+          "source": "https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content"
+        },
+        "password_protection": {
+          "has": true,
+          "from": "Basic",
+          "text": "Pages or whole site; no plan gate",
+          "source": "https://www.squarespace.com/feature-index"
+        },
+        "version_history": {
+          "has": false,
+          "from": null,
+          "text": "No revision history",
+          "source": "https://support.squarespace.com/hc/en-us/articles/206543417-Troubleshooting-lost-content"
+        }
+      },
+      "shots": [
+        {
+          "file": "site-builders/squarespace-ai-add-pages.webp",
+          "width": 1320,
+          "height": 900,
+          "alt": "Squarespace Blueprint AI step titled Add pages, with Services, Contact, About and Appointments ticked and Shop unticked, over a draft services page for a wellness business.",
+          "caption": "Blueprint AI choosing the pages of a new site",
+          "feature": "ai_generation",
+          "source": "https://www.squarespace.com/websites/ai-website-builder",
+          "image": "https://media-www.sqspcdn.com/images/auto/6cad169f/customize-desktop-1500w.jpg",
+          "credit": "Squarespace website"
+        },
+        {
+          "file": "site-builders/squarespace-analytics-traffic-sources.webp",
+          "width": 944,
+          "height": 590,
+          "alt": "Squarespace Analytics Traffic Sources report with visits, revenue, orders and conversion rate totals, a line chart of daily visits by source, and a table of sources.",
+          "caption": "Built-in analytics: visits and sales by traffic source",
+          "feature": "analytics",
+          "source": "https://www.squarespace.com/websites/analytics",
+          "image": "https://media-www.sqspcdn.com/images/pages/tour/website-analytics/traffic-sources-block/foreground-3-1500w.jpg",
+          "credit": "Squarespace website"
+        }
+      ],
+      "used_by": [],
+      "notes": [
+        "Squarespace shows local prices, so yours may differ from these US dollar ones.",
+        "Basic includes a free custom domain for one year on annual billing.",
+        "The content export leaves out many page types, images and style settings, and cannot be imported into another Squarespace site."
+      ],
+      "sources": [
+        "https://www.squarespace.com/pricing",
+        "https://www.squarespace.com/assets/pricing.txt",
+        "https://support.squarespace.com/hc/en-us/articles/206543727-Add-edit-and-publish-blog-posts",
+        "https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content"
+      ]
+    },
+    {
+      "id": "durable",
+      "name": "Durable",
+      "website": "https://durable.com",
+      "domain": "durable.com",
+      "pricing_url": "https://durable.com/pricing",
+      "status": "active",
+      "tagline": "AI website builder for small businesses with CRM and bookings",
+      "best_for": "You run a service business and want AI to write the site, with CRM and bookings attached.",
+      "pricing_model": "monthly plan per business",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "Private preview only",
+          "value": null,
+          "source": "https://durable.com/pricing"
+        },
+        "paid_from": {
+          "text": "$22 (Launch yearly; $25 monthly)",
+          "value": 22,
+          "source": "https://durable.com/pricing"
+        },
+        "cms": {
+          "text": "Yes, AI-written blog posts",
+          "value": true,
+          "source": "https://durable.com/pricing"
+        },
+        "forms": {
+          "text": "Yes, from Launch",
+          "value": true,
+          "source": "https://durable.com/pricing"
+        },
+        "code_export": {
+          "text": "No",
+          "value": false,
+          "source": "https://durable.com/blog/codedesign-vs-durable"
+        }
+      },
+      "features": {
+        "cms_collections": {
+          "has": true,
+          "from": "Launch",
+          "text": "Blog only, AI-written posts",
+          "source": "https://durable.com/pricing"
+        },
+        "localization": {
+          "has": true,
+          "from": "Grow",
+          "text": "Grow, $41 a month (yearly)",
+          "source": "https://durable.com/pricing"
+        },
+        "ecommerce": {
+          "has": true,
+          "from": "Launch",
+          "text": "Sell storefront; plan not stated",
+          "source": "https://help.durable.com/en/articles/17385188-get-started-with-selling-on-your-website"
+        },
+        "member_logins": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": null
+        },
+        "bookings": {
+          "has": true,
+          "from": "Launch",
+          "text": "Launch; paid bookings included",
+          "source": "https://durable.com/pricing"
+        },
+        "forms": {
+          "has": true,
+          "from": "Launch",
+          "text": "Launch, $22 a month",
+          "source": "https://durable.com/pricing"
+        },
+        "ab_testing": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": null
+        },
+        "analytics": {
+          "has": true,
+          "from": "Free",
+          "text": "Basic on all; advanced from Launch",
+          "source": "https://durable.com/pricing"
+        },
+        "ai_generation": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; publishing needs Launch",
+          "source": "https://durable.com/pricing"
+        },
+        "custom_code": {
+          "has": true,
+          "from": "Launch",
+          "text": "Embed sections and site-wide code",
+          "source": "https://help.durable.com/en/articles/18293900-add-and-manage-site-wide-custom-code"
+        },
+        "collaboration": {
+          "has": true,
+          "from": "Launch",
+          "text": "Extra users; unlimited on Grow",
+          "source": "https://durable.com/pricing"
+        },
+        "code_export": {
+          "has": false,
+          "from": null,
+          "text": "No",
+          "source": "https://durable.com/blog/codedesign-vs-durable"
+        },
+        "password_protection": {
+          "has": false,
+          "from": null,
+          "text": "Private or preview link only",
+          "source": "https://help.durable.com/en/articles/18293862-preview-save-publish-and-manage-visibility"
+        },
+        "version_history": {
+          "has": false,
+          "from": null,
+          "text": "Undo history of edits only",
+          "source": "https://help.durable.com/en/articles/18293861-review-changes-and-undo-with-history"
+        }
+      },
+      "shots": [],
+      "used_by": [],
+      "notes": [
+        "The pricing page FAQ says Launch is $22 a month billed yearly or $25 billed monthly.",
+        "The free plan offers a website preview and 300 AI credits; publishing needs Launch.",
+        "Durable's own comparison page marks code export as not available.",
+        "durable.co now redirects to durable.com."
+      ],
+      "sources": [
+        "https://durable.com/pricing",
+        "https://durable.com/affiliate",
+        "https://durable.com/blog/codedesign-vs-durable",
+        "https://durable.com/sell",
+        "https://help.durable.com/en/articles/17385188-get-started-with-selling-on-your-website"
+      ]
+    },
+    {
+      "id": "unbounce",
+      "name": "Unbounce",
+      "website": "https://unbounce.com",
+      "domain": "unbounce.com",
+      "pricing_url": "https://unbounce.com/pricing/",
+      "status": "active",
+      "tagline": "Landing page builder with A/B testing and AI traffic routing",
+      "best_for": "You run paid campaigns and need landing pages with A/B tests.",
+      "pricing_model": "monthly plan by traffic and pages",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "free_tier": {
+          "text": "No; 14-day trial, no card needed",
+          "value": null,
+          "source": "https://unbounce.com/pricing/"
+        },
+        "paid_from": {
+          "text": "$22 (Starter, yearly; $29 monthly)",
+          "value": 22,
+          "source": "https://unbounce.com/pricing/"
+        },
+        "cms": {
+          "text": null,
+          "value": null,
+          "source": null
+        },
+        "forms": {
+          "text": "Yes, lead gen forms",
+          "value": true,
+          "source": "https://unbounce.com/pricing/"
+        },
+        "code_export": {
+          "text": "No, .unbounce file for Unbounce only",
+          "value": false,
+          "source": "https://documentation.unbounce.com/hc/en-us/articles/360000987863-Downloading-or-Uploading-an-Unbounce-Page"
+        }
+      },
+      "features": {
+        "cms_collections": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": null
+        },
+        "localization": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": null
+        },
+        "ecommerce": {
+          "has": false,
+          "from": null,
+          "text": "No; embed a Shopify Buy Button",
+          "source": "https://documentation.unbounce.com/hc/en-us/articles/203814024-Embedding-a-Shopify-Buy-Button-to-Classic-Builder"
+        },
+        "member_logins": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": null
+        },
+        "bookings": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": null
+        },
+        "forms": {
+          "has": true,
+          "from": "Starter",
+          "text": "Lead gen forms on every plan",
+          "source": "https://unbounce.com/pricing/"
+        },
+        "ab_testing": {
+          "has": true,
+          "from": "Experiment",
+          "text": "Experiment, $112 a month yearly",
+          "source": "https://unbounce.com/pricing/"
+        },
+        "analytics": {
+          "has": true,
+          "from": "Starter",
+          "text": "Page stats every plan; reports: Experiment",
+          "source": "https://documentation.unbounce.com/hc/en-us/articles/54145204868500-Track-and-improve-page-performance-in-the-AI-Hybrid-Builder"
+        },
+        "ai_generation": {
+          "has": true,
+          "from": "Starter",
+          "text": "Every plan; 4,000 AI credits on Starter",
+          "source": "https://unbounce.com/pricing/"
+        },
+        "custom_code": {
+          "has": true,
+          "from": "Build",
+          "text": "Build, $74 a month yearly",
+          "source": "https://documentation.unbounce.com/hc/en-us/articles/54145191528724-Page-settings-and-publishing-in-the-AI-Hybrid-Builder"
+        },
+        "collaboration": {
+          "has": true,
+          "from": "Experiment",
+          "text": "Experiment: 3 users; 1 user below",
+          "source": "https://unbounce.com/pricing/"
+        },
+        "code_export": {
+          "has": false,
+          "from": null,
+          "text": "No; .unbounce file for Unbounce only",
+          "source": "https://documentation.unbounce.com/hc/en-us/articles/360000987863-Downloading-or-Uploading-an-Unbounce-Page"
+        },
+        "password_protection": {
+          "has": null,
+          "from": null,
+          "text": "Not mentioned",
+          "source": null
+        },
+        "version_history": {
+          "has": false,
+          "from": null,
+          "text": "No, only undo in the new builder",
+          "source": "https://documentation.unbounce.com/hc/en-us/articles/54145191982740-AI-Hybrid-Builder-FAQ"
+        }
+      },
+      "shots": [
+        {
+          "file": "site-builders/unbounce-ab-test-variants.webp",
+          "width": 1183,
+          "height": 632,
+          "alt": "Unbounce page overview with Page Traffic Mode set to A/B Test rather than Standard or Smart Traffic, a champion variant at 100% weight and a challenger variant at 0%, each with visitors, views, conversions and conversion rate.",
+          "caption": "Choosing A/B Test or Smart Traffic and weighting a champion against a challenger",
+          "feature": "ab_testing",
+          "source": "https://documentation.unbounce.com/hc/en-us/articles/203510234-How-to-Run-an-A-B-Test",
+          "image": "https://unbounce.com/photos/setting-variant-weight.gif",
+          "credit": "Unbounce docs"
+        },
+        {
+          "file": "site-builders/unbounce-page-statistics.webp",
+          "width": 1600,
+          "height": 808,
+          "alt": "Unbounce Page Statistics showing 2,952 visitors, 3,538 views, 441 conversions and a 14.94% conversion rate above a daily conversion rate chart for two variants.",
+          "caption": "Page statistics: visitors, conversions and conversion rate per variant over time",
+          "feature": "analytics",
+          "source": "https://documentation.unbounce.com/hc/en-us/articles/19116908924564-Using-Page-Overview-to-Review-your-Page-Performance",
+          "image": "https://unbounce.com/photos/conversion-rate-chart.png",
+          "credit": "Unbounce docs"
+        },
+        {
+          "file": "site-builders/unbounce-ai-page-prompt.webp",
+          "width": 1600,
+          "height": 599,
+          "alt": "Unbounce prompt box titled Build your page instantly with AI, holding a description of a lead generation landing page for a digital marketing agency with a call to book a discovery call.",
+          "caption": "Describing a landing page for Unbounce AI to build a first draft",
+          "feature": "ai_generation",
+          "source": "https://unbounce.com/",
+          "image": "https://unbounce.com/photos/hero-ai-window-thumbnail-3.png",
+          "credit": "Unbounce website"
+        }
+      ],
+      "used_by": [
+        {
+          "name": "Thinkific",
+          "source": "https://unbounce.com/conversion-rate-optimization/cro-case-studies/"
+        },
+        {
+          "name": "Later",
+          "source": "https://unbounce.com/conversion-rate-optimization/cro-case-studies/"
+        },
+        {
+          "name": "Campaign Monitor",
+          "source": "https://unbounce.com/conversion-rate-optimization/cro-case-studies/"
+        },
+        {
+          "name": "Indochino",
+          "source": "https://unbounce.com/conversion-rate-optimization/cro-case-studies/"
+        },
+        {
+          "name": "Going",
+          "source": "https://unbounce.com/conversion-rate-optimization/cro-case-studies/"
+        },
+        {
+          "name": "School of Rock",
+          "source": "https://unbounce.com/conversion-rate-optimization/cro-case-studies/"
+        }
+      ],
+      "notes": [
+        "Starter allows 5 pages, 500 visitors and 1 root domain; A/B testing starts on Experiment ($112/month yearly).",
+        "The pricing page does not mention a blog or CMS.",
+        "The trial is limited to one user, no custom domains and some traffic limits; after 14 days you subscribe or stop.",
+        "Added as the obvious landing-page-only product missing from the list."
+      ],
+      "sources": [
+        "https://unbounce.com/pricing/",
+        "https://documentation.unbounce.com/hc/en-us/articles/360000987863-Downloading-or-Uploading-an-Unbounce-Page"
+      ]
+    }
+  ]
+}
