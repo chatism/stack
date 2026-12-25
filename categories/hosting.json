@@ -2827,12 +2827,11 @@
           "text": "$4.50/mo Connect, plus your server",
           "value": 4.5,
           "unit": "without servers",
-          "source": "https://dokploy.com/pricing"
+          "source": "https://docs.dokploy.com/docs/core/cloud"
         },
         "bandwidth": {
-          "text": "Cloud Hobby includes 2 TB transfer",
-          "value": 2000,
-          "unit": "GB",
+          "text": "Set by your server; Cloud from 2 TB/mo",
+          "value": null,
           "source": "https://dokploy.com/pricing"
         },
         "overage": {
@@ -2980,8 +2979,8 @@
       "notes": [
         "Dokploy Connect Hobby is $4.50 a month per server; Startup is $15 a month with 3 servers, then $4.50 per extra server. Yearly billing on Connect is 20% off.",
         "Cloud managed servers start at $19.99 a month with the server included. Extra transfer is $0.03/GB, and Cloud is billed monthly.",
-        "Connect Hobby is limited to 1 user, 1 organisation, 2 environments, 1 backup per database and 1 scheduled job per service or server.",
-        "SSO, SCIM, audit logs and custom roles need an Enterprise licence. Code in a /proprietary folder needs a commercial agreement for production use."
+        "Connect Hobby is limited to 1 user, 1 organisation, 2 environments, 1 backup per app or database, and 1 scheduled job.",
+        "SSO, SCIM and audit logs need an Enterprise licence. Self-hosted custom roles do too; on Cloud they depend on the plan. Code in a /proprietary folder needs a commercial agreement for production use."
       ],
       "sources": [
         "https://dokploy.com/",
