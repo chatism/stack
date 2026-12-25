@@ -334,6 +334,18 @@
           "credit": "Typeform help"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://www.typeform.com/developers/mcp/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://www.typeform.com/developers/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "WeTransfer",
@@ -515,6 +527,18 @@
           "credit": "Tally help"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, in beta",
+          "source": "https://developers.tally.so/api-reference/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.tally.so/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Notion",
@@ -714,6 +738,18 @@
           "credit": "Fillout help"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://www.fillout.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Domino's",
@@ -901,6 +937,18 @@
           "credit": "Jotform help"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://www.jotform.com/developers/mcp/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://www.jotform.com/developers/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Red Bull",
@@ -1078,6 +1126,18 @@
           "credit": "Google Forms"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "Markdown docs for the Forms API",
+          "source": "https://developers.google.com/workspace/forms/api/guides.md.txt"
+        }
+      },
       "used_by": [
         {
           "name": "RSPCA",
@@ -1271,6 +1331,18 @@
           "credit": "Formbricks docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Cloud or self-hosted",
+          "source": "https://formbricks.com/docs/platform/mcp/overview"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://formbricks.com/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "DigitalService",
@@ -1462,6 +1534,18 @@
           "credit": "Youform help"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://youform.com/mcp/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://youform.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Amazon",
@@ -1641,6 +1725,18 @@
           "credit": "Paperform"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://paperform.com/mcp/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://paperform.readme.io/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Accor",
@@ -1841,6 +1937,18 @@
           "credit": "Heyflow help"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://heyflow.com/features/mcp/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://heyflow.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Pernod Ricard",
@@ -2012,6 +2120,18 @@
           "credit": "SurveyMonkey help"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, for Claude, ChatGPT and Gemini",
+          "source": "https://help.surveymonkey.com/en/surveymonkey/integrations/llm-connectors/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://www.surveymonkey.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Uber",
@@ -2213,6 +2333,18 @@
           "credit": "Formspree blog"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, invite-only beta",
+          "source": "https://help.formspree.io/articles/using-with-ai/connect-any-mcp-client"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://formspree.io/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Mikkeller",
@@ -2370,6 +2502,18 @@
           "credit": "Basin docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, early access on paid plans",
+          "source": "https://docs.usebasin.com/developer-features/mcp/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://usebasin.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Airbnb",
@@ -2548,6 +2692,18 @@
           "credit": "Zoho Forms"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://www.zoho.com/mcp/services/zoho-services.html"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://www.zoho.com/forms/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Zoho sets prices by region, so yours may differ from these US dollar ones.",

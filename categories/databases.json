@@ -322,6 +322,18 @@
           "credit": "Supabase website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://supabase.com/docs/guides/ai-tools/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://supabase.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Lovable",
@@ -507,6 +519,18 @@
           "credit": "Neon docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://neon.com/docs/ai/neon-mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://neon.com/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Replit",
@@ -693,6 +717,18 @@
           "credit": "PlanetScale docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://planetscale.com/docs/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://planetscale.com/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Cash App",
@@ -854,6 +890,18 @@
         }
       },
       "shots": [],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.turso.tech/integrations/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.turso.tech/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Superhuman",
@@ -1010,6 +1058,18 @@
         }
       },
       "shots": [],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.cloudflare.com/d1/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Free allows 10 databases; hitting the daily row limits makes queries fail until 00:00 UTC.",
@@ -1158,6 +1218,18 @@
           "credit": "Prisma docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://www.prisma.io/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://www.prisma.io/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Cal.com",
@@ -1334,6 +1406,18 @@
           "credit": "Convex docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Runs on your computer",
+          "source": "https://docs.convex.dev/ai/convex-mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.convex.dev/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "OpenAI",
@@ -1521,6 +1605,18 @@
           "credit": "Firebase docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Runs on your computer",
+          "source": "https://firebase.google.com/docs/ai-assistance/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://firebase.google.com/docs/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Free per day: 50K reads, 20K writes, 20K deletes; 10 GiB egress a month.",
@@ -1679,6 +1775,18 @@
           "credit": "MongoDB docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, or runs on your computer",
+          "source": "https://www.mongodb.com/docs/mcp-server/overview/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://www.mongodb.com/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Coinbase",
@@ -1724,7 +1832,7 @@
       "domain": "xata.io",
       "pricing_url": "https://xata.io/pricing",
       "status": "acquired: by ClickHouse, announced 2026-11-09; moving into ClickHouse Managed Postgres",
-      "tagline": "Open-source Postgres platform with branching, now part of ClickHouse",
+      "tagline": "Open-source Postgres platform with branching, being bought by ClickHouse",
       "best_for": "You want branching Postgres you can run yourself on Kubernetes.",
       "pricing_model": "not published",
       "open_source": {
@@ -1841,6 +1949,18 @@
         }
       },
       "shots": [],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://xata.io/docs/platform/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://xata.io/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "MotherDuck",
@@ -1848,7 +1968,7 @@
         }
       ],
       "notes": [
-        "ClickHouse bought Xata on 2026-11-09 and says Xata features will be built into its Managed Postgres.",
+        "ClickHouse announced on 9 November 2026 that it is buying Xata, and says Xata features will be built into its Managed Postgres.",
         "The pricing page lists no tiers and says a joint offering is being worked on.",
         "The open-source platform (Apache 2.0) self-hosts on Kubernetes with branching and scale to zero.",
         "The hosted service publishes no plans; treat it as a risky pick until prices appear."
@@ -1984,6 +2104,18 @@
         }
       },
       "shots": [],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Runs on your computer",
+          "source": "https://github.com/niledatabase/nile-mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://www.thenile.dev/docs/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Free has 1 GB, 500 connections, one branch and one region.",

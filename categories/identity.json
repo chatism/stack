@@ -300,6 +300,18 @@
         }
       },
       "shots": [],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, in public preview",
+          "source": "https://docs.stripe.com/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.stripe.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Discord",
@@ -483,6 +495,18 @@
           "credit": "Persona website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://help.withpersona.com/articles/3Ev9FHB3kXENDUwbGg20KX/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.withpersona.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "OpenAI",
@@ -520,7 +544,7 @@
       "website": "https://www.entrust.com/products/identity-verification",
       "domain": "entrust.com",
       "pricing_url": null,
-      "status": "acquired: Entrust, completed 2024; now sold as Entrust Identity Verification",
+      "status": "acquired: by Entrust in 2024; now sold as Entrust Identity Verification",
       "tagline": "Former Onfido document and biometric checks, now under the Entrust brand",
       "best_for": "You are a regulated firm that wants an enterprise vendor and will go through sales.",
       "pricing_model": "quote only",
@@ -661,6 +685,18 @@
           "credit": "Entrust Identity Verification docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://documentation.identity.entrust.com/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Entrust's product page labels it 'Formerly Onfido IDV' and points to sales; its docs link a free trial sign-up on the Onfido dashboard, with no trial terms stated.",
@@ -831,6 +867,18 @@
           "credit": "Veriff website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://devdocs.veriff.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Bolt",
@@ -1013,6 +1061,18 @@
           "credit": "Sumsub website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.sumsub.com/docs/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.sumsub.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Duolingo",
@@ -1175,6 +1235,18 @@
           "credit": "Jumio on GitHub"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://documentation.jumio.ai/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Alaska Airlines",
@@ -1347,6 +1419,18 @@
           "credit": "Didit docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://didit.me/developers/mcp/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.didit.me/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Firecrawl",
@@ -1528,6 +1612,18 @@
           "credit": "Plaid docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://plaid.com/docs/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Your company must be based in the US, Canada or the UK to integrate.",
@@ -1696,6 +1792,18 @@
           "credit": "Footprint docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.onefootprint.com/articles/platform/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.onefootprint.com/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "The home page now pitches 'The AI Operating System For Risk' and shows only a demo link; it lists a Series B (Sep 16, 2026).",
@@ -1853,6 +1961,18 @@
           "credit": "iDenfy website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://documentation.idenfy.com/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "The FAQ says Enterprise can go as low as $0.50 a check.",
@@ -2021,6 +2141,18 @@
           "credit": "Incode website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Docs search only",
+          "source": "https://developer.incode.com/get-started-with-incode/incode-devhub-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developer.incode.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Airbnb",
@@ -2203,6 +2335,18 @@
           "credit": "Ondato website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": [
         {
           "name": "OnlyFans",

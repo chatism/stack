@@ -355,6 +355,18 @@
           "credit": "Vanta website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, in beta",
+          "source": "https://developer.vanta.com/docs/vanta-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developer.vanta.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Ramp",
@@ -557,6 +569,18 @@
           "credit": "Drata website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://help.drata.com/en/articles/13379899-drata-mcp-setup-usage-guide"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://help.drata.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Okta",
@@ -770,6 +794,18 @@
           "credit": "Secureframe website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://support.secureframe.com/en/articles/15111553-secureframe-mcp-server-ai-driven-compliance-insights"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://support.secureframe.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Coda",
@@ -974,6 +1010,18 @@
           "credit": "Sprinto docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.sprinto.com/sprinto-ai/sprinto-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.sprinto.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "HackerRank",
@@ -1141,6 +1189,18 @@
         }
       },
       "shots": [],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://help.thoropass.com/en/articles/16976070-connecting-to-the-thoropass-mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://help.thoropass.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "GoTo",
@@ -1331,6 +1391,18 @@
           "credit": "Oneleet docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://www.oneleet.com/blog/oneleet-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://www.oneleet.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Midjourney",
@@ -1518,6 +1590,18 @@
           "credit": "Delve website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": [],
       "notes": [
         "In March 2026 an anonymous post accused it of misleading customers about compliance. Delve disputes this.",
@@ -1698,6 +1782,18 @@
           "credit": "Comp AI website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://www.trycomp.ai/docs/mcp-connector"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://www.trycomp.ai/docs/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Community Edition is AGPL-3.0; the repository has 2.2k stars.",
@@ -1886,6 +1982,18 @@
           "credit": "Scrut website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://help.scrut.io/docs/understand-scrut-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developer.scrut.io/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Nintex",
@@ -2083,6 +2191,18 @@
           "credit": "Probo website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, or on your own Probo",
+          "source": "https://www.probo.com/docs/developers/api/mcp/overview"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms-docs.txt",
+          "source": "https://www.probo.com/llms-docs.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Ahrefs",
@@ -2246,6 +2366,18 @@
           "credit": "Strike Graph website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, read-only",
+          "source": "https://help.strikegraph.com/articles/1147714-security-assistant-mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://help.strikegraph.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Sanmina",

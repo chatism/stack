@@ -348,6 +348,18 @@
           "credit": "Discord help center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Docs search only",
+          "source": "https://docs.discord.com/developers/change-log"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.discord.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Midjourney",
@@ -525,6 +537,18 @@
           "credit": "Slack website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.slack.dev/ai/slack-mcp-server/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.slack.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "OpenAI",
@@ -736,6 +760,18 @@
           "credit": "Discourse website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Runs on your computer",
+          "source": "https://github.com/discourse/discourse-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://www.discourse.org/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "OpenAI",
@@ -949,6 +985,18 @@
           "credit": "Circle website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://help.circle.so/p/sso-and-integrations/api/get-to-know-the-circle-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://api.circle.so/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Codecademy",
@@ -1152,6 +1200,18 @@
           "credit": "Skool help center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, public groups only",
+          "source": "https://catalog.skool.com/"
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": [],
       "notes": [
         "Hobby $9 with a 10% transaction fee; Pro $99 with 2.9%.",
@@ -1329,6 +1389,18 @@
           "credit": "Mighty Networks docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.onmighty.com/for-hosts/analytics-and-integrations/does-mighty-networks-have-an-mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.onmighty.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Whole30",
@@ -1511,6 +1583,18 @@
           "credit": "Bettermode help center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://bettermode.com/blog/bettermode-mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://bettermode.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Lenovo",
@@ -1701,6 +1785,18 @@
           "credit": "GitHub docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, or runs on your computer",
+          "source": "https://github.com/github/github-mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.github.com/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "GitHub's pricing and Discussions pages do not say which plans include Discussions or what it costs.",
@@ -1858,6 +1954,18 @@
           "credit": "Flarum website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Extension for your forum",
+          "source": "https://docs.flarum.org/extensions/mcp/"
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": [
         {
           "name": "Kagi Search",
@@ -2059,6 +2167,18 @@
           "credit": "Heartbeat help center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Private beta",
+          "source": "https://feedback.heartbeat.chat/p/mcp-connector-robot"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://heartbeat.readme.io/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Asus",
@@ -2245,6 +2365,18 @@
           "credit": "Answer Overflow GitHub"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Finds answers from Discord",
+          "source": "https://github.com/AnswerOverflow/AnswerOverflow"
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": [
         {
           "name": "Cloudflare",
@@ -2412,6 +2544,18 @@
           "credit": "Khoros website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://khoros.ai/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "NetApp",

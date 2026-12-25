@@ -357,6 +357,18 @@
           "credit": "PostHog docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://posthog.com/docs/model-context-protocol"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://posthog.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "ElevenLabs",
@@ -571,6 +583,18 @@
           "credit": "Plausible docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, read-only",
+          "source": "https://plausible.io/docs/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://plausible.io/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Stripe",
@@ -777,6 +801,18 @@
           "credit": "Fathom docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://usefathom.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "GitHub",
@@ -997,6 +1033,18 @@
           "credit": "Umami docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Read-only, Cloud or self-hosted",
+          "source": "https://docs.umami.is/docs/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.umami.is/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "AMD",
@@ -1200,6 +1248,18 @@
           "credit": "Simple Analytics docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://www.simpleanalytics.com/features/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://www.simpleanalytics.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Bloomberg",
@@ -1406,6 +1466,18 @@
           "credit": "Pirsch docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.pirsch.io/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "The $6 figure is shown for monthly billing; prices exclude VAT.",
@@ -1587,6 +1659,18 @@
           "credit": "Mixpanel docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.mixpanel.com/docs/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.mixpanel.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Snapchat",
@@ -1793,6 +1877,18 @@
           "credit": "Amplitude blog"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://amplitude.com/docs/amplitude-ai/amplitude-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://amplitude.com/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Cisco",
@@ -1988,6 +2084,18 @@
           "credit": "Google Analytics Help"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Run on your computer or your server",
+          "source": "https://developers.google.com/analytics/devguides/MCP"
+        },
+        "docs": {
+          "has": true,
+          "text": "Markdown docs",
+          "source": "https://developers.google.com/analytics/devguides/collection/ga4.md.txt"
+        }
+      },
       "used_by": [
         {
           "name": "McDonald's Hong Kong",
@@ -2176,6 +2284,18 @@
           "credit": "Vercel docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://vercel.com/docs/agent-resources/vercel-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://vercel.com/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Hobby collection pauses after the limit and a 3-day grace period; Hobby keeps 1 month of data.",
@@ -2346,6 +2466,18 @@
           "credit": "Cloudflare docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.cloudflare.com/web-analytics/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Cloudflare describes it as free and says it works without changing DNS or using the Cloudflare proxy.",
@@ -2528,6 +2660,18 @@
           "credit": "Matomo plugin marketplace"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Plugin for your Matomo",
+          "source": "https://plugins.matomo.org/McpServer"
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": [],
       "notes": [
         "Cloud starts at $26 (€22) a month before tax for 50,000 hits; yearly billing gives two months free. The Cloud trial is 21 days and needs no card.",

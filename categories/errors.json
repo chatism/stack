@@ -320,6 +320,18 @@
           "credit": "Sentry docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://mcp.sentry.dev/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.sentry.io/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Anthropic",
@@ -503,6 +515,18 @@
           "credit": "GlitchTip docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Built in, turned on by a setting",
+          "source": "https://glitchtip.com/documentation/mcp/"
+        },
+        "docs": {
+          "has": true,
+          "text": "Markdown docs",
+          "source": "https://glitchtip.com/documentation/install.md"
+        }
+      },
       "used_by": [],
       "notes": [
         "Uptime checks and log entries count at ten to one event.",
@@ -652,6 +676,18 @@
           "credit": "Bugsink website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": [],
       "notes": [
         "The free managed plan keeps only 5,000 events and allows one user.",
@@ -833,6 +869,18 @@
           "credit": "Honeybadger website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, or run your own",
+          "source": "https://docs.honeybadger.io/tools/mcp/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.honeybadger.io/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "DigitalOcean",
@@ -1023,6 +1071,18 @@
           "credit": "Rollbar docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Runs on your computer",
+          "source": "https://docs.rollbar.com/docs/mcp-server-setup"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.rollbar.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Shortcut",
@@ -1059,7 +1119,7 @@
         "repo": null,
         "license": null
       },
-      "self_host": false,
+      "self_host": true,
       "facts": {
         "free_tier": {
           "text": "7,500 events, 1 user",
@@ -1202,6 +1262,18 @@
           "credit": "BugSnag website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://github.com/SmartBear/smartbear-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developer.smartbear.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Nintendo",
@@ -1396,6 +1468,18 @@
           "credit": "Raygun website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://raygun.com/documentation/product-guides/raygun-mcp-server/"
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": [
         {
           "name": "Schneider Electric",
@@ -1588,6 +1672,18 @@
           "credit": "AppSignal docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://www.appsignal.com/intelligence/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.appsignal.com/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Plans count requests, not errors.",
@@ -1758,6 +1854,18 @@
           "credit": "Better Stack docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://betterstack.com/docs/mcp/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://betterstack.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "General Motors",
@@ -1952,6 +2060,18 @@
           "credit": "PostHog docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://posthog.com/docs/model-context-protocol"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://posthog.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "ElevenLabs",
@@ -2143,6 +2263,18 @@
           "credit": "TrackJS website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": [
         {
           "name": "Microsoft",
@@ -2349,6 +2481,18 @@
           "credit": "Datadog docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.datadoghq.com/mcp_server/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.datadoghq.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "PayPal",

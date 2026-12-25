@@ -261,7 +261,7 @@
     "date": "2026-11-09",
     "category": "databases",
     "tool": "xata",
-    "text": "ClickHouse bought Xata to add instant branching and cloning to its managed Postgres.",
+    "text": "ClickHouse is buying Xata to add instant branching and cloning to its managed Postgres.",
     "source": "https://clickhouse.com/blog/managed-postgres-ga-xata-acquisition",
     "tags": [
       "Acquisition"

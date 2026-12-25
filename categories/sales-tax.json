@@ -306,7 +306,7 @@
           "source": "https://stripe.com/tax"
         },
         "billing_platforms": {
-          "has": false,
+          "has": null,
           "from": null,
           "text": "Not listed; built for Stripe Billing",
           "source": "https://stripe.com/tax"
@@ -325,6 +325,18 @@
           "credit": "Stripe website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, in public preview",
+          "source": "https://docs.stripe.com/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.stripe.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "OpenAI",
@@ -527,6 +539,18 @@
           "credit": "Anrok website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://www.anrok.com/product/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://www.anrok.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Notion",
@@ -689,6 +713,18 @@
         }
       },
       "shots": [],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://developer.avalara.com/mcp-servers"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developer.avalara.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Netflix",
@@ -724,7 +760,7 @@
       "website": "https://www.taxjar.com",
       "domain": "taxjar.com",
       "pricing_url": "https://www.taxjar.com/pricing",
-      "status": "acquired: Stripe, 2021",
+      "status": "acquired: by Stripe in 2021",
       "tagline": "US sales tax reporting and filing, owned by Stripe",
       "best_for": "You sell only in the US and want reports and automatic state filing.",
       "pricing_model": "monthly plan by order volume; filing credits",
@@ -871,6 +907,18 @@
           "credit": "TaxJar website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.taxjar.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Uncommon Goods",
@@ -1054,6 +1102,18 @@
           "credit": "Quaderno website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://quaderno.io/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Marvel",
@@ -1245,6 +1305,18 @@
           "credit": "Fonoa website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.fonoa.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Canva",
@@ -1444,6 +1516,18 @@
           "credit": "Numeral website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, read-only",
+          "source": "https://docs.numeral.com/mcp/overview"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.numeral.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Brex",
@@ -1633,6 +1717,18 @@
           "credit": "Kintsugi website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, read-only",
+          "source": "https://trykintsugi.com/blog/kintsugi-announces-mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.trykintsugi.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Chargebee",
@@ -1778,6 +1874,18 @@
         }
       },
       "shots": [],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.getsphere.com/features/integrations/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.getsphere.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Lovable",
@@ -1956,6 +2064,18 @@
           "credit": "Commenda website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.commenda.io/settings/commenda-ai"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.commenda.io/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Remote",
@@ -2133,6 +2253,18 @@
           "credit": "TaxCloud website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Docs search only",
+          "source": "https://support.taxcloud.com/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.taxcloud.com/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Plans start as low as $20 per filing, and a switching offer of $30 per filing ends on 31 December.",
@@ -2275,6 +2407,18 @@
         }
       },
       "shots": [],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Private beta",
+          "source": "https://zamp.com/blog/zamp-launches-the-operating-system-of-sales-tax-for-accountants"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developer.zamp.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Crumbl",

@@ -358,6 +358,18 @@
           "credit": "Intercom help center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://developers.intercom.com/docs/guides/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.intercom.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Anthropic",
@@ -561,6 +573,18 @@
           "credit": "Zendesk help center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, in early access",
+          "source": "https://support.zendesk.com/hc/en-us/articles/11400026079130"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developer.zendesk.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Uber",
@@ -750,6 +774,18 @@
           "credit": "Help Scout website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, read-only",
+          "source": "https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developer.helpscout.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "DigitalOcean",
@@ -960,6 +996,18 @@
           "credit": "Crisp website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.crisp.chat/guides/mcp-server/"
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": [
         {
           "name": "Decathlon",
@@ -1157,6 +1205,18 @@
           "credit": "Plain docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://plain.com/docs/integrations/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://plain.com/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Vercel",
@@ -1366,6 +1426,18 @@
           "credit": "Front help center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://dev.frontapp.com/docs/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://dev.frontapp.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Uber Freight",
@@ -1567,6 +1639,18 @@
           "credit": "Freshdesk help center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://www.freshworks.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Decathlon",
@@ -1767,6 +1851,18 @@
           "credit": "Tidio help center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, read-only analytics",
+          "source": "https://developers.tidio.com/docs/analytics-api-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.tidio.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "ADT",
@@ -1977,6 +2073,18 @@
           "credit": "Chatwoot website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.chatwoot.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Beeper",
@@ -2176,6 +2284,18 @@
           "credit": "Pylon docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.usepylon.com/pylon-docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Together AI",
@@ -2366,6 +2486,18 @@
           "credit": "Gist help center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.getgist.com/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "No AI price is published; the support bot is a Premium add-on with no stated price.",
@@ -2552,6 +2684,18 @@
           "credit": "tawk.to help center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://www.tawk.to/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Suzuki",
@@ -2730,6 +2874,18 @@
           "credit": "HubSpot Knowledge Base"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.hubspot.com/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Babbel",

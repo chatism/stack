@@ -239,13 +239,13 @@
           "source": "https://www.rewardful.com/pricing"
         },
         "multi_tier": {
-          "has": false,
+          "has": null,
           "from": null,
           "text": "Not listed",
           "source": "https://www.rewardful.com/pricing"
         },
         "in_app_referrals": {
-          "has": false,
+          "has": null,
           "from": null,
           "text": "Not listed",
           "source": "https://www.rewardful.com/pricing"
@@ -287,10 +287,10 @@
           "source": "https://help.rewardful.com/en/articles/3987783-webhooks"
         },
         "mcp_server": {
-          "has": false,
+          "has": true,
           "from": null,
-          "text": "Not offered; a Claude skill instead",
-          "source": "https://www.rewardful.com/articles/rewardful-vs-refgrow"
+          "text": "Docs search only",
+          "source": "https://developers.rewardful.com/llms.txt"
         }
       },
       "shots": [
@@ -317,6 +317,18 @@
           "credit": "Rewardful help center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Docs search only",
+          "source": "https://developers.rewardful.com/llms.txt"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.rewardful.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Podia",
@@ -428,7 +440,7 @@
           "source": "https://tolt.com/pricing"
         },
         "marketplace": {
-          "has": false,
+          "has": null,
           "from": null,
           "text": "Not listed",
           "source": "https://tolt.com/pricing"
@@ -482,6 +494,18 @@
           "credit": "Tolt help center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.tolt.com/sdks/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.tolt.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Vapi",
@@ -612,7 +636,7 @@
           "source": "https://firstpromoter.com/pricing"
         },
         "marketplace": {
-          "has": false,
+          "has": null,
           "from": null,
           "text": "Not listed",
           "source": "https://firstpromoter.com/pricing"
@@ -655,6 +679,18 @@
           "credit": "FirstPromoter website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, experimental",
+          "source": "https://docs.firstpromoter.com/mcp/overview"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.firstpromoter.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Hostinger",
@@ -843,6 +879,18 @@
           "credit": "Dub help center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://dub.co/docs/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://dub.co/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Framer",
@@ -1030,6 +1078,18 @@
           "credit": "Affonso changelog"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.affonso.io/mcp/introduction"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.affonso.io/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Affonso prices in euros and may show you pounds instead, depending on where you are. Yearly billing brings Launch to EUR 15 a month.",
@@ -1211,6 +1271,18 @@
           "credit": "Partnero website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.partnero.com/knowledge-base/using-partnero-ai/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.partnero.com/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "No revenue caps on any plan; payouts through your own PayPal or Wise carry no Partnero fee.",
@@ -1339,10 +1411,10 @@
           "source": "https://www.getreditus.com/pricing"
         },
         "mcp_server": {
-          "has": null,
+          "has": true,
           "from": null,
-          "text": null,
-          "source": null
+          "text": "Hosted, for Recruit leads only",
+          "source": "https://docs.getreditus.com/recruit/mcp-server"
         }
       },
       "shots": [
@@ -1358,6 +1430,18 @@
           "credit": "Reditus website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, for Recruit leads only",
+          "source": "https://docs.getreditus.com/recruit/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.getreditus.com/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "The cap is quoted as annual recurring revenue, not monthly.",
@@ -1445,7 +1529,7 @@
           "source": "https://tapfiliate.com/pricing/"
         },
         "in_app_referrals": {
-          "has": false,
+          "has": null,
           "from": null,
           "text": "Not listed",
           "source": "https://tapfiliate.com/pricing/"
@@ -1475,7 +1559,7 @@
           "source": "https://tapfiliate.com/pricing/"
         },
         "tax_forms": {
-          "has": false,
+          "has": null,
           "from": null,
           "text": "Not listed",
           "source": "https://tapfiliate.com/pricing/"
@@ -1528,6 +1612,18 @@
           "credit": "Tapfiliate website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://developers.tapfiliate.com/ai/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.tapfiliate.com/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "No transaction fees; the pricing page does not mention payout fees.",
@@ -1614,7 +1710,7 @@
           "source": "https://www.promotekit.com/llms-full.txt"
         },
         "in_app_referrals": {
-          "has": false,
+          "has": null,
           "from": null,
           "text": "Not listed",
           "source": "https://promotekit.com/pricing"
@@ -1656,13 +1752,25 @@
           "source": "https://promotekit.com/pricing"
         },
         "mcp_server": {
-          "has": false,
+          "has": null,
           "from": null,
           "text": "Not listed",
           "source": "https://www.promotekit.com/llms-full.txt"
         }
       },
       "shots": [],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://www.promotekit.com/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "The free plan allows up to 3 referrals and one campaign.",
@@ -1743,7 +1851,7 @@
           "source": "https://docs.cello.so/guides/campaigns/setting-up-campaigns"
         },
         "multi_tier": {
-          "has": false,
+          "has": null,
           "from": null,
           "text": "Not listed",
           "source": "https://docs.cello.so/llms.txt"
@@ -1767,7 +1875,7 @@
           "source": null
         },
         "marketplace": {
-          "has": false,
+          "has": null,
           "from": null,
           "text": "Not listed",
           "source": "https://docs.cello.so/llms.txt"
@@ -1832,6 +1940,18 @@
           "credit": "Cello docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.cello.so/mcp/introduction"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.cello.so/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Miro",

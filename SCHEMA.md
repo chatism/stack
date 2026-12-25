@@ -122,6 +122,27 @@ Used by, beside `shots`:
   `source` is that page. Names only: no logos. A name that only appears as an image counts if its `alt` text or the
   linked case study names it. Leave it empty rather than list companies nobody has heard of.
 
+AI agents, beside `used_by`, on every product:
+
+```json
+"ai": {
+  "mcp": { "has": true, "text": "Hosted, read-only", "source": "https://plausible.io/docs/mcp" },
+  "docs": { "has": true, "text": "llms.txt", "source": "https://plausible.io/llms.txt" }
+}
+```
+
+- `mcp` is an MCP server the vendor runs or publishes, and it has to cover this product, not only another one from the
+  same vendor. A server for the vendor's whole API covers every product in that API. One that only searches the docs
+  counts as "Docs search only", when the vendor's own pages mention it. A community server doesn't count, and neither
+  does a product that only connects to other MCP servers.
+  `text` says where it runs or what limits it ("Hosted", "Runs on your computer", "Docs search only", "Private beta").
+  `source` is a page on the vendor's own site or in its own GitHub organisation.
+- `docs` is documentation an AI can read: an `llms.txt` or `llms-full.txt`, or Markdown versions of the docs pages.
+  `source` is that file, or one of those pages. `text` is "llms.txt", "Markdown docs", or "llms.txt for its website"
+  when the file covers the vendor's website rather than its docs.
+- `has` is `true`, `false` only when the vendor says there is none, or `null` when it doesn't publish it either way. With
+  `null`, `text` and `source` are `null` too. Otherwise both are filled in, with `text` at most ~40 characters.
+
 ## Payments
 
 `payments.json` holds the payments category. Its products carry `kind` (`psp` for a processor, `mor` for a merchant of

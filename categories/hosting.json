@@ -366,6 +366,18 @@
           "credit": "Vercel docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://vercel.com/docs/agent-resources/vercel-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://vercel.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Ramp",
@@ -574,6 +586,18 @@
           "credit": "Netlify docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, or runs on your computer",
+          "source": "https://docs.netlify.com/build/build-with-ai/agent-setup-guides/agent-setup-overview/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.netlify.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Figma",
@@ -787,6 +811,18 @@
           "credit": "Cloudflare docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.cloudflare.com/workers/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Canva",
@@ -1001,6 +1037,18 @@
           "credit": "Render docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://render.com/docs/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://render.com/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "OpenAI",
@@ -1204,6 +1252,18 @@
           "credit": "Railway docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, or runs on your computer",
+          "source": "https://docs.railway.com/ai/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.railway.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Intuit",
@@ -1394,6 +1454,18 @@
           "credit": "Fly.io docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://mcp.fly.io/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.fly.io/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Supabase",
@@ -1599,6 +1671,18 @@
           "credit": "Heroku Dev Center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Runs on your computer",
+          "source": "https://devcenter.heroku.com/articles/heroku-mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://devcenter.heroku.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Unsplash",
@@ -1821,6 +1905,18 @@
           "credit": "DigitalOcean docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.digitalocean.com/reference/mcp/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.digitalocean.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Payload",
@@ -2018,6 +2114,18 @@
           "credit": "Northflank docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://northflank.com/docs/v1/application/ai-agents/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://northflank.com/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Sentry",
@@ -2235,6 +2343,18 @@
           "credit": "Koyeb blog"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Runs on your computer, in beta",
+          "source": "https://www.koyeb.com/blog/koyeb-mcp-server-interact-with-your-koyeb-resources-in-natural-language"
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": [
         {
           "name": "Kong",
@@ -2452,6 +2572,18 @@
           "credit": "Sevalla docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.sevalla.com/ai-agents/overview"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.sevalla.com/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Sevalla's pricing page mentions $20 in credits valid for one month for new users.",
@@ -2646,6 +2778,18 @@
           "credit": "Coolify website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Built in to your Coolify server",
+          "source": "https://coolify.io/docs/mcp/what-is-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://coolify.io/docs/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Coolify Cloud costs $5/month for two servers and $3/month per extra server, with 20% off annual billing.",

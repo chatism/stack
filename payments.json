@@ -379,6 +379,18 @@
           "credit": "Stripe homepage"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, in public preview",
+          "source": "https://docs.stripe.com/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.stripe.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "OpenAI",
@@ -559,6 +571,18 @@
           "credit": "Stripe docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, in public preview",
+          "source": "https://docs.stripe.com/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.stripe.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Lovable",
@@ -796,6 +820,18 @@
           "credit": "Polar docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://polar.sh/docs/integrate/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://polar.sh/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "FastAPI",
@@ -984,6 +1020,18 @@
           "credit": "Paddle docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://developer.paddle.com/sdks/ai/paddle-mcp/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developer.paddle.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "n8n",
@@ -1235,6 +1283,18 @@
           "credit": "Lemon Squeezy docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": []
     },
     {
@@ -1447,6 +1507,18 @@
           "credit": "Creem docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.creem.io/ai/for-agents/hosted-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.creem.io/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "daisyUI",
@@ -1685,6 +1757,18 @@
           "credit": "Dodo Payments docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.dodopayments.com/developer-resources/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.dodopayments.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Healthify",
@@ -1875,6 +1959,18 @@
           "credit": "FastSpring docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Docs search only",
+          "source": "https://developer.fastspring.com/docs/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developer.fastspring.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Adobe",
@@ -2097,6 +2193,18 @@
           "credit": "Gumroad help center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://gumroad.com/claude"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://gumroad.com/llms.txt"
+        }
+      },
       "used_by": []
     },
     {
@@ -2297,6 +2405,18 @@
           "credit": "PayPal homepage"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, or runs on your computer",
+          "source": "https://developer.paypal.com/ai-tools/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developer.paypal.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Microsoft",
@@ -2526,6 +2646,18 @@
           "credit": "Mollie docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.mollie.com/docs/mollie-mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.mollie.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Kärcher",
@@ -2716,6 +2848,18 @@
           "credit": "Adyen docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Runs on your computer",
+          "source": "https://docs.adyen.com/development-resources/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.adyen.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "OpenAI",
@@ -2924,6 +3068,18 @@
           "credit": "Chargebee docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://www.chargebee.com/docs/billing/2.0/ai-in-chargebee/chargebee-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://www.chargebee.com/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Zapier",
@@ -3127,6 +3283,18 @@
           "credit": "Lago docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, or run your own",
+          "source": "https://getlago.com/docs/guide/ai-agents/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://getlago.com/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Mistral AI",
@@ -3320,6 +3488,18 @@
           "credit": "Orb docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.withorb.com/api-reference/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.withorb.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Vercel",
@@ -3549,6 +3729,18 @@
           "credit": "Razorpay docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, or runs on your computer",
+          "source": "https://razorpay.com/docs/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://razorpay.com/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Swiggy",

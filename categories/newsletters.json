@@ -200,6 +200,18 @@
           "credit": "beehiiv product updates"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://www.beehiiv.com/features/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.beehiiv.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Morning Brew",
@@ -285,9 +297,9 @@
           "source": "https://kit.com/pricing"
         },
         "comments": {
-          "has": false,
+          "has": null,
           "from": null,
-          "text": "Not offered",
+          "text": "Not listed on its pricing page",
           "source": "https://kit.com/pricing"
         },
         "podcast": {
@@ -381,6 +393,18 @@
           "credit": "Kit website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://developers.kit.com/mcp/kit-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.kit.com/llms.txt"
+        }
+      },
       "used_by": []
     },
     {
@@ -481,7 +505,7 @@
         "ad_network": {
           "has": true,
           "from": "Free",
-          "text": "Invite-only sponsorships, 100+ paid",
+          "text": "Sponsorships, 100+ paid subscribers",
           "source": "https://support.substack.com/hc/en-us/articles/50045576404500-How-do-I-set-up-a-Creator-Kit-on-Substack"
         },
         "automations": {
@@ -556,6 +580,18 @@
           "credit": "On Substack"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Read-only, for Bestsellers",
+          "source": "https://support.substack.com/hc/en-us/articles/50834026608916-How-do-I-connect-my-Substack-to-an-AI-Assistant"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://substack.com/llms.txt"
+        }
+      },
       "used_by": []
     },
     {
@@ -722,6 +758,18 @@
           "credit": "Ghost website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.ghost.org/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "404 Media",
@@ -881,6 +929,18 @@
         }
       },
       "shots": [],
+      "ai": {
+        "mcp": {
+          "has": false,
+          "text": "Not offered",
+          "source": "https://buttondown.com/features/api"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://buttondown.com/llms.txt"
+        }
+      },
       "used_by": []
     },
     {
@@ -1036,6 +1096,18 @@
           "credit": "Mailchimp website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://mailchimp.com/developer/mcp/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://mailchimp.com/llms.txt"
+        }
+      },
       "used_by": []
     },
     {
@@ -1202,6 +1274,18 @@
           "credit": "MailerLite website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://developers.mailerlite.com/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.mailerlite.com/llms.txt"
+        }
+      },
       "used_by": []
     },
     {
@@ -1358,6 +1442,18 @@
           "credit": "EmailOctopus website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, in beta",
+          "source": "https://help.emailoctopus.com/article/479-how-to-connect-the-emailoctopus-mcp-with-your-ai-tools"
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": []
     },
     {
@@ -1499,6 +1595,18 @@
         }
       },
       "shots": [],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://bentonow.com/docs/integrations/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://bentonow.com/llms.txt"
+        }
+      },
       "used_by": []
     },
     {
@@ -1652,6 +1760,18 @@
           "credit": "Sender website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://www.sender.net/features/mcp-server/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://www.sender.net/llms.txt"
+        }
+      },
       "used_by": []
     },
     {
@@ -1818,6 +1938,18 @@
           "credit": "listmonk website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Built in to your listmonk",
+          "source": "https://listmonk.app/docs/apis/mcp/"
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": []
     },
     {
@@ -1984,6 +2116,18 @@
           "credit": "Sendy website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": [
         {
           "name": "Panic",
@@ -2157,6 +2301,18 @@
           "credit": "Flodesk website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://flodesk.com/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://flodesk.com/llms.txt"
+        }
+      },
       "used_by": []
     }
   ],

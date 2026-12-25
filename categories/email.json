@@ -356,6 +356,18 @@
           "credit": "Resend docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, or runs on your computer",
+          "source": "https://resend.com/docs/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://resend.com/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Replit",
@@ -562,6 +574,18 @@
           "credit": "Postmark website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Runs on your computer",
+          "source": "https://postmarkapp.com/lp/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://postmarkapp.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "1Password",
@@ -778,6 +802,18 @@
           "credit": "SendGrid docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Docs search only, in beta",
+          "source": "https://www.twilio.com/docs/ai/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "Markdown docs",
+          "source": "https://www.twilio.com/docs/sendgrid.md"
+        }
+      },
       "used_by": [
         {
           "name": "Shopify",
@@ -984,6 +1020,18 @@
           "credit": "Mailgun docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Runs on your computer",
+          "source": "https://documentation.mailgun.com/docs/mailgun/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://documentation.mailgun.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Microsoft",
@@ -1189,6 +1237,18 @@
           "credit": "AWS docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, for AWS as a whole",
+          "source": "https://docs.aws.amazon.com/agent-toolkit/latest/userguide/mcp-server.html"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.aws.amazon.com/ses/latest/dg/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Reddit",
@@ -1406,6 +1466,18 @@
           "credit": "Loops docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://loops.so/docs/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://loops.so/docs/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Framer",
@@ -1577,6 +1649,18 @@
         }
       },
       "shots": [],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, or runs on your computer",
+          "source": "https://docs.useplunk.com/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.useplunk.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Dodo Payments",
@@ -1777,6 +1861,18 @@
           "credit": "Brevo docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://developers.brevo.com/docs/mcp-protocol"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.brevo.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "eBay",
@@ -1997,6 +2093,18 @@
           "credit": "MailerSend docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://developers.mailersend.com/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.mailersend.com/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "MailerSend's FAQ puts 100,000 emails on Starter at $68 a month; the plan cards don't show a US dollar price for that many.",
@@ -2192,6 +2300,18 @@
           "credit": "Mailtrap docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Runs on your computer",
+          "source": "https://docs.mailtrap.io/for-ai-agents/tools/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.mailtrap.io/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Calendly",
@@ -2388,6 +2508,18 @@
           "credit": "Cloudflare changelog"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.cloudflare.com/email-service/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Email Sending is in public beta (changelog dated 2026-04-16) and is described as transactional.",

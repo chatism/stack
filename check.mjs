@@ -102,6 +102,11 @@ function checkCategory(file, category) {
       if (feature.has === true && !feature.source) say(where, `feature "${key}" needs a source link`);
       if (feature.has === true && !has(feature.from) && !has(feature.text)) say(where, `feature "${key}" needs the plan it comes with`);
     }
+    same(where, "ai", ["mcp", "docs"], Object.keys(tool.ai ?? {}));
+    for (const [key, fact] of group(tool.ai, where, "ai")) {
+      if (![true, false, null].includes(fact.has)) say(where, `ai "${key}" has to be true, false or null`);
+      if (fact.has === null ? fact.text !== null || fact.source !== null : !has(fact.text) || !has(fact.source)) say(where, `ai "${key}" needs text and a source link, or null for all three`);
+    }
     for (const company of rows(tool.used_by, where, "used_by")) text(company, `${where} used by ${company?.name}`, ["name", "source"]);
     for (const shot of rows(tool.shots, where, "shots")) {
       text(shot, `${where} ${shot?.file}`, ["file", "alt", "caption", "source", "image", "credit"]);

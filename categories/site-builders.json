@@ -345,6 +345,18 @@
           "credit": "Framer website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://www.framer.com/mcp/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://www.framer.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Perplexity",
@@ -547,6 +559,18 @@
           "credit": "Webflow website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://developers.webflow.com/mcp/reference/overview"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.webflow.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Dropbox",
@@ -726,6 +750,18 @@
           "credit": "Carrd docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": [],
       "notes": [
         "Prices are per year: $19 for Pro Standard works out at $1.58 a month. Pro Lite ($9 a year) doesn't allow a custom domain.",
@@ -912,6 +948,18 @@
           "credit": "Super docs"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://docs.super.so/mcp"
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": [
         {
           "name": "Raycast",
@@ -1100,6 +1148,18 @@
           "credit": "Notion help centre"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://developers.notion.com/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "A custom domain needs a paid plan (Plus, Business or Enterprise) and costs $8/month per domain paid yearly or $10 paid monthly.",
@@ -1275,6 +1335,18 @@
           "credit": "Wix Help Center"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://dev.wix.com/docs/overview/ai-the-wix-platform/the-wix-mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://dev.wix.com/docs/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Wix shows local prices, so yours may differ from these US dollar ones.",
@@ -1442,6 +1514,18 @@
           "credit": "Squarespace website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted, for Claude and ChatGPT",
+          "source": "https://developers.squarespace.com/mcp/overview"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://www.squarespace.com/assets/llms.txt"
+        }
+      },
       "used_by": [],
       "notes": [
         "Squarespace shows local prices, so yours may differ from these US dollar ones.",
@@ -1473,7 +1557,7 @@
       "self_host": false,
       "facts": {
         "free_tier": {
-          "text": "Private preview only",
+          "text": "Free plan, private preview only",
           "value": null,
           "source": "https://durable.com/pricing"
         },
@@ -1585,6 +1669,18 @@
         }
       },
       "shots": [],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
       "used_by": [],
       "notes": [
         "The pricing page FAQ says Launch is $22 a month billed yearly or $25 billed monthly.",
@@ -1764,6 +1860,18 @@
           "credit": "Unbounce website"
         }
       ],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://unbounce.com/product/mcp-server/"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt for its website",
+          "source": "https://unbounce.com/llms.txt"
+        }
+      },
       "used_by": [
         {
           "name": "Thinkific",
