@@ -27,7 +27,7 @@ The site built from these files has:
 
 | Category | Some of the products compared |
 | --- | --- |
-| [Payments and merchant of record](https://chatism.app/stack/payments/) | Stripe, Paddle, Polar, Lemon Squeezy, PayPal, Chargebee |
+| [Payments and merchant of record](https://chatism.app/stack/payments/) | Stripe, Paddle, Polar, Creem, PayPal, Chargebee |
 | [Authentication](https://chatism.app/stack/auth/) | Clerk, Auth0, Supabase Auth, Firebase Authentication, Keycloak |
 | [AI coding tools](https://chatism.app/stack/ai-coding/) | Claude Code, GitHub Copilot, OpenAI Codex, Lovable, Bolt.new |
 | [Hosting and deployment](https://chatism.app/stack/hosting/) | Vercel, Netlify, Render, Railway, Fly.io, Heroku |
@@ -45,7 +45,7 @@ The site built from these files has:
 | [Landing pages and site builders](https://chatism.app/stack/site-builders/) | Framer, Webflow, Carrd, Wix, Squarespace |
 | [Affiliate and referral software](https://chatism.app/stack/affiliate-software/) | Rewardful, Tolt, FirstPromoter, Dub Partners, Partnero |
 
-## Popular comparisons
+## Comparisons
 
 - Payments: [Stripe vs Paddle](https://chatism.app/stack/compare/stripe-vs-paddle/) · [Polar vs Paddle](https://chatism.app/stack/compare/polar-vs-paddle/) · [Paddle vs Lemon Squeezy](https://chatism.app/stack/compare/paddle-vs-lemon-squeezy/) · [Stripe vs Lemon Squeezy](https://chatism.app/stack/compare/stripe-vs-lemon-squeezy/)
 - Authentication: [Clerk vs Auth0](https://chatism.app/stack/compare/clerk-vs-auth0/) · [Clerk vs Supabase Auth](https://chatism.app/stack/compare/clerk-vs-supabase-auth/) · [Auth0 vs Supabase Auth](https://chatism.app/stack/compare/auth0-vs-supabase-auth/)

@@ -2824,7 +2824,7 @@
           "source": "https://dokploy.com/pricing"
         },
         "paid_from": {
-          "text": "$4.50/mo Connect, plus your server",
+          "text": "$4.50/mo a server on Connect, plus the server",
           "value": 4.5,
           "unit": "without servers",
           "source": "https://docs.dokploy.com/docs/core/cloud"

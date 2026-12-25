@@ -616,8 +616,8 @@
         "existing_editor": {
           "has": true,
           "from": "Free",
-          "text": "VS Code extension; JetBrains not stated",
-          "source": "https://opencode.ai/docs/ide/"
+          "text": "Zed and other ACP editors",
+          "source": "https://opencode.ai/docs/cli/acp/"
         },
         "cloud_agents": {
           "has": null,
@@ -670,7 +670,7 @@
         "zero_data_retention": {
           "has": true,
           "from": "Go",
-          "text": "Some Go models; others keep your data",
+          "text": "Most Go models; others keep data 30+ days",
           "source": "https://opencode.ai/docs/go/"
         },
         "saml_sso": {
@@ -709,7 +709,7 @@
         "https://opencode.ai/docs/mcp-servers/",
         "https://opencode.ai/docs/console/sso/",
         "https://opencode.ai/docs/cli/tui/",
-        "https://opencode.ai/docs/ide/",
+        "https://opencode.ai/docs/cli/acp/",
         "https://opencode.ai/console/integrations/slack",
         "https://opencode.ai/changelog/v2.2.0",
         "https://opencode.ai/product",
