@@ -2800,6 +2800,209 @@
         "https://coolify.io/pricing/",
         "https://github.com/coollabsio/coolify"
       ]
+    },
+    {
+      "id": "dokploy",
+      "name": "Dokploy",
+      "website": "https://dokploy.com",
+      "domain": "dokploy.com",
+      "pricing_url": "https://dokploy.com/pricing",
+      "status": "active",
+      "tagline": "Open-source platform to deploy apps on your own servers",
+      "best_for": "You want to run apps and databases on servers you control, with a dashboard you can host yourself or leave to Dokploy.",
+      "pricing_model": "free self-hosted; Connect is a fee per server; Cloud includes the server",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/Dokploy/dokploy",
+        "license": "Apache-2.0 (proprietary folders under a separate licence)"
+      },
+      "self_host": true,
+      "facts": {
+        "free_tier": {
+          "text": "Self-hosted, free, core features",
+          "value": null,
+          "source": "https://dokploy.com/pricing"
+        },
+        "paid_from": {
+          "text": "$4.50/mo Connect, plus your server",
+          "value": 4.5,
+          "unit": "without servers",
+          "source": "https://docs.dokploy.com/docs/core/cloud"
+        },
+        "bandwidth": {
+          "text": "Set by your server; Cloud from 2 TB/mo",
+          "value": null,
+          "source": "https://dokploy.com/pricing"
+        },
+        "overage": {
+          "text": "$0.03/GB extra Cloud transfer",
+          "value": 0.03,
+          "source": "https://dokploy.com/pricing"
+        },
+        "commercial_free": {
+          "text": "Yes, Apache-2.0 core",
+          "value": null,
+          "source": "https://github.com/Dokploy/dokploy/blob/canary/LICENSE.MD"
+        }
+      },
+      "features": {
+        "preview_deploys": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "GitHub pull requests; apps only",
+          "source": "https://docs.dokploy.com/docs/core/applications/preview-deployments"
+        },
+        "instant_rollback": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Needs a registry to pick a version",
+          "source": "https://docs.dokploy.com/docs/core/applications/rollbacks"
+        },
+        "docker_deploys": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Dockerfile, image or Compose",
+          "source": "https://docs.dokploy.com/docs/core/applications/build-type"
+        },
+        "websockets": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "background_workers": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Services can run with no domain",
+          "source": "https://docs.dokploy.com/docs/core/networks"
+        },
+        "cron_jobs": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Scheduled jobs; Connect Hobby caps at 1",
+          "source": "https://docs.dokploy.com/docs/core/schedule-jobs"
+        },
+        "autoscaling": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; replica count set by hand",
+          "source": "https://docs.dokploy.com/docs/core/applications/advanced"
+        },
+        "persistent_volumes": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Volume, bind and file mounts",
+          "source": "https://docs.dokploy.com/docs/core/applications/advanced"
+        },
+        "managed_postgres": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Postgres on your server, with backups",
+          "source": "https://docs.dokploy.com/docs/core/databases"
+        },
+        "managed_redis": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Redis on your server; no backups",
+          "source": "https://docs.dokploy.com/docs/core/databases"
+        },
+        "object_storage": {
+          "has": false,
+          "from": null,
+          "text": "Not built in; MinIO template",
+          "source": "https://dokploy.com/templates"
+        },
+        "multi_region": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Several servers; you place each one",
+          "source": "https://docs.dokploy.com/docs/core/remote-servers"
+        },
+        "eu_region": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Your servers; Cloud has Frankfurt",
+          "source": "https://docs.dokploy.com/docs/core/managed-servers"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Docker networks; detach from the proxy",
+          "source": "https://docs.dokploy.com/docs/core/networks"
+        },
+        "own_cloud": {
+          "has": true,
+          "from": "Self-hosted",
+          "text": "Self-hosted or Connect; your servers",
+          "source": "https://docs.dokploy.com/docs/core/cloud"
+        }
+      },
+      "shots": [],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Built in; OAuth on your instance",
+          "source": "https://docs.dokploy.com/docs/core/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.dokploy.com/llms.txt"
+        }
+      },
+      "used_by": [
+        {
+          "name": "iFood",
+          "source": "https://dokploy.com/"
+        },
+        {
+          "name": "Bandwidth",
+          "source": "https://dokploy.com/"
+        },
+        {
+          "name": "Goodwill Industries",
+          "source": "https://dokploy.com/"
+        },
+        {
+          "name": "Group-IB",
+          "source": "https://dokploy.com/"
+        },
+        {
+          "name": "CreatorIQ",
+          "source": "https://dokploy.com/"
+        },
+        {
+          "name": "VNG Corporation",
+          "source": "https://dokploy.com/"
+        }
+      ],
+      "notes": [
+        "Dokploy Connect Hobby is $4.50 a month per server; Startup is $15 a month with 3 servers, then $4.50 per extra server. Yearly billing on Connect is 20% off.",
+        "Cloud managed servers start at $19.99 a month with the server included. Extra transfer is $0.03/GB, and Cloud is billed monthly.",
+        "Connect Hobby is limited to 1 user, 1 organisation, 2 environments, 1 backup per app or database, and 1 scheduled job.",
+        "SSO, SCIM and audit logs need an Enterprise licence. Self-hosted custom roles do too; on Cloud they depend on the plan. Code in a /proprietary folder needs a commercial agreement for production use."
+      ],
+      "sources": [
+        "https://dokploy.com/",
+        "https://dokploy.com/pricing",
+        "https://dokploy.com/terms-of-service",
+        "https://dokploy.com/templates",
+        "https://docs.dokploy.com/docs/core/cloud",
+        "https://docs.dokploy.com/docs/core/differences",
+        "https://docs.dokploy.com/docs/core/managed-servers",
+        "https://docs.dokploy.com/docs/core/applications/preview-deployments",
+        "https://docs.dokploy.com/docs/core/applications/rollbacks",
+        "https://docs.dokploy.com/docs/core/applications/build-type",
+        "https://docs.dokploy.com/docs/core/applications/advanced",
+        "https://docs.dokploy.com/docs/core/databases",
+        "https://docs.dokploy.com/docs/core/schedule-jobs",
+        "https://docs.dokploy.com/docs/core/networks",
+        "https://docs.dokploy.com/docs/core/remote-servers",
+        "https://docs.dokploy.com/docs/core/mcp",
+        "https://docs.dokploy.com/llms.txt",
+        "https://github.com/Dokploy/dokploy",
+        "https://github.com/Dokploy/dokploy/blob/canary/LICENSE.MD"
+      ]
     }
   ]
 }
