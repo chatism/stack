@@ -2208,6 +2208,171 @@
       "used_by": []
     },
     {
+      "id": "freemius",
+      "name": "Freemius",
+      "website": "https://freemius.com",
+      "pricing_url": "https://freemius.com/pricing/",
+      "kind": "mor",
+      "status": "active",
+      "card_fee": {
+        "percent": 3.8,
+        "fixed": 0.5,
+        "currency": "USD",
+        "applies_to": "SaaS and software, per successful transaction, plus gateway fees; charged on the total including tax",
+        "source": "https://freemius.com/pricing/"
+      },
+      "extra_fees": [
+        {
+          "name": "gateway fees",
+          "percent": null,
+          "fixed": null,
+          "basis": "charged separately by Stripe or PayPal; docs give an average effective rate of 3.5% and say the rate depends on the payment method and the buyer's country",
+          "source": "https://freemius.com/help/documentation/getting-started/our-pricing/"
+        },
+        {
+          "name": "WordPress and Templates",
+          "percent": 2.3,
+          "fixed": null,
+          "basis": "added on top of the 3.8% for plugins, themes, templates and kits",
+          "source": "https://freemius.com/help/documentation/getting-started/saas-vs-wordpress-pricing/"
+        },
+        {
+          "name": "dispute",
+          "percent": null,
+          "fixed": null,
+          "basis": "$15 to $20 deducted by the payment processor if the dispute is lost",
+          "source": "https://freemius.com/help/documentation/getting-started/our-pricing/"
+        },
+        {
+          "name": "payout (PayPal, non-US)",
+          "percent": 2.0,
+          "fixed": null,
+          "basis": "PayPal fee on transfers to non-US accounts, capped at $20; US PayPal payouts are free",
+          "source": "https://freemius.com/help/faq/sales/"
+        }
+      ],
+      "handles_tax": {
+        "value": "yes (merchant of record)",
+        "detail": "Freemius collects and remits US sales tax, EU VAT and UK VAT as merchant of record.",
+        "source": "https://freemius.com/us-sales-tax-and-economic-nexus/"
+      },
+      "seller_availability": {
+        "summary": "Payouts to makers in 190+ listed countries and territories; sanctioned countries and regions are excluded.",
+        "source": "https://freemius.com/help/documentation/selling-with-freemius/supported-countries/"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You sell software, a SaaS product or a WordPress plugin and want licensing, subscriptions and sales tax handled as merchant of record.",
+      "notes": [
+        "Gateway fees are extra; the pricing docs give an average effective rate of 3.5%.",
+        "WordPress plugins, themes and templates add 2.3% on top of the 3.8% + 50¢.",
+        "Pricing docs list a falling revenue share after $50,000 in monthly gross sales, down to 0.5% above $100,000; the pricing FAQ says Growth pricing is tailored to volume.",
+        "Minimum payout is $100; eligible payouts are processed on the 10th of each month."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Overlay or hosted page",
+          "source": "https://freemius.com/help/documentation/checkout/"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "No-code hosted checkout links",
+          "source": "https://freemius.com/help/documentation/selling-with-freemius/hosted-checkout/"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "iDEAL for buyers in the Netherlands",
+          "source": "https://freemius.com/help/documentation/checkout/"
+        },
+        "in_person_payments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://freemius.com/terms/acceptable-use/"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Included, no extra fee",
+          "source": "https://freemius.com/help/documentation/getting-started/our-pricing/"
+        },
+        "usage_billing": {
+          "has": false,
+          "from": null,
+          "text": "Prepaid credits; you track usage",
+          "source": "https://freemius.com/help/documentation/saas/usage-based-billing-credits.md"
+        },
+        "invoicing": {
+          "has": false,
+          "from": null,
+          "text": "Invoice after payment, not pay later",
+          "source": "https://freemius.com/help/documentation/users-account-management/orders-history/"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Licenses, cards, invoices, downloads",
+          "source": "https://freemius.com/help/documentation/getting-started/explore-the-user-dashboard/"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Retries after 1, 3 and 5 days",
+          "source": "https://freemius.com/help/documentation/marketing-automation/dunning-failed-payments/"
+        },
+        "merchant_of_record": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Every sale through checkout",
+          "source": "https://freemius.com/merchant-of-record/"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "US sales tax, EU and UK VAT",
+          "source": "https://freemius.com/help/documentation/checkout/"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Fraud protection and risk checks",
+          "source": "https://freemius.com/pricing/"
+        },
+        "marketplace_payouts": {
+          "has": false,
+          "from": null,
+          "text": "Marketplaces not allowed",
+          "source": "https://freemius.com/terms/acceptable-use/"
+        },
+        "license_keys": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Activate, validate, deactivate API",
+          "source": "https://freemius.com/help/documentation/saas/integrating-license-key-activation/"
+        }
+      },
+      "shots": [],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://freemius.com/help/llms.txt"
+        }
+      },
+      "used_by": []
+    },
+    {
       "id": "paypal",
       "name": "PayPal",
       "website": "https://www.paypal.com/us/business",
