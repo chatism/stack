@@ -2161,7 +2161,7 @@
         "custom_events": {
           "has": true,
           "from": "Pro",
-          "text": "Pro, 2 properties per event",
+          "text": "Pro, 32 properties per event",
           "source": "https://vercel.com/docs/analytics/custom-events"
         },
         "revenue_tracking": {
