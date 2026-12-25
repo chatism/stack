@@ -2,7 +2,7 @@
 
 **[Stack by Chatism](https://chatism.app/stack/)** is a free directory that compares the products behind products: payment processors and merchants of record, authentication, hosting, databases, transactional email, analytics, sales tax and VAT tools, and more. This repository holds the open data behind it.
 
-It covers **every product in each category**. For each product it records features, plans, limits and prices, and every fact links to the vendor's own page it came from (pricing, docs, changelog or terms). Nothing is estimated: a figure a vendor doesn't publish is left empty, with a note saying so.
+For each product it records features, plans, limits and prices, with a link to the vendor's own page behind each fact (pricing, docs, changelog or terms). Tax rules link to the tax authority or the law itself. A figure a vendor doesn't publish is left empty or marked as not published.
 
 [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC%20BY%204.0-blue.svg)](LICENSE)
 [![check](https://github.com/chatism/stack/actions/workflows/check.yml/badge.svg)](https://github.com/chatism/stack/actions/workflows/check.yml)
