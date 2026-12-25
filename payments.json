@@ -2224,9 +2224,9 @@
       "extra_fees": [
         {
           "name": "gateway fees",
-          "percent": null,
+          "percent": 3.5,
           "fixed": null,
-          "basis": "charged separately by Stripe or PayPal; docs give an average effective rate of 3.5% and say the rate depends on the payment method and the buyer's country",
+          "basis": "added to every sale; 3.5% is the average effective rate Freemius gives, and the rate varies by payment method and the buyer's country",
           "source": "https://freemius.com/help/documentation/getting-started/our-pricing/"
         },
         {
@@ -2266,7 +2266,7 @@
       },
       "best_for": "You sell software, a SaaS product or a WordPress plugin and want licensing, subscriptions and sales tax handled as merchant of record.",
       "notes": [
-        "Gateway fees are extra; the pricing docs give an average effective rate of 3.5%.",
+        "Stripe or PayPal's gateway fees come on top of the 3.8% + 50¢. Freemius puts the average at 3.5%.",
         "WordPress plugins, themes and templates add 2.3% on top of the 3.8% + 50¢.",
         "Pricing docs list a falling revenue share after $50,000 in monthly gross sales, down to 0.5% above $100,000; the pricing FAQ says Growth pricing is tailored to volume.",
         "Minimum payout is $100; eligible payouts are processed on the 10th of each month."
