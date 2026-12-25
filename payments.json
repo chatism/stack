@@ -2208,6 +2208,171 @@
       "used_by": []
     },
     {
+      "id": "kelviq",
+      "name": "Kelviq",
+      "website": "https://www.kelviq.com",
+      "pricing_url": "https://www.kelviq.com/pricing/",
+      "kind": "mor",
+      "status": "active",
+      "card_fee": {
+        "percent": 3.5,
+        "fixed": 0.4,
+        "currency": "USD",
+        "applies_to": "per successful transaction after $5,000 in total sales, calculated on the amount paid including tax",
+        "source": "https://docs.kelviq.com/getstarted/fees"
+      },
+      "extra_fees": [
+        {
+          "name": "international card",
+          "percent": 1.5,
+          "fixed": null,
+          "basis": "added for cards issued outside the United States, whatever the seller's country",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        },
+        {
+          "name": "subscription billing",
+          "percent": 0.7,
+          "fixed": null,
+          "basis": "added for subscription payments and renewals",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        },
+        {
+          "name": "dispute",
+          "percent": null,
+          "fixed": 15.0,
+          "basis": "per dispute, whatever the outcome",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        },
+        {
+          "name": "currency conversion",
+          "percent": null,
+          "fixed": null,
+          "basis": "Stripe converts a payout when the bank account uses another currency; Kelviq publishes no conversion fee",
+          "source": "https://docs.kelviq.com/payouts/overview"
+        }
+      ],
+      "handles_tax": {
+        "value": "yes (merchant of record)",
+        "detail": "Kelviq calculates, collects and remits VAT, GST and sales tax as the seller of record.",
+        "source": "https://docs.kelviq.com/getstarted/merchant-of-record"
+      },
+      "seller_availability": {
+        "summary": "Businesses registered in 120 listed countries, including India. Each business is reviewed before live payments, usually in 1–2 business days.",
+        "source": "https://docs.kelviq.com/getstarted/review-process"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You sell SaaS or AI products and want usage billing with sales tax handled as merchant of record.",
+      "notes": [
+        "The first $5,000 of sales is 2.9% + $0.40; later transactions are 3.5% + $0.40. Stores moving from Lemon Squeezy get 2.9% + $0.40 on the first $50,000.",
+        "No setup, monthly or payout fees. Transaction fees are kept on a refund. Payouts are available 7 days after payment, with a $10 minimum.",
+        "Each business is reviewed before live payments. Sandbox is open straight away. Digital products only; marketplaces are not allowed.",
+        "PayPal is not accepted. Some local methods, including iDEAL, Pix and Klarna, are turned on by request."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Standard",
+          "text": "Hosted page, overlay or inline",
+          "source": "https://docs.kelviq.com/checkout/embed-checkout"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Standard",
+          "text": "Checkout link, no code",
+          "source": "https://docs.kelviq.com/checkout/checkout-configuration"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Standard",
+          "text": "UPI, Kakao Pay, SEPA; more on request",
+          "source": "https://docs.kelviq.com/checkout/payment-methods"
+        },
+        "in_person_payments": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.kelviq.com/checkout/payment-methods"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Standard",
+          "text": "+0.7% on recurring charges",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        },
+        "usage_billing": {
+          "has": true,
+          "from": "Standard",
+          "text": "Meters, credits and overages",
+          "source": "https://docs.kelviq.com/product-catalog/usage-based-billing"
+        },
+        "invoicing": {
+          "has": false,
+          "from": null,
+          "text": "Tax invoices after checkout",
+          "source": "https://www.kelviq.com/pricing/"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Standard",
+          "text": "Plans, cards, invoices, licence keys",
+          "source": "https://docs.kelviq.com/customer-portal/overview"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Standard",
+          "text": "8 retries over 14 days, plus email",
+          "source": "https://docs.kelviq.com/product-catalog/subscriptions"
+        },
+        "merchant_of_record": {
+          "has": true,
+          "from": "Standard",
+          "text": "Every account",
+          "source": "https://docs.kelviq.com/getstarted/merchant-of-record"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Standard",
+          "text": "VAT, GST and sales tax remitted",
+          "source": "https://docs.kelviq.com/getstarted/merchant-of-record"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Standard",
+          "text": "Screening and dispute handling",
+          "source": "https://docs.kelviq.com/getstarted/merchant-of-record"
+        },
+        "marketplace_payouts": {
+          "has": true,
+          "from": "Standard",
+          "text": "Revenue splits, beta, USD sales",
+          "source": "https://docs.kelviq.com/revenue-splits/overview"
+        },
+        "license_keys": {
+          "has": true,
+          "from": "Standard",
+          "text": "Activate, validate, deactivate API",
+          "source": "https://docs.kelviq.com/product-catalog/license-keys"
+        }
+      },
+      "shots": [],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Runs on your computer",
+          "source": "https://docs.kelviq.com/guides/mcp-server"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.kelviq.com/llms.txt"
+        }
+      },
+      "used_by": []
+    },
+    {
       "id": "paypal",
       "name": "PayPal",
       "website": "https://www.paypal.com/us/business",

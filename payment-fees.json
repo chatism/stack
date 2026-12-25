@@ -4791,6 +4791,618 @@
         }
       }
     },
+    "kelviq": {
+      "US": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "GB": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "DE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "FR": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "NL": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "IE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "ES": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "PL": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "CH": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "eea": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "uk": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "CA": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "AU": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "NZ": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "IN": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "SG": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "HK": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "JP": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "BR": {
+        "available": false,
+        "currency": null,
+        "buckets": null,
+        "fx": null,
+        "billing": null,
+        "source": "https://docs.kelviq.com/getstarted/review-process",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "MX": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "AE": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "NG": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      },
+      "ZA": {
+        "available": true,
+        "currency": "USD",
+        "buckets": {
+          "domestic": {
+            "percent": 5.0,
+            "fixed": 0.4
+          },
+          "us": {
+            "percent": 3.5,
+            "fixed": 0.4
+          },
+          "international": {
+            "percent": 5.0,
+            "fixed": 0.4
+          }
+        },
+        "fx": null,
+        "billing": 0.7,
+        "source": "https://docs.kelviq.com/getstarted/fees",
+        "availability_source": "https://docs.kelviq.com/getstarted/review-process",
+        "dispute": {
+          "fee": 15,
+          "currency": "USD",
+          "source": "https://docs.kelviq.com/getstarted/fees"
+        }
+      }
+    },
     "paypal": {
       "US": {
         "available": true,
@@ -5943,6 +6555,15 @@
       "currency": "USD",
       "seller_country_surcharges": null,
       "payout": "PayPal payouts 2% where no bank payout (e.g. Brazil, new India accounts)"
+    },
+    "kelviq": {
+      "one_global_rate": true,
+      "percent": 3.5,
+      "fixed": 0.4,
+      "currency": "USD",
+      "seller_country_surcharges": null,
+      "buyer_surcharge": "+1.5% cards issued outside the US",
+      "note": "2.9% + $0.40 on the first $5,000 of sales; +0.7% on subscription charges"
     },
     "stripe-managed-payments": {
       "one_global_rate": false,
