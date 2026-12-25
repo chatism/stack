@@ -3159,6 +3159,194 @@
         "https://kiro.dev/pricing/",
         "https://kiro.dev/docs/"
       ]
+    },
+    {
+      "id": "factory",
+      "name": "Factory (Droid)",
+      "website": "https://factory.com",
+      "domain": "factory.com",
+      "pricing_url": "https://factory.com/pricing",
+      "status": "active",
+      "tagline": "Coding agent for the terminal, IDE, desktop and browser",
+      "best_for": "You want a coding agent that can switch models and run work on Factory's cloud computers.",
+      "pricing_model": "monthly plan with rolling rate limits, or bring your own inference",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Terminal agent, plus IDE, app and cloud",
+          "value": null,
+          "source": "https://docs.factory.com/welcome/index.md"
+        },
+        "free_tier": {
+          "text": "Yes, bring your own inference",
+          "value": null,
+          "source": "https://factory.com/pricing"
+        },
+        "paid_from": {
+          "text": "$20 (Pro)",
+          "value": 20,
+          "source": "https://factory.com/pricing"
+        },
+        "top_plan": {
+          "text": "$200 (Max, ~10x Pro usage)",
+          "value": 200,
+          "source": "https://factory.com/pricing"
+        },
+        "byok": {
+          "text": "Yes, own keys or custom endpoint",
+          "value": true,
+          "source": "https://docs.factory.com/model-independence/byok.md"
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; agent edits only",
+          "source": "https://docs.factory.com/ide-integrations.md"
+        },
+        "terminal_agent": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Droid CLI",
+          "source": "https://docs.factory.com/droid-cli/overview.md"
+        },
+        "existing_editor": {
+          "has": true,
+          "from": "Free",
+          "text": "VS Code, JetBrains and Zed",
+          "source": "https://docs.factory.com/ide-integrations.md"
+        },
+        "cloud_agents": {
+          "has": true,
+          "from": "Pro",
+          "text": "Pro, $20 a month",
+          "source": "https://docs.factory.com/environments/prerequisites.md"
+        },
+        "pr_code_review": {
+          "has": true,
+          "from": null,
+          "text": "In CI or with /review; plan not stated",
+          "source": "https://docs.factory.com/automations/code-review-ci.md"
+        },
+        "mcp": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://docs.factory.com/harness/mcp.md"
+        },
+        "multi_provider_models": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Claude, GPT, Gemini, more",
+          "source": "https://docs.factory.com/models.md"
+        },
+        "local_models": {
+          "has": true,
+          "from": "Free",
+          "text": "Ollama or LM Studio via BYOK",
+          "source": "https://docs.factory.com/model-independence/byok.md"
+        },
+        "hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.factory.com/welcome/index.md"
+        },
+        "built_in_backend": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://docs.factory.com/welcome/index.md"
+        },
+        "visual_editing": {
+          "has": false,
+          "from": null,
+          "text": "Design mode comments on elements",
+          "source": "https://docs.factory.com/factory-app/overview.md"
+        },
+        "zero_data_retention": {
+          "has": true,
+          "from": "Business",
+          "text": "Business and Enterprise",
+          "source": "https://docs.factory.com/pricing/organizations.md"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Business",
+          "text": "Business and Enterprise",
+          "source": "https://docs.factory.com/pricing/organizations.md"
+        }
+      },
+      "shots": [],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://docs.factory.com/llms.txt"
+        }
+      },
+      "used_by": [
+        {
+          "name": "NVIDIA",
+          "source": "https://factory.com/case-studies/nvidia"
+        },
+        {
+          "name": "Blackstone",
+          "source": "https://factory.com/case-studies/blackstone"
+        },
+        {
+          "name": "Wipro",
+          "source": "https://factory.com/case-studies/wipro"
+        },
+        {
+          "name": "Adobe",
+          "source": "https://factory.com/news/software-factory"
+        },
+        {
+          "name": "Palo Alto Networks",
+          "source": "https://factory.com/news/software-factory"
+        },
+        {
+          "name": "T-Mobile",
+          "source": "https://factory.com"
+        }
+      ],
+      "notes": [
+        "factory.ai and docs.factory.ai redirect to factory.com and docs.factory.com.",
+        "Plus is $100 a month (~5x Pro usage) and Max is $200 (~10x). Teams is $60 a month plus $40 per person, up to 10 seats.",
+        "Free uses your own inference. Pro, Plus and Max use Factory-managed models with 5-hour, 7-day and 30-day rate limits.",
+        "Factory-hosted Environments need a paid plan. Business adds SAML SSO and zero data retention; Enterprise adds on-premises deployment."
+      ],
+      "sources": [
+        "https://factory.com",
+        "https://factory.com/pricing",
+        "https://docs.factory.com/pricing/individuals.md",
+        "https://docs.factory.com/pricing/organizations.md",
+        "https://docs.factory.com/welcome/index.md",
+        "https://docs.factory.com/droid-cli/overview.md",
+        "https://docs.factory.com/ide-integrations.md",
+        "https://docs.factory.com/model-independence/byok.md",
+        "https://docs.factory.com/models.md",
+        "https://docs.factory.com/harness/mcp.md",
+        "https://docs.factory.com/environments/prerequisites.md",
+        "https://docs.factory.com/automations/code-review-ci.md",
+        "https://docs.factory.com/automations/code-review.md",
+        "https://docs.factory.com/factory-app/overview.md",
+        "https://docs.factory.com/llms.txt",
+        "https://factory.com/news/5-billion-valuation",
+        "https://factory.com/legal/terms"
+      ]
     }
   ]
 }
