@@ -558,6 +558,169 @@
       ]
     },
     {
+      "id": "opencode",
+      "name": "OpenCode",
+      "website": "https://opencode.ai",
+      "domain": "opencode.ai",
+      "pricing_url": "https://opencode.ai/console/go",
+      "status": "active",
+      "tagline": "Open-source coding agent for terminal, desktop and mobile",
+      "best_for": "You want a terminal agent that can use free models, your own keys, or a Go subscription.",
+      "pricing_model": "free agent; optional Go plans for hosted models",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/anomalyco/opencode",
+        "license": "MIT"
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Terminal agent, plus desktop and mobile",
+          "value": null,
+          "source": "https://opencode.ai/"
+        },
+        "free_tier": {
+          "text": "Yes, free models; daily request limit",
+          "value": null,
+          "source": "https://opencode.ai/console/go"
+        },
+        "paid_from": {
+          "text": "$10 (Go)",
+          "value": 10,
+          "source": "https://opencode.ai/docs/go/"
+        },
+        "top_plan": {
+          "text": "$40 (Go Plus)",
+          "value": 40,
+          "source": "https://opencode.ai/docs/go/"
+        },
+        "byok": {
+          "text": "Yes, API keys or ChatGPT and Copilot",
+          "value": true,
+          "source": "https://opencode.ai/docs/providers/"
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; prompts and edits only",
+          "source": "https://opencode.ai/docs/cli/tui/"
+        },
+        "terminal_agent": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://opencode.ai/docs/cli/"
+        },
+        "existing_editor": {
+          "has": true,
+          "from": "Free",
+          "text": "VS Code extension; JetBrains not stated",
+          "source": "https://opencode.ai/docs/ide/"
+        },
+        "cloud_agents": {
+          "has": null,
+          "from": null,
+          "text": "Slack agents in early access",
+          "source": "https://opencode.ai/console/integrations/slack"
+        },
+        "pr_code_review": {
+          "has": false,
+          "from": null,
+          "text": "GitHub Action removed in v2.2.0",
+          "source": "https://opencode.ai/changelog/v2.2.0"
+        },
+        "mcp": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://opencode.ai/docs/mcp-servers/"
+        },
+        "multi_provider_models": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 200+ providers",
+          "source": "https://opencode.ai/"
+        },
+        "local_models": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Ollama, LM Studio, vLLM",
+          "source": "https://opencode.ai/docs/providers/"
+        },
+        "hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://opencode.ai/product"
+        },
+        "built_in_backend": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://opencode.ai/product"
+        },
+        "visual_editing": {
+          "has": false,
+          "from": null,
+          "text": "Not offered; desktop has a browser pane",
+          "source": "https://opencode.ai/desktop"
+        },
+        "zero_data_retention": {
+          "has": true,
+          "from": "Go",
+          "text": "Some Go models; others keep your data",
+          "source": "https://opencode.ai/docs/go/"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Free",
+          "text": "Every Console workspace, SAML 2.0",
+          "source": "https://opencode.ai/docs/console/sso/"
+        }
+      },
+      "shots": [],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://opencode.ai/llms.txt"
+        }
+      },
+      "used_by": [],
+      "notes": [
+        "OpenCode itself is free. Go is optional: $10 a month, Go Plus $40, and Go Teams $20 per member. Three-, six- and twelve-month Go terms cost up to 10% less.",
+        "Free models have a daily request limit. Go usage shares 5-hour, weekly and monthly limits; after a limit you can keep using the free models.",
+        "You can sign in with ChatGPT Plus or Pro, or GitHub Copilot, or connect API keys from other providers.",
+        "The GitHub Action was withdrawn in v2.2.0. Console Slack agents are in early access; the privacy policy also names hosted agents for GitHub, Discord and email."
+      ],
+      "sources": [
+        "https://opencode.ai/",
+        "https://opencode.ai/console/go",
+        "https://opencode.ai/docs/go/",
+        "https://opencode.ai/docs/providers/",
+        "https://opencode.ai/docs/cli/",
+        "https://opencode.ai/docs/mcp-servers/",
+        "https://opencode.ai/docs/console/sso/",
+        "https://opencode.ai/docs/cli/tui/",
+        "https://opencode.ai/docs/ide/",
+        "https://opencode.ai/console/integrations/slack",
+        "https://opencode.ai/changelog/v2.2.0",
+        "https://opencode.ai/product",
+        "https://opencode.ai/desktop",
+        "https://opencode.ai/legal/terms-of-service",
+        "https://opencode.ai/legal/privacy-policy",
+        "https://github.com/anomalyco/opencode",
+        "https://opencode.ai/llms.txt"
+      ]
+    },
+    {
       "id": "github-copilot",
       "name": "GitHub Copilot",
       "website": "https://github.com/features/copilot",
