@@ -2,7 +2,7 @@
 
 **[Stack by Chatism](https://chatism.app/stack/)** is a free directory that compares the products behind products: payment processors and merchants of record, authentication, hosting, databases, transactional email, analytics, sales tax and VAT tools, and more. This repository holds the open data behind it.
 
-It covers **206 products in 17 categories**. For each product it records features, plans, limits and prices, and every fact links to the vendor's own page it came from (pricing, docs, changelog or terms). Nothing is estimated: a figure a vendor doesn't publish is left empty, with a note saying so.
+It covers **every product in each category**. For each product it records features, plans, limits and prices, and every fact links to the vendor's own page it came from (pricing, docs, changelog or terms). Nothing is estimated: a figure a vendor doesn't publish is left empty, with a note saying so.
 
 [![Licence: CC BY 4.0](https://img.shields.io/badge/licence-CC%20BY%204.0-blue.svg)](LICENSE)
 [![check](https://github.com/chatism/stack/actions/workflows/check.yml/badge.svg)](https://github.com/chatism/stack/actions/workflows/check.yml)
@@ -14,36 +14,36 @@ It covers **206 products in 17 categories**. For each product it records feature
 
 The site built from these files has:
 
-- **206 product pages**, one per product, each with its features, plans and sources
-- **206 "alternatives" pages**, one per product, such as [Stripe alternatives](https://chatism.app/stack/payments/stripe/alternatives/) and [Vercel alternatives](https://chatism.app/stack/hosting/vercel/alternatives/)
-- **1,104 side-by-side comparisons**, such as [Stripe vs Paddle](https://chatism.app/stack/compare/stripe-vs-paddle/)
-- **238 feature pages**, such as which auth products support passkeys
-- **95 use-case pages**, such as [sign-in for a B2B SaaS](https://chatism.app/stack/use-cases/b2b-saas-sign-in/)
+- **A page for every product**, with its features, plans and sources
+- **An alternatives page for every product**, such as [Stripe alternatives](https://chatism.app/stack/payments/stripe/alternatives/) and [Vercel alternatives](https://chatism.app/stack/hosting/vercel/alternatives/)
+- **Head-to-head comparisons**, such as [Stripe vs Paddle](https://chatism.app/stack/compare/stripe-vs-paddle/)
+- **Feature pages**, such as which auth products support passkeys
+- **Use-case pages**, such as [sign-in for a B2B SaaS](https://chatism.app/stack/use-cases/b2b-saas-sign-in/)
 - **Calculators and finders** for payment fees, stack cost, free tiers, sales tax thresholds, and auth, email, newsletter and error monitoring pricing ([all tools](https://chatism.app/stack/tools/))
 - **[Build my stack](https://chatism.app/stack/build/)**, which picks a product for each part of what you're building
-- **[The Log](https://chatism.app/stack/log/)**, 170 dated launches, shutdowns, acquisitions, and price, plan and law changes
+- **[The Log](https://chatism.app/stack/log/)**, dated launches, shutdowns, acquisitions, and price, plan and law changes
 
 ## Categories
 
-| Category | Products | Some of the products compared |
-| --- | --- | --- |
-| [Payments and merchant of record](https://chatism.app/stack/payments/) | 16 | Stripe, Paddle, Polar, Lemon Squeezy, PayPal, Chargebee |
-| [Authentication](https://chatism.app/stack/auth/) | 13 | Clerk, Auth0, Supabase Auth, Firebase Authentication, Keycloak |
-| [AI coding tools](https://chatism.app/stack/ai-coding/) | 14 | Claude Code, GitHub Copilot, OpenAI Codex, Lovable, Bolt.new |
-| [Hosting and deployment](https://chatism.app/stack/hosting/) | 12 | Vercel, Netlify, Render, Railway, Fly.io, Heroku |
-| [Databases](https://chatism.app/stack/databases/) | 11 | Supabase, Neon, PlanetScale, MongoDB Atlas, Convex |
-| [Transactional email](https://chatism.app/stack/email/) | 11 | Resend, Postmark, SendGrid, Mailgun, Amazon SES |
-| [Analytics](https://chatism.app/stack/analytics/) | 12 | PostHog, Plausible Analytics, Google Analytics 4, Mixpanel, Matomo |
-| [Error monitoring](https://chatism.app/stack/errors/) | 12 | Sentry, Honeybadger, Rollbar, BugSnag, GlitchTip |
-| [Sales tax and VAT](https://chatism.app/stack/sales-tax/) | 12 | Stripe Tax, Anrok, Avalara, TaxJar, Quaderno |
-| [SOC 2 and security compliance](https://chatism.app/stack/compliance/) | 11 | Vanta, Drata, Secureframe, Sprinto |
-| [Identity verification](https://chatism.app/stack/identity/) | 12 | Stripe Identity, Persona, Veriff, Sumsub, Jumio |
-| [Newsletters](https://chatism.app/stack/newsletters/) | 13 | beehiiv, Kit, Substack, Ghost(Pro), Mailchimp |
-| [Customer support and live chat](https://chatism.app/stack/support/) | 13 | Intercom, Zendesk, Help Scout, Crisp, Chatwoot |
-| [Community platforms](https://chatism.app/stack/community/) | 12 | Discord, Discourse, Circle, Skool, Slack |
-| [Forms and surveys](https://chatism.app/stack/forms/) | 13 | Typeform, Tally, Jotform, Fillout, Formbricks |
-| [Landing pages and site builders](https://chatism.app/stack/site-builders/) | 9 | Framer, Webflow, Carrd, Wix, Squarespace |
-| [Affiliate and referral software](https://chatism.app/stack/affiliate-software/) | 10 | Rewardful, Tolt, FirstPromoter, Dub Partners, Partnero |
+| Category | Some of the products compared |
+| --- | --- |
+| [Payments and merchant of record](https://chatism.app/stack/payments/) | Stripe, Paddle, Polar, Lemon Squeezy, PayPal, Chargebee |
+| [Authentication](https://chatism.app/stack/auth/) | Clerk, Auth0, Supabase Auth, Firebase Authentication, Keycloak |
+| [AI coding tools](https://chatism.app/stack/ai-coding/) | Claude Code, GitHub Copilot, OpenAI Codex, Lovable, Bolt.new |
+| [Hosting and deployment](https://chatism.app/stack/hosting/) | Vercel, Netlify, Render, Railway, Fly.io, Heroku |
+| [Databases](https://chatism.app/stack/databases/) | Supabase, Neon, PlanetScale, MongoDB Atlas, Convex |
+| [Transactional email](https://chatism.app/stack/email/) | Resend, Postmark, SendGrid, Mailgun, Amazon SES |
+| [Analytics](https://chatism.app/stack/analytics/) | PostHog, Plausible Analytics, Google Analytics 4, Mixpanel, Matomo |
+| [Error monitoring](https://chatism.app/stack/errors/) | Sentry, Honeybadger, Rollbar, BugSnag, GlitchTip |
+| [Sales tax and VAT](https://chatism.app/stack/sales-tax/) | Stripe Tax, Anrok, Avalara, TaxJar, Quaderno |
+| [SOC 2 and security compliance](https://chatism.app/stack/compliance/) | Vanta, Drata, Secureframe, Sprinto |
+| [Identity verification](https://chatism.app/stack/identity/) | Stripe Identity, Persona, Veriff, Sumsub, Jumio |
+| [Newsletters](https://chatism.app/stack/newsletters/) | beehiiv, Kit, Substack, Ghost(Pro), Mailchimp |
+| [Customer support and live chat](https://chatism.app/stack/support/) | Intercom, Zendesk, Help Scout, Crisp, Chatwoot |
+| [Community platforms](https://chatism.app/stack/community/) | Discord, Discourse, Circle, Skool, Slack |
+| [Forms and surveys](https://chatism.app/stack/forms/) | Typeform, Tally, Jotform, Fillout, Formbricks |
+| [Landing pages and site builders](https://chatism.app/stack/site-builders/) | Framer, Webflow, Carrd, Wix, Squarespace |
+| [Affiliate and referral software](https://chatism.app/stack/affiliate-software/) | Rewardful, Tolt, FirstPromoter, Dub Partners, Partnero |
 
 ## Popular comparisons
 
@@ -58,7 +58,7 @@ The site built from these files has:
 
 Alternatives pages: [Stripe alternatives](https://chatism.app/stack/payments/stripe/alternatives/) · [Paddle alternatives](https://chatism.app/stack/payments/paddle/alternatives/) · [Vercel alternatives](https://chatism.app/stack/hosting/vercel/alternatives/) · [Auth0 alternatives](https://chatism.app/stack/auth/auth0/alternatives/) · [Clerk alternatives](https://chatism.app/stack/auth/clerk/alternatives/) · [Supabase alternatives](https://chatism.app/stack/databases/supabase/alternatives/) · [Google Analytics alternatives](https://chatism.app/stack/analytics/google-analytics-4/alternatives/) · [Substack alternatives](https://chatism.app/stack/newsletters/substack/alternatives/) · [Mailchimp alternatives](https://chatism.app/stack/newsletters/mailchimp/alternatives/)
 
-[See all 1,104 comparisons](https://chatism.app/stack/compare/)
+[See every comparison](https://chatism.app/stack/compare/)
 
 ## The data
 
