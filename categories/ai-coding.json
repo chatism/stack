@@ -3067,8 +3067,8 @@
         },
         "pr_code_review": {
           "has": true,
-          "from": "Free",
-          "text": "Every plan; CI review and /review",
+          "from": null,
+          "text": "In CI or with /review; plan not stated",
           "source": "https://docs.factory.com/automations/code-review-ci.md"
         },
         "mcp": {
@@ -3178,6 +3178,7 @@
         "https://docs.factory.com/harness/mcp.md",
         "https://docs.factory.com/environments/prerequisites.md",
         "https://docs.factory.com/automations/code-review-ci.md",
+        "https://docs.factory.com/automations/code-review.md",
         "https://docs.factory.com/factory-app/overview.md",
         "https://docs.factory.com/llms.txt",
         "https://factory.com/news/5-billion-valuation",
