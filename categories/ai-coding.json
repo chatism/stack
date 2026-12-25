@@ -622,7 +622,7 @@
         "cloud_agents": {
           "has": null,
           "from": null,
-          "text": "Slack agents in early access; pull requests not stated",
+          "text": "Slack agents in early access",
           "source": "https://opencode.ai/console/integrations/slack"
         },
         "pr_code_review": {
@@ -669,8 +669,8 @@
         },
         "zero_data_retention": {
           "has": true,
-          "from": "Free",
-          "text": "Some free and Go models, 0 days",
+          "from": "Go",
+          "text": "Some Go models; others keep your data",
           "source": "https://opencode.ai/docs/go/"
         },
         "saml_sso": {
