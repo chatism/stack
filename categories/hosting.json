@@ -2480,8 +2480,8 @@
         "persistent_volumes": {
           "has": true,
           "from": "Pay as you go",
-          "text": "$0.30 per GB a month, one instance",
-          "source": "https://docs.sevalla.com/applications/disks"
+          "text": "$0.30 per GB a month",
+          "source": "https://docs.sevalla.com/billing/pricing"
         },
         "managed_postgres": {
           "has": true,
@@ -2589,11 +2589,14 @@
         "Sevalla's pricing page mentions $20 in credits valid for one month for new users.",
         "Static-site bandwidth beyond 100 GB is also $0.05/GB, and the allowance is shared across all static sites.",
         "The $5 H1 process cannot use custom domains for web processes.",
+        "A process with a disk attached can only run one instance.",
         "Free static hosting is under a fair use policy that the pricing page does not spell out, including for commercial use."
       ],
       "sources": [
         "https://sevalla.com/pricing/",
-        "https://docs.sevalla.com/billing/application-pricing"
+        "https://docs.sevalla.com/billing/application-pricing",
+        "https://docs.sevalla.com/billing/pricing",
+        "https://docs.sevalla.com/applications/disks"
       ]
     },
     {
