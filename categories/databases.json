@@ -772,7 +772,7 @@
       "website": "https://turso.tech",
       "domain": "turso.tech",
       "pricing_url": "https://turso.tech/pricing",
-      "status": "acquired: by Supabase, 2026-10-02",
+      "status": "acquired: by Supabase, announced 2026-10-02",
       "tagline": "SQLite-compatible databases, built to run thousands per app",
       "best_for": "You want a separate database for each user or tenant.",
       "pricing_model": "plan fee plus rows read/written",

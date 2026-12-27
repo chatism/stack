@@ -323,8 +323,8 @@
     "date": "2026-10-02",
     "category": "databases",
     "tool": "turso",
-    "text": "Supabase is buying Turso. Turso keeps operating and says nothing changes for existing users.",
-    "source": "https://supabase.com/blog/supabase-is-acquiring-turso",
+    "text": "Turso is now part of Supabase, which announced the purchase on 2 October 2026. Turso keeps running, under Supabase's terms of service.",
+    "source": "https://turso.tech/blog/turso-is-joining-supabase",
     "tags": [
       "Acquisition"
     ]
