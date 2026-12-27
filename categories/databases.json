@@ -548,13 +548,13 @@
       "notes": [
         "Launch has no monthly minimum: $0.106 per CU-hour, $0.35 per GB-month and $1.50 per extra branch each month.",
         "Free suspends compute after 5 minutes idle and this cannot be turned off; Launch can disable it.",
-        "Databricks announced it was buying Neon in May 2025, and the pricing page now carries Databricks branding.",
+        "Neon is part of Databricks, which announced the purchase in May 2025.",
         "The code is Apache-2.0, but its repository documents only a local setup for experiments, not self-hosting."
       ],
       "sources": [
         "https://neon.com/pricing",
         "https://neon.com/docs/introduction/plans",
-        "https://neon.tech/databricks-faq",
+        "https://neon.com/about-us",
         "https://databricks.com/company/newsroom/press-releases/databricks-agrees-acquire-neon-help-developers-deliver-ai-systems",
         "https://github.com/neondatabase/neon"
       ]
