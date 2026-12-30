@@ -3394,10 +3394,10 @@
       },
       "features": {
         "code_completion": {
-          "has": null,
+          "has": false,
           "from": null,
-          "text": "Not stated",
-          "source": null
+          "text": "Removed in v7.9.0, December 2026",
+          "source": "https://github.com/Kilo-Org/kilocode/pull/16698"
         },
         "terminal_agent": {
           "has": true,
@@ -3537,7 +3537,8 @@
         "https://kilo.ai/terms",
         "https://kilo.ai/open",
         "https://www.anaconda.com/blog/anaconda-acquires-kilo-code",
-        "https://kilo.ai/docs/getting-started/using-kilo-for-free"
+        "https://kilo.ai/docs/getting-started/using-kilo-for-free",
+        "https://github.com/Kilo-Org/kilocode/pull/16698"
       ]
     }
   ]
