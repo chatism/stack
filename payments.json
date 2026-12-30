@@ -3953,34 +3953,34 @@
           "percent": 5.0,
           "fixed": 0.0,
           "basis": "per transaction, no monthly subscription",
-          "source": "https://payhip.com/pricing"
+          "source": "https://help.payhip.com/article/102-billing-and-upgrading"
         },
         {
           "name": "platform fee (Plus)",
           "percent": 2.0,
           "fixed": 0.0,
           "basis": "per transaction, plus a $29 monthly subscription",
-          "source": "https://payhip.com/pricing"
+          "source": "https://help.payhip.com/article/102-billing-and-upgrading"
         },
         {
           "name": "platform fee (Pro)",
           "percent": 0.0,
           "fixed": 0.0,
           "basis": "per transaction, plus a $99 monthly subscription",
-          "source": "https://payhip.com/pricing"
+          "source": "https://help.payhip.com/article/102-billing-and-upgrading"
         },
         {
           "name": "payment processor fees",
           "percent": null,
           "fixed": null,
           "basis": "Stripe, PayPal or another connected processor charges its own standard fees on every plan",
-          "source": "https://payhip.com/pricing"
+          "source": "https://help.payhip.com/article/102-billing-and-upgrading"
         }
       ],
       "handles_tax": {
         "value": "partial",
-        "detail": "Payhip acts as reseller for digital EU and UK VAT and remits most US sales tax and Canadian GST/HST and PST; the seller handles other taxes.",
-        "source": "https://payhip.com/eu-vat"
+        "detail": "Payhip collects and pays digital EU and UK VAT, most US sales tax and Canadian GST/HST and PST; the seller handles other taxes.",
+        "source": "https://help.payhip.com/article/392-us-sales-tax"
       },
       "seller_availability": {
         "summary": "Sellers worldwide can sell by connecting one of 13 supported payment processors.",
@@ -4001,8 +4001,8 @@
         "hosted_checkout": {
           "has": true,
           "from": "Free Forever",
-          "text": "Hosted checkout page, customisable",
-          "source": "https://payhip.com/terms"
+          "text": "Checkout page on payhip.com",
+          "source": "https://help.payhip.com/article/126-direct-checkout-link"
         },
         "payment_links": {
           "has": true,
@@ -4019,8 +4019,8 @@
         "in_person_payments": {
           "has": null,
           "from": null,
-          "text": "Not documented either way",
-          "source": "https://payhip.com/pricing"
+          "text": "Not published",
+          "source": null
         },
         "subscriptions": {
           "has": true,
@@ -4031,8 +4031,8 @@
         "usage_billing": {
           "has": null,
           "from": null,
-          "text": "Not documented either way",
-          "source": "https://payhip.com/pricing"
+          "text": "Not published",
+          "source": null
         },
         "invoicing": {
           "has": false,
@@ -4053,22 +4053,22 @@
           "source": "https://help.payhip.com/article/303-set-up-recurring-payments"
         },
         "merchant_of_record": {
-          "has": false,
+          "has": null,
           "from": null,
-          "text": "Reseller for EU/UK digital VAT only",
-          "source": "https://payhip.com/eu-vat"
+          "text": "Not published",
+          "source": null
         },
         "tax_calculation": {
           "has": true,
           "from": "Free Forever",
           "text": "EU/UK VAT, US and Canadian sales tax",
-          "source": "https://payhip.com/eu-vat"
+          "source": "https://help.payhip.com/article/392-us-sales-tax"
         },
         "fraud_tools": {
           "has": null,
           "from": null,
-          "text": "Not documented either way",
-          "source": "https://payhip.com/pricing"
+          "text": "Not published",
+          "source": null
         },
         "marketplace_payouts": {
           "has": true,
