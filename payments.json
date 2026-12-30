@@ -3980,7 +3980,7 @@
       "notes": [
         "Lower rates are available on request at higher sales volumes.",
         "Payouts are weekly and delayed 7 to 30 days, and Fungies may hold a rolling reserve of up to 20% depending on risk level.",
-        "Fungies' pricing page advertises 250+ payment methods, while its help centre lists only cards, Apple Pay and Google Pay.",
+        "Fungies' pricing page advertises 250+ payment methods, while its payment methods page lists only cards, Apple Pay and Google Pay.",
         "Fungies plans to launch a rebuilt platform in Q1 2027."
       ],
       "features": {
@@ -3999,7 +3999,7 @@
         "local_payment_methods": {
           "has": null,
           "from": null,
-          "text": "Help centre lists cards and wallets",
+          "text": "Methods page lists cards and wallets",
           "source": "https://help.fungies.io/getting-paid/customer-payment-methods"
         },
         "in_person_payments": {
@@ -4063,10 +4063,10 @@
           "source": "https://help.fungies.io/selling/prohibited-business-and-products"
         },
         "license_keys": {
-          "has": true,
-          "from": "Pay as you go",
-          "text": "Delivers game keys you upload",
-          "source": "https://help.fungies.io/for-end-users/how-to-buy-a-game-key"
+          "has": null,
+          "from": null,
+          "text": "Uploaded keys; validation not published",
+          "source": "https://help.fungies.io/selling/managing-game-keys"
         }
       },
       "shots": [],
