@@ -2221,9 +2221,9 @@
         },
         "high_availability": {
           "has": true,
-          "from": "Free",
-          "text": "Every plan; multi-zone with Prod Pack",
-          "source": "https://upstash.com/docs/redis/features/replication"
+          "from": "Add-on",
+          "text": "Prod Pack, $200 a month per database",
+          "source": "https://upstash.com/pricing/redis"
         },
         "self_hosting": {
           "has": null,
