@@ -3932,6 +3932,157 @@
           "source": "https://razorpay.com/"
         }
       ]
+    },
+    {
+      "id": "fungies",
+      "name": "Fungies",
+      "website": "https://fungies.io",
+      "pricing_url": "https://fungies.io/pricing/",
+      "kind": "mor",
+      "status": "active",
+      "card_fee": {
+        "percent": 5.0,
+        "fixed": 0.5,
+        "currency": "USD",
+        "applies_to": "per successful sale, including payment processing, tax, fraud screening and chargeback handling",
+        "source": "https://help.fungies.io/for-game-developers/platform-fees"
+      },
+      "extra_fees": [
+        {
+          "name": "dispute",
+          "percent": null,
+          "fixed": null,
+          "basis": "if a chargeback is lost, the disputed amount and the dispute fee are deducted from later payouts; Fungies does not publish the fee amount",
+          "source": "https://help.fungies.io/for-game-developers/platform-fees"
+        },
+        {
+          "name": "refund",
+          "percent": null,
+          "fixed": null,
+          "basis": "the Fungies fee on the original sale is not returned when an order is refunded",
+          "source": "https://help.fungies.io/for-game-developers/platform-fees"
+        }
+      ],
+      "handles_tax": {
+        "value": "yes (merchant of record)",
+        "detail": "Fungies is the legal seller and calculates, collects and remits sales tax and VAT on every sale.",
+        "source": "https://help.fungies.io/for-game-developers/platform-fees"
+      },
+      "seller_availability": {
+        "summary": "Sellers in any country not on Fungies' prohibited list can apply, subject to verification; payouts are in EUR or USD.",
+        "source": "https://help.fungies.io/getting-paid/global-availability"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You sell software or games and want another company to take payments and handle sales tax and VAT as the legal seller.",
+      "notes": [
+        "Lower rates are available on request at higher sales volumes.",
+        "Payouts are weekly and delayed 7 to 30 days, and Fungies may hold a rolling reserve of up to 20% depending on risk level.",
+        "Fungies' pricing page advertises 250+ payment methods, while its help centre lists only cards, Apple Pay and Google Pay.",
+        "Fungies plans to launch a rebuilt platform in Q1 2027."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Hosted page, overlay or embed",
+          "source": "https://help.fungies.io/getting-paid/checkout-choice"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Copy a payment link from the dashboard",
+          "source": "https://help.fungies.io/for-saas-developers/hosted-checkout-more-payment-methods"
+        },
+        "local_payment_methods": {
+          "has": null,
+          "from": null,
+          "text": "Help centre lists cards and wallets",
+          "source": "https://help.fungies.io/getting-paid/customer-payment-methods"
+        },
+        "in_person_payments": {
+          "has": null,
+          "from": null,
+          "text": "Not documented either way",
+          "source": null
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Automatic renewals and plan options",
+          "source": "https://help.fungies.io/add-subscription-product"
+        },
+        "usage_billing": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "API charges for usage you calculate",
+          "source": "https://help.fungies.io/additional-charges-on-top-of-subscriptions"
+        },
+        "invoicing": {
+          "has": false,
+          "from": null,
+          "text": "Invoice after payment, not pay later",
+          "source": "https://help.fungies.io/selling/invoices-and-receipts"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Cards, plan changes, cancel, invoices",
+          "source": "https://help.fungies.io/user-portal/core-features/subscription-management"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Retries failed renewals",
+          "source": "https://fungies.io/pricing/"
+        },
+        "merchant_of_record": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Legal seller for every sale",
+          "source": "https://help.fungies.io/legal/seller-terms-of-use"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Sales tax and VAT by buyer country",
+          "source": "https://help.fungies.io/getting-paid/global-availability"
+        },
+        "fraud_tools": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Every payment screened, plus 3-D Secure",
+          "source": "https://help.fungies.io/getting-paid/customer-payment-methods"
+        },
+        "marketplace_payouts": {
+          "has": false,
+          "from": null,
+          "text": "Multi-seller marketplaces not allowed",
+          "source": "https://help.fungies.io/selling/prohibited-business-and-products"
+        },
+        "license_keys": {
+          "has": true,
+          "from": "Pay as you go",
+          "text": "Delivers game keys you upload",
+          "source": "https://help.fungies.io/for-end-users/how-to-buy-a-game-key"
+        }
+      },
+      "shots": [],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted",
+          "source": "https://help.fungies.io/for-saas-developers/fungies-mcp/cursor-claude-vs-code-integration"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://help.fungies.io/llms.txt"
+        }
+      },
+      "used_by": []
     }
   ]
 }
