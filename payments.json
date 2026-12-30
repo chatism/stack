@@ -146,6 +146,171 @@
   ],
   "tools": [
     {
+      "id": "payhip",
+      "name": "Payhip",
+      "website": "https://payhip.com",
+      "pricing_url": "https://payhip.com/pricing",
+      "kind": "billing",
+      "status": "active",
+      "card_fee": {
+        "percent": null,
+        "fixed": null,
+        "currency": null,
+        "applies_to": "not a processor: card fees are charged by the connected processor (13 integrations)",
+        "source": "https://help.payhip.com/article/173-how-do-i-get-paid"
+      },
+      "extra_fees": [
+        {
+          "name": "platform fee (Free Forever)",
+          "percent": 5.0,
+          "fixed": 0.0,
+          "basis": "per transaction, no monthly subscription",
+          "source": "https://payhip.com/pricing"
+        },
+        {
+          "name": "platform fee (Plus)",
+          "percent": 2.0,
+          "fixed": 0.0,
+          "basis": "per transaction, plus a $29 monthly subscription",
+          "source": "https://payhip.com/pricing"
+        },
+        {
+          "name": "platform fee (Pro)",
+          "percent": 0.0,
+          "fixed": 0.0,
+          "basis": "per transaction, plus a $99 monthly subscription",
+          "source": "https://payhip.com/pricing"
+        },
+        {
+          "name": "payment processor fees",
+          "percent": null,
+          "fixed": null,
+          "basis": "Stripe, PayPal or another connected processor charges its own standard fees on every plan",
+          "source": "https://payhip.com/pricing"
+        }
+      ],
+      "handles_tax": {
+        "value": "partial",
+        "detail": "Payhip acts as reseller for digital EU and UK VAT and remits most US sales tax and Canadian GST/HST and PST; the seller handles other taxes.",
+        "source": "https://payhip.com/eu-vat"
+      },
+      "seller_availability": {
+        "summary": "Sellers worldwide can sell by connecting one of 13 supported payment processors.",
+        "source": "https://help.payhip.com/article/173-how-do-i-get-paid"
+      },
+      "open_source": {
+        "value": false,
+        "repo": null
+      },
+      "best_for": "You sell downloads, courses or memberships and want your existing Stripe or PayPal account to receive the payments.",
+      "notes": [
+        "Every plan includes all features; paid plans only reduce Payhip's transaction fee.",
+        "Recurring payments require Stripe and are limited to bundles, memberships, courses and coaching products.",
+        "You can turn off Payhip's handling of digital EU and UK VAT and manage those taxes yourself.",
+        "Payhip does not handle sales tax for Colorado, Missouri, Mississippi or Wyoming, or Quebec sales tax."
+      ],
+      "features": {
+        "hosted_checkout": {
+          "has": true,
+          "from": "Free Forever",
+          "text": "Hosted checkout page, customisable",
+          "source": "https://payhip.com/terms"
+        },
+        "payment_links": {
+          "has": true,
+          "from": "Free Forever",
+          "text": "Product and direct checkout links",
+          "source": "https://help.payhip.com/article/126-direct-checkout-link"
+        },
+        "local_payment_methods": {
+          "has": true,
+          "from": "Free Forever",
+          "text": "iDEAL, Bancontact, BLIK via processors",
+          "source": "https://help.payhip.com/article/341-connecting-your-mollie-account"
+        },
+        "in_person_payments": {
+          "has": null,
+          "from": null,
+          "text": "Not documented either way",
+          "source": "https://payhip.com/pricing"
+        },
+        "subscriptions": {
+          "has": true,
+          "from": "Free Forever",
+          "text": "Stripe only; weekly to annual billing",
+          "source": "https://help.payhip.com/article/303-set-up-recurring-payments"
+        },
+        "usage_billing": {
+          "has": null,
+          "from": null,
+          "text": "Not documented either way",
+          "source": "https://payhip.com/pricing"
+        },
+        "invoicing": {
+          "has": false,
+          "from": null,
+          "text": "Buyer downloads invoice after payment",
+          "source": "https://help.payhip.com/article/119-can-i-get-an-invoice"
+        },
+        "customer_portal": {
+          "has": true,
+          "from": "Free Forever",
+          "text": "Update card, cancel, get invoices",
+          "source": "https://help.payhip.com/article/377-update-payment-or-card"
+        },
+        "dunning": {
+          "has": true,
+          "from": "Free Forever",
+          "text": "Retries and three emails in 20 days",
+          "source": "https://help.payhip.com/article/303-set-up-recurring-payments"
+        },
+        "merchant_of_record": {
+          "has": false,
+          "from": null,
+          "text": "Reseller for EU/UK digital VAT only",
+          "source": "https://payhip.com/eu-vat"
+        },
+        "tax_calculation": {
+          "has": true,
+          "from": "Free Forever",
+          "text": "EU/UK VAT, US and Canadian sales tax",
+          "source": "https://payhip.com/eu-vat"
+        },
+        "fraud_tools": {
+          "has": null,
+          "from": null,
+          "text": "Not documented either way",
+          "source": "https://payhip.com/pricing"
+        },
+        "marketplace_payouts": {
+          "has": true,
+          "from": "Free Forever",
+          "text": "Up to 3 collaborators, via PayPal",
+          "source": "https://help.payhip.com/article/322-collaborations"
+        },
+        "license_keys": {
+          "has": true,
+          "from": "Free Forever",
+          "text": "Generated on purchase, verification API",
+          "source": "https://help.payhip.com/article/317-software-license-keys-new"
+        }
+      },
+      "shots": [],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": null,
+          "text": null,
+          "source": null
+        }
+      },
+      "used_by": []
+    },
+    {
       "id": "stripe",
       "name": "Stripe",
       "website": "https://stripe.com",
