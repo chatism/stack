@@ -21,6 +21,10 @@
       "label": "Custom domain"
     },
     {
+      "key": "paid_cut",
+      "label": "Cut of paid memberships"
+    },
+    {
       "key": "open_source",
       "label": "Open source or self-host"
     }
@@ -58,7 +62,7 @@
     },
     {
       "key": "search_indexing",
-      "label": "Indexed by search engines",
+      "label": "Search engine indexing",
       "group": "Reach and brand",
       "about": "Public posts show up in Google and other search engines, so answers bring in new visitors instead of staying behind a login."
     },
@@ -217,14 +221,19 @@
           "source": "https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover"
         },
         "custom_domain": {
-          "text": null,
+          "text": "No; discord.gg link only",
           "value": null,
-          "source": null
+          "source": "https://support.discord.com/hc/en-us/articles/115001542132-Custom-Invite-Link"
+        },
+        "paid_cut": {
+          "text": "10% plus 6% processing (desktop)",
+          "value": 10,
+          "source": "https://support.discord.com/hc/en-us/articles/5330075836311-Monetization-Terms"
         },
         "open_source": {
-          "text": null,
+          "text": "No, hosted only",
           "value": null,
-          "source": null
+          "source": "https://discord.com/terms"
         }
       },
       "features": {
@@ -265,10 +274,10 @@
           "source": "https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover"
         },
         "custom_domain": {
-          "has": null,
+          "has": false,
           "from": null,
-          "text": "Not published",
-          "source": "https://discord.com/"
+          "text": "Not offered; discord.gg link only",
+          "source": "https://support.discord.com/hc/en-us/articles/115001542132-Custom-Invite-Link"
         },
         "mobile_app": {
           "has": true,
@@ -307,10 +316,10 @@
           "source": "https://docs.discord.com/developers/events/gateway"
         },
         "self_hosting": {
-          "has": null,
+          "has": false,
           "from": null,
-          "text": "Not published",
-          "source": "https://discord.com/"
+          "text": "Not offered",
+          "source": "https://discord.com/terms"
         }
       },
       "shots": [
@@ -391,7 +400,10 @@
         "https://www.discord.com/nitro",
         "https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover",
         "https://support.discord.com/hc/en-us/articles/44049845164823-Discoverable-Server-Web-Presence",
-        "https://support.discord.com/hc/en-us/articles/360033931551-Getting-Started"
+        "https://support.discord.com/hc/en-us/articles/360033931551-Getting-Started",
+        "https://support.discord.com/hc/en-us/articles/115001542132-Custom-Invite-Link",
+        "https://support.discord.com/hc/en-us/articles/5330075836311-Monetization-Terms",
+        "https://discord.com/terms"
       ]
     },
     {
@@ -432,10 +444,15 @@
           "value": null,
           "source": null
         },
-        "open_source": {
-          "text": null,
+        "paid_cut": {
+          "text": "No paid memberships",
           "value": null,
-          "source": null
+          "source": "https://slack.com/pricing"
+        },
+        "open_source": {
+          "text": "No, hosted only",
+          "value": null,
+          "source": "https://slack.com/pricing"
         }
       },
       "features": {
@@ -618,9 +635,14 @@
           "source": "https://blog.discourse.org/2021/11/discourse-forum-seo/"
         },
         "custom_domain": {
-          "text": "Pro ($100/mo) and up",
+          "text": "Yes, Pro ($100/mo) and up",
           "value": null,
           "source": "https://www.discourse.org/pricing"
+        },
+        "paid_cut": {
+          "text": "Not stated; your own Stripe account",
+          "value": null,
+          "source": "https://www.discourse.org/plugins/subscriptions"
         },
         "open_source": {
           "text": "Yes, GPL-2.0-or-later",
@@ -807,7 +829,8 @@
         "https://www.discourse.org/pricing",
         "https://github.com/discourse/discourse",
         "https://blog.discourse.org/2021/11/discourse-forum-seo/",
-        "https://meta.discourse.org/t/google-search-indexing-and-discourse/154240"
+        "https://meta.discourse.org/t/google-search-indexing-and-discourse/154240",
+        "https://www.discourse.org/plugins/subscriptions"
       ]
     },
     {
@@ -843,14 +866,19 @@
           "source": "https://help.circle.so/p/administration/site-management/customizing-seo-information"
         },
         "custom_domain": {
-          "text": "All plans",
+          "text": "Yes, every plan",
           "value": null,
           "source": "https://circle.so/pricing"
         },
+        "paid_cut": {
+          "text": "2% plus card fees (Professional)",
+          "value": 2,
+          "source": "https://help.circle.so/p/payments/paywall-setup/paywall-transaction-fees"
+        },
         "open_source": {
-          "text": null,
+          "text": "No, hosted only",
           "value": null,
-          "source": null
+          "source": "https://circle.so/pricing"
         }
       },
       "features": {
@@ -1016,13 +1044,14 @@
         }
       ],
       "notes": [
-        "Plans: Professional $89, Business $199, Scale $419 (annual billing), Circle Plus custom; transaction fees 2%, 1%, 1%, 0.5%.",
+        "Plans: Professional $89, Business $199, Scale $419 (annual billing), Circle Plus custom; transaction fees 2%, 1%, 1%, 0.5%, on top of Stripe's card fees.",
         "The pricing page lists no monthly-billing prices.",
         "Per Circle's help docs, only public communities can be indexed; there are site-wide and per-space SEO controls."
       ],
       "sources": [
         "https://circle.so/pricing",
-        "https://help.circle.so/p/administration/site-management/customizing-seo-information"
+        "https://help.circle.so/p/administration/site-management/customizing-seo-information",
+        "https://help.circle.so/p/payments/paywall-setup/paywall-transaction-fees"
       ]
     },
     {
@@ -1062,10 +1091,15 @@
           "value": null,
           "source": "https://help.skool.com/article/121-how-to-change-my-group-url"
         },
+        "paid_cut": {
+          "text": "10% + 30c, card fees included (Hobby)",
+          "value": 10,
+          "source": "https://help.skool.com/article/86-subscriptions-faq"
+        },
         "open_source": {
-          "text": null,
+          "text": "No, hosted only",
           "value": null,
-          "source": null
+          "source": "https://www.skool.com/pricing"
         }
       },
       "features": {
@@ -1214,7 +1248,8 @@
       },
       "used_by": [],
       "notes": [
-        "Hobby $9 with a 10% transaction fee; Pro $99 with 2.9%.",
+        "Hobby is $9 and keeps 10% + 30c of each payment. Pro is $99 and keeps 2.9% + 30c, or 3.9% + 30c above $900. Card processing is included, and Skool collects and files sales tax and VAT for you.",
+        "Growth Boost, on by default, takes another 30% of payments from members Skool brings you.",
         "The pricing page lists a custom URL on both plans, but the help centre says changing the group's skool.com URL is Pro only; neither mentions your own domain. The page also shows a '2 months free' banner without saying how it applies.",
         "Indexing evidence comes from posts inside Skool communities, not a help-center article."
       ],
@@ -1222,7 +1257,8 @@
         "https://www.skool.com/pricing",
         "https://www.skool.com/educate/seo-2",
         "https://www.skool.com/community/seo-for-skool",
-        "https://help.skool.com/article/121-how-to-change-my-group-url"
+        "https://help.skool.com/article/121-how-to-change-my-group-url",
+        "https://help.skool.com/article/86-subscriptions-faq"
       ]
     },
     {
@@ -1258,14 +1294,19 @@
           "source": "https://docs.onmighty.com/for-hosts/marketing-features/how-does-seo-work-for-my-mighty-network"
         },
         "custom_domain": {
-          "text": "All plans",
+          "text": "Yes, every plan",
           "value": null,
           "source": "https://www.onmighty.com/pricing"
         },
+        "paid_cut": {
+          "text": "2% plus card fees (Starter)",
+          "value": 2,
+          "source": "https://docs.onmighty.com/for-hosts/payments-and-access/does-mighty-networks-charge-a-transaction-fee"
+        },
         "open_source": {
-          "text": null,
+          "text": "No, hosted only",
           "value": null,
-          "source": null
+          "source": "https://www.onmighty.com/pricing"
         }
       },
       "features": {
@@ -1420,14 +1461,15 @@
         }
       ],
       "notes": [
-        "Starter $95 monthly or $79 annual; Momentum $251/$209; Path to Pro $503/$419; revenue share 2%, 1%, 1%.",
+        "Starter $95 monthly or $79 annual; Momentum $251/$209; Path to Pro $503/$419; revenue share 2%, 1%, 1%, on top of Stripe's card fees.",
         "mightynetworks.com/pricing now redirects to onmighty.com/pricing.",
         "Search indexing needs Momentum or above (Scale on legacy plans); posts are indexed only if anyone can view the community, otherwise just the landing page."
       ],
       "sources": [
         "https://www.onmighty.com/pricing",
         "https://faq.mightynetworks.com/en/articles/3825257-how-does-seo-work-for-my-mighty-network",
-        "https://docs.onmighty.com/for-hosts/marketing-features/how-does-seo-work-for-my-mighty-network"
+        "https://docs.onmighty.com/for-hosts/marketing-features/how-does-seo-work-for-my-mighty-network",
+        "https://docs.onmighty.com/for-hosts/payments-and-access/does-mighty-networks-charge-a-transaction-fee"
       ]
     },
     {
@@ -1463,14 +1505,19 @@
           "source": "https://bettermode.com/product/discussions"
         },
         "custom_domain": {
-          "text": "Starter ($149/mo) and up",
+          "text": "Yes, every plan (from $149/mo)",
           "value": null,
           "source": "https://bettermode.com/pricing"
         },
-        "open_source": {
-          "text": null,
+        "paid_cut": {
+          "text": "No paid memberships",
           "value": null,
-          "source": null
+          "source": "https://bettermode.com/comparison/bettermode-vs-circle"
+        },
+        "open_source": {
+          "text": "No, hosted only",
+          "value": null,
+          "source": "https://bettermode.com/product/feature-index-bettermode"
         }
       },
       "features": {
@@ -1629,7 +1676,9 @@
       "sources": [
         "https://bettermode.com/pricing",
         "https://bettermode.com/product/discussions",
-        "https://bettermode.com/hub/content-management/post/how-to-configure-seo-settings-Rw0fF2EFOtwEDPy"
+        "https://bettermode.com/hub/content-management/post/how-to-configure-seo-settings-Rw0fF2EFOtwEDPy",
+        "https://bettermode.com/comparison/bettermode-vs-circle",
+        "https://bettermode.com/product/feature-index-bettermode"
       ]
     },
     {
@@ -1668,6 +1717,11 @@
           "text": null,
           "value": null,
           "source": null
+        },
+        "paid_cut": {
+          "text": "Sponsors: 0%, up to 6% from orgs",
+          "value": null,
+          "source": "https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/about-github-sponsors-for-open-source-contributors"
         },
         "open_source": {
           "text": null,
@@ -1809,7 +1863,8 @@
         "https://docs.github.com/en/discussions/quickstart",
         "https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/about-discussions",
         "https://github.com/pricing",
-        "https://docs.github.com/en/enterprise-server@latest/discussions/quickstart"
+        "https://docs.github.com/en/enterprise-server@latest/discussions/quickstart",
+        "https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/about-github-sponsors-for-open-source-contributors"
       ]
     },
     {
@@ -1835,19 +1890,24 @@
           "source": "https://flarum.org"
         },
         "paid_from": {
-          "text": null,
+          "text": "No paid plans; some paid extensions",
           "value": null,
-          "source": null
+          "source": "https://docs.flarum.org/extensions/"
         },
         "search_indexed": {
-          "text": null,
+          "text": "Yes; posts served as plain HTML",
           "value": null,
-          "source": null
+          "source": "https://github.com/flarum/framework/blob/2.x/framework/core/views/frontend/content/discussion.blade.php"
         },
         "custom_domain": {
-          "text": null,
+          "text": "Yes, any domain you host it on",
           "value": null,
-          "source": null
+          "source": "https://docs.flarum.org/config/"
+        },
+        "paid_cut": {
+          "text": "No paid memberships built in",
+          "value": null,
+          "source": "https://docs.flarum.org/extensions/"
         },
         "open_source": {
           "text": "Yes, MIT",
@@ -1993,14 +2053,19 @@
         }
       ],
       "notes": [
-        "Flarum 2.1.0 was released on GitHub on 21 December 2026, though flarum.org still calls 2.0.0 the stable release; the 1.8 line gets only security and critical fixes.",
+        "Flarum 2.1.2 and 1.8.24, released on 30 December 2026, fix a high-severity cross-site scripting flaw. Flarum 1 reaches end of life on 31 December 2026.",
         "No hosted or managed service is mentioned on flarum.org; hosting cost is your own.",
         "flarum.org makes no claim about search-engine indexing."
       ],
       "sources": [
         "https://flarum.org",
         "https://github.com/flarum/flarum",
-        "https://github.com/flarum/framework/releases/tag/v2.1.0"
+        "https://github.com/flarum/framework/releases/tag/v2.1.2",
+        "https://discuss.flarum.org/d/40795-flarum-212-and-1824-security-release",
+        "https://discuss.flarum.org/d/40691-flarum-1-reaches-end-of-life-on-31-december-2026-time-to-move-to-flarum-2",
+        "https://docs.flarum.org/extensions/",
+        "https://github.com/flarum/framework/blob/2.x/framework/core/views/frontend/content/discussion.blade.php",
+        "https://docs.flarum.org/config/"
       ]
     },
     {
@@ -2036,14 +2101,19 @@
           "source": "https://help.heartbeat.chat/hc/en-us/articles/52011103669521-How-to-get-your-public-pages-on-Google-and-other-search-engines"
         },
         "custom_domain": {
-          "text": "Build ($40/mo) and up",
+          "text": "Yes, every plan",
           "value": null,
           "source": "https://www.heartbeat.chat/pricing"
         },
+        "paid_cut": {
+          "text": "5% plus card fees (Build)",
+          "value": 5,
+          "source": "https://help.heartbeat.chat/hc/en-us/articles/49707083449745-What-are-Heartbeat-s-payment-processing-fees"
+        },
         "open_source": {
-          "text": null,
+          "text": "No, hosted only",
           "value": null,
-          "source": null
+          "source": "https://www.heartbeat.chat/pricing"
         }
       },
       "features": {
@@ -2209,7 +2279,8 @@
       "sources": [
         "https://www.heartbeat.chat/pricing",
         "https://www.heartbeat.chat/",
-        "https://help.heartbeat.chat/hc/en-us/articles/52011103669521-How-to-get-your-public-pages-on-Google-and-other-search-engines"
+        "https://help.heartbeat.chat/hc/en-us/articles/52011103669521-How-to-get-your-public-pages-on-Google-and-other-search-engines",
+        "https://help.heartbeat.chat/hc/en-us/articles/49707083449745-What-are-Heartbeat-s-payment-processing-fees"
       ]
     },
     {
@@ -2245,9 +2316,14 @@
           "source": "https://github.com/AnswerOverflow/AnswerOverflow"
         },
         "custom_domain": {
-          "text": "Advanced, $250/mo",
+          "text": "Yes, Advanced ($250/mo)",
           "value": null,
           "source": "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/main-site/src/app/(main-site)/about/client.tsx"
+        },
+        "paid_cut": {
+          "text": "No paid memberships",
+          "value": null,
+          "source": "https://www.answeroverflow.com/pricing"
         },
         "open_source": {
           "text": "Yes, MIT",
@@ -2399,7 +2475,8 @@
       "sources": [
         "https://github.com/AnswerOverflow/AnswerOverflow",
         "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/apps/main-site/src/app/(main-site)/about/client.tsx",
-        "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/LICENSE.md"
+        "https://github.com/AnswerOverflow/AnswerOverflow/blob/main/LICENSE.md",
+        "https://www.answeroverflow.com/pricing"
       ]
     },
     {
@@ -2439,10 +2516,15 @@
           "value": null,
           "source": null
         },
-        "open_source": {
-          "text": null,
+        "paid_cut": {
+          "text": "No paid memberships",
           "value": null,
-          "source": null
+          "source": "https://khoros.ai/khoros-vs-discourse/"
+        },
+        "open_source": {
+          "text": "No, SaaS only",
+          "value": null,
+          "source": "https://khoros.ai/khoros-vs-discourse/"
         }
       },
       "features": {
@@ -2590,7 +2672,8 @@
       "sources": [
         "https://khoros.ai/?fromcom=1&",
         "https://mergr.com/vista-equity-partners-acquires-khoros",
-        "https://khoros.ai/"
+        "https://khoros.ai/",
+        "https://khoros.ai/khoros-vs-discourse/"
       ]
     }
   ]

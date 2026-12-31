@@ -3937,7 +3937,7 @@
       "id": "payhip",
       "name": "Payhip",
       "website": "https://payhip.com",
-      "pricing_url": "https://payhip.com/pricing",
+      "pricing_url": "https://help.payhip.com/article/102-billing-and-upgrading",
       "kind": "billing",
       "status": "active",
       "card_fee": {
