@@ -206,12 +206,12 @@
       "self_host": false,
       "facts": {
         "free_tier": {
-          "text": "Free download; no server plan listed",
+          "text": "Free for servers",
           "value": null,
           "source": "https://support.discord.com/hc/en-us/articles/360033931551-Getting-Started"
         },
         "paid_from": {
-          "text": "No server plan; Nitro Basic $2.99/user",
+          "text": "No paid server plans; Nitro Basic is $2.99/mo per user",
           "value": null,
           "source": "https://www.discord.com/nitro"
         },

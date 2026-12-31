@@ -1101,7 +1101,7 @@
           "source": "https://www.simpleanalytics.com/pricing"
         },
         "paid_from": {
-          "text": "£20/mo from 100k pageviews",
+          "text": "£20/mo for 100k pageviews",
           "value": null,
           "source": "https://www.simpleanalytics.com/pricing"
         },
@@ -1730,7 +1730,7 @@
           "source": "https://amplitude.com/pricing"
         },
         "paid_from": {
-          "text": "Plus: starts at $0, usage-based",
+          "text": "$0 base, usage-based (Plus)",
           "value": 0,
           "source": "https://amplitude.com/pricing"
         },
@@ -2508,12 +2508,12 @@
       "self_host": true,
       "facts": {
         "free_tier": {
-          "text": "Self-host free; Cloud 21-day trial",
+          "text": "Free to self-host; 21-day Cloud trial",
           "value": null,
           "source": "https://matomo.org/start-free-analytics-trial/"
         },
         "paid_from": {
-          "text": "Cloud $26/mo (€22), 50k hits",
+          "text": "$26/mo for 50k hits (Cloud)",
           "value": 26,
           "source": "https://matomo.org/pricing/"
         },

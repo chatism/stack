@@ -74,6 +74,7 @@ function checkCategory(file, category) {
   if (!day(category.checked_on)) say(file, `"checked_on" isn't a date`);
   for (const feature of defined) text(feature, `${file} ${feature.key}`, ["key", "label", "group", "about"]);
   for (const key of features) if (!/^[a-z0-9_]+$/.test(key)) say(file, `feature key "${key}" takes lowercase letters, numbers and underscores only`);
+  for (const t of tools) if (t.checked_on !== undefined && !(day(t.checked_on) && t.checked_on > category.checked_on)) say(`${file} ${t.id}`, `"checked_on" has to be a date later than the file's`);
   for (const id of repeated(tools.map((t) => t.id))) say(file, `product id "${id}" is used twice`);
   for (const use of uses) {
     text(use, `${file} ${use.id}`, ["id", "title", "question", "why"]);

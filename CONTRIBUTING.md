@@ -6,7 +6,7 @@ Corrections, new products and Log entries are welcome, from users and from vendo
 
 1. Edit the file on GitHub, or [open a correction](https://github.com/chatism/stack/issues/new?template=correction.yml) if you'd rather not touch JSON.
 2. Change the fact and its `source` together. The source is the vendor's own page: pricing, docs, changelog or terms. Somebody else's blog post, a forum answer or an AI summary doesn't count.
-3. Leave `checked_on` as it is. It covers the whole file.
+3. Leave `checked_on` as it is. It is the day every fact in the file, or on that product, was read.
 4. Run `node check.mjs`. It runs on your pull request too.
 
 Prices are in US dollars, billed monthly, unless the vendor only quotes something else. If your country sees a different price, say which country.
