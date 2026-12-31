@@ -2126,6 +2126,197 @@
       "sources": [
         "https://thenile.dev/pricing"
       ]
+    },
+    {
+      "id": "upstash-redis",
+      "name": "Upstash Redis",
+      "website": "https://upstash.com/redis",
+      "domain": "upstash.com",
+      "pricing_url": "https://upstash.com/pricing/redis",
+      "status": "active",
+      "tagline": "Managed serverless Redis-compatible database with persistent storage",
+      "best_for": "You run serverless or edge functions and want a Redis-compatible database over HTTP or TCP.",
+      "pricing_model": "per command plus storage, or fixed plan",
+      "open_source": {
+        "value": false,
+        "repo": null,
+        "license": null
+      },
+      "self_host": false,
+      "facts": {
+        "engine": {
+          "text": "Redis-compatible",
+          "value": null,
+          "source": "https://upstash.com/docs/redis/help/faq"
+        },
+        "free_tier": {
+          "text": "250 MB, 500K commands/month",
+          "value": null,
+          "source": "https://upstash.com/pricing/redis"
+        },
+        "paid_from": {
+          "text": "$0 minimum, usage-based (Pay as You Go)",
+          "value": 0,
+          "source": "https://upstash.com/docs/common/concepts/scale-to-zero"
+        },
+        "scale_to_zero": {
+          "text": "Yes, Pay as You Go",
+          "value": null,
+          "source": "https://upstash.com/docs/common/concepts/scale-to-zero"
+        },
+        "branching": {
+          "text": "Yes, paid plans",
+          "value": null,
+          "source": "https://upstash.com/docs/redis/features/branching"
+        }
+      },
+      "features": {
+        "branching": {
+          "has": true,
+          "from": "Pay as You Go",
+          "text": "Paid plans; branches billed by usage",
+          "source": "https://upstash.com/docs/redis/features/branching"
+        },
+        "realtime": {
+          "has": true,
+          "from": null,
+          "text": "Keyspace notifications over Pub/Sub",
+          "source": "https://upstash.com/docs/redis/howto/keyspacenotifications"
+        },
+        "client_access": {
+          "has": null,
+          "from": null,
+          "text": "Read-only REST access for web and mobile",
+          "source": "https://upstash.com/docs/redis/features/restapi"
+        },
+        "vector_search": {
+          "has": true,
+          "from": null,
+          "text": "Built-in vector indexes",
+          "source": "https://upstash.com/docs/redis/commands/vector/overview"
+        },
+        "scale_to_zero": {
+          "has": true,
+          "from": "Pay as You Go",
+          "text": "Pay as You Go; storage still billed",
+          "source": "https://upstash.com/docs/redis/help/faq"
+        },
+        "read_replicas": {
+          "has": true,
+          "from": "Free",
+          "text": "One read region free; more on paid",
+          "source": "https://upstash.com/docs/redis/features/globaldatabase"
+        },
+        "database_per_tenant": {
+          "has": null,
+          "from": null,
+          "text": "Not published; up to 100 paid databases",
+          "source": "https://upstash.com/pricing/redis"
+        },
+        "pitr": {
+          "has": null,
+          "from": null,
+          "text": "Not published; manual and daily backups",
+          "source": "https://upstash.com/docs/redis/features/backup"
+        },
+        "high_availability": {
+          "has": true,
+          "from": "Add-on",
+          "text": "Prod Pack, $200 a month per database",
+          "source": "https://upstash.com/pricing/redis"
+        },
+        "self_hosting": {
+          "has": null,
+          "from": null,
+          "text": "Not published; managed cloud service",
+          "source": "https://upstash.com/redis"
+        },
+        "eu_region": {
+          "has": true,
+          "from": null,
+          "text": "Ireland and Frankfurt; Belgium on GCP",
+          "source": "https://upstash.com/docs/redis/features/globaldatabase"
+        },
+        "private_networking": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise; AWS PrivateLink, VPC peering",
+          "source": "https://upstash.com/docs/redis/features/security"
+        },
+        "hipaa": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise; BAA included",
+          "source": "https://upstash.com/docs/redis/help/managing-healthcare-data"
+        }
+      },
+      "shots": [],
+      "ai": {
+        "mcp": {
+          "has": true,
+          "text": "Hosted or runs on your computer",
+          "source": "https://upstash.com/docs/agent-resources/mcp"
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://upstash.com/docs/llms.txt"
+        }
+      },
+      "used_by": [
+        {
+          "name": "Supabase",
+          "source": "https://upstash.com/customers/supabase"
+        },
+        {
+          "name": "Zapier",
+          "source": "https://upstash.com/customers/zapier"
+        },
+        {
+          "name": "GitBook",
+          "source": "https://upstash.com/customers/gitbook"
+        },
+        {
+          "name": "Paul Smith",
+          "source": "https://upstash.com/customers/paul-smith"
+        },
+        {
+          "name": "The Met",
+          "source": "https://upstash.com/customers/the-met"
+        }
+      ],
+      "notes": [
+        "Pay as You Go costs $0.20 per 100K commands plus $0.25 per GB of storage on every replica, and fixed plans start at $10 a month.",
+        "Adding your first payment method moves every free resource on the account, including those of other Upstash products, to a paid plan.",
+        "Free databases that receive no requests are deleted after about 30 days of inactivity, and Upstash takes a backup before deleting them.",
+        "Upstash does not publish whether it offers point-in-time restore or a self-hosted version of its own service."
+      ],
+      "sources": [
+        "https://upstash.com/redis",
+        "https://upstash.com/pricing/redis",
+        "https://upstash.com/docs/redis/help/faq",
+        "https://upstash.com/docs/common/concepts/scale-to-zero",
+        "https://upstash.com/docs/redis/features/branching",
+        "https://upstash.com/docs/redis/howto/keyspacenotifications",
+        "https://upstash.com/docs/redis/features/restapi",
+        "https://upstash.com/docs/redis/commands/vector/overview",
+        "https://upstash.com/docs/redis/features/globaldatabase",
+        "https://upstash.com/docs/redis/features/backup",
+        "https://upstash.com/docs/redis/features/replication",
+        "https://upstash.com/docs/redis/features/security",
+        "https://upstash.com/docs/redis/help/managing-healthcare-data",
+        "https://upstash.com/docs/agent-resources/mcp",
+        "https://upstash.com/docs/llms.txt",
+        "https://upstash.com/customers/supabase",
+        "https://upstash.com/customers/zapier",
+        "https://upstash.com/customers/gitbook",
+        "https://upstash.com/customers/paul-smith",
+        "https://upstash.com/customers/the-met",
+        "https://upstash.com/docs/redis/overall/billing",
+        "https://upstash.com/trust/terms.pdf",
+        "https://upstash.com/about",
+        "https://upstash.com/docs/common/account/createaccount"
+      ]
     }
   ]
 }

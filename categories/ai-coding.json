@@ -3347,6 +3347,199 @@
         "https://factory.com/news/5-billion-valuation",
         "https://factory.com/legal/terms"
       ]
+    },
+    {
+      "id": "kilo-code",
+      "name": "Kilo Code",
+      "website": "https://kilo.ai",
+      "domain": "kilo.ai",
+      "pricing_url": "https://kilo.ai/pricing",
+      "status": "acquired: by Anaconda, announced 2026-07-15; now branded Kilo by Anaconda",
+      "tagline": "Open-source AI coding agent for VS Code, JetBrains and CLI",
+      "best_for": "You want to add a coding agent to VS Code, a JetBrains IDE or your terminal and choose between many AI model providers.",
+      "pricing_model": "free agent; per-user team plans or optional credit subscriptions, plus usage",
+      "open_source": {
+        "value": true,
+        "repo": "https://github.com/Kilo-Org/kilocode",
+        "license": "MIT"
+      },
+      "self_host": false,
+      "facts": {
+        "kind": {
+          "text": "Editor extension, plus CLI and cloud",
+          "value": null,
+          "source": "https://kilo.ai/docs/getting-started"
+        },
+        "free_tier": {
+          "text": "Yes, free, local or own-key models",
+          "value": null,
+          "source": "https://kilo.ai/pricing"
+        },
+        "paid_from": {
+          "text": "$18/user/mo (Teams, $15 yearly)",
+          "value": 18,
+          "unit": "user",
+          "source": "https://kilo.ai/docs/collaborate/teams/about-plans"
+        },
+        "top_plan": {
+          "text": "$199 (Kilo Pass Expert)",
+          "value": 199,
+          "source": "https://kilo.ai/pricing/kilo-pass"
+        },
+        "byok": {
+          "text": "Yes, API keys or ChatGPT subscription",
+          "value": true,
+          "source": "https://kilo.ai/docs/getting-started/byok"
+        }
+      },
+      "features": {
+        "code_completion": {
+          "has": false,
+          "from": null,
+          "text": "Removed in v7.9.0, December 2026",
+          "source": "https://github.com/Kilo-Org/kilocode/pull/16698"
+        },
+        "terminal_agent": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://kilo.ai/docs/code-with-ai/platforms/cli"
+        },
+        "existing_editor": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; VS Code and JetBrains",
+          "source": "https://kilo.ai/pricing/compare"
+        },
+        "cloud_agents": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; compute from $0.60/hour",
+          "source": "https://kilo.ai/docs/code-with-ai/platforms/cloud-agent"
+        },
+        "pr_code_review": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; compute $0.33/hour",
+          "source": "https://kilo.ai/pricing"
+        },
+        "mcp": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan",
+          "source": "https://kilo.ai/pricing/compare"
+        },
+        "multi_provider_models": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; 500+ models",
+          "source": "https://kilo.ai/pricing/compare"
+        },
+        "local_models": {
+          "has": true,
+          "from": "Free",
+          "text": "Every plan; Ollama, LM Studio",
+          "source": "https://kilo.ai/docs/automate/extending/local-models"
+        },
+        "hosting": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://kilo.ai/kilo-code/vs/lovable"
+        },
+        "built_in_backend": {
+          "has": false,
+          "from": null,
+          "text": "Not offered",
+          "source": "https://kilo.ai/kilo-code/vs/replit"
+        },
+        "visual_editing": {
+          "has": null,
+          "from": null,
+          "text": "Not stated",
+          "source": null
+        },
+        "zero_data_retention": {
+          "has": true,
+          "from": "Teams",
+          "text": "Supported on paid plans",
+          "source": "https://kilo.ai/security-and-compliance"
+        },
+        "saml_sso": {
+          "has": true,
+          "from": "Enterprise",
+          "text": "Enterprise only",
+          "source": "https://kilo.ai/security-and-compliance"
+        }
+      },
+      "shots": [],
+      "ai": {
+        "mcp": {
+          "has": null,
+          "text": null,
+          "source": null
+        },
+        "docs": {
+          "has": true,
+          "text": "llms.txt",
+          "source": "https://kilo.ai/docs/llms.txt"
+        }
+      },
+      "used_by": [
+        {
+          "name": "Meta",
+          "source": "https://kilo.ai"
+        },
+        {
+          "name": "Amazon",
+          "source": "https://kilo.ai"
+        },
+        {
+          "name": "Airbnb",
+          "source": "https://kilo.ai"
+        },
+        {
+          "name": "PayPal",
+          "source": "https://kilo.ai"
+        },
+        {
+          "name": "Square",
+          "source": "https://kilo.ai"
+        },
+        {
+          "name": "Red Hat",
+          "source": "https://kilo.ai"
+        }
+      ],
+      "notes": [
+        "Anaconda announced its acquisition of Kilo Code in July 2026, and the product is now branded Kilo by Anaconda.",
+        "Teams costs $18 per user a month billed monthly or $15 billed annually, and neither Teams nor Enterprise includes AI credits.",
+        "Individuals can subscribe to optional Kilo Pass credit plans for $19, $49 or $199 a month, and purchased credits expire one year after purchase.",
+        "Auto Free may send prompts to providers that log them and use them to improve their services."
+      ],
+      "sources": [
+        "https://kilo.ai",
+        "https://kilo.ai/pricing",
+        "https://github.com/Kilo-Org/kilocode",
+        "https://kilo.ai/docs/getting-started",
+        "https://kilo.ai/docs/collaborate/teams/about-plans",
+        "https://kilo.ai/pricing/kilo-pass",
+        "https://kilo.ai/docs/getting-started/byok",
+        "https://kilo.ai/docs/code-with-ai/platforms/cli",
+        "https://kilo.ai/pricing/compare",
+        "https://kilo.ai/docs/code-with-ai/platforms/cloud-agent",
+        "https://kilo.ai/docs/automate/code-reviews/overview",
+        "https://kilo.ai/docs/automate/extending/local-models",
+        "https://kilo.ai/kilo-code/vs/lovable",
+        "https://kilo.ai/kilo-code/vs/replit",
+        "https://kilo.ai/security-and-compliance",
+        "https://kilo.ai/docs/llms.txt",
+        "https://kilo.ai/terms",
+        "https://kilo.ai/open",
+        "https://www.anaconda.com/blog/anaconda-acquires-kilo-code",
+        "https://kilo.ai/docs/getting-started/using-kilo-for-free",
+        "https://github.com/Kilo-Org/kilocode/pull/16698"
+      ]
     }
   ]
 }

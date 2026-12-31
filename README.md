@@ -1,5 +1,7 @@
 # Stack by Chatism: an open dataset of the products apps are built on
 
+[![Stack by Chatism: compare what apps are built on, with layers for payments, sign-in, hosting, databases, email and analytics](.github/poster.png)](https://chatism.app/stack/)
+
 **[Stack by Chatism](https://chatism.app/stack/)** is a free directory that compares the products behind products: payment processors and merchants of record, authentication, hosting, databases, transactional email, analytics, sales tax and VAT tools, and more. This repository holds the open data behind it.
 
 For each product it records features, plans, limits and prices, with a link to the vendor's own page behind each fact (pricing, docs, changelog or terms). Tax rules link to the tax authority or the law itself. A figure a vendor doesn't publish is left empty or marked as not published.
