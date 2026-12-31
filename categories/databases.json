@@ -2133,6 +2133,7 @@
       "website": "https://upstash.com/redis",
       "domain": "upstash.com",
       "pricing_url": "https://upstash.com/pricing/redis",
+      "checked_on": "2026-12-30",
       "status": "active",
       "tagline": "Managed serverless Redis-compatible database with persistent storage",
       "best_for": "You run serverless or edge functions and want a Redis-compatible database over HTTP or TCP.",

@@ -563,6 +563,7 @@
       "website": "https://opencode.ai",
       "domain": "opencode.ai",
       "pricing_url": "https://opencode.ai/console/go",
+      "checked_on": "2026-12-25",
       "status": "active",
       "tagline": "Open-source coding agent for terminal, desktop and mobile",
       "best_for": "You want a terminal agent that can use free models, your own keys, or a Go subscription.",
@@ -3166,6 +3167,7 @@
       "website": "https://factory.com",
       "domain": "factory.com",
       "pricing_url": "https://factory.com/pricing",
+      "checked_on": "2026-12-25",
       "status": "active",
       "tagline": "Coding agent for the terminal, IDE, desktop and browser",
       "best_for": "You want a coding agent that can switch models and run work on Factory's cloud computers.",
@@ -3354,6 +3356,7 @@
       "website": "https://kilo.ai",
       "domain": "kilo.ai",
       "pricing_url": "https://kilo.ai/pricing",
+      "checked_on": "2026-12-30",
       "status": "acquired: by Anaconda, announced 2026-07-15; now branded Kilo by Anaconda",
       "tagline": "Open-source AI coding agent for VS Code, JetBrains and CLI",
       "best_for": "You want to add a coding agent to VS Code, a JetBrains IDE or your terminal and choose between many AI model providers.",
@@ -3371,7 +3374,7 @@
           "source": "https://kilo.ai/docs/getting-started"
         },
         "free_tier": {
-          "text": "Yes, free, local or own-key models",
+          "text": "Yes, free with local or own-key models",
           "value": null,
           "source": "https://kilo.ai/pricing"
         },

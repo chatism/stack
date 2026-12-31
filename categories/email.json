@@ -193,7 +193,7 @@
       "self_host": false,
       "facts": {
         "free_tier": {
-          "text": "3,000/month (100/day cap)",
+          "text": "3,000 emails/month (100/day cap)",
           "value": 3000,
           "source": "https://resend.com/pricing"
         },
@@ -422,7 +422,7 @@
       "self_host": false,
       "facts": {
         "free_tier": {
-          "text": "100/month, no overage",
+          "text": "100 emails/month, no overage",
           "value": 100,
           "source": "https://postmarkapp.com/pricing"
         },
@@ -857,7 +857,7 @@
       "self_host": false,
       "facts": {
         "free_tier": {
-          "text": "3,000/month (100/day cap)",
+          "text": "3,000 emails/month (100/day cap)",
           "value": 3000,
           "source": "https://www.mailgun.com/pricing/"
         },
@@ -1090,7 +1090,7 @@
           "source": "https://aws.amazon.com/ses/pricing/"
         },
         "paid_from": {
-          "text": "$0.10 per 1,000, no base fee",
+          "text": "$0.10 per 1,000 emails, no base fee",
           "value": 0,
           "source": "https://aws.amazon.com/ses/pricing/"
         },
@@ -1531,7 +1531,7 @@
       "self_host": true,
       "facts": {
         "free_tier": {
-          "text": "1,000/month",
+          "text": "1,000 emails/month",
           "value": 1000,
           "source": "https://www.useplunk.com/pricing"
         },
@@ -1930,7 +1930,7 @@
       "self_host": false,
       "facts": {
         "free_tier": {
-          "text": "500/month",
+          "text": "500 emails/month",
           "value": 500,
           "source": "https://www.mailersend.com/help/plans-features-and-limits"
         },
@@ -2137,7 +2137,7 @@
       "self_host": false,
       "facts": {
         "free_tier": {
-          "text": "4,000/month (150/day cap)",
+          "text": "4,000 emails/month (150/day cap)",
           "value": 4000,
           "source": "https://mailtrap.io/pricing/"
         },

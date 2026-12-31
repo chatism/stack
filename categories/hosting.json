@@ -951,8 +951,8 @@
         "managed_postgres": {
           "has": true,
           "from": "Hobby",
-          "text": "Every plan; free one expires in 30 days",
-          "source": "https://render.com/docs/free"
+          "text": "From $6 a month; free for 30 days",
+          "source": "https://render.com/pricing"
         },
         "managed_redis": {
           "has": true,
@@ -1073,7 +1073,7 @@
       ],
       "notes": [
         "The Pro workspace costs $25/month and includes 25 GB of bandwidth, plus compute.",
-        "Free web services spin down after 15 minutes without traffic; free Postgres expires after 30 days.",
+        "Free web services spin down after 15 minutes without traffic; free Postgres expires after 30 days. Paid Postgres storage is $0.30 per GB.",
         "Render's own text is 'Do not use them for production applications'; the terms of service do not name a commercial-use rule."
       ],
       "sources": [
@@ -1951,7 +1951,7 @@
       "self_host": false,
       "facts": {
         "free_tier": {
-          "text": "Sandbox: up to $20/mo, 2 services",
+          "text": "Sandbox: $20/mo of usage, 2 services",
           "value": 20,
           "source": "https://northflank.com/pricing"
         },
@@ -2028,7 +2028,7 @@
         "managed_postgres": {
           "has": true,
           "from": "Sandbox",
-          "text": "Addon; Sandbox includes 1 database",
+          "text": "Sandbox has 1; then billed by usage",
           "source": "https://northflank.com/pricing"
         },
         "managed_redis": {
@@ -2257,7 +2257,7 @@
         "managed_postgres": {
           "has": true,
           "from": "Pro",
-          "text": "Serverless Postgres, billed by second",
+          "text": "Free 5h; then from $29.76 a month",
           "source": "https://www.koyeb.com/pricing"
         },
         "managed_redis": {
@@ -2381,7 +2381,7 @@
         "Koyeb announced on 2026-02-17 that it is joining Mistral AI; the pricing page still shows a banner about it and the service still sells plans.",
         "The current pricing page lists no free web service, but Koyeb's older pricing FAQ still describes one free instance and a Starter plan; the pricing page was treated as current.",
         "One news report says the free tier was dropped. Koyeb hasn't confirmed it.",
-        "The pricing page lists $0.02 and $0.04 per GB, while its FAQ cites $0.04/GB for outbound traffic."
+        "The pricing page lists $0.02 and $0.04 per GB, while its FAQ cites $0.04/GB for outbound traffic. Postgres storage is $0.50 per GB a month."
       ],
       "sources": [
         "https://www.koyeb.com/pricing",
@@ -2809,6 +2809,7 @@
       "website": "https://dokploy.com",
       "domain": "dokploy.com",
       "pricing_url": "https://dokploy.com/pricing",
+      "checked_on": "2026-12-25",
       "status": "active",
       "tagline": "Open-source platform to deploy apps on your own servers",
       "best_for": "You want to run apps and databases on servers you control, with a dashboard you can host yourself or leave to Dokploy.",
@@ -2826,7 +2827,7 @@
           "source": "https://dokploy.com/pricing"
         },
         "paid_from": {
-          "text": "$4.50/mo a server on Connect, plus the server",
+          "text": "$4.50/mo per server on Connect, plus the server",
           "value": 4.5,
           "unit": "without servers",
           "source": "https://docs.dokploy.com/docs/core/cloud"

@@ -2213,6 +2213,7 @@
       "website": "https://freemius.com",
       "pricing_url": "https://freemius.com/pricing/",
       "kind": "mor",
+      "checked_on": "2026-12-25",
       "status": "active",
       "card_fee": {
         "percent": 3.8,
@@ -3502,7 +3503,7 @@
           "name": "platform fee (Business)",
           "percent": null,
           "fixed": 6.0,
-          "basis": "per credit, less with volume discounts",
+          "basis": "per credit, which Orb puts at about 0.6% of billing volume",
           "source": "https://www.withorb.com/pricing"
         },
         {
@@ -3939,6 +3940,7 @@
       "website": "https://payhip.com",
       "pricing_url": "https://help.payhip.com/article/102-billing-and-upgrading",
       "kind": "billing",
+      "checked_on": "2026-12-30",
       "status": "active",
       "card_fee": {
         "percent": null,
@@ -4104,6 +4106,7 @@
       "website": "https://fungies.io",
       "pricing_url": "https://fungies.io/pricing/",
       "kind": "mor",
+      "checked_on": "2026-12-30",
       "status": "active",
       "card_fee": {
         "percent": 5.0,

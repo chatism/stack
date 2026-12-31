@@ -40,6 +40,7 @@ One file per category: `categories/<category-id>.json`.
 }
 ```
 
+- `checked_on` on a product is optional: the day all of its facts were read, when that is later than the file's date, as for a product added afterwards.
 - `status`: `active`, or `closing: <what and when>`, `acquired: <by whom, when>` where that changes what a buyer gets, or `beta: <what>` for a public beta anyone can use.
 - `facts` has exactly one entry per column key. `text` is the short string shown in a table cell (at most ~40 characters). `value` is a number only where the column is naturally numeric (a price in USD a month, a count), else `null`. Where that number counts something other than the rest of the column (credits against dollars, per user against a flat fee), add `"unit": "credits"`, so comparisons don't rank the two. Where one paid plan covers products in several categories, give each of their `paid_from` facts the same `"shared": "Workers Paid"`, so the cost tools count its base fee once. `"repeat": 10` is what a second one of the same product adds a month. A fact the vendor doesn't publish: `{ "text": null, "value": null, "source": null }`, with the reason in `notes`. Only a `text` of "Not published" or "Not stated" can go without a `source`.
 - Prices in USD a month unless the vendor only quotes another currency: then say the currency in `text`.
